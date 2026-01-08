@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "DJ",
+  "cities": [
+    {
+      "id": "DJ-ali_sabieh_region-ali_sabieh",
+      "name": "'Ali Sabieh",
+      "countryIso2": "DJ",
+      "stateId": "DJ-ali_sabieh_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-obock_region-alaili_dadda",
+      "name": "Alaïli Ḏaḏḏa‘",
+      "countryIso2": "DJ",
+      "stateId": "DJ-obock_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-arta_region-arta",
+      "name": "Arta",
+      "countryIso2": "DJ",
+      "stateId": "DJ-arta_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-dikhil_region-dikhil",
+      "name": "Dikhil",
+      "countryIso2": "DJ",
+      "stateId": "DJ-dikhil_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-djibouti-djibouti",
+      "name": "Djibouti",
+      "countryIso2": "DJ",
+      "stateId": "DJ-djibouti",
+      "iata": null
+    },
+    {
+      "id": "DJ-tadjourah_region-dorra",
+      "name": "Dorra",
+      "countryIso2": "DJ",
+      "stateId": "DJ-tadjourah_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-ali_sabieh_region-goubetto",
+      "name": "Goubétto",
+      "countryIso2": "DJ",
+      "stateId": "DJ-ali_sabieh_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-dikhil_region-galafi",
+      "name": "Gâlâfi",
+      "countryIso2": "DJ",
+      "stateId": "DJ-dikhil_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-ali_sabieh_region-holhol",
+      "name": "Holhol",
+      "countryIso2": "DJ",
+      "stateId": "DJ-ali_sabieh_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-djibouti-loyada",
+      "name": "Loyada",
+      "countryIso2": "DJ",
+      "stateId": "DJ-djibouti",
+      "iata": null
+    },
+    {
+      "id": "DJ-obock_region-obock",
+      "name": "Obock",
+      "countryIso2": "DJ",
+      "stateId": "DJ-obock_region",
+      "iata": null
+    },
+    {
+      "id": "DJ-tadjourah_region-tadjourah",
+      "name": "Tadjourah",
+      "countryIso2": "DJ",
+      "stateId": "DJ-tadjourah_region",
+      "iata": null
+    }
+  ]
+}

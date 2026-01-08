@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NI",
+  "cities": [
+    {
+      "id": "NI-leon_department-achuapa",
+      "name": "Achuapa",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-acoyapa",
+      "name": "Acoyapa",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-altagracia",
+      "name": "Altagracia",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-belen",
+      "name": "Belén",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-bluefields",
+      "name": "Bluefields",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-boaco_department-boaco",
+      "name": "Boaco",
+      "countryIso2": "NI",
+      "stateId": "NI-boaco_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-bocana_de_paiwas",
+      "name": "Bocana de Paiwas",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region-bonanza",
+      "name": "Bonanza",
+      "countryIso2": "NI",
+      "stateId": "NI-north_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-boaco_department-camoapa",
+      "name": "Camoapa",
+      "countryIso2": "NI",
+      "stateId": "NI-boaco_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-catarina",
+      "name": "Catarina",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-chichigalpa",
+      "name": "Chichigalpa",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-chinandega",
+      "name": "Chinandega",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-cinco_pinos",
+      "name": "Cinco Pinos",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-ciudad_dario",
+      "name": "Ciudad Darío",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-ciudad_sandino",
+      "name": "Ciudad Sandino",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-comalapa",
+      "name": "Comalapa",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-esteli_department-condega",
+      "name": "Condega",
+      "countryIso2": "NI",
+      "stateId": "NI-esteli_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-corinto",
+      "name": "Corinto",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-corn_island",
+      "name": "Corn Island",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-cuapa",
+      "name": "Cuapa",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-cardenas",
+      "name": "Cárdenas",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-diriamba",
+      "name": "Diriamba",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-granada_department-diriomo",
+      "name": "Diriomo",
+      "countryIso2": "NI",
+      "stateId": "NI-granada_department",
+      "iata": null
+    },
+    {
+      "id": "NI-granada_department-diria",
+      "name": "Diriá",
+      "countryIso2": "NI",
+      "stateId": "NI-granada_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-dolores",
+      "name": "Dolores",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rio_san_juan_department-el_almendro",
+      "name": "El Almendro",
+      "countryIso2": "NI",
+      "stateId": "NI-rio_san_juan_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-el_ayote",
+      "name": "El Ayote",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-el_crucero",
+      "name": "El Crucero",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-el_cua",
+      "name": "El Cuá",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-el_jicaral",
+      "name": "El Jicaral",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-el_rama",
+      "name": "El Rama",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-el_realejo",
+      "name": "El Realejo",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-el_rosario",
+      "name": "El Rosario",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-el_sauce",
+      "name": "El Sauce",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-el_tortuguero",
+      "name": "El Tortuguero",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-el_viejo",
+      "name": "El Viejo",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-esteli_department-esteli",
+      "name": "Estelí",
+      "countryIso2": "NI",
+      "stateId": "NI-esteli_department",
+      "iata": null
+    },
+    {
+      "id": "NI-granada_department-granada",
+      "name": "Granada",
+      "countryIso2": "NI",
+      "stateId": "NI-granada_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rio_san_juan_department-greytown",
+      "name": "Greytown",
+      "countryIso2": "NI",
+      "stateId": "NI-rio_san_juan_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-jinotega",
+      "name": "Jinotega",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-jinotepe",
+      "name": "Jinotepe",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-jiquilillo",
+      "name": "Jiquilillo",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-juigalpa",
+      "name": "Juigalpa",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-kukrahill",
+      "name": "Kukrahill",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-la_concepcion",
+      "name": "La Concepción",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-la_concordia",
+      "name": "La Concordia",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-la_conquista",
+      "name": "La Conquista",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-la_cruz_de_rio_grande",
+      "name": "La Cruz de Río Grande",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-la_paz_centro",
+      "name": "La Paz Centro",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-la_paz_de_carazo",
+      "name": "La Paz de Carazo",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-esteli_department-la_trinidad",
+      "name": "La Trinidad",
+      "countryIso2": "NI",
+      "stateId": "NI-esteli_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-laguna_de_perlas",
+      "name": "Laguna de Perlas",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-larreynaga",
+      "name": "Larreynaga",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-las_praderas",
+      "name": "Las Praderas",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-las_sabanas",
+      "name": "Las Sabanas",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-leon",
+      "name": "León",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-llano_de_la_cruz",
+      "name": "LLano de La Cruz",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-managua",
+      "name": "Managua",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-masachapa",
+      "name": "Masachapa",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-masatepe",
+      "name": "Masatepe",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-masaya",
+      "name": "Masaya",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-matagalpa",
+      "name": "Matagalpa",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-matiguas",
+      "name": "Matiguás",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rio_san_juan_department-morrito",
+      "name": "Morrito",
+      "countryIso2": "NI",
+      "stateId": "NI-rio_san_juan_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-moyogalpa",
+      "name": "Moyogalpa",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-muelle_de_los_bueyes",
+      "name": "Muelle de los Bueyes",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_altagracia",
+      "name": "Municipio de Altagracia",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_belen",
+      "name": "Municipio de Belén",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_buenos_aires",
+      "name": "Municipio de Buenos Aires",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_cardenas",
+      "name": "Municipio de Cárdenas",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-municipio_de_masatepe",
+      "name": "Municipio de Masatepe",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_moyogalpa",
+      "name": "Municipio de Moyogalpa",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-municipio_de_nandasmo",
+      "name": "Municipio de Nandasmo",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-municipio_de_niquinohomo",
+      "name": "Municipio de Niquinohomo",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_potosi",
+      "name": "Municipio de Potosí",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_rivas",
+      "name": "Municipio de Rivas",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-municipio_de_san_francisco_del_norte",
+      "name": "Municipio de San Francisco del Norte",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_san_jorge",
+      "name": "Municipio de San Jorge",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-municipio_de_san_juan_de_oriente",
+      "name": "Municipio de San Juan de Oriente",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_san_juan_del_sur",
+      "name": "Municipio de San Juan del Sur",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-municipio_de_san_marcos",
+      "name": "Municipio de San Marcos",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-municipio_de_tola",
+      "name": "Municipio de Tola",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-muy_muy",
+      "name": "Muy Muy",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-nagarote",
+      "name": "Nagarote",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-granada_department-nandaime",
+      "name": "Nandaime",
+      "countryIso2": "NI",
+      "stateId": "NI-granada_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-nandasmo",
+      "name": "Nandasmo",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-nindiri",
+      "name": "Nindirí",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-niquinohomo",
+      "name": "Niquinohomo",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region-nueva_guinea",
+      "name": "Nueva Guinea",
+      "countryIso2": "NI",
+      "stateId": "NI-south_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-palacaguina",
+      "name": "Palacagüina",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-posoltega",
+      "name": "Posoltega",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-potosi",
+      "name": "Potosí",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region-prinzapolka",
+      "name": "Prinzapolka",
+      "countryIso2": "NI",
+      "stateId": "NI-north_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-esteli_department-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "NI",
+      "stateId": "NI-esteli_department",
+      "iata": null
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region-puerto_cabezas",
+      "name": "Puerto Cabezas",
+      "countryIso2": "NI",
+      "stateId": "NI-north_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-puerto_morazan",
+      "name": "Puerto Morazán",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-quezalguaque",
+      "name": "Quezalguaque",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-rivas",
+      "name": "Rivas",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-rio_blanco",
+      "name": "Río Blanco",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rio_san_juan_department-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "NI",
+      "stateId": "NI-rio_san_juan_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-san_dionisio",
+      "name": "San Dionisio",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-san_jorge",
+      "name": "San Jorge",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-san_jose_de_bocay",
+      "name": "San José de Bocay",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-san_jose_de_cusmapa",
+      "name": "San José de Cusmapa",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-boaco_department-san_jose_de_los_remates",
+      "name": "San José de los Remates",
+      "countryIso2": "NI",
+      "stateId": "NI-boaco_department",
+      "iata": null
+    },
+    {
+      "id": "NI-esteli_department-san_juan_de_limay",
+      "name": "San Juan de Limay",
+      "countryIso2": "NI",
+      "stateId": "NI-esteli_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-san_juan_de_oriente",
+      "name": "San Juan de Oriente",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-san_juan_de_rio_coco",
+      "name": "San Juan de Río Coco",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-san_juan_del_sur",
+      "name": "San Juan del Sur",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-boaco_department-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "NI",
+      "stateId": "NI-boaco_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-san_lucas",
+      "name": "San Lucas",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-san_marcos",
+      "name": "San Marcos",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rio_san_juan_department-san_miguelito",
+      "name": "San Miguelito",
+      "countryIso2": "NI",
+      "stateId": "NI-rio_san_juan_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-san_rafael_del_norte",
+      "name": "San Rafael del Norte",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-san_rafael_del_sur",
+      "name": "San Rafael del Sur",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-san_ramon",
+      "name": "San Ramón",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-jinotega_department-san_sebastian_de_yali",
+      "name": "San Sebastián de Yalí",
+      "countryIso2": "NI",
+      "stateId": "NI-jinotega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-boaco_department-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "NI",
+      "stateId": "NI-boaco_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-santa_rosa_del_penon",
+      "name": "Santa Rosa del Peñón",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-carazo_department-santa_teresa",
+      "name": "Santa Teresa",
+      "countryIso2": "NI",
+      "stateId": "NI-carazo_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-santo_domingo",
+      "name": "Santo Domingo",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-santo_tomas",
+      "name": "Santo Tomás",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-santo_tomas_del_norte",
+      "name": "Santo Tomás del Norte",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region-siuna",
+      "name": "Siuna",
+      "countryIso2": "NI",
+      "stateId": "NI-north_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-chinandega_department-somotillo",
+      "name": "Somotillo",
+      "countryIso2": "NI",
+      "stateId": "NI-chinandega_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-somoto",
+      "name": "Somoto",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-leon_department-telica",
+      "name": "Telica",
+      "countryIso2": "NI",
+      "stateId": "NI-leon_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-telpaneca",
+      "name": "Telpaneca",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-matagalpa_department-terrabona",
+      "name": "Terrabona",
+      "countryIso2": "NI",
+      "stateId": "NI-matagalpa_department",
+      "iata": null
+    },
+    {
+      "id": "NI-boaco_department-teustepe",
+      "name": "Teustepe",
+      "countryIso2": "NI",
+      "stateId": "NI-boaco_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-ticuantepe",
+      "name": "Ticuantepe",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-tipitapa",
+      "name": "Tipitapa",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-masaya_department-tisma",
+      "name": "Tisma",
+      "countryIso2": "NI",
+      "stateId": "NI-masaya_department",
+      "iata": null
+    },
+    {
+      "id": "NI-rivas_department-tola",
+      "name": "Tola",
+      "countryIso2": "NI",
+      "stateId": "NI-rivas_department",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-totogalpa",
+      "name": "Totogalpa",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-valle_san_francisco",
+      "name": "Valle San Francisco",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-managua_department-villa_el_carmen",
+      "name": "Villa El Carmen",
+      "countryIso2": "NI",
+      "stateId": "NI-managua_department",
+      "iata": null
+    },
+    {
+      "id": "NI-chontales_department-villa_sandino",
+      "name": "Villa Sandino",
+      "countryIso2": "NI",
+      "stateId": "NI-chontales_department",
+      "iata": null
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region-waslala",
+      "name": "Waslala",
+      "countryIso2": "NI",
+      "stateId": "NI-north_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region-waspan",
+      "name": "Waspán",
+      "countryIso2": "NI",
+      "stateId": "NI-north_caribbean_coast_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "NI-madriz_department-yalaguina",
+      "name": "Yalagüina",
+      "countryIso2": "NI",
+      "stateId": "NI-madriz_department",
+      "iata": null
+    }
+  ]
+}

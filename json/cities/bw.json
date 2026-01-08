@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BW",
+  "cities": [
+    {
+      "id": "BW-kgatleng_district-bokaa",
+      "name": "Bokaa",
+      "countryIso2": "BW",
+      "stateId": "BW-kgatleng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-botlhapatlou",
+      "name": "Botlhapatlou",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-ghanzi_district-dekar",
+      "name": "Dekar",
+      "countryIso2": "BW",
+      "stateId": "BW-ghanzi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_east_district-dukwe",
+      "name": "Dukwe",
+      "countryIso2": "BW",
+      "stateId": "BW-north_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-dutlwe",
+      "name": "Dutlwe",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-gabane",
+      "name": "Gabane",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-south_east_district-gaborone",
+      "name": "Gaborone",
+      "countryIso2": "BW",
+      "stateId": "BW-south_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-gaphatshwe",
+      "name": "Gaphatshwe",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-ghanzi_district-ghanzi",
+      "name": "Ghanzi",
+      "countryIso2": "BW",
+      "stateId": "BW-ghanzi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-gobojango",
+      "name": "Gobojango",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-gweta",
+      "name": "Gweta",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgalagadi_district-hukuntsi",
+      "name": "Hukuntsi",
+      "countryIso2": "BW",
+      "stateId": "BW-kgalagadi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-south_east_district-janeng",
+      "name": "Janeng",
+      "countryIso2": "BW",
+      "stateId": "BW-south_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-kalamare",
+      "name": "Kalamare",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgalagadi_district-kang",
+      "name": "Kang",
+      "countryIso2": "BW",
+      "stateId": "BW-kgalagadi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-southern_district-kanye",
+      "name": "Kanye",
+      "countryIso2": "BW",
+      "stateId": "BW-southern_district",
+      "iata": null
+    },
+    {
+      "id": "BW-southern_district-khakhea",
+      "name": "Khakhea",
+      "countryIso2": "BW",
+      "stateId": "BW-southern_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-khudumelapye",
+      "name": "Khudumelapye",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-south_east_district-kopong",
+      "name": "Kopong",
+      "countryIso2": "BW",
+      "stateId": "BW-south_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgalagadi_district-lehututu",
+      "name": "Lehututu",
+      "countryIso2": "BW",
+      "stateId": "BW-kgalagadi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-lenchwe_le_tau",
+      "name": "Lenchwe Le Tau",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-letlhakane",
+      "name": "Letlhakane",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-letlhakeng",
+      "name": "Letlhakeng",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-letsheng",
+      "name": "Letsheng",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-maapi",
+      "name": "Maapi",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-machaneng",
+      "name": "Machaneng",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mahalapye",
+      "name": "Mahalapye",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_east_district-makaleng",
+      "name": "Makaleng",
+      "countryIso2": "BW",
+      "stateId": "BW-north_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-makobeng",
+      "name": "Makobeng",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-makwata",
+      "name": "Makwata",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgalagadi_district-manyana",
+      "name": "Manyana",
+      "countryIso2": "BW",
+      "stateId": "BW-kgalagadi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_east_district-masunga",
+      "name": "Masunga",
+      "countryIso2": "BW",
+      "stateId": "BW-north_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mathakola",
+      "name": "Mathakola",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mathambgwane",
+      "name": "Mathambgwane",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mathathane",
+      "name": "Mathathane",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_west_district-maun",
+      "name": "Maun",
+      "countryIso2": "BW",
+      "stateId": "BW-north_west_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-maunatlala",
+      "name": "Maunatlala",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-metsemotlhaba",
+      "name": "Metsemotlhaba",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgatleng_district-mmathubudukwane",
+      "name": "Mmathubudukwane",
+      "countryIso2": "BW",
+      "stateId": "BW-kgatleng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-mmopone",
+      "name": "Mmopone",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgatleng_district-mochudi",
+      "name": "Mochudi",
+      "countryIso2": "BW",
+      "stateId": "BW-kgatleng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mogapi",
+      "name": "Mogapi",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-mogoditshane",
+      "name": "Mogoditshane",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-moijabana",
+      "name": "Moijabana",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-molepolole",
+      "name": "Molepolole",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mookane",
+      "name": "Mookane",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mopipi",
+      "name": "Mopipi",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-mosetse",
+      "name": "Mosetse",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-southern_district-mosopa",
+      "name": "Mosopa",
+      "countryIso2": "BW",
+      "stateId": "BW-southern_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-nata",
+      "name": "Nata",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-nkoyaphiri",
+      "name": "Nkoyaphiri",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_west_district-nokaneng",
+      "name": "Nokaneng",
+      "countryIso2": "BW",
+      "stateId": "BW-north_west_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-orapa",
+      "name": "Orapa",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-south_east_district-otse",
+      "name": "Otse",
+      "countryIso2": "BW",
+      "stateId": "BW-south_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-palapye",
+      "name": "Palapye",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_west_district-pandamatenga",
+      "name": "Pandamatenga",
+      "countryIso2": "BW",
+      "stateId": "BW-north_west_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgatleng_district-pilane",
+      "name": "Pilane",
+      "countryIso2": "BW",
+      "stateId": "BW-kgatleng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-pilikwe",
+      "name": "Pilikwe",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-rakops",
+      "name": "Rakops",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-ramokgonami",
+      "name": "Ramokgonami",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-south_east_district-ramotswa",
+      "name": "Ramotswa",
+      "countryIso2": "BW",
+      "stateId": "BW-south_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-ratholo",
+      "name": "Ratholo",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_east_district-sebina",
+      "name": "Sebina",
+      "countryIso2": "BW",
+      "stateId": "BW-north_east_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-sefophe",
+      "name": "Sefophe",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_west_district-sehithwa",
+      "name": "Sehithwa",
+      "countryIso2": "BW",
+      "stateId": "BW-north_west_district",
+      "iata": null
+    },
+    {
+      "id": "BW-southern_district-sekoma",
+      "name": "Sekoma",
+      "countryIso2": "BW",
+      "stateId": "BW-southern_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-serowe",
+      "name": "Serowe",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-north_west_district-shakawe",
+      "name": "Shakawe",
+      "countryIso2": "BW",
+      "stateId": "BW-north_west_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-sua",
+      "name": "Sua",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-tamasane",
+      "name": "Tamasane",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kweneng_district-thamaga",
+      "name": "Thamaga",
+      "countryIso2": "BW",
+      "stateId": "BW-kweneng_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-tobane",
+      "name": "Tobane",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-central_district-tonota",
+      "name": "Tonota",
+      "countryIso2": "BW",
+      "stateId": "BW-central_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgalagadi_district-tshabong",
+      "name": "Tshabong",
+      "countryIso2": "BW",
+      "stateId": "BW-kgalagadi_district",
+      "iata": null
+    },
+    {
+      "id": "BW-kgalagadi_district-werda",
+      "name": "Werda",
+      "countryIso2": "BW",
+      "stateId": "BW-kgalagadi_district",
+      "iata": null
+    }
+  ]
+}

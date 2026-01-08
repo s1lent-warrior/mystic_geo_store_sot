@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TO",
+  "cities": [
+    {
+      "id": "TO-tongatapu-haveluloto",
+      "name": "Haveluloto",
+      "countryIso2": "TO",
+      "stateId": "TO-tongatapu",
+      "iata": null
+    },
+    {
+      "id": "TO-niuas-hihifo",
+      "name": "Hihifo",
+      "countryIso2": "TO",
+      "stateId": "TO-niuas",
+      "iata": null
+    },
+    {
+      "id": "TO-tongatapu-kolonga",
+      "name": "Kolonga",
+      "countryIso2": "TO",
+      "stateId": "TO-tongatapu",
+      "iata": null
+    },
+    {
+      "id": "TO-vava_u-neiafu",
+      "name": "Neiafu",
+      "countryIso2": "TO",
+      "stateId": "TO-vava_u",
+      "iata": null
+    },
+    {
+      "id": "TO-tongatapu-nuku_alofa",
+      "name": "Nuku‘alofa",
+      "countryIso2": "TO",
+      "stateId": "TO-tongatapu",
+      "iata": null
+    },
+    {
+      "id": "TO-ha_apai-pangai",
+      "name": "Pangai",
+      "countryIso2": "TO",
+      "stateId": "TO-ha_apai",
+      "iata": null
+    },
+    {
+      "id": "TO-tongatapu-vaini",
+      "name": "Vaini",
+      "countryIso2": "TO",
+      "stateId": "TO-tongatapu",
+      "iata": null
+    },
+    {
+      "id": "TO-eua-ohonua",
+      "name": "‘Ohonua",
+      "countryIso2": "TO",
+      "stateId": "TO-eua",
+      "iata": null
+    }
+  ]
+}

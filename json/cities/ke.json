@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KE",
+  "cities": [
+    {
+      "id": "KE-kisumu_county-ahero",
+      "name": "Ahero",
+      "countryIso2": "KE",
+      "stateId": "KE-kisumu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-machakos_county-athi_river",
+      "name": "Athi River",
+      "countryIso2": "KE",
+      "stateId": "KE-machakos_county",
+      "iata": null
+    },
+    {
+      "id": "KE-baringo_county-baringo",
+      "name": "Baringo",
+      "countryIso2": "KE",
+      "stateId": "KE-baringo_county",
+      "iata": null
+    },
+    {
+      "id": "KE-siaya_county-bondo",
+      "name": "Bondo",
+      "countryIso2": "KE",
+      "stateId": "KE-siaya_county",
+      "iata": null
+    },
+    {
+      "id": "KE-bungoma_county-bungoma",
+      "name": "Bungoma",
+      "countryIso2": "KE",
+      "stateId": "KE-bungoma_county",
+      "iata": null
+    },
+    {
+      "id": "KE-busia_county-busia",
+      "name": "Busia",
+      "countryIso2": "KE",
+      "stateId": "KE-busia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kakamega_county-butere",
+      "name": "Butere",
+      "countryIso2": "KE",
+      "stateId": "KE-kakamega_county",
+      "iata": null
+    },
+    {
+      "id": "KE-west_pokot_county-chepareria",
+      "name": "Chepareria",
+      "countryIso2": "KE",
+      "stateId": "KE-west_pokot_county",
+      "iata": null
+    },
+    {
+      "id": "KE-tharaka_nithi_county-chuka",
+      "name": "Chuka",
+      "countryIso2": "KE",
+      "stateId": "KE-tharaka_nithi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-baringo_county-eldama_ravine",
+      "name": "Eldama Ravine",
+      "countryIso2": "KE",
+      "stateId": "KE-baringo_county",
+      "iata": null
+    },
+    {
+      "id": "KE-uasin_gishu_district-eldoret",
+      "name": "Eldoret",
+      "countryIso2": "KE",
+      "stateId": "KE-uasin_gishu_district",
+      "iata": null
+    },
+    {
+      "id": "KE-embu_county-embu",
+      "name": "Embu",
+      "countryIso2": "KE",
+      "stateId": "KE-embu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-garissa_county-garissa",
+      "name": "Garissa",
+      "countryIso2": "KE",
+      "stateId": "KE-garissa_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kwale_county-gazi",
+      "name": "Gazi",
+      "countryIso2": "KE",
+      "stateId": "KE-kwale_county",
+      "iata": null
+    },
+    {
+      "id": "KE-tana_river_county-hola",
+      "name": "Hola",
+      "countryIso2": "KE",
+      "stateId": "KE-tana_river_county",
+      "iata": null
+    },
+    {
+      "id": "KE-homa_bay_county-homa_bay",
+      "name": "Homa Bay",
+      "countryIso2": "KE",
+      "stateId": "KE-homa_bay_county",
+      "iata": null
+    },
+    {
+      "id": "KE-isiolo_county-isiolo",
+      "name": "Isiolo",
+      "countryIso2": "KE",
+      "stateId": "KE-isiolo_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kilifi_county-iten",
+      "name": "Iten",
+      "countryIso2": "KE",
+      "stateId": "KE-kilifi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-baringo_county-kabarnet",
+      "name": "Kabarnet",
+      "countryIso2": "KE",
+      "stateId": "KE-baringo_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kajiado_county-kajiado",
+      "name": "Kajiado",
+      "countryIso2": "KE",
+      "stateId": "KE-kajiado_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kakamega_county-kakamega",
+      "name": "Kakamega",
+      "countryIso2": "KE",
+      "stateId": "KE-kakamega_county",
+      "iata": null
+    },
+    {
+      "id": "KE-muranga_county-kangema",
+      "name": "Kangema",
+      "countryIso2": "KE",
+      "stateId": "KE-muranga_county",
+      "iata": null
+    },
+    {
+      "id": "KE-machakos_county-kangundo",
+      "name": "Kangundo",
+      "countryIso2": "KE",
+      "stateId": "KE-machakos_county",
+      "iata": null
+    },
+    {
+      "id": "KE-west_pokot_county-kapenguria",
+      "name": "Kapenguria",
+      "countryIso2": "KE",
+      "stateId": "KE-west_pokot_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nandi_district-kapsabet",
+      "name": "Kapsabet",
+      "countryIso2": "KE",
+      "stateId": "KE-nandi_district",
+      "iata": null
+    },
+    {
+      "id": "KE-kilifi_county-kapsowar",
+      "name": "Kapsowar",
+      "countryIso2": "KE",
+      "stateId": "KE-kilifi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-muranga_county-karuri",
+      "name": "Karuri",
+      "countryIso2": "KE",
+      "stateId": "KE-muranga_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kericho_county-kericho",
+      "name": "Kericho",
+      "countryIso2": "KE",
+      "stateId": "KE-kericho_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nyamira_district-keroka",
+      "name": "Keroka",
+      "countryIso2": "KE",
+      "stateId": "KE-nyamira_district",
+      "iata": null
+    },
+    {
+      "id": "KE-kirinyaga_county-kerugoya",
+      "name": "Kerugoya",
+      "countryIso2": "KE",
+      "stateId": "KE-kirinyaga_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kiambu_county-kiambu",
+      "name": "Kiambu",
+      "countryIso2": "KE",
+      "stateId": "KE-kiambu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-migori_county-kihancha",
+      "name": "Kihancha",
+      "countryIso2": "KE",
+      "stateId": "KE-migori_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nakuru_district-kijabe",
+      "name": "Kijabe",
+      "countryIso2": "KE",
+      "stateId": "KE-nakuru_district",
+      "iata": null
+    },
+    {
+      "id": "KE-kiambu_county-kikuyu",
+      "name": "Kikuyu",
+      "countryIso2": "KE",
+      "stateId": "KE-kiambu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kilifi_county-kilifi",
+      "name": "Kilifi",
+      "countryIso2": "KE",
+      "stateId": "KE-kilifi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kwale_county-kinango",
+      "name": "Kinango",
+      "countryIso2": "KE",
+      "stateId": "KE-kwale_county",
+      "iata": null
+    },
+    {
+      "id": "KE-tana_river_county-kipini",
+      "name": "Kipini",
+      "countryIso2": "KE",
+      "stateId": "KE-tana_river_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kericho_county-kipkelion",
+      "name": "Kipkelion",
+      "countryIso2": "KE",
+      "stateId": "KE-kericho_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kisii_county-kisii",
+      "name": "Kisii",
+      "countryIso2": "KE",
+      "stateId": "KE-kisii_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kisumu_county-kisumu",
+      "name": "Kisumu",
+      "countryIso2": "KE",
+      "stateId": "KE-kisumu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-trans_nzoia_district-kitale",
+      "name": "Kitale",
+      "countryIso2": "KE",
+      "stateId": "KE-trans_nzoia_district",
+      "iata": null
+    },
+    {
+      "id": "KE-kitui_county-kitui",
+      "name": "Kitui",
+      "countryIso2": "KE",
+      "stateId": "KE-kitui_county",
+      "iata": null
+    },
+    {
+      "id": "KE-machakos_county-konza",
+      "name": "Konza",
+      "countryIso2": "KE",
+      "stateId": "KE-machakos_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kwale_county-kwale",
+      "name": "Kwale",
+      "countryIso2": "KE",
+      "stateId": "KE-kwale_county",
+      "iata": null
+    },
+    {
+      "id": "KE-lamu_county-lamu",
+      "name": "Lamu",
+      "countryIso2": "KE",
+      "stateId": "KE-lamu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kiambu_county-limuru",
+      "name": "Limuru",
+      "countryIso2": "KE",
+      "stateId": "KE-kiambu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kericho_county-litein",
+      "name": "Litein",
+      "countryIso2": "KE",
+      "stateId": "KE-kericho_county",
+      "iata": null
+    },
+    {
+      "id": "KE-turkana_county-lodwar",
+      "name": "Lodwar",
+      "countryIso2": "KE",
+      "stateId": "KE-turkana_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kericho_county-londiani",
+      "name": "Londiani",
+      "countryIso2": "KE",
+      "stateId": "KE-kericho_county",
+      "iata": null
+    },
+    {
+      "id": "KE-busia_county-luanda",
+      "name": "Luanda",
+      "countryIso2": "KE",
+      "stateId": "KE-busia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-busia_county-lugulu",
+      "name": "Lugulu",
+      "countryIso2": "KE",
+      "stateId": "KE-busia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-machakos_county-machakos",
+      "name": "Machakos",
+      "countryIso2": "KE",
+      "stateId": "KE-machakos_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kajiado_county-magadi",
+      "name": "Magadi",
+      "countryIso2": "KE",
+      "stateId": "KE-kajiado_county",
+      "iata": null
+    },
+    {
+      "id": "KE-makueni_county-makueni_boma",
+      "name": "Makueni Boma",
+      "countryIso2": "KE",
+      "stateId": "KE-makueni_county",
+      "iata": null
+    },
+    {
+      "id": "KE-busia_county-malaba",
+      "name": "Malaba",
+      "countryIso2": "KE",
+      "stateId": "KE-busia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-bungoma_county-malikisi",
+      "name": "Malikisi",
+      "countryIso2": "KE",
+      "stateId": "KE-bungoma_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kilifi_county-malindi",
+      "name": "Malindi",
+      "countryIso2": "KE",
+      "stateId": "KE-kilifi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-mandera_county-mandera",
+      "name": "Mandera",
+      "countryIso2": "KE",
+      "stateId": "KE-mandera_county",
+      "iata": null
+    },
+    {
+      "id": "KE-muranga_county-maragua",
+      "name": "Maragua",
+      "countryIso2": "KE",
+      "stateId": "KE-muranga_county",
+      "iata": null
+    },
+    {
+      "id": "KE-samburu_county-maralal",
+      "name": "Maralal",
+      "countryIso2": "KE",
+      "stateId": "KE-samburu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kilifi_county-mariakani",
+      "name": "Mariakani",
+      "countryIso2": "KE",
+      "stateId": "KE-kilifi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-marsabit_county-marsabit",
+      "name": "Marsabit",
+      "countryIso2": "KE",
+      "stateId": "KE-marsabit_county",
+      "iata": null
+    },
+    {
+      "id": "KE-meru_county-maua",
+      "name": "Maua",
+      "countryIso2": "KE",
+      "stateId": "KE-meru_county",
+      "iata": null
+    },
+    {
+      "id": "KE-meru_county-meru",
+      "name": "Meru",
+      "countryIso2": "KE",
+      "stateId": "KE-meru_county",
+      "iata": null
+    },
+    {
+      "id": "KE-migori_county-migori",
+      "name": "Migori",
+      "countryIso2": "KE",
+      "stateId": "KE-migori_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nakuru_district-molo",
+      "name": "Molo",
+      "countryIso2": "KE",
+      "stateId": "KE-nakuru_district",
+      "iata": null
+    },
+    {
+      "id": "KE-mombasa_county-mombasa",
+      "name": "Mombasa",
+      "countryIso2": "KE",
+      "stateId": "KE-mombasa_county",
+      "iata": null
+    },
+    {
+      "id": "KE-marsabit_county-moyale",
+      "name": "Moyale",
+      "countryIso2": "KE",
+      "stateId": "KE-marsabit_county",
+      "iata": null
+    },
+    {
+      "id": "KE-makueni_county-mtito_andei",
+      "name": "Mtito Andei",
+      "countryIso2": "KE",
+      "stateId": "KE-makueni_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kisumu_county-muhoroni",
+      "name": "Muhoroni",
+      "countryIso2": "KE",
+      "stateId": "KE-kisumu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kakamega_county-mumias",
+      "name": "Mumias",
+      "countryIso2": "KE",
+      "stateId": "KE-kakamega_county",
+      "iata": null
+    },
+    {
+      "id": "KE-muranga_county-murang_a",
+      "name": "Murang’a",
+      "countryIso2": "KE",
+      "stateId": "KE-muranga_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kitui_county-mwingi",
+      "name": "Mwingi",
+      "countryIso2": "KE",
+      "stateId": "KE-kitui_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nairobi-nairobi",
+      "name": "Nairobi",
+      "countryIso2": "KE",
+      "stateId": "KE-nairobi",
+      "iata": null
+    },
+    {
+      "id": "KE-nakuru_district-naivasha",
+      "name": "Naivasha",
+      "countryIso2": "KE",
+      "stateId": "KE-nakuru_district",
+      "iata": null
+    },
+    {
+      "id": "KE-nakuru_district-nakuru",
+      "name": "Nakuru",
+      "countryIso2": "KE",
+      "stateId": "KE-nakuru_district",
+      "iata": null
+    },
+    {
+      "id": "KE-busia_county-nambare",
+      "name": "Nambare",
+      "countryIso2": "KE",
+      "stateId": "KE-busia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nandi_district-nandi_hills",
+      "name": "Nandi Hills",
+      "countryIso2": "KE",
+      "stateId": "KE-nandi_district",
+      "iata": null
+    },
+    {
+      "id": "KE-laikipia_county-nanyuki",
+      "name": "Nanyuki",
+      "countryIso2": "KE",
+      "stateId": "KE-laikipia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nyeri_county-naro_moru",
+      "name": "Naro Moru",
+      "countryIso2": "KE",
+      "stateId": "KE-nyeri_county",
+      "iata": null
+    },
+    {
+      "id": "KE-narok_county-narok",
+      "name": "Narok",
+      "countryIso2": "KE",
+      "stateId": "KE-narok_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kajiado_county-ngong",
+      "name": "Ngong",
+      "countryIso2": "KE",
+      "stateId": "KE-kajiado_county",
+      "iata": null
+    },
+    {
+      "id": "KE-laikipia_county-nyahururu",
+      "name": "Nyahururu",
+      "countryIso2": "KE",
+      "stateId": "KE-laikipia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nyamira_district-nyamira",
+      "name": "Nyamira",
+      "countryIso2": "KE",
+      "stateId": "KE-nyamira_district",
+      "iata": null
+    },
+    {
+      "id": "KE-nyeri_county-nyeri",
+      "name": "Nyeri",
+      "countryIso2": "KE",
+      "stateId": "KE-nyeri_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kisii_county-ogembo",
+      "name": "Ogembo",
+      "countryIso2": "KE",
+      "stateId": "KE-kisii_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nyandarua_county-ol_kalou",
+      "name": "Ol Kalou",
+      "countryIso2": "KE",
+      "stateId": "KE-nyandarua_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nyeri_county-othaya",
+      "name": "Othaya",
+      "countryIso2": "KE",
+      "stateId": "KE-nyeri_county",
+      "iata": null
+    },
+    {
+      "id": "KE-homa_bay_county-oyugis",
+      "name": "Oyugis",
+      "countryIso2": "KE",
+      "stateId": "KE-homa_bay_county",
+      "iata": null
+    },
+    {
+      "id": "KE-busia_county-port_victoria",
+      "name": "Port Victoria",
+      "countryIso2": "KE",
+      "stateId": "KE-busia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nairobi-pumwani",
+      "name": "Pumwani",
+      "countryIso2": "KE",
+      "stateId": "KE-nairobi",
+      "iata": null
+    },
+    {
+      "id": "KE-homa_bay_county-rachuonyo_district",
+      "name": "Rachuonyo District",
+      "countryIso2": "KE",
+      "stateId": "KE-homa_bay_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nakuru_district-rongai",
+      "name": "Rongai",
+      "countryIso2": "KE",
+      "stateId": "KE-nakuru_district",
+      "iata": null
+    },
+    {
+      "id": "KE-laikipia_county-rumuruti",
+      "name": "Rumuruti",
+      "countryIso2": "KE",
+      "stateId": "KE-laikipia_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kirinyaga_county-sagana",
+      "name": "Sagana",
+      "countryIso2": "KE",
+      "stateId": "KE-kirinyaga_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kwale_county-sawa_sawa",
+      "name": "Sawa Sawa",
+      "countryIso2": "KE",
+      "stateId": "KE-kwale_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kwale_county-shimoni",
+      "name": "Shimoni",
+      "countryIso2": "KE",
+      "stateId": "KE-kwale_county",
+      "iata": null
+    },
+    {
+      "id": "KE-siaya_county-siaya",
+      "name": "Siaya",
+      "countryIso2": "KE",
+      "stateId": "KE-siaya_county",
+      "iata": null
+    },
+    {
+      "id": "KE-bomet_county-sotik",
+      "name": "Sotik",
+      "countryIso2": "KE",
+      "stateId": "KE-bomet_county",
+      "iata": null
+    },
+    {
+      "id": "KE-bomet_county-sotik_post",
+      "name": "Sotik Post",
+      "countryIso2": "KE",
+      "stateId": "KE-bomet_county",
+      "iata": null
+    },
+    {
+      "id": "KE-kilifi_county-takaungu",
+      "name": "Takaungu",
+      "countryIso2": "KE",
+      "stateId": "KE-kilifi_county",
+      "iata": null
+    },
+    {
+      "id": "KE-west_pokot_county-taveta",
+      "name": "Taveta",
+      "countryIso2": "KE",
+      "stateId": "KE-west_pokot_county",
+      "iata": null
+    },
+    {
+      "id": "KE-nairobi-thika",
+      "name": "Thika",
+      "countryIso2": "KE",
+      "stateId": "KE-nairobi",
+      "iata": null
+    },
+    {
+      "id": "KE-west_pokot_county-voi",
+      "name": "Voi",
+      "countryIso2": "KE",
+      "stateId": "KE-west_pokot_county",
+      "iata": null
+    },
+    {
+      "id": "KE-wajir_county-wajir",
+      "name": "Wajir",
+      "countryIso2": "KE",
+      "stateId": "KE-wajir_county",
+      "iata": null
+    },
+    {
+      "id": "KE-bungoma_county-webuye",
+      "name": "Webuye",
+      "countryIso2": "KE",
+      "stateId": "KE-bungoma_county",
+      "iata": null
+    },
+    {
+      "id": "KE-lamu_county-witu",
+      "name": "Witu",
+      "countryIso2": "KE",
+      "stateId": "KE-lamu_county",
+      "iata": null
+    },
+    {
+      "id": "KE-makueni_county-wote",
+      "name": "Wote",
+      "countryIso2": "KE",
+      "stateId": "KE-makueni_county",
+      "iata": null
+    },
+    {
+      "id": "KE-west_pokot_county-wundanyi",
+      "name": "Wundanyi",
+      "countryIso2": "KE",
+      "stateId": "KE-west_pokot_county",
+      "iata": null
+    },
+    {
+      "id": "KE-siaya_county-yala",
+      "name": "Yala",
+      "countryIso2": "KE",
+      "stateId": "KE-siaya_county",
+      "iata": null
+    }
+  ]
+}

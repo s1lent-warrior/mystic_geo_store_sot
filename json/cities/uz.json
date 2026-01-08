@@ -1,0 +1,952 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "UZ",
+  "cities": [
+    {
+      "id": "UZ-andijan_region-andijon",
+      "name": "Andijon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-andijon_tumani",
+      "name": "Andijon Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-angren",
+      "name": "Angren",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-asaka",
+      "name": "Asaka",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-asaka_tumani",
+      "name": "Asaka Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-baliqchi_tumani",
+      "name": "Baliqchi Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-bekobod",
+      "name": "Bekobod",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent-bektemir",
+      "name": "Bektemir",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-beruniy",
+      "name": "Beruniy",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-beshariq",
+      "name": "Beshariq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-beshkent",
+      "name": "Beshkent",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-boghot_tumani",
+      "name": "Boghot Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-surxondaryo_region-boysun",
+      "name": "Boysun",
+      "countryIso2": "UZ",
+      "stateId": "UZ-surxondaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-bo_ka",
+      "name": "Bo‘ka",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-bo_z_tumani",
+      "name": "Bo‘z Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-bukhara",
+      "name": "Bukhara",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-buloqboshi_tumani",
+      "name": "Buloqboshi Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-bulung_ur",
+      "name": "Bulung’ur",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-charxin",
+      "name": "Charxin",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-chelak",
+      "name": "Chelak",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-chinoz",
+      "name": "Chinoz",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-chirchiq",
+      "name": "Chirchiq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-chiroqchi",
+      "name": "Chiroqchi",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-chortoq",
+      "name": "Chortoq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-chust",
+      "name": "Chust",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-jizzakh_region-dashtobod",
+      "name": "Dashtobod",
+      "countryIso2": "UZ",
+      "stateId": "UZ-jizzakh_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-daxbet",
+      "name": "Daxbet",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-surxondaryo_region-denov",
+      "name": "Denov",
+      "countryIso2": "UZ",
+      "stateId": "UZ-surxondaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-jizzakh_region-dustlik",
+      "name": "Dŭstlik",
+      "countryIso2": "UZ",
+      "stateId": "UZ-jizzakh_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-fergana",
+      "name": "Fergana",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-jizzakh_region-gagarin",
+      "name": "Gagarin",
+      "countryIso2": "UZ",
+      "stateId": "UZ-jizzakh_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-galaosiyo",
+      "name": "Galaosiyo",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-gazli",
+      "name": "Gazli",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-ghijduwon",
+      "name": "Ghijduwon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-sirdaryo_region-guliston",
+      "name": "Guliston",
+      "countryIso2": "UZ",
+      "stateId": "UZ-sirdaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-gurlan",
+      "name": "Gurlan",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-g_azalkent",
+      "name": "G‘azalkent",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-g_uzor",
+      "name": "G‘uzor",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-hamza",
+      "name": "Hamza",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-haqqulobod",
+      "name": "Haqqulobod",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-hazorasp",
+      "name": "Hazorasp",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-ishtixon",
+      "name": "Ishtixon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-iskandar",
+      "name": "Iskandar",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-izboskan_tumani",
+      "name": "Izboskan Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-jalolkuduk_tumani",
+      "name": "Jalolkuduk Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-jizzakh_region-jizzax",
+      "name": "Jizzax",
+      "countryIso2": "UZ",
+      "stateId": "UZ-jizzakh_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-jomboy",
+      "name": "Jomboy",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-juma",
+      "name": "Juma",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-karakul",
+      "name": "Karakul’",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-kattaqo_rg_on",
+      "name": "Kattaqo‘rg‘on",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-kegeyli_shahar",
+      "name": "Kegeyli Shahar",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-khiwa",
+      "name": "Khiwa",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-khujaobod_tumani",
+      "name": "Khŭjaobod Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-khujayli",
+      "name": "Khŭjayli",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-kirguli",
+      "name": "Kirguli",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-kitob",
+      "name": "Kitob",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-kogon",
+      "name": "Kogon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-koson",
+      "name": "Koson",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-kosonsoy",
+      "name": "Kosonsoy",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-kyzyldzhar",
+      "name": "Kyzyldzhar",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-manghit",
+      "name": "Manghit",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-marg_ilon",
+      "name": "Marg‘ilon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-marhamat",
+      "name": "Marhamat",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-marhamat_tumani",
+      "name": "Marhamat Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-muborak",
+      "name": "Muborak",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-muynoq",
+      "name": "Mŭynoq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-namangan",
+      "name": "Namangan",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-navoiy_region-navoiy",
+      "name": "Navoiy",
+      "countryIso2": "UZ",
+      "stateId": "UZ-navoiy_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-nishon_tumani",
+      "name": "Nishon Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-novyy_turtkul",
+      "name": "Novyy Turtkul’",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-nukus",
+      "name": "Nukus",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-navoiy_region-nurota",
+      "name": "Nurota",
+      "countryIso2": "UZ",
+      "stateId": "UZ-navoiy_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-ohangaron",
+      "name": "Ohangaron",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-olmaliq",
+      "name": "Olmaliq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-olot",
+      "name": "Olot",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-oltiariq",
+      "name": "Oltiariq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-karakalpakstan-oltinko_l",
+      "name": "Oltinko‘l",
+      "countryIso2": "UZ",
+      "stateId": "UZ-karakalpakstan",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-oltinkul_tumani",
+      "name": "Oltinkŭl Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-oqtosh",
+      "name": "Oqtosh",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-pakhtaobod_tumani",
+      "name": "Pakhtaobod Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-parkent",
+      "name": "Parkent",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-jizzakh_region-paxtakor",
+      "name": "Paxtakor",
+      "countryIso2": "UZ",
+      "stateId": "UZ-jizzakh_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-paxtaobod",
+      "name": "Paxtaobod",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-payshanba",
+      "name": "Payshanba",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-peshku_tumani",
+      "name": "Peshku Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-piskent",
+      "name": "Piskent",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-pop",
+      "name": "Pop",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-qarshi",
+      "name": "Qarshi",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-qibray",
+      "name": "Qibray",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-navoiy_region-qiziltepa",
+      "name": "Qiziltepa",
+      "countryIso2": "UZ",
+      "stateId": "UZ-navoiy_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-qorako_l",
+      "name": "Qorako’l",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-qorovulbozor",
+      "name": "Qorovulbozor",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-qo_qon",
+      "name": "Qo‘qon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-qo_rg_ontepa",
+      "name": "Qo‘rg‘ontepa",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-quva",
+      "name": "Quva",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-quvasoy",
+      "name": "Quvasoy",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-qurghontepa_tumani",
+      "name": "Qŭrghontepa Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-qushkupir",
+      "name": "Qŭshkŭpir",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-rishton",
+      "name": "Rishton",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-romiton",
+      "name": "Romiton",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-salor",
+      "name": "Salor",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-samarkand",
+      "name": "Samarkand",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-shahrikhon_tumani",
+      "name": "Shahrikhon Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-qashqadaryo_region-shahrisabz",
+      "name": "Shahrisabz",
+      "countryIso2": "UZ",
+      "stateId": "UZ-qashqadaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-shahrixon",
+      "name": "Shahrixon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-shofirkon",
+      "name": "Shofirkon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-shohimardon",
+      "name": "Shohimardon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-showot",
+      "name": "Showot",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-surxondaryo_region-sho_rchi",
+      "name": "Sho‘rchi",
+      "countryIso2": "UZ",
+      "stateId": "UZ-surxondaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-sirdaryo_region-sirdaryo",
+      "name": "Sirdaryo",
+      "countryIso2": "UZ",
+      "stateId": "UZ-sirdaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-so_x_tumani",
+      "name": "So‘x Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent-tashkent",
+      "name": "Tashkent",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent",
+      "iata": null
+    },
+    {
+      "id": "UZ-surxondaryo_region-tirmiz",
+      "name": "Tirmiz",
+      "countryIso2": "UZ",
+      "stateId": "UZ-surxondaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-toshbuloq",
+      "name": "Toshbuloq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-toshloq",
+      "name": "Toshloq",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-to_rqao_rg_on",
+      "name": "To‘rqao‘rg‘on",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-tuytepa",
+      "name": "Tŭytepa",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-uchqurghon_shahri",
+      "name": "Uchqŭrghon Shahri",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-ulug_nor_tumani",
+      "name": "Ulug‘nor Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-xorazm_region-urganch",
+      "name": "Urganch",
+      "countryIso2": "UZ",
+      "stateId": "UZ-xorazm_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-samarqand_region-urgut",
+      "name": "Urgut",
+      "countryIso2": "UZ",
+      "stateId": "UZ-samarqand_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-uychi",
+      "name": "Uychi",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-wobkent",
+      "name": "Wobkent",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-bukhara_region-wobkent_tumani",
+      "name": "Wobkent Tumani",
+      "countryIso2": "UZ",
+      "stateId": "UZ-bukhara_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-andijan_region-xo_jaobod",
+      "name": "Xo‘jaobod",
+      "countryIso2": "UZ",
+      "stateId": "UZ-andijan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-yangi_marg_ilon",
+      "name": "Yangi Marg‘ilon",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-yangiobod",
+      "name": "Yangiobod",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-namangan_region-yangiqo_rg_on",
+      "name": "Yangiqo‘rg‘on",
+      "countryIso2": "UZ",
+      "stateId": "UZ-namangan_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-navoiy_region-yangirabot",
+      "name": "Yangirabot",
+      "countryIso2": "UZ",
+      "stateId": "UZ-navoiy_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-sirdaryo_region-yangiyer",
+      "name": "Yangiyer",
+      "countryIso2": "UZ",
+      "stateId": "UZ-sirdaryo_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-yangiyul",
+      "name": "Yangiyŭl",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-fergana_region-yaypan",
+      "name": "Yaypan",
+      "countryIso2": "UZ",
+      "stateId": "UZ-fergana_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-zafar",
+      "name": "Zafar",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-jizzakh_region-zomin",
+      "name": "Zomin",
+      "countryIso2": "UZ",
+      "stateId": "UZ-jizzakh_region",
+      "iata": null
+    },
+    {
+      "id": "UZ-tashkent_region-urtaowul",
+      "name": "Ŭrtaowul",
+      "countryIso2": "UZ",
+      "stateId": "UZ-tashkent_region",
+      "iata": null
+    }
+  ]
+}

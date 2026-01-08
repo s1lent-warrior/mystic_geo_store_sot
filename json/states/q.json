@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "bucket": "Q",
+  "states": [
+    {
+      "id": "QA-al_daayen",
+      "name": "Al Daayen",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-al_khor",
+      "name": "Al Khor",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-al_rayyan_municipality",
+      "name": "Al Rayyan Municipality",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-al_wakrah",
+      "name": "Al Wakrah",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-al_shahaniya",
+      "name": "Al-Shahaniya",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-doha",
+      "name": "Doha",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-madinat_ash_shamal",
+      "name": "Madinat ash Shamal",
+      "countryIso2": "QA"
+    },
+    {
+      "id": "QA-umm_salal_municipality",
+      "name": "Umm Salal Municipality",
+      "countryIso2": "QA"
+    }
+  ]
+}

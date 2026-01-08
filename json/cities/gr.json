@@ -1,0 +1,7189 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GR",
+  "cities": [
+    {
+      "id": "GR-attica_region-acharnes",
+      "name": "Acharnés",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-acharavi",
+      "name": "Acharávi",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-adamas",
+      "name": "Adámas",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-aegina",
+      "name": "Aegina",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-afidnes",
+      "name": "Afidnés",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-afration",
+      "name": "Afrátion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-afantou",
+      "name": "Afántou",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-aghios_panteleimon",
+      "name": "Aghios Panteleímon",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agios_dimitrios",
+      "name": "Agios Dimitrios",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agios_dimitrios_kropias",
+      "name": "Agios Dimítrios Kropiás",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-agios_georgis",
+      "name": "Agios Georgis",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agios_ioannis_rentis",
+      "name": "Agios Ioannis Rentis",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agkathia",
+      "name": "Agkathiá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-agnantero",
+      "name": "Agnanteró",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-agria",
+      "name": "Agriá",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-agrinio",
+      "name": "Agrínio",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-agia_foteini",
+      "name": "Agía Foteiní",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-agia_galini",
+      "name": "Agía Galíni",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-agia_kyriaki",
+      "name": "Agía Kyriakí",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agia_marina",
+      "name": "Agía Marína",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-agia_marina",
+      "name": "Agía Marína",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-agia_marina",
+      "name": "Agía Marína",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agia_paraskevi",
+      "name": "Agía Paraskeví",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agia_paraskevi",
+      "name": "Agía Paraskeví",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-agia_triada",
+      "name": "Agía Triáda",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agia_triada",
+      "name": "Agía Triáda",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-agia_triada",
+      "name": "Agía Triáda",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agia_varvara",
+      "name": "Agía Varvára",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-agia_varvara",
+      "name": "Agía Varvára",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-aiani",
+      "name": "Aianí",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-aidipsos",
+      "name": "Aidipsós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-aigaleo",
+      "name": "Aigáleo",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-aiginio",
+      "name": "Aigínio",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-aitoliko",
+      "name": "Aitolikó",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-aianteio",
+      "name": "Aiánteio",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-akraifnia",
+      "name": "Akraifnía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-akrini",
+      "name": "Akriní",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-akrolimni",
+      "name": "Akrolímni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-akrata",
+      "name": "Akráta",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-aktaio",
+      "name": "Aktaío",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-alepou",
+      "name": "Alepoú",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-alexandroupoli",
+      "name": "Alexandroupoli",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-alexandreia",
+      "name": "Alexándreia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-alfeiousa",
+      "name": "Alfeioúsa",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-alistrati",
+      "name": "Alistráti",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-aliveri",
+      "name": "Alivéri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-almyros",
+      "name": "Almyrós",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-aliartos",
+      "name": "Alíartos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-amaliada",
+      "name": "Amaliáda",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-ambelokipoi",
+      "name": "Ambelókipoi",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-amfilochia",
+      "name": "Amfilochía",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-amfikleia",
+      "name": "Amfíkleia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-ammochori",
+      "name": "Ammochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-amorgos",
+      "name": "Amorgós",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-ampeleies",
+      "name": "Ampeleíes",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ampelakia",
+      "name": "Ampelákia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-ampelokipoi",
+      "name": "Ampelókipoi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-amygdaleonas",
+      "name": "Amygdaleónas",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-amarynthos",
+      "name": "Amárynthos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-amyntaio",
+      "name": "Amýntaio",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-anakasia",
+      "name": "Anakasiá",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-anarachi",
+      "name": "Anaráchi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-anatoliko",
+      "name": "Anatolikó",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-anatoli",
+      "name": "Anatolí",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-andravida",
+      "name": "Andravída",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-andros",
+      "name": "Andros",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-angelochori",
+      "name": "Angelochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-angelokastro",
+      "name": "Angelókastro",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-ano_arhanes",
+      "name": "Ano Arhanes",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-anoixi",
+      "name": "Anoixi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-anthiro",
+      "name": "Anthiró",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-anthousa",
+      "name": "Anthoúsa",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-anthili",
+      "name": "Anthíli",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-antikyra",
+      "name": "Antikyra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-antimacheia",
+      "name": "Antimácheia",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-antirrio",
+      "name": "Antirrio",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-antiparos",
+      "name": "Antíparos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-anafi",
+      "name": "Anáfi",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-anavra",
+      "name": "Anávra",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-anavyssos",
+      "name": "Anávyssos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-aneza",
+      "name": "Anéza",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-anogeia",
+      "name": "Anógeia",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-aravissos",
+      "name": "Aravissós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-archaia_olympia",
+      "name": "Archaía Olympía",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-archontochori",
+      "name": "Archontochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-archangelos",
+      "name": "Archángelos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-arfara",
+      "name": "Arfará",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-argalasti",
+      "name": "Argalastí",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-argithea",
+      "name": "Argithéa",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-argos_orestiko",
+      "name": "Argos Orestiko",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-argostolion",
+      "name": "Argostólion",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-argyroupoli",
+      "name": "Argyroúpoli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-aria",
+      "name": "Aria",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-aridaia",
+      "name": "Aridaía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-arkalochori",
+      "name": "Arkalochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-arkhaia_korinthos",
+      "name": "Arkhaía Kórinthos",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-arkoudi",
+      "name": "Arkoúdi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-arnaia",
+      "name": "Arnaía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-arriana",
+      "name": "Arrianá",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-arsenio",
+      "name": "Arsénio",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-artesiano",
+      "name": "Artesianó",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-artemida",
+      "name": "Artémida",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-arachova",
+      "name": "Aráchova",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-arisvi",
+      "name": "Arísvi",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-askos",
+      "name": "Askós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-asopia",
+      "name": "Asopía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-asopos",
+      "name": "Asopós",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-asprovalta",
+      "name": "Asproválta",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-asprangeloi",
+      "name": "Asprángeloi",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-aspropyrgos",
+      "name": "Asprópyrgos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-astakos",
+      "name": "Astakós",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-astypalaia",
+      "name": "Astypálaia",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-asvestochori",
+      "name": "Asvestochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-asimion",
+      "name": "Asímion",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-asini",
+      "name": "Asíni",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-atalanti",
+      "name": "Atalánti",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-athens",
+      "name": "Athens",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-athikia",
+      "name": "Athíkia",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-atsipopoulo",
+      "name": "Atsipópoulo",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-avlonas",
+      "name": "Avlónas",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-axioupoli",
+      "name": "Axioúpoli",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-axos",
+      "name": "Axós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-ayia_trias",
+      "name": "Ayía Triás",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-aigio",
+      "name": "Aígio",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-aiyira",
+      "name": "Aíyira",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-chaironeia",
+      "name": "Chairóneia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-chalandritsa",
+      "name": "Chalandrítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-chalkidona",
+      "name": "Chalkidóna",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-chalkiades",
+      "name": "Chalkiádes",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-chalkida",
+      "name": "Chalkída",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-chalastra",
+      "name": "Chalástra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-chania",
+      "name": "Chaniá",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-charopo",
+      "name": "Charopó",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-chaidari",
+      "name": "Chaïdári",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-chloi",
+      "name": "Chlói",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-cholargos",
+      "name": "Cholargós",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-choristi",
+      "name": "Choristí",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-chortiatis",
+      "name": "Chortiátis",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-chrysochorafa",
+      "name": "Chrysochórafa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-chrysochori",
+      "name": "Chrysochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-chrysoupolis",
+      "name": "Chrysoúpolis",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-chryso",
+      "name": "Chrysó",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-chalki",
+      "name": "Chálki",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-chavari",
+      "name": "Chávari",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-chora",
+      "name": "Chóra",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-chora_sfakion",
+      "name": "Chóra Sfakíon",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-corfu",
+      "name": "Corfu",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-daratsos",
+      "name": "Darátsos",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-delphi",
+      "name": "Delphi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-deskati",
+      "name": "Deskáti",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-dhafni",
+      "name": "Dhafní",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-dhokimion",
+      "name": "Dhokímion",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-dhrosia",
+      "name": "Dhrosiá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-dhrafi",
+      "name": "Dhráfi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-diavata",
+      "name": "Diavatá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-diavatos",
+      "name": "Diavatós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-didymoteicho",
+      "name": "Didymóteicho",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-dimitsana",
+      "name": "Dimitsána",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-dioni",
+      "name": "Dióni",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-dionysos",
+      "name": "Diónysos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-domokos",
+      "name": "Domokós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-domvraina",
+      "name": "Domvraína",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-drapetsona",
+      "name": "Drapetsóna",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-draviskos",
+      "name": "Dravískos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-drosia",
+      "name": "Drosiá",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-drymos",
+      "name": "Drymós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-drama",
+      "name": "Dráma",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-drepanon",
+      "name": "Drépanon",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-didyma",
+      "name": "Dídyma",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-dilesi",
+      "name": "Dílesi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-dion",
+      "name": "Díon",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-distomo",
+      "name": "Dístomo",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-echinos",
+      "name": "Echínos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-efkarpia",
+      "name": "Efkarpía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-eirinoupoli",
+      "name": "Eirinoúpoli",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-eksochi",
+      "name": "Eksochí",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ekali",
+      "name": "Ekáli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-elaiochori",
+      "name": "Elaiochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-elefsina",
+      "name": "Elefsína",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-eleftheroupolis",
+      "name": "Eleftheroúpolis",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-eleftheres",
+      "name": "Eleftherés",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-eleousa",
+      "name": "Eleoúsa",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-elliniko",
+      "name": "Ellinikó",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-elounda",
+      "name": "Eloúnda",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-elateia",
+      "name": "Eláteia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-emporeio",
+      "name": "Emporeío",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-emporio",
+      "name": "Empório",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-epanomi",
+      "name": "Epanomí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-episkopi",
+      "name": "Episkopí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-epitalio",
+      "name": "Epitálio",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-ermioni",
+      "name": "Ermióni",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-ermoupolis",
+      "name": "Ermoúpolis",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-erythres",
+      "name": "Erythrés",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-eratyra",
+      "name": "Erátyra",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-eretria",
+      "name": "Erétria",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-evropos",
+      "name": "Evropós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-evxinoupolis",
+      "name": "Evxinoúpolis",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-examilia",
+      "name": "Examília",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-exaplatanos",
+      "name": "Exaplátanos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-faliraki",
+      "name": "Faliraki",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-farkadona",
+      "name": "Farkadóna",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-filiatra",
+      "name": "Filiatrá",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-filippiada",
+      "name": "Filippiáda",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-filiates",
+      "name": "Filiátes",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-fillyra",
+      "name": "Fillýra",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-filothei",
+      "name": "Filothéi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-filotas",
+      "name": "Filótas",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-filotion",
+      "name": "Filótion",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-fira",
+      "name": "Firá",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-florina",
+      "name": "Flórina",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-folegandros",
+      "name": "Folégandros",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-fotolivos",
+      "name": "Fotolívos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-fry",
+      "name": "Fry",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-ftelia",
+      "name": "Fteliá",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-fyli",
+      "name": "Fylí",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-fyteies",
+      "name": "Fyteíes",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-faros",
+      "name": "Fáros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-feres",
+      "name": "Féres",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-fiki",
+      "name": "Fíki",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-filiro",
+      "name": "Fíliro",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-filla",
+      "name": "Fílla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-galatini",
+      "name": "Galatiní",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-galatades",
+      "name": "Galatádes",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-galatas",
+      "name": "Galatás",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-galatas",
+      "name": "Galatás",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-galatas",
+      "name": "Galatás",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-galaxidhion",
+      "name": "Galaxídhion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-galatista",
+      "name": "Galátista",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-galatsi",
+      "name": "Galátsi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-gargalianoi",
+      "name": "Gargaliánoi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-gastouni",
+      "name": "Gastoúni",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-gavalou",
+      "name": "Gavaloú",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-gaitanion",
+      "name": "Gaïtánion",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-genissea",
+      "name": "Genisséa",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-georgioupolis",
+      "name": "Georgioupolis",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-gerakarou",
+      "name": "Gerakaroú",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-geraki",
+      "name": "Geráki",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-gerani",
+      "name": "Geráni",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-giannitsa",
+      "name": "Giannitsá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-glyfada",
+      "name": "Glyfáda",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-goumenissa",
+      "name": "Gouménissa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-goumero",
+      "name": "Goúmero",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-gournes",
+      "name": "Goúrnes",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-gra_liyia",
+      "name": "Gra Liyiá",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-graikochori",
+      "name": "Graikochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-grammatiko",
+      "name": "Grammatikó",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-grammenitsa",
+      "name": "Grammenítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-grevena",
+      "name": "Grevená",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-grizano",
+      "name": "Grizáno",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-gazi",
+      "name": "Gázi",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-gazoros",
+      "name": "Gázoros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-gaios",
+      "name": "Gáïos",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-gefyra",
+      "name": "Géfyra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-gefyra",
+      "name": "Géfyra",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-gerakas",
+      "name": "Gérakas",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-gergeri",
+      "name": "Gérgeri",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-gomfoi",
+      "name": "Gómfoi",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-gytheio",
+      "name": "Gýtheio",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-ialysos",
+      "name": "Ialysós",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-ierissos",
+      "name": "Ierissós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-ierapetra",
+      "name": "Ierápetra",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-igoumenitsa",
+      "name": "Igoumenítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-iliokentima",
+      "name": "Iliokentima",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ilioupoli",
+      "name": "Ilioúpoli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-ioannina",
+      "name": "Ioánnina",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-irakleia",
+      "name": "Irákleia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-irakleio",
+      "name": "Irákleio",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-irakleion",
+      "name": "Irákleion",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-isthmia",
+      "name": "Isthmía",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-istiaia",
+      "name": "Istiaía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-ithaki",
+      "name": "Itháki",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-itea",
+      "name": "Itéa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-itea",
+      "name": "Itéa",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kainouryion",
+      "name": "Kainoúryion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kainouryion",
+      "name": "Kainoúryion",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kaisariani",
+      "name": "Kaisarianí",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kalamaria",
+      "name": "Kalamariá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kalamata",
+      "name": "Kalamata",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-kalamia",
+      "name": "Kalamiá",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-kalampaka",
+      "name": "Kalampáka",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kalampaki",
+      "name": "Kalampáki",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-kallifoni",
+      "name": "Kallifóni",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kallithea",
+      "name": "Kallithéa",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kallithea",
+      "name": "Kallithéa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kallifytos",
+      "name": "Kallífytos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-kallithiro",
+      "name": "Kallíthiro",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kalochori",
+      "name": "Kalochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-kalpaki",
+      "name": "Kalpáki",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kala_dendra",
+      "name": "Kalá Déndra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kalavryta",
+      "name": "Kalávryta",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kali",
+      "name": "Kalí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kali_vrysi",
+      "name": "Kalí Vrýsi",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kalos_agros",
+      "name": "Kalós Agrós",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kalyves",
+      "name": "Kalýves",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kalyves_polygyrou",
+      "name": "Kalýves Polygýrou",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kalyvia",
+      "name": "Kalývia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kalyvia_thorikou",
+      "name": "Kalývia Thorikoú",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kamariotissa",
+      "name": "Kamariótissa",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kamateron",
+      "name": "Kamaterón",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kampanis",
+      "name": "Kampánis",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kamarai",
+      "name": "Kamárai",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kamena_vourla",
+      "name": "Kaména Voúrla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-kanalaki",
+      "name": "Kanaláki",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kandila",
+      "name": "Kandíla",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-kanali",
+      "name": "Kanáli",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-kanalia",
+      "name": "Kanália",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kapandriti",
+      "name": "Kapandríti",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kaparellion",
+      "name": "Kaparéllion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kardamas",
+      "name": "Kardamás",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-kardamitsia",
+      "name": "Kardamítsia",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kardamyli",
+      "name": "Kardamýli",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-karditsomagoula",
+      "name": "Karditsomagoúla",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kardia",
+      "name": "Kardiá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kardamaina",
+      "name": "Kardámaina",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-karditsa",
+      "name": "Kardítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-karellas",
+      "name": "Karellás",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-karpathos",
+      "name": "Karpathos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-karpenisi",
+      "name": "Karpenísi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-karpochori",
+      "name": "Karpochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-karyes",
+      "name": "Karyés",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-karyotissa",
+      "name": "Karyótissa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-karatoula",
+      "name": "Karátoula",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-karitsa",
+      "name": "Karítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kassandreia",
+      "name": "Kassándreia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kastanies",
+      "name": "Kastaniés",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-kastoria",
+      "name": "Kastoria",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-kastraki",
+      "name": "Kastráki",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kastri",
+      "name": "Kastrí",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kastella",
+      "name": "Kastélla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kastelli",
+      "name": "Kastélli",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-katastarion",
+      "name": "Katastárion",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-katerini",
+      "name": "Kateríni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-katochi",
+      "name": "Katochí",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-katouna",
+      "name": "Katoúna",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-katsikas",
+      "name": "Katsikás",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kavallari",
+      "name": "Kavallári",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kavala",
+      "name": "Kavála",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kavasila",
+      "name": "Kavásila",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kavyli",
+      "name": "Kavýli",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kentri",
+      "name": "Kentrí",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-keramoti",
+      "name": "Keramotí",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kerasochori",
+      "name": "Kerasochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-keratsini",
+      "name": "Keratsíni",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-keratea",
+      "name": "Keratéa",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-khalkoutsion",
+      "name": "Khalkoútsion",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-khalandrion",
+      "name": "Khalándrion",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-khiliomodhi",
+      "name": "Khiliomódhi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kifisia",
+      "name": "Kifisiá",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kilkis",
+      "name": "Kilkís",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kimmeria",
+      "name": "Kimméria",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kineta",
+      "name": "Kinéta",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kipseli",
+      "name": "Kipséli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kiato",
+      "name": "Kiáto",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kleidi",
+      "name": "Kleidí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-kleitos",
+      "name": "Kleítos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-koilas",
+      "name": "Koilás",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kokkinochoma",
+      "name": "Kokkinóchoma",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kokkini_chani",
+      "name": "Kokkíni Cháni",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kokkonion",
+      "name": "Kokkónion",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kolchikon",
+      "name": "Kolchikón",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kolindros",
+      "name": "Kolindrós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kolympari",
+      "name": "Kolympári",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-komnina",
+      "name": "Komniná",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-komotini",
+      "name": "Komotiní",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-kompoti",
+      "name": "Kompóti",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kontariotissa",
+      "name": "Kontariótissa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-kontokali",
+      "name": "Kontokáli",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kopanaki",
+      "name": "Kopanáki",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kopanos",
+      "name": "Kopanós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-korinos",
+      "name": "Korinós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-koropi",
+      "name": "Koropí",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-korydallos",
+      "name": "Korydallós",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-koryfi",
+      "name": "Koryfí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-koroni",
+      "name": "Koróni",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kos",
+      "name": "Kos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-kostakioi",
+      "name": "Kostakioí",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-koufalia",
+      "name": "Koufália",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kouloura",
+      "name": "Kouloúra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-koutselio",
+      "name": "Koutselió",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-koutsopodi",
+      "name": "Koutsopódi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kouvaras",
+      "name": "Kouvarás",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-kozani",
+      "name": "Kozáni",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-koila",
+      "name": "Koíla",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-koimisi",
+      "name": "Koímisi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kranidi",
+      "name": "Kranídi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kremasti",
+      "name": "Kremastí",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-krinides",
+      "name": "Krinídes",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-krithia",
+      "name": "Krithiá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kritsa",
+      "name": "Kritsá",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-krokees",
+      "name": "Krokeés",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-krouson",
+      "name": "Krousón",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kryoneri",
+      "name": "Kryonéri",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-krestena",
+      "name": "Kréstena",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-krikellos",
+      "name": "Kríkellos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-krokos",
+      "name": "Krókos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-krya_vrysi",
+      "name": "Krýa Vrýsi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kyllini",
+      "name": "Kyllíni",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-kynopiastes",
+      "name": "Kynopiástes",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kyparissia",
+      "name": "Kyparissía",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kyprinos",
+      "name": "Kyprínos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kypseli",
+      "name": "Kypséli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kyriaki",
+      "name": "Kyriáki",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kyras_vrysi",
+      "name": "Kyrás Vrýsi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kalamos",
+      "name": "Kálamos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kalymnos",
+      "name": "Kálymnos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-karystos",
+      "name": "Kárystos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kato_achaia",
+      "name": "Káto Achaḯa",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kato_asitai",
+      "name": "Káto Asítai",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kato_dhiminio",
+      "name": "Káto Dhiminió",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-kato_glykovrysi",
+      "name": "Káto Glykóvrysi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kato_gouves",
+      "name": "Káto Goúves",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kato_kamila",
+      "name": "Káto Kamíla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-kato_lekhonia",
+      "name": "Káto Lekhónia",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kato_lipochori",
+      "name": "Káto Lipochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-kato_mazaraki",
+      "name": "Káto Mazaráki",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kato_milia",
+      "name": "Káto Miliá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kato_nevrokopi",
+      "name": "Káto Nevrokópi",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kato_scholari",
+      "name": "Káto Scholári",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kato_soulion",
+      "name": "Káto Soúlion",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kato_tithorea",
+      "name": "Káto Tithoréa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kefalos",
+      "name": "Kéfalos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kimolos",
+      "name": "Kímolos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kirra",
+      "name": "Kírra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-kissamos",
+      "name": "Kíssamos",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kitros",
+      "name": "Kítros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kitsi",
+      "name": "Kítsi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-konitsa",
+      "name": "Kónitsa",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-korinthos",
+      "name": "Kórinthos",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-kymi",
+      "name": "Kými",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-kymina",
+      "name": "Kýmina",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-kyria",
+      "name": "Kýria",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-kythira",
+      "name": "Kýthira",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-kythnos",
+      "name": "Kýthnos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-lagkadas",
+      "name": "Lagkadás",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-lagyna",
+      "name": "Lagyná",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-lagos",
+      "name": "Lagós",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-laimos",
+      "name": "Laimós",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-lakki",
+      "name": "Lakkí",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-lamia",
+      "name": "Lamía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-langadhia",
+      "name": "Langádhia",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-lechaina",
+      "name": "Lechainá",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-lefkada",
+      "name": "Lefkada",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-lefkada",
+      "name": "Lefkáda",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-lefkimmi",
+      "name": "Lefkímmi",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-lefkonas",
+      "name": "Lefkónas",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-leondarion",
+      "name": "Leondárion",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-leonidio",
+      "name": "Leonídio",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-lepenou",
+      "name": "Lepenoú",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-leptokarya",
+      "name": "Leptokaryá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-levidion",
+      "name": "Levídion",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-lianokladhion",
+      "name": "Lianokládhion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-lianovergi",
+      "name": "Lianovérgi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-lidoriki",
+      "name": "Lidoríki",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-ligourion",
+      "name": "Ligourión",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-limenaria",
+      "name": "Limenária",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-limnokhorion",
+      "name": "Limnokhórion",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-limin_khersonisou",
+      "name": "Limín Khersonísou",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-limin_mesoyaias",
+      "name": "Limín Mesoyaías",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-lithakia",
+      "name": "Lithakiá",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-liti",
+      "name": "Lití",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-litochoro",
+      "name": "Litóchoro",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-livadeia",
+      "name": "Livadeiá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-livadero",
+      "name": "Livaderó",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-livanates",
+      "name": "Livanátes",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-lixouri",
+      "name": "Lixoúri",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-loukisia",
+      "name": "Loukísia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-loutra_aidhipsou",
+      "name": "Loutrá Aidhipsoú",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-loutra_oraias_elenis",
+      "name": "Loutrá Oraías Elénis",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-loutraki",
+      "name": "Loutráki",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-loutraki",
+      "name": "Loutráki",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-loutros",
+      "name": "Loutrós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-louros",
+      "name": "Loúros",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-lykovrysi",
+      "name": "Lykóvrysi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-lakkoma",
+      "name": "Lákkoma",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-lalas",
+      "name": "Lálas",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-lapas",
+      "name": "Lápas",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-lardos",
+      "name": "Lárdos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-lavara",
+      "name": "Lávara",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-lavrio",
+      "name": "Lávrio",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-lechovo",
+      "name": "Léchovo",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-lekhaio",
+      "name": "Lékhaio",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-limni",
+      "name": "Límni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-lofos",
+      "name": "Lófos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-lykeio",
+      "name": "Lýkeio",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-magoula",
+      "name": "Magoúla",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-magoula",
+      "name": "Magoúla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-magoula",
+      "name": "Magoúla",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-magoula",
+      "name": "Magoúla",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-makrakomi",
+      "name": "Makrakómi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-makrochori",
+      "name": "Makrochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-makrychori",
+      "name": "Makrychóri",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-makrisia",
+      "name": "Makrísia",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-makrygialos",
+      "name": "Makrýgialos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-malakonta",
+      "name": "Malakónta",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-malesina",
+      "name": "Malesína",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-mandraki",
+      "name": "Mandráki",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-maniakoi",
+      "name": "Maniákoi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-manolada",
+      "name": "Manoláda",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-mantoudi",
+      "name": "Mantoúdi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-marathonas",
+      "name": "Marathónas",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-markopoulo",
+      "name": "Markópoulo",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-markopoulo_oropou",
+      "name": "Markópoulo Oropoú",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-marmarion",
+      "name": "Marmárion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-marousi",
+      "name": "Maroúsi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-martinon",
+      "name": "Martínon",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-marina",
+      "name": "Marína",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-mataranga",
+      "name": "Mataránga",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-mavrochori",
+      "name": "Mavrochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-mavrommati",
+      "name": "Mavrommáti",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-mavrothalassa",
+      "name": "Mavrothálassa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-mavrovouni",
+      "name": "Mavrovoúni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-megalochori",
+      "name": "Megalochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-megalochori",
+      "name": "Megalochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-megalopoli",
+      "name": "Megalópoli",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-megala_kalyvia",
+      "name": "Megála Kalývia",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-megali_khora",
+      "name": "Megáli Khóra",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-megali_panagia",
+      "name": "Megáli Panagía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-megalo_chorio",
+      "name": "Megálo Chorió",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-megisti",
+      "name": "Megísti",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-meligalas",
+      "name": "Meligalás",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-melissochori",
+      "name": "Melissochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-meliki",
+      "name": "Melíki",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-melissi",
+      "name": "Melíssi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-melissia",
+      "name": "Melíssia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-meliti",
+      "name": "Melíti",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-menemeni",
+      "name": "Meneméni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-menidi",
+      "name": "Menídi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-mesaria",
+      "name": "Mesariá",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-mesimeri",
+      "name": "Mesiméri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-mesolongi",
+      "name": "Mesolóngi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-mesopotamia",
+      "name": "Mesopotamía",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-messini",
+      "name": "Messíni",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-metamorfosi",
+      "name": "Metamórfosi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-methoni",
+      "name": "Methóni",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-metsovo",
+      "name": "Metsovo",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-mikro_monastiri",
+      "name": "Mikró Monastíri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-mikropolis",
+      "name": "Mikrópolis",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-mindiloglion",
+      "name": "Mindilóglion",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-mitrousi",
+      "name": "Mitroúsi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-mitropoli",
+      "name": "Mitrópoli",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-mokhos",
+      "name": "Mokhós",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-molaoi",
+      "name": "Moláoi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-monastiraki",
+      "name": "Monastiráki",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-morfovouni",
+      "name": "Morfovoúni",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-moskhaton",
+      "name": "Moskháton",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-mournies",
+      "name": "Mourniés",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-mouzaki",
+      "name": "Mouzaki",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-mouzouras",
+      "name": "Mouzourás",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-mouzaki",
+      "name": "Mouzáki",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-moires",
+      "name": "Moíres",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-moulki",
+      "name": "Moúlki",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-mykonos",
+      "name": "Mykonos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-myrsini",
+      "name": "Myrsíni",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-mytikas",
+      "name": "Mytikas",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-malia",
+      "name": "Mália",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-mandalo",
+      "name": "Mándalo",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-mandra",
+      "name": "Mándra",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-megara",
+      "name": "Mégara",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-milos",
+      "name": "Mílos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-molos",
+      "name": "Mólos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-myki",
+      "name": "Mýki",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-nea_lava",
+      "name": "Nea Lava",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neapoli",
+      "name": "Neapoli",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-nemea",
+      "name": "Neméa",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neochorouda",
+      "name": "Neochoroúda",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-neochoropoulo",
+      "name": "Neochorópoulo",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neochori",
+      "name": "Neochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-neochori",
+      "name": "Neochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-neochori",
+      "name": "Neochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-neochori",
+      "name": "Neochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-neochorion",
+      "name": "Neochórion",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-neos_voutzas",
+      "name": "Neos Voutzás",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-nerokouros",
+      "name": "Nerokoúros",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-nestorio",
+      "name": "Nestório",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-neapoli",
+      "name": "Neápoli",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-neapolis",
+      "name": "Neápolis",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nigrita",
+      "name": "Nigríta",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-nikisiani",
+      "name": "Nikísiani",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nisi",
+      "name": "Nisí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-nomos_achaias",
+      "name": "Nomós Achaḯas",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-nomos_aitolias_kai_akarnanias",
+      "name": "Nomós Aitolías kai Akarnanías",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-nomos_arkadias",
+      "name": "Nomós Arkadías",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nomos_chalkidikis",
+      "name": "Nomós Chalkidikís",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-nomos_evrytanias",
+      "name": "Nomós Evrytanías",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-nomos_fokidos",
+      "name": "Nomós Fokídos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-nomos_ileias",
+      "name": "Nomós Ileías",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-nomos_ioanninon",
+      "name": "Nomós Ioannínon",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-nomos_irakleiou",
+      "name": "Nomós Irakleíou",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-nomos_kerkyras",
+      "name": "Nomós Kerkýras",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-nomos_kozanis",
+      "name": "Nomós Kozánis",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-nomos_kykladon",
+      "name": "Nomós Kykládon",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nomos_pellis",
+      "name": "Nomós Péllis",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-nomos_rethymnis",
+      "name": "Nomós Rethýmnis",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nomos_thessalonikis",
+      "name": "Nomós Thessaloníkis",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-nomos_zakynthou",
+      "name": "Nomós Zakýnthou",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-nafpaktos",
+      "name": "Náfpaktos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-nafplio",
+      "name": "Náfplio",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-naousa",
+      "name": "Náousa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-naousa",
+      "name": "Náousa",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-naxos",
+      "name": "Náxos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-nea_alikarnassos",
+      "name": "Néa Alikarnassós",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-nea_anatoli",
+      "name": "Néa Anatolí",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-nea_anchialos",
+      "name": "Néa Anchiálos",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_apollonia",
+      "name": "Néa Apollonía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-nea_artaki",
+      "name": "Néa Artáki",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_chalkidona",
+      "name": "Néa Chalkidóna",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_erythraia",
+      "name": "Néa Erythraía",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_filadelfeia",
+      "name": "Néa Filadélfeia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_flogita",
+      "name": "Néa Flogitá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_fokaia",
+      "name": "Néa Fókaia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_ionia",
+      "name": "Néa Ionía",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-nea_ionia",
+      "name": "Néa Ionía",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-nea_iraklitsa",
+      "name": "Néa Iraklítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_kallikrateia",
+      "name": "Néa Kallikráteia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-nea_karvali",
+      "name": "Néa Karváli",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-nea_karya",
+      "name": "Néa Karyá",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-nea_kios",
+      "name": "Néa Kíos",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-nea_lampsakos",
+      "name": "Néa Lámpsakos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_magnisia",
+      "name": "Néa Magnisía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-nea_manolada",
+      "name": "Néa Manoláda",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_mesimvria",
+      "name": "Néa Mesimvría",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_michaniona",
+      "name": "Néa Michanióna",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_moudhania",
+      "name": "Néa Moudhaniá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_makri",
+      "name": "Néa Mákri",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_malgara",
+      "name": "Néa Málgara",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_palatia",
+      "name": "Néa Palátia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_penteli",
+      "name": "Néa Pentéli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_plagia",
+      "name": "Néa Plágia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_poteidaia",
+      "name": "Néa Poteídaia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_potidhaia",
+      "name": "Néa Potídhaia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_pella",
+      "name": "Néa Pélla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_peramos",
+      "name": "Néa Péramos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-nea_peramos",
+      "name": "Néa Péramos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_roda",
+      "name": "Néa Róda",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-nea_selefkeia",
+      "name": "Néa Seléfkeia",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nea_smyrni",
+      "name": "Néa Smýrni",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-nea_stira",
+      "name": "Néa Stíra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_santa",
+      "name": "Néa Sánta",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_triglia",
+      "name": "Néa Tríglia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-nea_tirins",
+      "name": "Néa Tírins",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_vrasna",
+      "name": "Néa Vrasná",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-nea_vyssa",
+      "name": "Néa Výssa",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_zichni",
+      "name": "Néa Zíchni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nea_efesos",
+      "name": "Néa Éfesos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neo_agioneri",
+      "name": "Néo Agionéri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neo_petritsi",
+      "name": "Néo Petrítsi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-neo_psychiko",
+      "name": "Néo Psychikó",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neo_rysi",
+      "name": "Néo Rýsi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neo_souli",
+      "name": "Néo Soúli",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neoi_epivates",
+      "name": "Néoi Epivátes",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-neon_monastirion",
+      "name": "Néon Monastírion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neos_marmaras",
+      "name": "Néos Marmarás",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neos_mylotopos",
+      "name": "Néos Mylótopos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-neos_oropos",
+      "name": "Néos Oropós",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-neos_skopos",
+      "name": "Néos Skopós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-nikaia",
+      "name": "Níkaia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-nikiti",
+      "name": "Níkiti",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-oichalia",
+      "name": "Oichalía",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-oinofyta",
+      "name": "Oinófyta",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-omvriaki",
+      "name": "Omvriakí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-oraiokastro",
+      "name": "Oraiókastro",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-orchomenos",
+      "name": "Orchomenós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-oreoi",
+      "name": "Oreoí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-orestiada",
+      "name": "Orestiáda",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-ormylia",
+      "name": "Ormýlia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-ornos",
+      "name": "Ornós",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-oropos",
+      "name": "Oropós",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-ouranoupolis",
+      "name": "Ouranoupolis",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-ovria",
+      "name": "Ovriá",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-oxilithos",
+      "name": "Oxílithos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-oia",
+      "name": "Oía",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-paiania",
+      "name": "Paianía",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-palaiochori",
+      "name": "Palaiochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-palaiochori",
+      "name": "Palaiochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-palaiokomi",
+      "name": "Palaiokómi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-palaiomonastiro",
+      "name": "Palaiomonástiro",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-palaia_epidavros",
+      "name": "Palaiá Epídavros",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-palaia_fokaia",
+      "name": "Palaiá Fókaia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-palaio_faliro",
+      "name": "Palaió Fáliro",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-palaio_tsifliki",
+      "name": "Palaió Tsiflíki",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-palaiochora",
+      "name": "Palaióchora",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-palaiopyrgos",
+      "name": "Palaiópyrgos",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-palamas",
+      "name": "Palamás",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-palaifyto",
+      "name": "Palaífyto",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-palekastro",
+      "name": "Palekastro",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-pallini",
+      "name": "Pallíni",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-panaitolion",
+      "name": "Panaitólion",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-panorama",
+      "name": "Panórama",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-pappadhatai",
+      "name": "Pappadhátai",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-pappadates",
+      "name": "Pappadátes",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-papagou",
+      "name": "Papágou",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-paralia",
+      "name": "Paralía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-paralia",
+      "name": "Paralía",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-paralia_avlidhos",
+      "name": "Paralía Avlídhos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-paralia_ofryniou",
+      "name": "Paralía Ofryníou",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-paralia_vergas",
+      "name": "Paralía Vérgas",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-paramythia",
+      "name": "Paramythiá",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-paranesti",
+      "name": "Paranésti",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-parapotamos",
+      "name": "Parapótamos",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-paravola",
+      "name": "Paravóla",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-patitirion",
+      "name": "Patitírion",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-patrida",
+      "name": "Patrída",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-pedini",
+      "name": "Pediní",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pefkochori",
+      "name": "Pefkochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-pelasgia",
+      "name": "Pelasgía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-pelopi",
+      "name": "Pelópi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pentaplatano",
+      "name": "Pentaplátano",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pentalofos",
+      "name": "Pentálofos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-penteli",
+      "name": "Pentéli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-perachora",
+      "name": "Perachóra",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-perama",
+      "name": "Perama",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-peraia",
+      "name": "Peraía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-peristera",
+      "name": "Peristerá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-peristeri",
+      "name": "Peristéri",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-perivoli",
+      "name": "Perivóli",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-perivolia",
+      "name": "Perivólia",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-periyiali",
+      "name": "Periyiáli",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-peristasi",
+      "name": "Perístasi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-peteinos",
+      "name": "Peteinós",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-petrochori",
+      "name": "Petrochóri",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-petroupolis",
+      "name": "Petroúpolis",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-petroussa",
+      "name": "Petroússa",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-pigi",
+      "name": "Pigí",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-pikermi",
+      "name": "Pikérmi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-piraeus",
+      "name": "Piraeus",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-pithari",
+      "name": "Pithári",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-plagiari",
+      "name": "Plagiári",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-platanorevma",
+      "name": "Platanórevma",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-plataria",
+      "name": "Platariá",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-platy",
+      "name": "Platý",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-plaka_dilesi",
+      "name": "Pláka Dílesi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-platanos",
+      "name": "Plátanos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-politika",
+      "name": "Politiká",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-polydendri",
+      "name": "Polydéndri",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-polykarpi",
+      "name": "Polykárpi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-polichni",
+      "name": "Políchni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-polygyros",
+      "name": "Polýgyros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-polykastro",
+      "name": "Polýkastro",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pontismeno",
+      "name": "Pontisméno",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-portaria",
+      "name": "Portariá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-portaria",
+      "name": "Portariá",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-potamia",
+      "name": "Potamiá",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-potamos",
+      "name": "Potamós",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-profitis_ilias",
+      "name": "Profítis Ilías",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-profitis_ilias",
+      "name": "Profítis Ilías",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-prokopi",
+      "name": "Prokópi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-prosotsani",
+      "name": "Prosotsáni",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-provatas",
+      "name": "Provatás",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-proastio",
+      "name": "Proástio",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-pramanta",
+      "name": "Prámanta",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-preveza",
+      "name": "Préveza",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-prinos",
+      "name": "Prínos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-prochoma",
+      "name": "Próchoma",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-promachoi",
+      "name": "Prómachoi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-proti",
+      "name": "Próti",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-psachna",
+      "name": "Psachná",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-psychiko",
+      "name": "Psychikó",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-pteleos",
+      "name": "Pteleós",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-ptolemaida",
+      "name": "Ptolemaḯda",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pylaia",
+      "name": "Pylaía",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-pyli",
+      "name": "Pylí",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-pyrgetos",
+      "name": "Pyrgetós",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-pachni",
+      "name": "Páchni",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-palairos",
+      "name": "Pálairos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-panormos",
+      "name": "Pánormos",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-panormos",
+      "name": "Pánormos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-parga",
+      "name": "Párga",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-paros",
+      "name": "Páros",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-pasion",
+      "name": "Pásion",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-patmos",
+      "name": "Pátmos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-patra",
+      "name": "Pátra",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pefka",
+      "name": "Péfka",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-pefki",
+      "name": "Péfki",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-pella",
+      "name": "Pélla",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-peplos",
+      "name": "Péplos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-perama",
+      "name": "Pérama",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-perama",
+      "name": "Pérama",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-perama",
+      "name": "Pérama",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-perdika",
+      "name": "Pérdika",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-peta",
+      "name": "Péta",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-poros",
+      "name": "Póros",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-poros",
+      "name": "Póros",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-porto_cheli",
+      "name": "Pórto Chéli",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-pyli",
+      "name": "Pýli",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-pylos",
+      "name": "Pýlos",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-pyrgos",
+      "name": "Pýrgos",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-pyrgos",
+      "name": "Pýrgos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-rafina",
+      "name": "Rafína",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-rethymno",
+      "name": "Rethymno",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-ritini",
+      "name": "Ritíni",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-rizari",
+      "name": "Rizári",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-rizo",
+      "name": "Rizó",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-rizomata",
+      "name": "Rizómata",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-rizomylos",
+      "name": "Rizómylos",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-rodhitsa",
+      "name": "Rodhítsa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-rododafni",
+      "name": "Rododáfni",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-rodolivos",
+      "name": "Rodolívos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-rodotopi",
+      "name": "Rodotópi",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-rodopoli",
+      "name": "Rodópoli",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-rovies",
+      "name": "Roviés",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-royitika",
+      "name": "Royítika",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-rio",
+      "name": "Río",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-rizia",
+      "name": "Rízia",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-rizoma",
+      "name": "Rízoma",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-rodos",
+      "name": "Ródos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-salamina",
+      "name": "Salamína",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-samothraki",
+      "name": "Samothráki",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-sardinia",
+      "name": "Sardínia",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-saronida",
+      "name": "Saronída",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-savalia",
+      "name": "Savália",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-schimatari",
+      "name": "Schimatári",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-schisma_eloundas",
+      "name": "Schísma Eloúndas",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-selinia",
+      "name": "Selínia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sevastiana",
+      "name": "Sevastianá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sfendami",
+      "name": "Sfendámi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sidirokastro",
+      "name": "Sidirókastro",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-sikyon",
+      "name": "Sikyón",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-sitagroi",
+      "name": "Sitagroí",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-sitia",
+      "name": "Sitia",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-siatista",
+      "name": "Siátista",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-skalanion",
+      "name": "Skalánion",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-skarmagkas",
+      "name": "Skarmagkás",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-skiathos",
+      "name": "Skiáthos",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-skotoussa",
+      "name": "Skotoússa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-skoutari",
+      "name": "Skoútari",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-skala",
+      "name": "Skála",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-skala",
+      "name": "Skála",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-skala_oropou",
+      "name": "Skála Oropoú",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-skopelos",
+      "name": "Skópelos",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-skydra",
+      "name": "Skýdra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-skyros",
+      "name": "Skýros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-sminthi",
+      "name": "Smínthi",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sochos",
+      "name": "Sochós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-sofikon",
+      "name": "Sofikón",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-kefalonia_prefecture-sofades",
+      "name": "Sofádes",
+      "countryIso2": "GR",
+      "stateId": "GR-kefalonia_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sosandra",
+      "name": "Sosándra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-soufli",
+      "name": "Souflí",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-souroti",
+      "name": "Sourotí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-souda",
+      "name": "Soúda",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-sourpi",
+      "name": "Soúrpi",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-spercheiada",
+      "name": "Spercheiáda",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-sperchogeia",
+      "name": "Sperchógeia",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-sparti",
+      "name": "Spárti",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-spata",
+      "name": "Spáta",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-spetses",
+      "name": "Spétses",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-stalis",
+      "name": "Stalís",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-stamata",
+      "name": "Stamáta",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-stathmos_mourion",
+      "name": "Stathmós Mourión",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-stavroupoli",
+      "name": "Stavroúpoli",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-stavraki",
+      "name": "Stavráki",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-stavros",
+      "name": "Stavrós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-stavros",
+      "name": "Stavrós",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-stefanovikeio",
+      "name": "Stefanovíkeio",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-steiri",
+      "name": "Steíri",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-stratonion",
+      "name": "Stratónion",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-strymoniko",
+      "name": "Strymonikó",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-stylida",
+      "name": "Stylída",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-stanos",
+      "name": "Stános",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-svoronos",
+      "name": "Svorónos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sykia",
+      "name": "Sykiá",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-sykia",
+      "name": "Sykiá",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sykies",
+      "name": "Sykiés",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-sylivainiotika",
+      "name": "Sylivainiótika",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-synoikismos_chavariou",
+      "name": "Synoikismós Chavaríou",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-sami",
+      "name": "Sámi",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-sapes",
+      "name": "Sápes",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sarti",
+      "name": "Sárti",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-selero",
+      "name": "Sélero",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-serifos",
+      "name": "Sérifos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-serres",
+      "name": "Sérres",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-servia",
+      "name": "Sérvia",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-simantra",
+      "name": "Símantra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-sindos",
+      "name": "Síndos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-sision",
+      "name": "Sísion",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-symi",
+      "name": "Sými",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-taxiarches",
+      "name": "Taxiárches",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-terpni",
+      "name": "Terpní",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-thespies",
+      "name": "Thespiés",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-thesprotiko",
+      "name": "Thesprotikó",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-thessaloniki",
+      "name": "Thessaloníki",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-thouria",
+      "name": "Thouría",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-thrakomakedones",
+      "name": "Thrakomakedónes",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-thrapsanon",
+      "name": "Thrapsanón",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-thasos",
+      "name": "Thásos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-thermi",
+      "name": "Thérmi",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-thermo",
+      "name": "Thérmo",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-thivai",
+      "name": "Thívai",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-tolon",
+      "name": "Tolón",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-traganon",
+      "name": "Traganón",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-triandaiika",
+      "name": "Triandaíika",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-triandria",
+      "name": "Triandría",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-trikala",
+      "name": "Tríkala",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-trikala",
+      "name": "Tríkala",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-trikeri",
+      "name": "Tríkeri",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-trilofos",
+      "name": "Trílofos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-tripoli",
+      "name": "Trípoli",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-tsiflikopoulo",
+      "name": "Tsiflikópoulo",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-tsikalaria",
+      "name": "Tsikalariá",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-tsotili",
+      "name": "Tsotíli",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-tychero",
+      "name": "Tycheró",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-tympaki",
+      "name": "Tympáki",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-tavros",
+      "name": "Távros",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-temeni",
+      "name": "Témeni",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-tilisos",
+      "name": "Tílisos",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-tinos",
+      "name": "Tínos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-valsamata",
+      "name": "Valsamáta",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-valtero",
+      "name": "Valteró",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-vamvakofyto",
+      "name": "Vamvakófyto",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-vanaton",
+      "name": "Vanáton",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-varnavas",
+      "name": "Varnávas",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-vartholomio",
+      "name": "Vartholomió",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-varvasaina",
+      "name": "Varvásaina",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-varybobi",
+      "name": "Varybóbi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-vasilika",
+      "name": "Vasiliká",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-vasiliki",
+      "name": "Vasilikí",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-vasilikon",
+      "name": "Vasilikón",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-vathi",
+      "name": "Vathí",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vathy",
+      "name": "Vathý",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-vathylakkos",
+      "name": "Vathýlakkos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-velestino",
+      "name": "Velestíno",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-velventos",
+      "name": "Velventós",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-vergina",
+      "name": "Vergína",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-violi_charaki",
+      "name": "Violí Charáki",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-viros",
+      "name": "Virós",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-vlachiotis",
+      "name": "Vlachiótis",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-vlachopoulo",
+      "name": "Vlachópoulo",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vlychada",
+      "name": "Vlycháda",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-vokhaiko",
+      "name": "Vokhaïkó",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-volos",
+      "name": "Volos",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-voulgareli",
+      "name": "Voulgaréli",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vouliagmeni",
+      "name": "Vouliagméni",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-vounoplagia",
+      "name": "Vounoplagiá",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-voula",
+      "name": "Voúla",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-vrachnaiika",
+      "name": "Vrachnaíika",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-vrakhati",
+      "name": "Vrakháti",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vrana",
+      "name": "Vraná",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vrilissia",
+      "name": "Vrilissia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-vrontou",
+      "name": "Vrontoú",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-vryses",
+      "name": "Vrýses",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-vagia",
+      "name": "Vágia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-varda",
+      "name": "Várda",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vari",
+      "name": "Vári",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-vari",
+      "name": "Vári",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-velo",
+      "name": "Vélo",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-veroia",
+      "name": "Véroia",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vilia",
+      "name": "Vília",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-volakas",
+      "name": "Vólakas",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-vonitsa",
+      "name": "Vónitsa",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-vyronas",
+      "name": "Výronas",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-xilopolis",
+      "name": "Xilópolis",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-xino_nero",
+      "name": "Xinó Neró",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-xiropotamos",
+      "name": "Xiropótamos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-xylagani",
+      "name": "Xylaganí",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-xylokastro",
+      "name": "Xylókastro",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-xanthi",
+      "name": "Xánthi",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-yimnon",
+      "name": "Yimnón",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ymittos",
+      "name": "Ymittos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-zacharo",
+      "name": "Zacháro",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-zagora",
+      "name": "Zagorá",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-zakynthos",
+      "name": "Zakynthos",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-zaros",
+      "name": "Zarós",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-zefyri",
+      "name": "Zefyri",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-zevgolateio",
+      "name": "Zevgolateió",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-zipari",
+      "name": "Zipári",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-zografos",
+      "name": "Zográfos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-zoniana",
+      "name": "Zonianá",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-zygos",
+      "name": "Zygós",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-corfu_prefecture-zarkos",
+      "name": "Zárkos",
+      "countryIso2": "GR",
+      "stateId": "GR-corfu_prefecture",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-adendro",
+      "name": "Ádendro",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-afytos",
+      "name": "Áfytos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agio_pnevma",
+      "name": "Ágio Pnévma",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agioi_anargyroi",
+      "name": "Ágioi Anárgyroi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-agioi_deka",
+      "name": "Ágioi Déka",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-agioi_theodoroi",
+      "name": "Ágioi Theódoroi",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-agios_andreas",
+      "name": "Ágios Andréas",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_athanasios",
+      "name": "Ágios Athanásios",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-agios_athanasios",
+      "name": "Ágios Athanásios",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-agios_georgios",
+      "name": "Ágios Geórgios",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_georgios",
+      "name": "Ágios Geórgios",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_loukas",
+      "name": "Ágios Loukás",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-ionian_islands_region-agios_matthaios",
+      "name": "Ágios Matthaíos",
+      "countryIso2": "GR",
+      "stateId": "GR-ionian_islands_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_nikolaos",
+      "name": "Ágios Nikólaos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-crete_region-agios_nikolaos",
+      "name": "Ágios Nikólaos",
+      "countryIso2": "GR",
+      "stateId": "GR-crete_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_pavlos",
+      "name": "Ágios Pávlos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_petros",
+      "name": "Ágios Pétros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_spyridon",
+      "name": "Ágios Spyrídon",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-agios_stefanos",
+      "name": "Ágios Stéfanos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-agios_vasileios",
+      "name": "Ágios Vasíleios",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-alimos",
+      "name": "Álimos",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-alli_meria",
+      "name": "Álli Meriá",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-amfissa",
+      "name": "Ámfissa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-ano_kalentini",
+      "name": "Áno Kalentíni",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-ano_kastritsi",
+      "name": "Áno Kastrítsi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_macedonia_region-ano_komi",
+      "name": "Áno Kómi",
+      "countryIso2": "GR",
+      "stateId": "GR-west_macedonia_region",
+      "iata": null
+    },
+    {
+      "id": "GR-lefkada_regional_unit-ano_lekhonia",
+      "name": "Áno Lekhónia",
+      "countryIso2": "GR",
+      "stateId": "GR-lefkada_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ano_liosia",
+      "name": "Áno Liósia",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-ano_mera",
+      "name": "Áno Merá",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-ano_syros",
+      "name": "Áno Sýros",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-apsalos",
+      "name": "Ápsalos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-aratos",
+      "name": "Áratos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-argos",
+      "name": "Árgos",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-aris",
+      "name": "Áris",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-arma",
+      "name": "Árma",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-arnissa",
+      "name": "Árnissa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-epirus_region-arta",
+      "name": "Árta",
+      "countryIso2": "GR",
+      "stateId": "GR-epirus_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-assiros",
+      "name": "Ássiros",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-assos",
+      "name": "Ássos",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-astros",
+      "name": "Ástros",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-athyra",
+      "name": "Áthyra",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-avato",
+      "name": "Ávato",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ayioi_apostoloi",
+      "name": "Áyioi Apóstoloi",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-ayios_adhrianos",
+      "name": "Áyios Adhrianós",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-ayios_konstandinos",
+      "name": "Áyios Konstandínos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-west_greece_region-ayios_konstandinos",
+      "name": "Áyios Konstandínos",
+      "countryIso2": "GR",
+      "stateId": "GR-west_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-ayios_nikolaos",
+      "name": "Áyios Nikólaos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_greece_region-ayios_thomas",
+      "name": "Áyios Thomás",
+      "countryIso2": "GR",
+      "stateId": "GR-central_greece_region",
+      "iata": null
+    },
+    {
+      "id": "GR-peloponnese_region-ayios_vasilios",
+      "name": "Áyios Vasílios",
+      "countryIso2": "GR",
+      "stateId": "GR-peloponnese_region",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-edessa",
+      "name": "Édessa",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-emponas",
+      "name": "Émponas",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-evlalo",
+      "name": "Évlalo",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-evosmos",
+      "name": "Évosmos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-east_attica_regional_unit-iasmos",
+      "name": "Íasmos",
+      "countryIso2": "GR",
+      "stateId": "GR-east_attica_regional_unit",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ilion",
+      "name": "Ílion",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    },
+    {
+      "id": "GR-south_aegean-ios",
+      "name": "Íos",
+      "countryIso2": "GR",
+      "stateId": "GR-south_aegean",
+      "iata": null
+    },
+    {
+      "id": "GR-central_macedonia-olynthos",
+      "name": "Ólynthos",
+      "countryIso2": "GR",
+      "stateId": "GR-central_macedonia",
+      "iata": null
+    },
+    {
+      "id": "GR-attica_region-ydra",
+      "name": "Ýdra",
+      "countryIso2": "GR",
+      "stateId": "GR-attica_region",
+      "iata": null
+    }
+  ]
+}

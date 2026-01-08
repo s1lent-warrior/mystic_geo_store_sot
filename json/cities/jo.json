@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "JO",
+  "cities": [
+    {
+      "id": "JO-karak_governorate-adir",
+      "name": "Adir",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-zarqa_governorate-al_azraq_ash_shamali",
+      "name": "Al Azraq ash Shamālī",
+      "countryIso2": "JO",
+      "stateId": "JO-zarqa_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-al_jafr",
+      "name": "Al Jafr",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-al_jubayhah",
+      "name": "Al Jubayhah",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-al_jizah",
+      "name": "Al Jīzah",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-balqa_governorate-al_karamah",
+      "name": "Al Karāmah",
+      "countryIso2": "JO",
+      "stateId": "JO-balqa_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-al_khinzirah",
+      "name": "Al Khinzīrah",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-al_kittah",
+      "name": "Al Kittah",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-al_mazar_al_janubi",
+      "name": "Al Mazār al Janūbī",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-al_qasr",
+      "name": "Al Qaşr",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-al_quwayrah",
+      "name": "Al Quwayrah",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-mafraq_governorate-al_hamra",
+      "name": "Al Ḩamrā’",
+      "countryIso2": "JO",
+      "stateId": "JO-mafraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-amman",
+      "name": "Amman",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-aqaba_governorate-aqaba",
+      "name": "Aqaba",
+      "countryIso2": "JO",
+      "stateId": "JO-aqaba_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-ar_rabbah",
+      "name": "Ar Rabbah",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-ar_ramtha",
+      "name": "Ar Ramthā",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-balqa_governorate-as_salt",
+      "name": "As Salţ",
+      "countryIso2": "JO",
+      "stateId": "JO-balqa_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-ash_shajarah",
+      "name": "Ash Shajarah",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-ash_shawbak",
+      "name": "Ash Shawbak",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-aydun",
+      "name": "Aydūn",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-tafilah_governorate-at_tafilah",
+      "name": "Aţ Ţafīlah",
+      "countryIso2": "JO",
+      "stateId": "JO-tafilah_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-at_tayyibah",
+      "name": "Aţ Ţayyibah",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-at_tayyibah",
+      "name": "Aţ Ţayyibah",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-at_turrah",
+      "name": "Aţ Ţurrah",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-balila",
+      "name": "Balīlā",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-bayt_yafa",
+      "name": "Bayt Yāfā",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-bayt_idis",
+      "name": "Bayt Īdis",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-burma",
+      "name": "Burmā",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-tafilah_governorate-busayra",
+      "name": "Buşayrā",
+      "countryIso2": "JO",
+      "stateId": "JO-tafilah_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-dayr_yusuf",
+      "name": "Dayr Yūsuf",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-irbid",
+      "name": "Irbid",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-jarash",
+      "name": "Jarash",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-judita",
+      "name": "Judita",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-jawa",
+      "name": "Jāwā",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-kafr_abil",
+      "name": "Kafr Abīl",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-kafr_asad",
+      "name": "Kafr Asad",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-kafr_sawm",
+      "name": "Kafr Sawm",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-karak_city",
+      "name": "Karak City",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-kharja",
+      "name": "Kharjā",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-kitim",
+      "name": "Kitim",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-kurayyimah",
+      "name": "Kurayyimah",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-ma_an",
+      "name": "Ma'an",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-mafraq_governorate-mafraq",
+      "name": "Mafraq",
+      "countryIso2": "JO",
+      "stateId": "JO-mafraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-malka",
+      "name": "Malkā",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-madaba_governorate-madaba",
+      "name": "Mādabā",
+      "countryIso2": "JO",
+      "stateId": "JO-madaba_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-petra",
+      "name": "Petra",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-qafqafa",
+      "name": "Qafqafā",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-qumaym",
+      "name": "Qumaym",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ma_an_governorate-qir_moav",
+      "name": "Qīr Moāv",
+      "countryIso2": "JO",
+      "stateId": "JO-ma_an_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-raymun",
+      "name": "Raymūn",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-mafraq_governorate-rehab",
+      "name": "Rehab",
+      "countryIso2": "JO",
+      "stateId": "JO-mafraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-mafraq_governorate-rukban",
+      "name": "Rukban",
+      "countryIso2": "JO",
+      "stateId": "JO-mafraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-zarqa_governorate-russeifa",
+      "name": "Russeifa",
+      "countryIso2": "JO",
+      "stateId": "JO-zarqa_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-safi",
+      "name": "Safi",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-sakib",
+      "name": "Sakib",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-saham_al_kaffarat",
+      "name": "Saḩam al Kaffārāt",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-sahab",
+      "name": "Saḩāb",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-sal",
+      "name": "Sāl",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-jerash_governorate-suf",
+      "name": "Sūf",
+      "countryIso2": "JO",
+      "stateId": "JO-jerash_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-aqaba_governorate-tala_bay",
+      "name": "Tala Bay",
+      "countryIso2": "JO",
+      "stateId": "JO-aqaba_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-tibnah",
+      "name": "Tibnah",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-mafraq_governorate-umm_al_qittayn",
+      "name": "Umm al Qiţţayn",
+      "countryIso2": "JO",
+      "stateId": "JO-mafraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-umm_as_summaq",
+      "name": "Umm as Summāq",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-umm_qays",
+      "name": "Umm Qays",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-waqqas",
+      "name": "Waqqāş",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-wadi_as_sir",
+      "name": "Wādī as Sīr",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-balqa_governorate-yarqa",
+      "name": "Yarqā",
+      "countryIso2": "JO",
+      "stateId": "JO-balqa_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-zarqa_governorate-zarqa",
+      "name": "Zarqa",
+      "countryIso2": "JO",
+      "stateId": "JO-zarqa_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-zahar",
+      "name": "Zaḩar",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-mafraq_governorate-sabha",
+      "name": "Şabḩā",
+      "countryIso2": "JO",
+      "stateId": "JO-mafraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ajloun_governorate-sakhrah",
+      "name": "Şakhrah",
+      "countryIso2": "JO",
+      "stateId": "JO-ajloun_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-samma",
+      "name": "Şammā",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-hakama",
+      "name": "Ḩakamā",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ajloun_governorate-halawah",
+      "name": "Ḩalāwah",
+      "countryIso2": "JO",
+      "stateId": "JO-ajloun_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-hayy_al_bunayyat",
+      "name": "Ḩayy al Bunayyāt",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-amman_governorate-hayy_al_quwaysimah",
+      "name": "Ḩayy al Quwaysimah",
+      "countryIso2": "JO",
+      "stateId": "JO-amman_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-irbid_governorate-hatim",
+      "name": "Ḩātim",
+      "countryIso2": "JO",
+      "stateId": "JO-irbid_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ajloun_governorate-ajlun",
+      "name": "‘Ajlūn",
+      "countryIso2": "JO",
+      "stateId": "JO-ajloun_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ajloun_governorate-anjarah",
+      "name": "‘Anjarah",
+      "countryIso2": "JO",
+      "stateId": "JO-ajloun_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-ajloun_governorate-ayn_jannah",
+      "name": "‘Ayn Jannah",
+      "countryIso2": "JO",
+      "stateId": "JO-ajloun_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-ayy",
+      "name": "‘Ayy",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    },
+    {
+      "id": "JO-karak_governorate-izra",
+      "name": "‘Izrā",
+      "countryIso2": "JO",
+      "stateId": "JO-karak_governorate",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KP",
+  "cities": [
+    {
+      "id": "KP-north_hwanghae_province-anak",
+      "name": "Anak",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-kangwon_province-anbyon_up",
+      "name": "Anbyŏn-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-kangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-anju",
+      "name": "Anju",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-aoji",
+      "name": "Aoji",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-ayang_ni",
+      "name": "Ayang-ni",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-chaeryong_up",
+      "name": "Chaeryŏng-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-chagang_province-changgang_gun",
+      "name": "Changgang-gun",
+      "countryIso2": "KP",
+      "stateId": "KP-chagang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-changyon",
+      "name": "Changyŏn",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-chagang_province-chasong",
+      "name": "Chasŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-chagang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-chongjin",
+      "name": "Chongjin",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-pyongyang-chunghwa",
+      "name": "Chunghwa",
+      "countryIso2": "KP",
+      "stateId": "KP-pyongyang",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-chongju",
+      "name": "Chŏngju",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-chongju_gun",
+      "name": "Chŏngju-gun",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-haeju",
+      "name": "Haeju",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-hamhung",
+      "name": "Hamhŭng",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-hau_ri",
+      "name": "Hau-ri",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-hoemul_li",
+      "name": "Hoemul-li",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-hoeryong",
+      "name": "Hoeryŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-kangwon_province-hoeyang",
+      "name": "Hoeyang",
+      "countryIso2": "KP",
+      "stateId": "KP-kangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-hongwon",
+      "name": "Hongwŏn",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hwanghae_province-hwangju_up",
+      "name": "Hwangju-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-ryanggang_province-hyesan",
+      "name": "Hyesan",
+      "countryIso2": "KP",
+      "stateId": "KP-ryanggang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-ryanggang_province-hyesan_dong",
+      "name": "Hyesan-dong",
+      "countryIso2": "KP",
+      "stateId": "KP-ryanggang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hwanghae_province-hukkyo_ri",
+      "name": "Hŭkkyo-ri",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-hungnam",
+      "name": "Hŭngnam",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-iwon_up",
+      "name": "Iwŏn-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-kaesong",
+      "name": "Kaesŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-pyongyang-kangdong_up",
+      "name": "Kangdong-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-pyongyang",
+      "iata": null
+    },
+    {
+      "id": "KP-chagang_province-kanggye",
+      "name": "Kanggye",
+      "countryIso2": "KP",
+      "stateId": "KP-chagang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-ryanggang_province-kapsan_up",
+      "name": "Kapsan-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-ryanggang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-kilju",
+      "name": "Kilju",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-kimch_aek_si",
+      "name": "Kimch’aek-si",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hwanghae_province-koksan",
+      "name": "Koksan",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-komusan_il_tong",
+      "name": "Komusan Il-tong",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-kangwon_province-kosan",
+      "name": "Kosan",
+      "countryIso2": "KP",
+      "stateId": "KP-kangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-kowon_up",
+      "name": "Kowŏn-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-kujang_up",
+      "name": "Kujang-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-kusong",
+      "name": "Kusŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-kwaksan",
+      "name": "Kwaksan",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-kyongsong",
+      "name": "Kyŏngsŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-kyongwon",
+      "name": "Kyŏngwŏn",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-chagang_province-manp_o",
+      "name": "Manp’o",
+      "countryIso2": "KP",
+      "stateId": "KP-chagang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-musan_up",
+      "name": "Musan-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-namp_o",
+      "name": "Namp’o",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-namyang_dong",
+      "name": "Namyang-dong",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-nanam",
+      "name": "Nanam",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-ongjin",
+      "name": "Ongjin",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-onsong",
+      "name": "Onsŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-panghyon_dong",
+      "name": "Panghyŏn-dong",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-pukchil_lodongjagu",
+      "name": "Pukchil-lodongjagu",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-puryong",
+      "name": "Puryŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-pyongyang-pyongyang",
+      "name": "Pyongyang",
+      "countryIso2": "KP",
+      "stateId": "KP-pyongyang",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-pyoksong_up",
+      "name": "Pyŏksŏng-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-p_yongsong",
+      "name": "P’yŏngsŏng",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-sakchu_up",
+      "name": "Sakchu-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-samho_rodongjagu",
+      "name": "Samho-rodongjagu",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-sangsong_ni",
+      "name": "Sangsŏng-ni",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hwanghae_province-sariwon",
+      "name": "Sariwŏn",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-sil_li",
+      "name": "Sil-li",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-sinanju",
+      "name": "Sinanju",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hwanghae_province-sinmak",
+      "name": "Sinmak",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-sinsang_ni",
+      "name": "Sinsang-ni",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-sinuiju",
+      "name": "Sinŭiju",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hwanghae_province-songnim",
+      "name": "Songnim",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-pyongyang-sunan",
+      "name": "Sunan",
+      "countryIso2": "KP",
+      "stateId": "KP-pyongyang",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-sunch_on",
+      "name": "Sunch’ŏn",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-rason-sonbong",
+      "name": "Sŏnbong",
+      "countryIso2": "KP",
+      "stateId": "KP-rason",
+      "iata": null
+    },
+    {
+      "id": "KP-north_hamgyong_province-sungam_nodongjagu",
+      "name": "Sŭngam-nodongjagu",
+      "countryIso2": "KP",
+      "stateId": "KP-north_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-pyongyang-sungho_1_tong",
+      "name": "Sŭngho 1-tong",
+      "countryIso2": "KP",
+      "stateId": "KP-pyongyang",
+      "iata": null
+    },
+    {
+      "id": "KP-ryanggang_province-sungjibaegam",
+      "name": "Sŭngjibaegam",
+      "countryIso2": "KP",
+      "stateId": "KP-ryanggang_province",
+      "iata": null
+    },
+    {
+      "id": "KP-kangwon_province-t_ongch_on_up",
+      "name": "T’ongch’ŏn-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-kangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KP-rason-ungsang_nodongjagu",
+      "name": "Ungsang-nodongjagu",
+      "countryIso2": "KP",
+      "stateId": "KP-rason",
+      "iata": null
+    },
+    {
+      "id": "KP-kangwon_province-wonsan",
+      "name": "Wŏnsan",
+      "countryIso2": "KP",
+      "stateId": "KP-kangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_pyongan_province-yonggang_up",
+      "name": "Yonggang-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-yuktae_dong",
+      "name": "Yuktae-dong",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-yomju_up",
+      "name": "Yŏmju-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hwanghae_province-yonan_up",
+      "name": "Yŏnan-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hwanghae_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-yongbyon",
+      "name": "Yŏngbyŏn",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    },
+    {
+      "id": "KP-south_hamgyong_province-yonggwang_up",
+      "name": "Yŏnggwang-ŭp",
+      "countryIso2": "KP",
+      "stateId": "KP-south_hamgyong_province",
+      "iata": null
+    },
+    {
+      "id": "KP-north_pyongan_province-uiju",
+      "name": "Ŭiju",
+      "countryIso2": "KP",
+      "stateId": "KP-north_pyongan_province",
+      "iata": null
+    }
+  ]
+}

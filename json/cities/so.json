@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SO",
+  "cities": [
+    {
+      "id": "SO-lower_shebelle-afgooye",
+      "name": "Afgooye",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-gedo-baardheere",
+      "name": "Baardheere",
+      "countryIso2": "SO",
+      "stateId": "SO-gedo",
+      "iata": null
+    },
+    {
+      "id": "SO-bay-baidoa",
+      "name": "Baidoa",
+      "countryIso2": "SO",
+      "stateId": "SO-bay",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-bandarbeyla",
+      "name": "Bandarbeyla",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-bargaal",
+      "name": "Bargaal",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-hiran-beledweyne",
+      "name": "Beledweyne",
+      "countryIso2": "SO",
+      "stateId": "SO-hiran",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-bereeda",
+      "name": "Bereeda",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-bosaso",
+      "name": "Bosaso",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-togdheer_region-burao",
+      "name": "Burao",
+      "countryIso2": "SO",
+      "stateId": "SO-togdheer_region",
+      "iata": null
+    },
+    {
+      "id": "SO-hiran-buulobarde",
+      "name": "Buulobarde",
+      "countryIso2": "SO",
+      "stateId": "SO-hiran",
+      "iata": null
+    },
+    {
+      "id": "SO-lower_juba-buur_gaabo",
+      "name": "Buur Gaabo",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_juba",
+      "iata": null
+    },
+    {
+      "id": "SO-bay-buurhakaba",
+      "name": "Buurhakaba",
+      "countryIso2": "SO",
+      "stateId": "SO-bay",
+      "iata": null
+    },
+    {
+      "id": "SO-middle_shebelle-cadale",
+      "name": "Cadale",
+      "countryIso2": "SO",
+      "stateId": "SO-middle_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-caluula",
+      "name": "Caluula",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-togdheer_region-ceek",
+      "name": "Ceek",
+      "countryIso2": "SO",
+      "stateId": "SO-togdheer_region",
+      "iata": null
+    },
+    {
+      "id": "SO-galguduud-ceelbuur",
+      "name": "Ceelbuur",
+      "countryIso2": "SO",
+      "stateId": "SO-galguduud",
+      "iata": null
+    },
+    {
+      "id": "SO-galguduud-ceeldheer",
+      "name": "Ceeldheer",
+      "countryIso2": "SO",
+      "stateId": "SO-galguduud",
+      "iata": null
+    },
+    {
+      "id": "SO-sanaag_region-ceerigaabo",
+      "name": "Ceerigaabo",
+      "countryIso2": "SO",
+      "stateId": "SO-sanaag_region",
+      "iata": null
+    },
+    {
+      "id": "SO-galguduud-dhuusamarreeb",
+      "name": "Dhuusamarreeb",
+      "countryIso2": "SO",
+      "stateId": "SO-galguduud",
+      "iata": null
+    },
+    {
+      "id": "SO-middle_juba-dujuuma",
+      "name": "Dujuuma",
+      "countryIso2": "SO",
+      "stateId": "SO-middle_juba",
+      "iata": null
+    },
+    {
+      "id": "SO-nugal-eyl",
+      "name": "Eyl",
+      "countryIso2": "SO",
+      "stateId": "SO-nugal",
+      "iata": null
+    },
+    {
+      "id": "SO-mudug-gaalkacyo",
+      "name": "Gaalkacyo",
+      "countryIso2": "SO",
+      "stateId": "SO-mudug",
+      "iata": null
+    },
+    {
+      "id": "SO-gedo-garbahaarrey",
+      "name": "Garbahaarrey",
+      "countryIso2": "SO",
+      "stateId": "SO-gedo",
+      "iata": null
+    },
+    {
+      "id": "SO-nugal-garoowe",
+      "name": "Garoowe",
+      "countryIso2": "SO",
+      "stateId": "SO-nugal",
+      "iata": null
+    },
+    {
+      "id": "SO-mudug-hobyo",
+      "name": "Hobyo",
+      "countryIso2": "SO",
+      "stateId": "SO-mudug",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-iskushuban",
+      "name": "Iskushuban",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-hiran-jalalaqsi",
+      "name": "Jalalaqsi",
+      "countryIso2": "SO",
+      "stateId": "SO-hiran",
+      "iata": null
+    },
+    {
+      "id": "SO-lower_juba-jamaame",
+      "name": "Jamaame",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_juba",
+      "iata": null
+    },
+    {
+      "id": "SO-middle_shebelle-jawhar",
+      "name": "Jawhar",
+      "countryIso2": "SO",
+      "stateId": "SO-middle_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-middle_juba-jilib",
+      "name": "Jilib",
+      "countryIso2": "SO",
+      "stateId": "SO-middle_juba",
+      "iata": null
+    },
+    {
+      "id": "SO-lower_juba-kismayo",
+      "name": "Kismayo",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_juba",
+      "iata": null
+    },
+    {
+      "id": "SO-sanaag_region-las_khorey",
+      "name": "Las Khorey",
+      "countryIso2": "SO",
+      "stateId": "SO-sanaag_region",
+      "iata": null
+    },
+    {
+      "id": "SO-gedo-luuq",
+      "name": "Luuq",
+      "countryIso2": "SO",
+      "stateId": "SO-gedo",
+      "iata": null
+    },
+    {
+      "id": "SO-middle_shebelle-mahaddayweyne",
+      "name": "Mahaddayweyne",
+      "countryIso2": "SO",
+      "stateId": "SO-middle_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-lower_shebelle-marka",
+      "name": "Marka",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-banaadir-mogadishu",
+      "name": "Mogadishu",
+      "countryIso2": "SO",
+      "stateId": "SO-banaadir",
+      "iata": null
+    },
+    {
+      "id": "SO-togdheer_region-oodweyne",
+      "name": "Oodweyne",
+      "countryIso2": "SO",
+      "stateId": "SO-togdheer_region",
+      "iata": null
+    },
+    {
+      "id": "SO-bari-qandala",
+      "name": "Qandala",
+      "countryIso2": "SO",
+      "stateId": "SO-bari",
+      "iata": null
+    },
+    {
+      "id": "SO-lower_shebelle-qoryooley",
+      "name": "Qoryooley",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-middle_juba-saacow",
+      "name": "Saacow",
+      "countryIso2": "SO",
+      "stateId": "SO-middle_juba",
+      "iata": null
+    },
+    {
+      "id": "SO-bakool-tayeeglow",
+      "name": "Tayeeglow",
+      "countryIso2": "SO",
+      "stateId": "SO-bakool",
+      "iata": null
+    },
+    {
+      "id": "SO-bakool-waajid",
+      "name": "Waajid",
+      "countryIso2": "SO",
+      "stateId": "SO-bakool",
+      "iata": null
+    },
+    {
+      "id": "SO-lower_shebelle-wanlaweyn",
+      "name": "Wanlaweyn",
+      "countryIso2": "SO",
+      "stateId": "SO-lower_shebelle",
+      "iata": null
+    },
+    {
+      "id": "SO-mudug-xarardheere",
+      "name": "Xarardheere",
+      "countryIso2": "SO",
+      "stateId": "SO-mudug",
+      "iata": null
+    },
+    {
+      "id": "SO-bakool-xuddur",
+      "name": "Xuddur",
+      "countryIso2": "SO",
+      "stateId": "SO-bakool",
+      "iata": null
+    },
+    {
+      "id": "SO-bakool-yeed",
+      "name": "Yeed",
+      "countryIso2": "SO",
+      "stateId": "SO-bakool",
+      "iata": null
+    }
+  ]
+}

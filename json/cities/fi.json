@@ -1,0 +1,2828 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "FI",
+  "cities": [
+    {
+      "id": "FI-southern_ostrobothnia-alaharma",
+      "name": "Alahärmä",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-alajarvi",
+      "name": "Alajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-alastaro",
+      "name": "Alastaro",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-alavieska",
+      "name": "Alavieska",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-alavus",
+      "name": "Alavus",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-anjala",
+      "name": "Anjala",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-artjarvi",
+      "name": "Artjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-asikkala",
+      "name": "Asikkala",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-askainen",
+      "name": "Askainen",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-askola",
+      "name": "Askola",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-aura",
+      "name": "Aura",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-auttoinen",
+      "name": "Auttoinen",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-dragsfjard",
+      "name": "Dragsfjärd",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-ekenas",
+      "name": "Ekenäs",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-elimaki",
+      "name": "Elimäki",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-eno",
+      "name": "Eno",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-enonkoski",
+      "name": "Enonkoski",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-enontekio",
+      "name": "Enontekiö",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-espoo",
+      "name": "Espoo",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-eura",
+      "name": "Eura",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-eurajoki",
+      "name": "Eurajoki",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-evijarvi",
+      "name": "Evijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-forssa",
+      "name": "Forssa",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-gumbole",
+      "name": "Gumböle",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-haapajarvi",
+      "name": "Haapajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-haapavesi",
+      "name": "Haapavesi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-hailuoto",
+      "name": "Hailuoto",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-halikko",
+      "name": "Halikko",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-halsua",
+      "name": "Halsua",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-hamina",
+      "name": "Hamina",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-hankasalmi",
+      "name": "Hankasalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-hanko",
+      "name": "Hanko",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-harjavalta",
+      "name": "Harjavalta",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-hartola",
+      "name": "Hartola",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-hauho",
+      "name": "Hauho",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-haukipudas",
+      "name": "Haukipudas",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-haukivuori",
+      "name": "Haukivuori",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-hausjarvi",
+      "name": "Hausjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-heinola",
+      "name": "Heinola",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-heinavesi",
+      "name": "Heinävesi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-helsinki",
+      "name": "Helsinki",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-hietalahti",
+      "name": "Hietalahti",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-himanka",
+      "name": "Himanka",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-hirvensalmi",
+      "name": "Hirvensalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-hollola",
+      "name": "Hollola",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-houtskar",
+      "name": "Houtskär",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-huittinen",
+      "name": "Huittinen",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-humppila",
+      "name": "Humppila",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-hyrynsalmi",
+      "name": "Hyrynsalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-hyvinge",
+      "name": "Hyvinge",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-hameenkoski",
+      "name": "Hämeenkoski",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-hameenlinna",
+      "name": "Hämeenlinna",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-ii",
+      "name": "Ii",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-iisalmi",
+      "name": "Iisalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-iitti",
+      "name": "Iitti",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-ilmajoki",
+      "name": "Ilmajoki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-ilomantsi",
+      "name": "Ilomantsi",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-imatra",
+      "name": "Imatra",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-inari",
+      "name": "Inari",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-inga",
+      "name": "Ingå",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-inio",
+      "name": "Iniö",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-isojoki",
+      "name": "Isojoki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-isokyro",
+      "name": "Isokyrö",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-ivalo",
+      "name": "Ivalo",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-jaala",
+      "name": "Jaala",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-jakobstad",
+      "name": "Jakobstad",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-jalasjarvi",
+      "name": "Jalasjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-janakkala",
+      "name": "Janakkala",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-joensuu",
+      "name": "Joensuu",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-jokioinen",
+      "name": "Jokioinen",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-joroinen",
+      "name": "Joroinen",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-joutsa",
+      "name": "Joutsa",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-joutseno",
+      "name": "Joutseno",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-juankoski",
+      "name": "Juankoski",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-jurva",
+      "name": "Jurva",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-juuka",
+      "name": "Juuka",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-juva",
+      "name": "Juva",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-jyvaskyla",
+      "name": "Jyväskylä",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-jamijarvi",
+      "name": "Jämijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-jamsa",
+      "name": "Jämsä",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-jamsankoski",
+      "name": "Jämsänkoski",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-jappila",
+      "name": "Jäppilä",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-jarvenpaa",
+      "name": "Järvenpää",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kaarela",
+      "name": "Kaarela",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-kaarina",
+      "name": "Kaarina",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-kaavi",
+      "name": "Kaavi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-kajaani",
+      "name": "Kajaani",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-kalajoki",
+      "name": "Kalajoki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kallio",
+      "name": "Kallio",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-kalvola",
+      "name": "Kalvola",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-kangaslampi",
+      "name": "Kangaslampi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-kangasniemi",
+      "name": "Kangasniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-kankaanpaa",
+      "name": "Kankaanpää",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-kannonkoski",
+      "name": "Kannonkoski",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-kannus",
+      "name": "Kannus",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-karhula",
+      "name": "Karhula",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-karijoki",
+      "name": "Karijoki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-karinainen",
+      "name": "Karinainen",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-karis",
+      "name": "Karis",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-karjalohja",
+      "name": "Karjalohja",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-karkkila",
+      "name": "Karkkila",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-karstula",
+      "name": "Karstula",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-karttula",
+      "name": "Karttula",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-karvia",
+      "name": "Karvia",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-kaskinen",
+      "name": "Kaskinen",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-kauhajoki",
+      "name": "Kauhajoki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-kauhava",
+      "name": "Kauhava",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kauniainen",
+      "name": "Kauniainen",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-kaustinen",
+      "name": "Kaustinen",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-keitele",
+      "name": "Keitele",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kellokoski",
+      "name": "Kellokoski",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-kemi",
+      "name": "Kemi",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-kemijarvi",
+      "name": "Kemijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-keminmaa",
+      "name": "Keminmaa",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-kempele",
+      "name": "Kempele",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kerava",
+      "name": "Kerava",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-kerimaki",
+      "name": "Kerimäki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-kestila",
+      "name": "Kestilä",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-kesalahti",
+      "name": "Kesälahti",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-keuruu",
+      "name": "Keuruu",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-kiihtelysvaara",
+      "name": "Kiihtelysvaara",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-kiikala",
+      "name": "Kiikala",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-kiiminki",
+      "name": "Kiiminki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kilo",
+      "name": "Kilo",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-kimito",
+      "name": "Kimito",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-kinnula",
+      "name": "Kinnula",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-kirkkonummi",
+      "name": "Kirkkonummi",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-kisko",
+      "name": "Kisko",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-kitee",
+      "name": "Kitee",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-kittila",
+      "name": "Kittilä",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-kiukainen",
+      "name": "Kiukainen",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-kiuruvesi",
+      "name": "Kiuruvesi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-kivijarvi",
+      "name": "Kivijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-kokemaki",
+      "name": "Kokemäki",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-kokkola",
+      "name": "Kokkola",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-kolari",
+      "name": "Kolari",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-konnevesi",
+      "name": "Konnevesi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-kontiolahti",
+      "name": "Kontiolahti",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-korpilahti",
+      "name": "Korpilahti",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-korsholm",
+      "name": "Korsholm",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-korsnas",
+      "name": "Korsnäs",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-kortesjarvi",
+      "name": "Kortesjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-kotka",
+      "name": "Kotka",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-koukkuniemi",
+      "name": "Koukkuniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-kouvola",
+      "name": "Kouvola",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-kristinestad",
+      "name": "Kristinestad",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-kronoby",
+      "name": "Kronoby",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-kuhmo",
+      "name": "Kuhmo",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-kuhmoinen",
+      "name": "Kuhmoinen",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-kuivaniemi",
+      "name": "Kuivaniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-kullaa",
+      "name": "Kullaa",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-kuopio",
+      "name": "Kuopio",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-kuortane",
+      "name": "Kuortane",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-kurikka",
+      "name": "Kurikka",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-kustavi",
+      "name": "Kustavi",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-kuusamo",
+      "name": "Kuusamo",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-kuusjoki",
+      "name": "Kuusjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-kyyjarvi",
+      "name": "Kyyjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-kalvia",
+      "name": "Kälviä",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-karkola",
+      "name": "Kärkölä",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-karsamaki",
+      "name": "Kärsämäki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-koylio",
+      "name": "Köyliö",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-lahti",
+      "name": "Lahti",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-laihia",
+      "name": "Laihia",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-laitila",
+      "name": "Laitila",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-lammi",
+      "name": "Lammi",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-lapinjarvi",
+      "name": "Lapinjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-lapinlahti",
+      "name": "Lapinlahti",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-lappajarvi",
+      "name": "Lappajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-lappeenranta",
+      "name": "Lappeenranta",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-lappi",
+      "name": "Lappi",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-lapua",
+      "name": "Lapua",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-larsmo",
+      "name": "Larsmo",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-laukaa",
+      "name": "Laukaa",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-lauttasaari",
+      "name": "Lauttasaari",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-lavia",
+      "name": "Lavia",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-lehtimaki",
+      "name": "Lehtimäki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-leivonmaki",
+      "name": "Leivonmäki",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-lemi",
+      "name": "Lemi",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-lemu",
+      "name": "Lemu",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-leppavirta",
+      "name": "Leppävirta",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-lestijarvi",
+      "name": "Lestijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-lieksa",
+      "name": "Lieksa",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-lieto",
+      "name": "Lieto",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-liljendal",
+      "name": "Liljendal",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-liminka",
+      "name": "Liminka",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-liperi",
+      "name": "Liperi",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-lohja",
+      "name": "Lohja",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-lohtaja",
+      "name": "Lohtaja",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-loppi",
+      "name": "Loppi",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-lovisa",
+      "name": "Lovisa",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-luhanka",
+      "name": "Luhanka",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-lumijoki",
+      "name": "Lumijoki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-luumaki",
+      "name": "Luumäki",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-luvia",
+      "name": "Luvia",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-langelmaki",
+      "name": "Längelmäki",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-maaninka",
+      "name": "Maaninka",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-malax",
+      "name": "Malax",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-marttila",
+      "name": "Marttila",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-masku",
+      "name": "Masku",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-mellila",
+      "name": "Mellilä",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-mellunkyla",
+      "name": "Mellunkylä",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-merijarvi",
+      "name": "Merijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-merikarvia",
+      "name": "Merikarvia",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-merimasku",
+      "name": "Merimasku",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-miehikkala",
+      "name": "Miehikkälä",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-mietoinen",
+      "name": "Mietoinen",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-mikkeli",
+      "name": "Mikkeli",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-muhos",
+      "name": "Muhos",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-multia",
+      "name": "Multia",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-munkkiniemi",
+      "name": "Munkkiniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-muonio",
+      "name": "Muonio",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-muurame",
+      "name": "Muurame",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-muurla",
+      "name": "Muurla",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-mynamaki",
+      "name": "Mynämäki",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-myrskyla",
+      "name": "Myrskylä",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-mantsala",
+      "name": "Mäntsälä",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-mantyharju",
+      "name": "Mäntyharju",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-naantali",
+      "name": "Naantali",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-nagu",
+      "name": "Nagu",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-nakkila",
+      "name": "Nakkila",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-nastola",
+      "name": "Nastola",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-nilsia",
+      "name": "Nilsiä",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-nivala",
+      "name": "Nivala",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-noormarkku",
+      "name": "Noormarkku",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-nousiainen",
+      "name": "Nousiainen",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-nuijamaa",
+      "name": "Nuijamaa",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-nurmes",
+      "name": "Nurmes",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-nurmijarvi",
+      "name": "Nurmijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-nurmo",
+      "name": "Nurmo",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-nykarleby",
+      "name": "Nykarleby",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-oravais",
+      "name": "Oravais",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-orimattila",
+      "name": "Orimattila",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-oripaa",
+      "name": "Oripää",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-otaniemi",
+      "name": "Otaniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-oulainen",
+      "name": "Oulainen",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-oulu",
+      "name": "Oulu",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-oulunsalo",
+      "name": "Oulunsalo",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-outokumpu",
+      "name": "Outokumpu",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-padasjoki",
+      "name": "Padasjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-paimio",
+      "name": "Paimio",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-paltamo",
+      "name": "Paltamo",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-pargas",
+      "name": "Pargas",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-parikkala",
+      "name": "Parikkala",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-pedersore",
+      "name": "Pedersöre",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-pelkosenniemi",
+      "name": "Pelkosenniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-pello",
+      "name": "Pello",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-perho",
+      "name": "Perho",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-pernio",
+      "name": "Perniö",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-perna",
+      "name": "Pernå",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-pertteli",
+      "name": "Pertteli",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-pertunmaa",
+      "name": "Pertunmaa",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-petajavesi",
+      "name": "Petäjävesi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-pieksamaki",
+      "name": "Pieksämäki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-pielavesi",
+      "name": "Pielavesi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-pihtipudas",
+      "name": "Pihtipudas",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-piikkio",
+      "name": "Piikkiö",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-piippola",
+      "name": "Piippola",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-pohja",
+      "name": "Pohja",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-polvijarvi",
+      "name": "Polvijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-pomarkku",
+      "name": "Pomarkku",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-pori",
+      "name": "Pori",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-pornainen",
+      "name": "Pornainen",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-porvoo",
+      "name": "Porvoo",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-posio",
+      "name": "Posio",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-pudasjarvi",
+      "name": "Pudasjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-pukkila",
+      "name": "Pukkila",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-pulkkila",
+      "name": "Pulkkila",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-punkaharju",
+      "name": "Punkaharju",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-puolanka",
+      "name": "Puolanka",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-puumala",
+      "name": "Puumala",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-pyhtaa",
+      "name": "Pyhtää",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-pyhajoki",
+      "name": "Pyhäjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-pyhajarvi",
+      "name": "Pyhäjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-pyhajarvi",
+      "name": "Pyhäjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-pyhanta",
+      "name": "Pyhäntä",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-pyharanta",
+      "name": "Pyhäranta",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-pyhaselka",
+      "name": "Pyhäselkä",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-pylkonmaki",
+      "name": "Pylkönmäki",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-poytya",
+      "name": "Pöytyä",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-raahe",
+      "name": "Raahe",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-raaseporin",
+      "name": "Raaseporin",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-raisio",
+      "name": "Raisio",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-rantasalmi",
+      "name": "Rantasalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-rantsila",
+      "name": "Rantsila",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-ranua",
+      "name": "Ranua",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-rauma",
+      "name": "Rauma",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-rautalampi",
+      "name": "Rautalampi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-rautavaara",
+      "name": "Rautavaara",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-rautjarvi",
+      "name": "Rautjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-reisjarvi",
+      "name": "Reisjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-renko",
+      "name": "Renko",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-replot",
+      "name": "Replot",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-riihimaki",
+      "name": "Riihimäki",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-ristiina",
+      "name": "Ristiina",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-ristijarvi",
+      "name": "Ristijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-ristinummi",
+      "name": "Ristinummi",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-rovaniemi",
+      "name": "Rovaniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-ruokolahti",
+      "name": "Ruokolahti",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-ruotsinpyhtaa",
+      "name": "Ruotsinpyhtää",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-rusko",
+      "name": "Rusko",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-ruukki",
+      "name": "Ruukki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-rymattyla",
+      "name": "Rymättylä",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-raakkyla",
+      "name": "Rääkkylä",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-saari",
+      "name": "Saari",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-saarijarvi",
+      "name": "Saarijärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-salla",
+      "name": "Salla",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-salo",
+      "name": "Salo",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-sammatti",
+      "name": "Sammatti",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-sauvo",
+      "name": "Sauvo",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-savitaipale",
+      "name": "Savitaipale",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-savonlinna",
+      "name": "Savonlinna",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-savonranta",
+      "name": "Savonranta",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-savukoski",
+      "name": "Savukoski",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-seinajoki",
+      "name": "Seinäjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-sibbo",
+      "name": "Sibbo",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-sievi",
+      "name": "Sievi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-siikainen",
+      "name": "Siikainen",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-siikajoki",
+      "name": "Siikajoki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-siilinjarvi",
+      "name": "Siilinjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-simo",
+      "name": "Simo",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-siuntio",
+      "name": "Siuntio",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-sodankyla",
+      "name": "Sodankylä",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-soini",
+      "name": "Soini",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-somero",
+      "name": "Somero",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-sonkajarvi",
+      "name": "Sonkajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-sotkamo",
+      "name": "Sotkamo",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-sulkava",
+      "name": "Sulkava",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-sumiainen",
+      "name": "Sumiainen",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-suolahti",
+      "name": "Suolahti",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-suomusjarvi",
+      "name": "Suomusjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-suomussalmi",
+      "name": "Suomussalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-suonenjoki",
+      "name": "Suonenjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-paijanne_tavastia-sysma",
+      "name": "Sysmä",
+      "countryIso2": "FI",
+      "stateId": "FI-paijanne_tavastia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-sakyla",
+      "name": "Säkylä",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-sarkisalo",
+      "name": "Särkisalo",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-saynatsalo",
+      "name": "Säynätsalo",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-taipalsaari",
+      "name": "Taipalsaari",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-taivalkoski",
+      "name": "Taivalkoski",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-taivassalo",
+      "name": "Taivassalo",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-tammela",
+      "name": "Tammela",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-tarvasjoki",
+      "name": "Tarvasjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-teeriniemi",
+      "name": "Teeriniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-tervakoski",
+      "name": "Tervakoski",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-tervo",
+      "name": "Tervo",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-tervola",
+      "name": "Tervola",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-teuva",
+      "name": "Teuva",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-tohmajarvi",
+      "name": "Tohmajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-toholampi",
+      "name": "Toholampi",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-toivakka",
+      "name": "Toivakka",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-tornio",
+      "name": "Tornio",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-turku",
+      "name": "Turku",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-tuulos",
+      "name": "Tuulos",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-tuupovaara",
+      "name": "Tuupovaara",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-tuusniemi",
+      "name": "Tuusniemi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-tuusula",
+      "name": "Tuusula",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-tyrnava",
+      "name": "Tyrnävä",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-toysa",
+      "name": "Töysä",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-ullava",
+      "name": "Ullava",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-ulvila",
+      "name": "Ulvila",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-utajarvi",
+      "name": "Utajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-utsjoki",
+      "name": "Utsjoki",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-uurainen",
+      "name": "Uurainen",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-uusikaupunki",
+      "name": "Uusikaupunki",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-vaala",
+      "name": "Vaala",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-vaasa",
+      "name": "Vaasa",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-vahto",
+      "name": "Vahto",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-north_karelia-valtimo",
+      "name": "Valtimo",
+      "countryIso2": "FI",
+      "stateId": "FI-north_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-satakunta-vampula",
+      "name": "Vampula",
+      "countryIso2": "FI",
+      "stateId": "FI-satakunta",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-vantaa",
+      "name": "Vantaa",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-varkaus",
+      "name": "Varkaus",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-varpaisjarvi",
+      "name": "Varpaisjärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-vehmaa",
+      "name": "Vehmaa",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-vehmersalmi",
+      "name": "Vehmersalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-velkua",
+      "name": "Velkua",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-vesanto",
+      "name": "Vesanto",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_ostrobothnia-veteli",
+      "name": "Veteli",
+      "countryIso2": "FI",
+      "stateId": "FI-central_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-pirkanmaa-vierema",
+      "name": "Vieremä",
+      "countryIso2": "FI",
+      "stateId": "FI-pirkanmaa",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-vihanti",
+      "name": "Vihanti",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-vihti",
+      "name": "Vihti",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-viitasaari",
+      "name": "Viitasaari",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-vimpeli",
+      "name": "Vimpeli",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-kymenlaakso-virojoki",
+      "name": "Virojoki",
+      "countryIso2": "FI",
+      "stateId": "FI-kymenlaakso",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_savonia-virtasalmi",
+      "name": "Virtasalmi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_savonia",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-vuokatti",
+      "name": "Vuokatti",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-kainuu-vuolijoki",
+      "name": "Vuolijoki",
+      "countryIso2": "FI",
+      "stateId": "FI-kainuu",
+      "iata": null
+    },
+    {
+      "id": "FI-uusimaa-vuosaari",
+      "name": "Vuosaari",
+      "countryIso2": "FI",
+      "stateId": "FI-uusimaa",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-vahakyro",
+      "name": "Vähäkyrö",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-vastanfjard",
+      "name": "Västanfjärd",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-vastaboland",
+      "name": "Väståboland",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-ostrobothnia-vora",
+      "name": "Vörå",
+      "countryIso2": "FI",
+      "stateId": "FI-ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-yli_ii",
+      "name": "Yli-Ii",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-yliharma",
+      "name": "Ylihärmä",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-ylikiiminki",
+      "name": "Ylikiiminki",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-ylistaro",
+      "name": "Ylistaro",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-lapland-ylitornio",
+      "name": "Ylitornio",
+      "countryIso2": "FI",
+      "stateId": "FI-lapland",
+      "iata": null
+    },
+    {
+      "id": "FI-northern_ostrobothnia-ylivieska",
+      "name": "Ylivieska",
+      "countryIso2": "FI",
+      "stateId": "FI-northern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-south_karelia-ylamaa",
+      "name": "Ylämaa",
+      "countryIso2": "FI",
+      "stateId": "FI-south_karelia",
+      "iata": null
+    },
+    {
+      "id": "FI-finland_proper-ylane",
+      "name": "Yläne",
+      "countryIso2": "FI",
+      "stateId": "FI-finland_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-tavastia_proper-ypaja",
+      "name": "Ypäjä",
+      "countryIso2": "FI",
+      "stateId": "FI-tavastia_proper",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-ahtari",
+      "name": "Ähtäri",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-southern_ostrobothnia-alajarvi",
+      "name": "Älajärvi",
+      "countryIso2": "FI",
+      "stateId": "FI-southern_ostrobothnia",
+      "iata": null
+    },
+    {
+      "id": "FI-central_finland-aanekoski",
+      "name": "Äänekoski",
+      "countryIso2": "FI",
+      "stateId": "FI-central_finland",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,5887 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "JM",
+  "cities": [
+    {
+      "id": "JM-westmoreland_parish-12th_street",
+      "name": "12th Street",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-aberdeen",
+      "name": "Aberdeen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-aboukir",
+      "name": "Aboukir",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-above_rocks",
+      "name": "Above Rocks",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-accompong",
+      "name": "Accompong",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-adelphi",
+      "name": "Adelphi",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-aenon_town",
+      "name": "Aenon Town",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-airy_castle",
+      "name": "Airy Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-albert_town",
+      "name": "Albert Town",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-albion",
+      "name": "Albion",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-albion",
+      "name": "Albion",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-alderton",
+      "name": "Alderton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-alexandria",
+      "name": "Alexandria",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-alley",
+      "name": "Alley",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-alligator_pond",
+      "name": "Alligator Pond",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-alligator_pond",
+      "name": "Alligator Pond",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-allman_town",
+      "name": "Allman Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-alps",
+      "name": "Alps",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-alston",
+      "name": "Alston",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-alva",
+      "name": "Alva",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-amiel_town",
+      "name": "Amiel Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-amity",
+      "name": "Amity",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-amity_hall",
+      "name": "Amity Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-anchovy",
+      "name": "Anchovy",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-annotto_bay",
+      "name": "Annotto Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-arcadia",
+      "name": "Arcadia",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-arcadia",
+      "name": "Arcadia",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-arcadia",
+      "name": "Arcadia",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-arlene_gardens",
+      "name": "Arlene Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-arnett_gardens",
+      "name": "Arnett Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-ashley",
+      "name": "Ashley",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-ashton",
+      "name": "Ashton",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-asia_pratville",
+      "name": "Asia/Pratville",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-askenish",
+      "name": "Askenish",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-auchtembeddie",
+      "name": "Auchtembeddie",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-august_town",
+      "name": "August Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-baileys_vale",
+      "name": "Baileys Vale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-balaclava",
+      "name": "Balaclava",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-balcarres",
+      "name": "Balcarres",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-ballards_valley",
+      "name": "Ballards  Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-bamboo",
+      "name": "Bamboo",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-bangor_ridge",
+      "name": "Bangor Ridge",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-banks",
+      "name": "Banks",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-baptist",
+      "name": "Baptist",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-barbary_hall",
+      "name": "Barbary Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-barbican",
+      "name": "Barbican",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-barking_lodge",
+      "name": "Barking Lodge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-barneyside",
+      "name": "Barneyside",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-barrett_town",
+      "name": "Barrett Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-bartons",
+      "name": "Bartons",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-bath",
+      "name": "Bath",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-bath",
+      "name": "Bath",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-bath_mountain",
+      "name": "Bath Mountain",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-baxter_mountain",
+      "name": "Baxter Mountain",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-beaufort",
+      "name": "Beaufort",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-beckford_kraal",
+      "name": "Beckford Kraal",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-beecher_town",
+      "name": "Beecher Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-beeston_spring",
+      "name": "Beeston Spring",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-belfield",
+      "name": "Belfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-bellas_gate",
+      "name": "Bellas Gate",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-bellefield",
+      "name": "Bellefield",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-belvedere",
+      "name": "Belvedere",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-belvedere",
+      "name": "Belvedere",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-bensonton",
+      "name": "Bensonton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-berkshire",
+      "name": "Berkshire",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-bethany",
+      "name": "Bethany",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-bethel",
+      "name": "Bethel",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-bethel_town",
+      "name": "Bethel Town",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-beverley_hills",
+      "name": "Beverley Hills",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-bickersteth",
+      "name": "Bickersteth",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-big_bridge",
+      "name": "Big Bridge",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-bigwoods",
+      "name": "Bigwoods",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-bito",
+      "name": "Bito",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-black_hill",
+      "name": "Black Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-black_river",
+      "name": "Black River",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-blackstonedge",
+      "name": "Blackstonedge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-bloxborough",
+      "name": "Bloxborough",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-blue_mountain",
+      "name": "Blue Mountain",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-bluefields",
+      "name": "Bluefields",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-bog",
+      "name": "Bog",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-bog_walk",
+      "name": "Bog Walk",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-bogue",
+      "name": "Bogue",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-bogue",
+      "name": "Bogue",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-bogwalk",
+      "name": "Bogwalk",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-bohemia",
+      "name": "Bohemia",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-bombay",
+      "name": "Bombay",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-bonnygate",
+      "name": "Bonnygate",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-borobridge",
+      "name": "Borobridge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-boucher_park",
+      "name": "Boucher Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-boundbrook",
+      "name": "Boundbrook",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-bounty_hall",
+      "name": "Bounty Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-bournemouth_gardens",
+      "name": "Bournemouth Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-braes_river",
+      "name": "Braes River",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-braeton",
+      "name": "Braeton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-brainerd",
+      "name": "Brainerd",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-brampton",
+      "name": "Brampton",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-brandon_hill",
+      "name": "Brandon Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-brandon_hill",
+      "name": "Brandon Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-brandon_hill",
+      "name": "Brandon Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-breastworks",
+      "name": "Breastworks",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-bridgeport",
+      "name": "Bridgeport",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-brighton",
+      "name": "Brighton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-brixton_hill",
+      "name": "Brixton Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-broadgate",
+      "name": "Broadgate",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-brompton",
+      "name": "Brompton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-broughton",
+      "name": "Broughton",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-browns_hill",
+      "name": "Browns Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-browns_town",
+      "name": "Browns Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-bucknor",
+      "name": "Bucknor",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-bucks_common",
+      "name": "Bucks Common",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-buff_bay",
+      "name": "Buff Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-bull_bay_seven_mile",
+      "name": "Bull Bay/ Seven Mile",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-bull_savanna",
+      "name": "Bull Savanna",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-bull_savannah",
+      "name": "Bull Savannah",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-bunkers_hill",
+      "name": "Bunkers Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-burnt_savannah",
+      "name": "Burnt Savannah",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-burnt_savannah",
+      "name": "Burnt Savannah",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-bushy_park",
+      "name": "Bushy Park",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-butt_up",
+      "name": "Butt-Up",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-bybrook",
+      "name": "Bybrook",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-cacoon",
+      "name": "Cacoon",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-cacoon_castle",
+      "name": "Cacoon Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-cairn_curran",
+      "name": "Cairn Curran",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-calderwood",
+      "name": "Calderwood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-caledonia",
+      "name": "Caledonia",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-camberwell",
+      "name": "Camberwell",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-cambridge",
+      "name": "Cambridge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-campbell_town",
+      "name": "Campbell Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cane_river",
+      "name": "Cane River",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-canterbury",
+      "name": "Canterbury",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-carisbrook",
+      "name": "Carisbrook",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-carmel",
+      "name": "Carmel",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-carron_hall",
+      "name": "Carron Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-cascade",
+      "name": "Cascade",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-cascade",
+      "name": "Cascade",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-cascade",
+      "name": "Cascade",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-cash_hill",
+      "name": "Cash Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cassia_park",
+      "name": "Cassia Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-castle_comfort",
+      "name": "Castle Comfort",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-castleton",
+      "name": "Castleton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-catadupa",
+      "name": "Catadupa",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-catherine_hall",
+      "name": "Catherine Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-catherine_mount",
+      "name": "Catherine Mount",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-cauldwell",
+      "name": "Cauldwell",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cavaliers",
+      "name": "Cavaliers",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-cave",
+      "name": "Cave",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-cave_valley",
+      "name": "Cave Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-caymanas",
+      "name": "Caymanas",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-cedar_grove",
+      "name": "Cedar Grove",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-cedar_valley",
+      "name": "Cedar Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-central_down_town",
+      "name": "Central Down Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-central_port_antonio",
+      "name": "Central Port Antonio",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-central_village",
+      "name": "Central Village",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-chalky_hill",
+      "name": "Chalky Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-chambers_pen",
+      "name": "Chambers Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-chantilly",
+      "name": "Chantilly",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-chantilly",
+      "name": "Chantilly",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-chapelton",
+      "name": "Chapelton",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-charles_town",
+      "name": "Charles Town",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-charles_town",
+      "name": "Charles Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-chateau",
+      "name": "Chateau",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cherry_gardens",
+      "name": "Cherry Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-chester",
+      "name": "Chester",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-chester_castle",
+      "name": "Chester Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-christiana",
+      "name": "Christiana",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-chudleigh",
+      "name": "Chudleigh",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-church_corner",
+      "name": "Church Corner",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-claremont",
+      "name": "Claremont",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-clarks_town",
+      "name": "Clarks Town",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-claverty_cottage",
+      "name": "Claverty Cottage",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-clonmel",
+      "name": "Clonmel",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-cobbla",
+      "name": "Cobbla",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cockburn_gardens",
+      "name": "Cockburn Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-cockpit",
+      "name": "Cockpit",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-coffee_piece",
+      "name": "Coffee Piece",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-cole_gate",
+      "name": "Cole Gate",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-coleyville",
+      "name": "Coleyville",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-colonels_ridge",
+      "name": "Colonels Ridge",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-comfort",
+      "name": "Comfort",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-comfort_castle",
+      "name": "Comfort Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-comfort_hall",
+      "name": "Comfort Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-comfort_hall",
+      "name": "Comfort Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-constant_spring",
+      "name": "Constant Spring",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-constant_spring_gardens",
+      "name": "Constant Spring Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-constitution_hill",
+      "name": "Constitution Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-content",
+      "name": "Content",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-content",
+      "name": "Content",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-content_gap",
+      "name": "Content Gap",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-content_garden",
+      "name": "Content Garden",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cooreville_gardens",
+      "name": "Cooreville Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-copse",
+      "name": "Copse",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-coral_gardens",
+      "name": "Coral Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-cornwall",
+      "name": "Cornwall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-cornwall_mountian",
+      "name": "Cornwall Mountian",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-cotterwood",
+      "name": "Cotterwood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-cousins_cove",
+      "name": "Cousins Cove",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-coxswain",
+      "name": "Coxswain",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-craig_head",
+      "name": "Craig Head",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-crawford",
+      "name": "Crawford",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-crescent",
+      "name": "Crescent",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-crofts_hill",
+      "name": "Crofts Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-cromarty",
+      "name": "Cromarty",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-crooked_river",
+      "name": "Crooked River",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-cross_keys",
+      "name": "Cross Keys",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-cross_roads",
+      "name": "Cross Roads",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-cuffie_ridge",
+      "name": "Cuffie Ridge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-cumberland",
+      "name": "Cumberland",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-cumberland",
+      "name": "Cumberland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-curatoe_hill",
+      "name": "Curatoe Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-d_aguilar_town_rennock_lodge",
+      "name": "D'Aguilar Town/ Rennock Lodge",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-dallas",
+      "name": "Dallas",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-dalvey",
+      "name": "Dalvey",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-daniel_town",
+      "name": "Daniel Town",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-danvers_pen",
+      "name": "Danvers Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-darliston",
+      "name": "Darliston",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-dawkins",
+      "name": "Dawkins",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-deeside",
+      "name": "Deeside",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-delacree_park_union_gardens",
+      "name": "Delacree Park/ Union Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-delacree_pen",
+      "name": "Delacree Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-delveland",
+      "name": "Delveland",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-denham_town",
+      "name": "Denham Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-devon",
+      "name": "Devon",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-devon_pen",
+      "name": "Devon Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-dias",
+      "name": "Dias",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-dillion_bigwoods",
+      "name": "Dillion Bigwoods",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-discovery_bay",
+      "name": "Discovery Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-dover",
+      "name": "Dover",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-down_town_montego_bay",
+      "name": "Down Town Montego Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-downs",
+      "name": "Downs",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-drapers",
+      "name": "Drapers",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-drewsland",
+      "name": "Drewsland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-drumblair",
+      "name": "Drumblair",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-duanvale",
+      "name": "Duanvale",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-duckenfield",
+      "name": "Duckenfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-duhaney_park",
+      "name": "Duhaney Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-duhaney_pen",
+      "name": "Duhaney Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-dumfries",
+      "name": "Dumfries",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-duncans",
+      "name": "Duncans",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-dundee",
+      "name": "Dundee",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-durham",
+      "name": "Durham",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-easington",
+      "name": "Easington",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-east_down_town",
+      "name": "East Down Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-eastwood_park_gardens",
+      "name": "Eastwood Park Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-edgewater",
+      "name": "Edgewater",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-effortville",
+      "name": "Effortville",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-elderslie",
+      "name": "Elderslie",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-eleven_miles",
+      "name": "Eleven Miles",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-ellen_street",
+      "name": "Ellen Street",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-elleston_flats_mona_commons",
+      "name": "Elleston Flats/ Mona Commons",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-enfield",
+      "name": "Enfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-enfield",
+      "name": "Enfield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-ensom",
+      "name": "Ensom",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-epson",
+      "name": "Epson",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-epworth",
+      "name": "Epworth",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-evergreen",
+      "name": "Evergreen",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-ewarton",
+      "name": "Ewarton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-exchange",
+      "name": "Exchange",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-fairfield",
+      "name": "Fairfield",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-fairfield",
+      "name": "Fairfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-fairy_hill",
+      "name": "Fairy Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-faith_s_pen",
+      "name": "Faith's Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-falmouth",
+      "name": "Falmouth",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-farm_heights",
+      "name": "Farm Heights",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-fellowship",
+      "name": "Fellowship",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-ferris",
+      "name": "Ferris",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-ferry",
+      "name": "Ferry",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-flagstaff",
+      "name": "Flagstaff",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-flamstead",
+      "name": "Flamstead",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-flankers",
+      "name": "Flankers",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-fletchers_land",
+      "name": "Fletchers Land",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-flint_river",
+      "name": "Flint River",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-flower_hill",
+      "name": "Flower Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-font_hill",
+      "name": "Font Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-forest_hills_gardens",
+      "name": "Forest Hills Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-forest_hills_plantation_height",
+      "name": "Forest Hills/ Plantation Height",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-fort_williams",
+      "name": "Fort Williams",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-four_paths",
+      "name": "Four Paths",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-frankfield",
+      "name": "Frankfield",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-franklyn_town",
+      "name": "Franklyn Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-free_hill",
+      "name": "Free Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-freemans_hall",
+      "name": "Freemans Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-freetown",
+      "name": "Freetown",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-french_park",
+      "name": "French Park",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-friendship",
+      "name": "Friendship",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-friendship_gap",
+      "name": "Friendship Gap",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-frome",
+      "name": "Frome",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-fruitfulvale",
+      "name": "Fruitfulvale",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-fullersfield",
+      "name": "Fullersfield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-fullerswood",
+      "name": "Fullerswood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-galina",
+      "name": "Galina",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-garlands",
+      "name": "Garlands",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-gayle",
+      "name": "Gayle",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-george_s_valley",
+      "name": "George's Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-georges_plain",
+      "name": "Georges Plain",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-gibraltar",
+      "name": "Gibraltar",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-giddy_hall",
+      "name": "Giddy Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-gimme_me_bit",
+      "name": "Gimme-me-bit",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-ginger_hill",
+      "name": "Ginger Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-ginger_ridge",
+      "name": "Ginger Ridge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-glendevon",
+      "name": "Glendevon",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-glengoffe",
+      "name": "Glengoffe",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-glenmuir",
+      "name": "Glenmuir",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-golden_acres",
+      "name": "Golden Acres",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-golden_grove",
+      "name": "Golden Grove",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-golden_grove",
+      "name": "Golden Grove",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-golden_spring",
+      "name": "Golden Spring",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-good_intent",
+      "name": "Good Intent",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-gooden_s_river",
+      "name": "Gooden's River",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-goodwill",
+      "name": "Goodwill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-gordon_town",
+      "name": "Gordon Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-goshen",
+      "name": "Goshen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-grange",
+      "name": "Grange",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-grange_hill",
+      "name": "Grange Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-grantham",
+      "name": "Grantham",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-grants_pen",
+      "name": "Grants Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-granville",
+      "name": "Granville",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-granville",
+      "name": "Granville",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-gravel_hill",
+      "name": "Gravel Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-great_pond",
+      "name": "Great Pond",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-great_valley",
+      "name": "Great Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-greater_portmore",
+      "name": "Greater Portmore",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-green_island",
+      "name": "Green Island",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-green_pond",
+      "name": "Green Pond",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-greendale",
+      "name": "Greendale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-greenvale",
+      "name": "Greenvale",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-greenwich_town_newport_west",
+      "name": "Greenwich Town/ Newport West",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-greenwood",
+      "name": "Greenwood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-gregory_park",
+      "name": "Gregory Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-grove_place",
+      "name": "Grove Place",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-grove_town",
+      "name": "Grove Town",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-guys_hill",
+      "name": "Guys Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-haddington",
+      "name": "Haddington",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-haddo",
+      "name": "Haddo",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-hagley_gap",
+      "name": "Hagley Gap",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-half_way_tree",
+      "name": "Half Way Tree",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-half_way_tree",
+      "name": "Half-Way-Tree",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-hampden",
+      "name": "Hampden",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-hampstead",
+      "name": "Hampstead",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-hampton_court",
+      "name": "Hampton Court",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-hampton_green",
+      "name": "Hampton Green",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-hannah_town_craig_town",
+      "name": "Hannah Town/ Craig Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-harbour_view",
+      "name": "Harbour View",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-harewood",
+      "name": "Harewood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-harkers_hall",
+      "name": "Harkers Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-harmons",
+      "name": "Harmons",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-harmony_town",
+      "name": "Harmony Town",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-harry_watch",
+      "name": "Harry Watch",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-hatfield",
+      "name": "Hatfield",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-havendale",
+      "name": "Havendale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-hayes",
+      "name": "Hayes",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-hayfield",
+      "name": "Hayfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-hazard",
+      "name": "Hazard",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-heartease",
+      "name": "Heartease",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-hectors_river",
+      "name": "Hectors River",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-hellshire",
+      "name": "Hellshire",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-hermitage",
+      "name": "Hermitage",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-hertford",
+      "name": "Hertford",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-hibernia",
+      "name": "Hibernia",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-higgin_land",
+      "name": "Higgin Land",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-highgate",
+      "name": "Highgate",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-hillside",
+      "name": "Hillside",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-hinds_town",
+      "name": "Hinds Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-holland",
+      "name": "Holland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-hope_bay",
+      "name": "Hope Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-hope_pastures_utech",
+      "name": "Hope Pastures/ UTECH",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-hope_tavern",
+      "name": "Hope Tavern",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-hopeton",
+      "name": "Hopeton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-hopeton",
+      "name": "Hopeton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-hopewell",
+      "name": "Hopewell",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-hughenden",
+      "name": "Hughenden",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-huntley",
+      "name": "Huntley",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-independence_city",
+      "name": "Independence City",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-inverness",
+      "name": "Inverness",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-inverness",
+      "name": "Inverness",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-irish_town",
+      "name": "Irish Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-ironshore",
+      "name": "Ironshore",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-irwin",
+      "name": "Irwin",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-islington",
+      "name": "Islington",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-jacks_hill",
+      "name": "Jacks Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-jacks_river",
+      "name": "Jacks River",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-jackson_town",
+      "name": "Jackson Town",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-james_hill",
+      "name": "James Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-jeffery_town",
+      "name": "Jeffery Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-jericho",
+      "name": "Jericho",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-jerusalem",
+      "name": "Jerusalem",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-joe_hut",
+      "name": "Joe Hut",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-john_s_hall",
+      "name": "John's Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-johns_hall",
+      "name": "Johns Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-johns_town",
+      "name": "Johns Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-johnson_mountain",
+      "name": "Johnson Mountain",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-johnson_town",
+      "name": "Johnson Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-jones_pen",
+      "name": "Jones Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-jones_town",
+      "name": "Jones Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-junction",
+      "name": "Junction",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-kellits",
+      "name": "Kellits",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-kencot",
+      "name": "Kencot",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-kendal",
+      "name": "Kendal",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-kendal",
+      "name": "Kendal",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-kensington",
+      "name": "Kensington",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-kentucky",
+      "name": "Kentucky",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-keystone",
+      "name": "Keystone",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-kilmarnoch",
+      "name": "Kilmarnoch",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-kingston",
+      "name": "Kingston",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-kingston_gardens",
+      "name": "Kingston Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-kingsvale",
+      "name": "Kingsvale",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-kinloss",
+      "name": "Kinloss",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-kintyre",
+      "name": "Kintyre",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-kitson_town",
+      "name": "Kitson Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-knockpatrick",
+      "name": "Knockpatrick",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-labyrinth",
+      "name": "Labyrinth",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-lacovia",
+      "name": "Lacovia",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-lambs_river",
+      "name": "Lambs River",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-lancaster",
+      "name": "Lancaster",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-lances_bay",
+      "name": "Lances Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-lawrence_tavern",
+      "name": "Lawrence Tavern",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-leamington",
+      "name": "Leamington",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-leeds",
+      "name": "Leeds",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-leith_hall",
+      "name": "Leith Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-lenox_bigwoods",
+      "name": "Lenox Bigwoods",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-liguanea",
+      "name": "Liguanea",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-lilliput",
+      "name": "Lilliput",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-lime_hall",
+      "name": "Lime Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-lime_tree_gardens",
+      "name": "Lime Tree Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-limit",
+      "name": "Limit",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-linstead",
+      "name": "Linstead",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-linton_park",
+      "name": "Linton Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-lionel_town",
+      "name": "Lionel Town",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-litchfield",
+      "name": "Litchfield",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-lititz",
+      "name": "Lititz",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-little_london",
+      "name": "Little London",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-llandewey",
+      "name": "Llandewey",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-llandilo",
+      "name": "Llandilo",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-lloyds",
+      "name": "Lloyds",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-lluidas_vale",
+      "name": "Lluidas Vale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-logwood",
+      "name": "Logwood",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-long_bay",
+      "name": "Long Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-long_road",
+      "name": "Long Road",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-long_road",
+      "name": "Long Road",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-longville_park",
+      "name": "Longville Park",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-longwood",
+      "name": "Longwood",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-lorrimers",
+      "name": "Lorrimers",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-lottery",
+      "name": "Lottery",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-lucea",
+      "name": "Lucea",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-lucea_east",
+      "name": "Lucea East",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-lucea_west",
+      "name": "Lucea West",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-lucky_hill",
+      "name": "Lucky Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-lyssons",
+      "name": "Lyssons",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-mackfield",
+      "name": "Mackfield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-macknie",
+      "name": "Macknie",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-madras",
+      "name": "Madras",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-maggotty",
+      "name": "Maggotty",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-maidstone",
+      "name": "Maidstone",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-majestic_gardens",
+      "name": "Majestic Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-maldon",
+      "name": "Maldon",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-malvern",
+      "name": "Malvern",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-manchioneal",
+      "name": "Manchioneal",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-mandeville",
+      "name": "Mandeville",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-mandeville_proper",
+      "name": "Mandeville Proper",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-mango_valley",
+      "name": "Mango Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-manley_meadows",
+      "name": "Manley Meadows",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-mannings_hill",
+      "name": "Mannings Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-mannings_hill_rural",
+      "name": "Mannings Hill (Rural)",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-mansfield",
+      "name": "Mansfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-march_town",
+      "name": "March Town",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-marlie_hill",
+      "name": "Marlie Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-maroon_town",
+      "name": "Maroon Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-martha_brae",
+      "name": "Martha Brae",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-martin",
+      "name": "Martin",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-marverley",
+      "name": "Marverley",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-maryland",
+      "name": "Maryland",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-maryland",
+      "name": "Maryland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-mason_hall",
+      "name": "Mason Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-mavis_bank",
+      "name": "Mavis Bank",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-maxfield_park",
+      "name": "Maxfield Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-may_day",
+      "name": "May Day",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-may_pen",
+      "name": "May Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-may_pen_proper",
+      "name": "May Pen Proper",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-meadowbrook",
+      "name": "Meadowbrook",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-meadowbrook_estate",
+      "name": "Meadowbrook Estate",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-mearnsville",
+      "name": "Mearnsville",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-medina",
+      "name": "Medina",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-merrywood",
+      "name": "Merrywood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-middle_quarters",
+      "name": "Middle Quarters",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-middleton",
+      "name": "Middleton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-mike_town",
+      "name": "Mike Town",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-mile_gully",
+      "name": "Mile Gully",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-mile_gully",
+      "name": "Mile Gully",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-milk_river",
+      "name": "Milk River",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-mineral_heights",
+      "name": "Mineral Heights",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-mitchell_town",
+      "name": "Mitchell Town",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-mocho",
+      "name": "Mocho",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-molynes_four_roads",
+      "name": "Molynes Four Roads",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-molynes_gardens",
+      "name": "Molynes Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-mona_heights",
+      "name": "Mona Heights",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-moneague",
+      "name": "Moneague",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-montego_bay",
+      "name": "Montego Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-montego_hill",
+      "name": "Montego Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-montpelier",
+      "name": "Montpelier",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-moore_town",
+      "name": "Moore Town",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-moores",
+      "name": "Moores",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-morant_bay",
+      "name": "Morant Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-morgans_forest",
+      "name": "Morgans Forest",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-morgans_pass",
+      "name": "Morgans Pass",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-mount_airy",
+      "name": "Mount Airy",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-mount_airy",
+      "name": "Mount Airy",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-mount_carey",
+      "name": "Mount Carey",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-mount_horeb",
+      "name": "Mount Horeb",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-mount_james",
+      "name": "Mount James",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-mount_lebanus",
+      "name": "Mount Lebanus",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-mount_moriah",
+      "name": "Mount Moriah",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-mount_peto",
+      "name": "Mount Peto",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-mount_pleasant",
+      "name": "Mount Pleasant",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-mount_salem",
+      "name": "Mount Salem",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-mount_stewart",
+      "name": "Mount Stewart",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-mount_zion",
+      "name": "Mount Zion",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-mountain_view_gardens",
+      "name": "Mountain View Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-mountainside",
+      "name": "Mountainside",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-mulgrave",
+      "name": "Mulgrave",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-myersville",
+      "name": "Myersville",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-naggo_head",
+      "name": "Naggo Head",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-nain",
+      "name": "Nain",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-nannyville",
+      "name": "Nannyville",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-negril",
+      "name": "Negril",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-new_denbigh",
+      "name": "New Denbigh",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-new_forest",
+      "name": "New Forest",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-new_green",
+      "name": "New Green",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-new_haven",
+      "name": "New Haven",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-new_kingston",
+      "name": "New Kingston",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-new_longsville",
+      "name": "New Longsville",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-new_market",
+      "name": "New Market",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-new_market_oval",
+      "name": "New Market Oval",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-new_monkland",
+      "name": "New Monkland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-new_roads",
+      "name": "New Roads",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-new_works",
+      "name": "New Works",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-newell",
+      "name": "Newell",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-newport",
+      "name": "Newport",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-newport_east",
+      "name": "Newport East",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-newton",
+      "name": "Newton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-newton_square",
+      "name": "Newton Square",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-niagara",
+      "name": "Niagara",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-nonsuch",
+      "name": "Nonsuch",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-norbrook",
+      "name": "Norbrook",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-norman_gardens",
+      "name": "Norman Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-norwich",
+      "name": "Norwich",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-norwood",
+      "name": "Norwood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-oaklands",
+      "name": "Oaklands",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-ocho_rios",
+      "name": "Ocho Rios",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-old_denbigh",
+      "name": "Old Denbigh",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-old_england",
+      "name": "Old England",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-old_harbour",
+      "name": "Old Harbour",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-old_harbour_bay",
+      "name": "Old Harbour Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-old_harbour_road",
+      "name": "Old Harbour Road",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-oracabessa",
+      "name": "Oracabessa",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-orange",
+      "name": "Orange",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-orange_bay",
+      "name": "Orange Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-orange_bay",
+      "name": "Orange Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-orange_hill",
+      "name": "Orange Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-orange_hill",
+      "name": "Orange Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-osbourne_store",
+      "name": "Osbourne Store",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-paisley",
+      "name": "Paisley",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-palmers_cross",
+      "name": "Palmers Cross",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-pamphret",
+      "name": "Pamphret",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-papine",
+      "name": "Papine",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-paradise",
+      "name": "Paradise",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-parks_road",
+      "name": "Parks Road",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-parottee",
+      "name": "Parottee",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-parry_town",
+      "name": "Parry Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-part_of_banana_ground",
+      "name": "Part of Banana Ground",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-part_of_banana_ground",
+      "name": "Part Of Banana Ground",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-part_of_douglas_castle",
+      "name": "Part of Douglas Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-part_of_gutters",
+      "name": "Part Of Gutters",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-part_of_guys_hill",
+      "name": "Part of Guys Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-part_of_kellits",
+      "name": "Part of Kellits",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-part_of_keystone",
+      "name": "Part of Keystone",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-part_of_rock_hall",
+      "name": "Part of Rock Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-part_of_spaldings",
+      "name": "Part of Spaldings",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-passage_fort",
+      "name": "Passage Fort",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-passmore_town",
+      "name": "Passmore Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-patrick_city",
+      "name": "Patrick City",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-paul_island",
+      "name": "Paul Island",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-pear_tree",
+      "name": "Pear Tree",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-pear_tree_grove",
+      "name": "Pear Tree Grove",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-peckham",
+      "name": "Peckham",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-pedro_plains",
+      "name": "Pedro Plains",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-pell_river",
+      "name": "Pell River",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-pembroke_hall",
+      "name": "Pembroke Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-pennants",
+      "name": "Pennants",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-penwood",
+      "name": "Penwood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-pepper",
+      "name": "Pepper",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-perth_town",
+      "name": "Perth Town",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-petersfield",
+      "name": "Petersfield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-petersville",
+      "name": "Petersville",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-philadelphia",
+      "name": "Philadelphia",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-pike",
+      "name": "Pike",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-pimento_walk",
+      "name": "Pimento Walk",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-pisgah",
+      "name": "Pisgah",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-pitfour",
+      "name": "Pitfour",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-pleasant_valley",
+      "name": "Pleasant Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-plowden",
+      "name": "Plowden",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-point_hill",
+      "name": "Point Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-pondside",
+      "name": "Pondside",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-pondside",
+      "name": "Pondside",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-poormans_corner",
+      "name": "Poormans Corner",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-port_antonio",
+      "name": "Port Antonio",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-port_maria",
+      "name": "Port Maria",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-port_morant",
+      "name": "Port Morant",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-port_royal",
+      "name": "Port Royal",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-porters_mountain",
+      "name": "Porters Mountain",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-portland_cottage",
+      "name": "Portland Cottage",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-portmore",
+      "name": "Portmore",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-porto_bello",
+      "name": "Porto Bello",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-porus",
+      "name": "Porus",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-porus",
+      "name": "Porus",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-potsdam",
+      "name": "Potsdam",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-priory",
+      "name": "Priory",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-prospect",
+      "name": "Prospect",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-prospect",
+      "name": "Prospect",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-prospect",
+      "name": "Prospect",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-prospect",
+      "name": "Prospect",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-queensborough_tunbridge",
+      "name": "Queensborough/ Tunbridge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-quick_step",
+      "name": "Quick Step",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-race_course",
+      "name": "Race Course",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-rae_town",
+      "name": "Rae Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-ramble",
+      "name": "Ramble",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-ramble",
+      "name": "Ramble",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-reading",
+      "name": "Reading",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-red_bank",
+      "name": "Red Bank",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-red_hills",
+      "name": "Red Hills",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-red_hills_rural",
+      "name": "Red Hills (Rural)",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-red_hills_gardens",
+      "name": "Red Hills Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-red_hills_sterling_castle",
+      "name": "Red Hills/ Sterling Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-redwood",
+      "name": "Redwood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-refuge",
+      "name": "Refuge",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-retirement",
+      "name": "Retirement",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-retirement",
+      "name": "Retirement",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-retreat",
+      "name": "Retreat",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-retreat",
+      "name": "Retreat",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-retrieve",
+      "name": "Retrieve",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-revival",
+      "name": "Revival",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-richmond",
+      "name": "Richmond",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-richmond",
+      "name": "Richmond",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-richmond_park",
+      "name": "Richmond Park",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-richmond_park",
+      "name": "Richmond Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-richmond_vale",
+      "name": "Richmond Vale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-rio_bueno",
+      "name": "Rio Bueno",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-ritchies",
+      "name": "Ritchies",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-river_head",
+      "name": "River Head",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-river_head",
+      "name": "River Head",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-riversdale",
+      "name": "Riversdale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-riverton_city",
+      "name": "Riverton City",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-roaring_river",
+      "name": "Roaring River",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-robins_bay",
+      "name": "Robins Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-robins_hall",
+      "name": "Robins Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-rock",
+      "name": "Rock",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-rock_hall",
+      "name": "Rock Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-rock_river",
+      "name": "Rock River",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-rock_spring",
+      "name": "Rock Spring",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-rocky_point",
+      "name": "Rocky Point",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-roehampton",
+      "name": "Roehampton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-roehampton",
+      "name": "Roehampton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-rollington_town",
+      "name": "Rollington Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-rose_hall",
+      "name": "Rose Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-rose_hall",
+      "name": "Rose Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-rose_heights",
+      "name": "Rose Heights",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-rose_hill",
+      "name": "Rose Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-rose_mount_garden",
+      "name": "Rose Mount Garden",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-rose_town",
+      "name": "Rose Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-rosemount",
+      "name": "Rosemount",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-rowlandsfield",
+      "name": "Rowlandsfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-royal_flat",
+      "name": "Royal Flat",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-runaway_bay",
+      "name": "Runaway Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-russels",
+      "name": "Russels",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-russia",
+      "name": "Russia",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-saint_ann_s_bay",
+      "name": "Saint Ann’s Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-salt_marsh",
+      "name": "Salt Marsh",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-salt_river",
+      "name": "Salt River",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-salt_spring",
+      "name": "Salt Spring",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-samuels_prospect",
+      "name": "Samuels Prospect",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-sandside",
+      "name": "Sandside",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-sandy_bay",
+      "name": "Sandy Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-sandy_bay",
+      "name": "Sandy Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-sanguinetti",
+      "name": "Sanguinetti",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-santoy",
+      "name": "Santoy",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-savanna_la_mar",
+      "name": "Savanna-la-Mar",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-savannah_la_mar_business_dist",
+      "name": "Savannah-la-mar Business Dist.",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-sawyers",
+      "name": "Sawyers",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-scholefield",
+      "name": "Scholefield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-scotts_hall",
+      "name": "Scotts Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-scotts_pass",
+      "name": "Scotts Pass",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-seaford_town",
+      "name": "Seaford Town",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-seaforth",
+      "name": "Seaforth",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-seaton_crescent",
+      "name": "Seaton Crescent",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-seaview_gardens",
+      "name": "Seaview Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-seaward_pen",
+      "name": "Seaward Pen",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-sedgepond",
+      "name": "Sedgepond",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-seven_rivers",
+      "name": "Seven Rivers",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-seymour_lands",
+      "name": "Seymour Lands",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-shefield",
+      "name": "Shefield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-sherwood_content",
+      "name": "Sherwood Content",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-sherwood_forest",
+      "name": "Sherwood Forest",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-shirley_castle",
+      "name": "Shirley Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-shoalin_grotto",
+      "name": "Shoalin Grotto",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-silent_hill",
+      "name": "Silent Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-siloah",
+      "name": "Siloah",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-skibo",
+      "name": "Skibo",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-sligoville",
+      "name": "Sligoville",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-slipe",
+      "name": "Slipe",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-smithfield",
+      "name": "Smithfield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-smithville",
+      "name": "Smithville",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-snow_hill",
+      "name": "Snow Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-snowdon",
+      "name": "Snowdon",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-somerset",
+      "name": "Somerset",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-somerset",
+      "name": "Somerset",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-somerton",
+      "name": "Somerton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-southfield",
+      "name": "Southfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-southside",
+      "name": "Southside",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-spaldings",
+      "name": "Spaldings",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-spanish_town",
+      "name": "Spanish Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-spanish_town_central",
+      "name": "Spanish Town Central",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-spicy_hill",
+      "name": "Spicy Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-spot_valley",
+      "name": "Spot Valley",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-spring_bank",
+      "name": "Spring Bank",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-spring_garden",
+      "name": "Spring Garden",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-spring_garden",
+      "name": "Spring Garden",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-spring_ground",
+      "name": "Spring Ground",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-spring_hill",
+      "name": "Spring Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-springfield",
+      "name": "Springfield",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-springfield",
+      "name": "Springfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-spur_tree",
+      "name": "Spur Tree",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-st_ann_s_bay",
+      "name": "St. Ann's Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-st_d_acre",
+      "name": "St. D'Acre",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-st_john_s_east",
+      "name": "St. John's East",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-st_john_s_west",
+      "name": "St. John's West",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-st_leonards",
+      "name": "St. Leonards",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-st_margaret_s_bay",
+      "name": "St. Margaret's Bay",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-st_paul_s",
+      "name": "St. Paul's",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-st_peter_s",
+      "name": "St. Peter's",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-st_vincent",
+      "name": "St. Vincent",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-stadium_gardens",
+      "name": "Stadium Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-steer_town",
+      "name": "Steer Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-stettin",
+      "name": "Stettin",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-stewart_town",
+      "name": "Stewart Town",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-stonehenge",
+      "name": "Stonehenge",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-stony_hill",
+      "name": "Stony Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-strathbogie",
+      "name": "Strathbogie",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-strawberry",
+      "name": "Strawberry",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-struie",
+      "name": "Struie",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-sturge_town",
+      "name": "Sturge Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-success",
+      "name": "Success",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-summer_hill",
+      "name": "Summer Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-summerfield",
+      "name": "Summerfield",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-sunderland",
+      "name": "Sunderland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-sunning_hill",
+      "name": "Sunning Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-swaby_s_hope",
+      "name": "Swaby's Hope",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-swallowfield",
+      "name": "Swallowfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-swift_river",
+      "name": "Swift River",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-tangle_river",
+      "name": "Tangle River",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-temple_hall",
+      "name": "Temple Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-thompson_town",
+      "name": "Thompson Town",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-thornton",
+      "name": "Thornton",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-three_mile_river",
+      "name": "Three Mile River",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-three_oaks_glendale",
+      "name": "Three Oaks/ Glendale",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-tivoli_gardens",
+      "name": "Tivoli Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-tollgate",
+      "name": "Tollgate",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-top_hill",
+      "name": "Top Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-top_hill",
+      "name": "Top Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-tower_hill",
+      "name": "Tower Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-tower_hill_moy_hall",
+      "name": "Tower Hill/Moy Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-town_head",
+      "name": "Town Head",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-trafalgar_park",
+      "name": "Trafalgar Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-tranquility",
+      "name": "Tranquility",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-treadlight",
+      "name": "Treadlight",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-treasure_beach",
+      "name": "Treasure Beach",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-trench_town",
+      "name": "Trench Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-trinity_ville",
+      "name": "Trinity Ville",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-trinityville",
+      "name": "Trinityville",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-troja",
+      "name": "Troja",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-trout_hall",
+      "name": "Trout Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-troy",
+      "name": "Troy",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-truro",
+      "name": "Truro",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-tucker",
+      "name": "Tucker",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-turners",
+      "name": "Turners",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-ulster_spring",
+      "name": "Ulster Spring",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-unity_hall",
+      "name": "Unity Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-university",
+      "name": "University",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-vaughnsfield",
+      "name": "Vaughnsfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-victoria_town",
+      "name": "Victoria Town",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-vineyard_town",
+      "name": "Vineyard Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-wait_a_bit",
+      "name": "Wait-A-Bit",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-wakefield",
+      "name": "Wakefield",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-walderston",
+      "name": "Walderston",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-walkers_wood",
+      "name": "Walkers Wood",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-waltham_gardens",
+      "name": "Waltham Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-warminister",
+      "name": "Warminister",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-warsop",
+      "name": "Warsop",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-washington_gardens",
+      "name": "Washington Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-watchwell",
+      "name": "Watchwell",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-water_lane",
+      "name": "Water Lane",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-water_works",
+      "name": "Water Works",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-waterford",
+      "name": "Waterford",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-waterhouse",
+      "name": "Waterhouse",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-watermount",
+      "name": "Watermount",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-watham",
+      "name": "Watham",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-watt_town",
+      "name": "Watt Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-welcome_hall",
+      "name": "Welcome Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-west_cumberland",
+      "name": "West Cumberland",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-kingston_parish-west_down_town",
+      "name": "West Down Town",
+      "countryIso2": "JM",
+      "stateId": "JM-kingston_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_james_parish-west_green",
+      "name": "West Green",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_james_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-wheelerfield",
+      "name": "Wheelerfield",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-white_hall",
+      "name": "White Hall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_elizabeth_parish-white_hill",
+      "name": "White Hill",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_elizabeth_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-white_horses",
+      "name": "White Horses",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-whitehall",
+      "name": "Whitehall",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-whitehouse",
+      "name": "Whitehouse",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-whitfield_town",
+      "name": "Whitfield Town",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-whithorn",
+      "name": "Whithorn",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-manchester_parish-williamsfield",
+      "name": "Williamsfield",
+      "countryIso2": "JM",
+      "stateId": "JM-manchester_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-westmoreland_parish-williamsfield",
+      "name": "Williamsfield",
+      "countryIso2": "JM",
+      "stateId": "JM-westmoreland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_catherine_parish-willowdene",
+      "name": "Willowdene",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_catherine_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-wilmington",
+      "name": "Wilmington",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-wilson_s_run",
+      "name": "Wilson's Run",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-wilton_gardens_rema",
+      "name": "Wilton Gardens/ Rema",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-winchester",
+      "name": "Winchester",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-windsor",
+      "name": "Windsor",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-windsor_castle",
+      "name": "Windsor Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-portland_parish-windsor_forest",
+      "name": "Windsor Forest",
+      "countryIso2": "JM",
+      "stateId": "JM-portland_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-trelawny_parish-wirefence",
+      "name": "Wirefence",
+      "countryIso2": "JM",
+      "stateId": "JM-trelawny_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-woodford",
+      "name": "Woodford",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-woodford_park",
+      "name": "Woodford Park",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-woodhall",
+      "name": "Woodhall",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-woodlands",
+      "name": "Woodlands",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-woodpark",
+      "name": "Woodpark",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_mary_parish-woodside",
+      "name": "Woodside",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-hanover_parish-woodsville",
+      "name": "Woodsville",
+      "countryIso2": "JM",
+      "stateId": "JM-hanover_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-yallahs",
+      "name": "Yallahs",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_thomas_parish-york",
+      "name": "York",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_thomas_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_ann_parish-york_castle",
+      "name": "York Castle",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_ann_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-clarendon_parish-york_town",
+      "name": "York Town",
+      "countryIso2": "JM",
+      "stateId": "JM-clarendon_parish",
+      "iata": null
+    },
+    {
+      "id": "JM-saint_andrew-zaidie_gardens",
+      "name": "Zaidie Gardens",
+      "countryIso2": "JM",
+      "stateId": "JM-saint_andrew",
+      "iata": null
+    }
+  ]
+}

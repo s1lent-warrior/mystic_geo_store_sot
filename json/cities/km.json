@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KM",
+  "cities": [
+    {
+      "id": "KM-anjouan-adda_doueni",
+      "name": "Adda-Douéni",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-antsahe",
+      "name": "Antsahé",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-assimpao",
+      "name": "Assimpao",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-bahani",
+      "name": "Bahani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-bambadjani",
+      "name": "Bambadjani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-bambao",
+      "name": "Bambao",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-bandajou",
+      "name": "Bandajou",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-barakani",
+      "name": "Barakani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-bimbini",
+      "name": "Bimbini",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-boungoueni",
+      "name": "Boungouéni",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-bouni",
+      "name": "Bouni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-chandra",
+      "name": "Chandra",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-chezani",
+      "name": "Chezani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-chindini",
+      "name": "Chindini",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-chironkamba",
+      "name": "Chironkamba",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-chitrouni",
+      "name": "Chitrouni",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-chouani",
+      "name": "Chouani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-daji",
+      "name": "Daji",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-dembeni",
+      "name": "Dembéni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-djoyezi",
+      "name": "Djoyézi",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-domoni",
+      "name": "Domoni",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-douniani",
+      "name": "Douniani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-dzahadjou",
+      "name": "Dzahadjou",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-dziani",
+      "name": "Dziani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-fomboni",
+      "name": "Fomboni",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-foumbouni",
+      "name": "Foumbouni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-hajoho",
+      "name": "Hajoho",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-hantsindzi",
+      "name": "Hantsindzi",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-harembo",
+      "name": "Harembo",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-hoani",
+      "name": "Hoani",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-heroumbili",
+      "name": "Héroumbili",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-itsandra",
+      "name": "Itsandra",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-itsandzeni",
+      "name": "Itsandzéni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-ivouani",
+      "name": "Ivouani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-kangani",
+      "name": "Kangani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-kavani",
+      "name": "Kavani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-koki",
+      "name": "Koki",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-koni_djodjo",
+      "name": "Koni-Djodjo",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-koni_ngani",
+      "name": "Koni-Ngani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-koua",
+      "name": "Koua",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-kyo",
+      "name": "Kyo",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-limbi",
+      "name": "Limbi",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-lingoni",
+      "name": "Lingoni",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-madjeoueni",
+      "name": "Madjeouéni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-magnassini_nindri",
+      "name": "Magnassini-Nindri",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mandza",
+      "name": "Mandza",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-marahare",
+      "name": "Maraharé",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mavingouni",
+      "name": "Mavingouni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mbeni",
+      "name": "Mbéni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-mirontsi",
+      "name": "Mirontsi",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mitsamiouli",
+      "name": "Mitsamiouli",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mitsoudje",
+      "name": "Mitsoudjé",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-mjamaoue",
+      "name": "Mjamaoué",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-mjimandra",
+      "name": "Mjimandra",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mnoungou",
+      "name": "Mnoungou",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mohoro",
+      "name": "Mohoro",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-moroni",
+      "name": "Moroni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-moutsamoudou",
+      "name": "Moutsamoudou",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-moya",
+      "name": "Moya",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-mramani",
+      "name": "Mramani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-mremani",
+      "name": "Mrémani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-mtakoudja",
+      "name": "Mtakoudja",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mtsamdou",
+      "name": "Mtsamdou",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-mvouni",
+      "name": "Mvouni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-nioumachoua",
+      "name": "Nioumachoua",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-nioumamilima",
+      "name": "Nioumamilima",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-ntsaoueni",
+      "name": "Ntsaouéni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-ntsoudjini",
+      "name": "Ntsoudjini",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-ongoni",
+      "name": "Ongoni",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-ouanani",
+      "name": "Ouanani",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-ouani",
+      "name": "Ouani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-ouellah",
+      "name": "Ouellah",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-ouhozi",
+      "name": "Ouhozi",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-ouroveni",
+      "name": "Ourovéni",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-oussivo",
+      "name": "Oussivo",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-ouzini",
+      "name": "Ouzini",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-paje",
+      "name": "Pajé",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-patsi",
+      "name": "Patsi",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-salimani",
+      "name": "Salimani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-sima",
+      "name": "Sima",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-singani",
+      "name": "Singani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-selea",
+      "name": "Séléa",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-tsidje",
+      "name": "Tsidjé",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-tsimbeo",
+      "name": "Tsimbeo",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-vanadjou",
+      "name": "Vanadjou",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-grande_comore-vanambouani",
+      "name": "Vanambouani",
+      "countryIso2": "KM",
+      "stateId": "KM-grande_comore",
+      "iata": null
+    },
+    {
+      "id": "KM-anjouan-vouani",
+      "name": "Vouani",
+      "countryIso2": "KM",
+      "stateId": "KM-anjouan",
+      "iata": null
+    },
+    {
+      "id": "KM-moheli-ziroudani",
+      "name": "Ziroudani",
+      "countryIso2": "KM",
+      "stateId": "KM-moheli",
+      "iata": null
+    }
+  ]
+}

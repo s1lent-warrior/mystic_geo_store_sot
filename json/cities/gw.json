@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GW",
+  "cities": [
+    {
+      "id": "GW-bafata-bafata",
+      "name": "Bafatá",
+      "countryIso2": "GW",
+      "stateId": "GW-bafata",
+      "iata": null
+    },
+    {
+      "id": "GW-oio_region-bissora",
+      "name": "Bissorã",
+      "countryIso2": "GW",
+      "stateId": "GW-oio_region",
+      "iata": null
+    },
+    {
+      "id": "GW-bolama_region-bolama",
+      "name": "Bolama",
+      "countryIso2": "GW",
+      "stateId": "GW-bolama_region",
+      "iata": null
+    },
+    {
+      "id": "GW-quinara_region-buba",
+      "name": "Buba",
+      "countryIso2": "GW",
+      "stateId": "GW-quinara_region",
+      "iata": null
+    },
+    {
+      "id": "GW-bolama_region-bubaque",
+      "name": "Bubaque",
+      "countryIso2": "GW",
+      "stateId": "GW-bolama_region",
+      "iata": null
+    },
+    {
+      "id": "GW-cacheu_region-cacheu",
+      "name": "Cacheu",
+      "countryIso2": "GW",
+      "stateId": "GW-cacheu_region",
+      "iata": null
+    },
+    {
+      "id": "GW-cacheu_region-canchungo",
+      "name": "Canchungo",
+      "countryIso2": "GW",
+      "stateId": "GW-cacheu_region",
+      "iata": null
+    },
+    {
+      "id": "GW-tombali_region-catio",
+      "name": "Catió",
+      "countryIso2": "GW",
+      "stateId": "GW-tombali_region",
+      "iata": null
+    },
+    {
+      "id": "GW-bafata-contuboel_sector",
+      "name": "Contuboel Sector",
+      "countryIso2": "GW",
+      "stateId": "GW-bafata",
+      "iata": null
+    },
+    {
+      "id": "GW-oio_region-farim",
+      "name": "Farim",
+      "countryIso2": "GW",
+      "stateId": "GW-oio_region",
+      "iata": null
+    },
+    {
+      "id": "GW-gabu_region-gabu",
+      "name": "Gabú",
+      "countryIso2": "GW",
+      "stateId": "GW-gabu_region",
+      "iata": null
+    },
+    {
+      "id": "GW-oio_region-mansoa",
+      "name": "Mansôa",
+      "countryIso2": "GW",
+      "stateId": "GW-oio_region",
+      "iata": null
+    },
+    {
+      "id": "GW-tombali_region-quebo",
+      "name": "Quebo",
+      "countryIso2": "GW",
+      "stateId": "GW-tombali_region",
+      "iata": null
+    },
+    {
+      "id": "GW-biombo_region-quinhamel",
+      "name": "Quinhámel",
+      "countryIso2": "GW",
+      "stateId": "GW-biombo_region",
+      "iata": null
+    }
+  ]
+}

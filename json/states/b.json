@@ -1,0 +1,1816 @@
+{
+  "schemaVersion": 1,
+  "bucket": "B",
+  "states": [
+    {
+      "id": "BA-bosnian_podrinje_canton",
+      "name": "Bosnian Podrinje Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-brcko_district",
+      "name": "Brčko District",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-canton_10",
+      "name": "Canton 10",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-central_bosnia_canton",
+      "name": "Central Bosnia Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina",
+      "name": "Federation of Bosnia and Herzegovina",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-herzegovina_neretva_canton",
+      "name": "Herzegovina-Neretva Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-posavina_canton",
+      "name": "Posavina Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-republika_srpska",
+      "name": "Republika Srpska",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-sarajevo_canton",
+      "name": "Sarajevo Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-tuzla_canton",
+      "name": "Tuzla Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-una_sana_canton",
+      "name": "Una-Sana Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-west_herzegovina_canton",
+      "name": "West Herzegovina Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BA-zenica_doboj_canton",
+      "name": "Zenica-Doboj Canton",
+      "countryIso2": "BA"
+    },
+    {
+      "id": "BB-christ_church",
+      "name": "Christ Church",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_andrew",
+      "name": "Saint Andrew",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_george",
+      "name": "Saint George",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_james",
+      "name": "Saint James",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_john",
+      "name": "Saint John",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_joseph",
+      "name": "Saint Joseph",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_lucy",
+      "name": "Saint Lucy",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_michael",
+      "name": "Saint Michael",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_peter",
+      "name": "Saint Peter",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_philip",
+      "name": "Saint Philip",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BB-saint_thomas",
+      "name": "Saint Thomas",
+      "countryIso2": "BB"
+    },
+    {
+      "id": "BD-bagerhat_district",
+      "name": "Bagerhat District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-bahadia",
+      "name": "Bahadia",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-bandarban_district",
+      "name": "Bandarban District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-barguna_district",
+      "name": "Barguna District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-barisal_district",
+      "name": "Barisal District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-barisal_division",
+      "name": "Barisal Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-bhola_district",
+      "name": "Bhola District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-bogra_district",
+      "name": "Bogra District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-brahmanbaria_district",
+      "name": "Brahmanbaria District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-chandpur_district",
+      "name": "Chandpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-chapai_nawabganj_district",
+      "name": "Chapai Nawabganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-chittagong_district",
+      "name": "Chittagong District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-chittagong_division",
+      "name": "Chittagong Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-chuadanga_district",
+      "name": "Chuadanga District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-comilla_district",
+      "name": "Comilla District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-cox_s_bazar_district",
+      "name": "Cox's Bazar District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-dhaka_district",
+      "name": "Dhaka District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-dhaka_division",
+      "name": "Dhaka Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-dinajpur_district",
+      "name": "Dinajpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-faridpur_district",
+      "name": "Faridpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-feni_district",
+      "name": "Feni District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-gaibandha_district",
+      "name": "Gaibandha District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-gazipur_district",
+      "name": "Gazipur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-gopalganj_district",
+      "name": "Gopalganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-habiganj_district",
+      "name": "Habiganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-jamalpur_district",
+      "name": "Jamalpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-jessore_district",
+      "name": "Jessore District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-jhalokati_district",
+      "name": "Jhalokati District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-jhenaidah_district",
+      "name": "Jhenaidah District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-joypurhat_district",
+      "name": "Joypurhat District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-khagrachari_district",
+      "name": "Khagrachari District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-khulna_district",
+      "name": "Khulna District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-khulna_division",
+      "name": "Khulna Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-kishoreganj_district",
+      "name": "Kishoreganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-kurigram_district",
+      "name": "Kurigram District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-kushtia_district",
+      "name": "Kushtia District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-lakshmipur_district",
+      "name": "Lakshmipur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-lalmonirhat_district",
+      "name": "Lalmonirhat District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-madaripur_district",
+      "name": "Madaripur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-meherpur_district",
+      "name": "Meherpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-moulvibazar_district",
+      "name": "Moulvibazar District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-munshiganj_district",
+      "name": "Munshiganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-mymensingh_district",
+      "name": "Mymensingh District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-mymensingh_division",
+      "name": "Mymensingh Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-naogaon_district",
+      "name": "Naogaon District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-narail_district",
+      "name": "Narail District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-narayanganj_district",
+      "name": "Narayanganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-natore_district",
+      "name": "Natore District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-netrokona_district",
+      "name": "Netrokona District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-nilphamari_district",
+      "name": "Nilphamari District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-noakhali_district",
+      "name": "Noakhali District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-pabna_district",
+      "name": "Pabna District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-panchagarh_district",
+      "name": "Panchagarh District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-patuakhali_district",
+      "name": "Patuakhali District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-pirojpur_district",
+      "name": "Pirojpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-rajbari_district",
+      "name": "Rajbari District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-rajshahi_district",
+      "name": "Rajshahi District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-rajshahi_division",
+      "name": "Rajshahi Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-rangamati_hill_district",
+      "name": "Rangamati Hill District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-rangpur_district",
+      "name": "Rangpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-rangpur_division",
+      "name": "Rangpur Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-satkhira_district",
+      "name": "Satkhira District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-shariatpur_district",
+      "name": "Shariatpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-sherpur_district",
+      "name": "Sherpur District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-sirajganj_district",
+      "name": "Sirajganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-sunamganj_district",
+      "name": "Sunamganj District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-sylhet_district",
+      "name": "Sylhet District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-sylhet_division",
+      "name": "Sylhet Division",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-tangail_district",
+      "name": "Tangail District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BD-thakurgaon_district",
+      "name": "Thakurgaon District",
+      "countryIso2": "BD"
+    },
+    {
+      "id": "BE-antwerp",
+      "name": "Antwerp",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-brussels_capital_region",
+      "name": "Brussels-Capital Region",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-east_flanders",
+      "name": "East Flanders",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-flanders",
+      "name": "Flanders",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-flemish_brabant",
+      "name": "Flemish Brabant",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-hainaut",
+      "name": "Hainaut",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-limburg",
+      "name": "Limburg",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-liege",
+      "name": "Liège",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-luxembourg",
+      "name": "Luxembourg",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-namur",
+      "name": "Namur",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-wallonia",
+      "name": "Wallonia",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-walloon_brabant",
+      "name": "Walloon Brabant",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BE-west_flanders",
+      "name": "West Flanders",
+      "countryIso2": "BE"
+    },
+    {
+      "id": "BF-bale_province",
+      "name": "Balé Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-bam_province",
+      "name": "Bam Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-banwa_province",
+      "name": "Banwa Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-bazega_province",
+      "name": "Bazèga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region",
+      "name": "Boucle du Mouhoun Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-bougouriba_province",
+      "name": "Bougouriba Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-boulgou",
+      "name": "Boulgou",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-cascades_region",
+      "name": "Cascades Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-centre",
+      "name": "Centre",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-centre_est_region",
+      "name": "Centre-Est Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-centre_nord_region",
+      "name": "Centre-Nord Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-centre_ouest_region",
+      "name": "Centre-Ouest Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-centre_sud_region",
+      "name": "Centre-Sud Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-comoe_province",
+      "name": "Comoé Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-est_region",
+      "name": "Est Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-ganzourgou_province",
+      "name": "Ganzourgou Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-gnagna_province",
+      "name": "Gnagna Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-gourma_province",
+      "name": "Gourma Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-hauts_bassins_region",
+      "name": "Hauts-Bassins Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-houet_province",
+      "name": "Houet Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-ioba_province",
+      "name": "Ioba Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-kadiogo_province",
+      "name": "Kadiogo Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-komondjari_province",
+      "name": "Komondjari Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-kompienga_province",
+      "name": "Kompienga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-kossi_province",
+      "name": "Kossi Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-koulpelogo_province",
+      "name": "Koulpélogo Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-kouritenga_province",
+      "name": "Kouritenga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-kourweogo_province",
+      "name": "Kourwéogo Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-kenedougou_province",
+      "name": "Kénédougou Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-loroum_province",
+      "name": "Loroum Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-leraba_province",
+      "name": "Léraba Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-mouhoun",
+      "name": "Mouhoun",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-nahouri_province",
+      "name": "Nahouri Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-namentenga_province",
+      "name": "Namentenga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-nayala_province",
+      "name": "Nayala Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-nord_region_burkina_faso",
+      "name": "Nord Region, Burkina Faso",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-noumbiel_province",
+      "name": "Noumbiel Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-oubritenga_province",
+      "name": "Oubritenga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-oudalan_province",
+      "name": "Oudalan Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-passore_province",
+      "name": "Passoré Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-plateau_central_region",
+      "name": "Plateau-Central Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-poni_province",
+      "name": "Poni Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-sahel_region",
+      "name": "Sahel Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-sanguie_province",
+      "name": "Sanguié Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-sanmatenga_province",
+      "name": "Sanmatenga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-sissili_province",
+      "name": "Sissili Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-soum_province",
+      "name": "Soum Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-sourou_province",
+      "name": "Sourou Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-sud_ouest_region",
+      "name": "Sud-Ouest Region",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-seno_province",
+      "name": "Séno Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-tapoa_province",
+      "name": "Tapoa Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-tuy_province",
+      "name": "Tuy Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-yagha_province",
+      "name": "Yagha Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-yatenga_province",
+      "name": "Yatenga Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-ziro_province",
+      "name": "Ziro Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-zondoma_province",
+      "name": "Zondoma Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BF-zoundweogo_province",
+      "name": "Zoundwéogo Province",
+      "countryIso2": "BF"
+    },
+    {
+      "id": "BG-blagoevgrad_province",
+      "name": "Blagoevgrad Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-burgas_province",
+      "name": "Burgas Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-dobrich_province",
+      "name": "Dobrich Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-gabrovo_province",
+      "name": "Gabrovo Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-haskovo_province",
+      "name": "Haskovo Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-kardzhali_province",
+      "name": "Kardzhali Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-kyustendil_province",
+      "name": "Kyustendil Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-lovech_province",
+      "name": "Lovech Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-montana_province",
+      "name": "Montana Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-pazardzhik_province",
+      "name": "Pazardzhik Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-pernik_province",
+      "name": "Pernik Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-pleven_province",
+      "name": "Pleven Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-plovdiv_province",
+      "name": "Plovdiv Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-razgrad_province",
+      "name": "Razgrad Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-ruse_province",
+      "name": "Ruse Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-shumen",
+      "name": "Shumen",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-silistra_province",
+      "name": "Silistra Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-sliven_province",
+      "name": "Sliven Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-smolyan_province",
+      "name": "Smolyan Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-sofia_city_province",
+      "name": "Sofia City Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-sofia_province",
+      "name": "Sofia Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-stara_zagora_province",
+      "name": "Stara Zagora Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-targovishte_province",
+      "name": "Targovishte Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-varna_province",
+      "name": "Varna Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-veliko_tarnovo_province",
+      "name": "Veliko Tarnovo Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-vidin_province",
+      "name": "Vidin Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-vratsa_province",
+      "name": "Vratsa Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BG-yambol_province",
+      "name": "Yambol Province",
+      "countryIso2": "BG"
+    },
+    {
+      "id": "BH-capital_governorate",
+      "name": "Capital Governorate",
+      "countryIso2": "BH"
+    },
+    {
+      "id": "BH-central_governorate",
+      "name": "Central Governorate",
+      "countryIso2": "BH"
+    },
+    {
+      "id": "BH-muharraq_governorate",
+      "name": "Muharraq Governorate",
+      "countryIso2": "BH"
+    },
+    {
+      "id": "BH-northern_governorate",
+      "name": "Northern Governorate",
+      "countryIso2": "BH"
+    },
+    {
+      "id": "BH-southern_governorate",
+      "name": "Southern Governorate",
+      "countryIso2": "BH"
+    },
+    {
+      "id": "BI-bubanza_province",
+      "name": "Bubanza Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-bujumbura_mairie_province",
+      "name": "Bujumbura Mairie Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-bujumbura_rural_province",
+      "name": "Bujumbura Rural Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-bururi_province",
+      "name": "Bururi Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-cankuzo_province",
+      "name": "Cankuzo Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-cibitoke_province",
+      "name": "Cibitoke Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-gitega_province",
+      "name": "Gitega Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-karuzi_province",
+      "name": "Karuzi Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-kayanza_province",
+      "name": "Kayanza Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-kirundo_province",
+      "name": "Kirundo Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-makamba_province",
+      "name": "Makamba Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-muramvya_province",
+      "name": "Muramvya Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-muyinga_province",
+      "name": "Muyinga Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-mwaro_province",
+      "name": "Mwaro Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-ngozi_province",
+      "name": "Ngozi Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-rumonge_province",
+      "name": "Rumonge Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-rutana_province",
+      "name": "Rutana Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BI-ruyigi_province",
+      "name": "Ruyigi Province",
+      "countryIso2": "BI"
+    },
+    {
+      "id": "BJ-alibori_department",
+      "name": "Alibori Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-atakora_department",
+      "name": "Atakora Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-atlantique_department",
+      "name": "Atlantique Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-borgou_department",
+      "name": "Borgou Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-collines_department",
+      "name": "Collines Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-donga_department",
+      "name": "Donga Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-kouffo_department",
+      "name": "Kouffo Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-littoral_department",
+      "name": "Littoral Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-mono_department",
+      "name": "Mono Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-oueme_department",
+      "name": "Ouémé Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-plateau_department",
+      "name": "Plateau Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BJ-zou_department",
+      "name": "Zou Department",
+      "countryIso2": "BJ"
+    },
+    {
+      "id": "BM-devonshire_parish",
+      "name": "Devonshire Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-hamilton_municipality",
+      "name": "Hamilton Municipality",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-hamilton_parish",
+      "name": "Hamilton Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-paget_parish",
+      "name": "Paget Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-pembroke_parish",
+      "name": "Pembroke Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-saint_george_s_municipality",
+      "name": "Saint George's Municipality",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-saint_george_s_parish",
+      "name": "Saint George's Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-sandys_parish",
+      "name": "Sandys Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-smith_s_parish",
+      "name": "Smith's Parish,",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-southampton_parish",
+      "name": "Southampton Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BM-warwick_parish",
+      "name": "Warwick Parish",
+      "countryIso2": "BM"
+    },
+    {
+      "id": "BN-belait_district",
+      "name": "Belait District",
+      "countryIso2": "BN"
+    },
+    {
+      "id": "BN-brunei_muara_district",
+      "name": "Brunei-Muara District",
+      "countryIso2": "BN"
+    },
+    {
+      "id": "BN-temburong_district",
+      "name": "Temburong District",
+      "countryIso2": "BN"
+    },
+    {
+      "id": "BN-tutong_district",
+      "name": "Tutong District",
+      "countryIso2": "BN"
+    },
+    {
+      "id": "BO-beni_department",
+      "name": "Beni Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-chuquisaca_department",
+      "name": "Chuquisaca Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-cochabamba_department",
+      "name": "Cochabamba Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-la_paz_department",
+      "name": "La Paz Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-oruro_department",
+      "name": "Oruro Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-pando_department",
+      "name": "Pando Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-potosi_department",
+      "name": "Potosí Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-santa_cruz_department",
+      "name": "Santa Cruz Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BO-tarija_department",
+      "name": "Tarija Department",
+      "countryIso2": "BO"
+    },
+    {
+      "id": "BR-acre",
+      "name": "Acre",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-alagoas",
+      "name": "Alagoas",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-amapa",
+      "name": "Amapá",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-amazonas",
+      "name": "Amazonas",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-bahia",
+      "name": "Bahia",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-ceara",
+      "name": "Ceará",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-espirito_santo",
+      "name": "Espírito Santo",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-federal_district",
+      "name": "Federal District",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-goias",
+      "name": "Goiás",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-maranhao",
+      "name": "Maranhão",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-mato_grosso",
+      "name": "Mato Grosso",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-mato_grosso_do_sul",
+      "name": "Mato Grosso do Sul",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-minas_gerais",
+      "name": "Minas Gerais",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-parana",
+      "name": "Paraná",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-paraiba",
+      "name": "Paraíba",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-para",
+      "name": "Pará",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-pernambuco",
+      "name": "Pernambuco",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-piaui",
+      "name": "Piauí",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-rio_grande_do_norte",
+      "name": "Rio Grande do Norte",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-rio_grande_do_sul",
+      "name": "Rio Grande do Sul",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-rio_de_janeiro",
+      "name": "Rio de Janeiro",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-rondonia",
+      "name": "Rondônia",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-roraima",
+      "name": "Roraima",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-santa_catarina",
+      "name": "Santa Catarina",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-sergipe",
+      "name": "Sergipe",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-sao_paulo",
+      "name": "São Paulo",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BR-tocantins",
+      "name": "Tocantins",
+      "countryIso2": "BR"
+    },
+    {
+      "id": "BS-acklins",
+      "name": "Acklins",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-acklins_and_crooked_islands",
+      "name": "Acklins and Crooked Islands",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-berry_islands",
+      "name": "Berry Islands",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-bimini",
+      "name": "Bimini",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-black_point",
+      "name": "Black Point",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-cat_island",
+      "name": "Cat Island",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-central_abaco",
+      "name": "Central Abaco",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-central_andros",
+      "name": "Central Andros",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-central_eleuthera",
+      "name": "Central Eleuthera",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-crooked_island",
+      "name": "Crooked Island",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-east_grand_bahama",
+      "name": "East Grand Bahama",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-exuma",
+      "name": "Exuma",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-freeport",
+      "name": "Freeport",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-fresh_creek",
+      "name": "Fresh Creek",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-governor_s_harbour",
+      "name": "Governor's Harbour",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-grand_cay",
+      "name": "Grand Cay",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-green_turtle_cay",
+      "name": "Green Turtle Cay",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-harbour_island",
+      "name": "Harbour Island",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-high_rock",
+      "name": "High Rock",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-hope_town",
+      "name": "Hope Town",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-inagua",
+      "name": "Inagua",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-kemps_bay",
+      "name": "Kemps Bay",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-long_island",
+      "name": "Long Island",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-mangrove_cay",
+      "name": "Mangrove Cay",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-marsh_harbour",
+      "name": "Marsh Harbour",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-mayaguana_district",
+      "name": "Mayaguana District",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-new_providence",
+      "name": "New Providence",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-nichollstown_and_berry_islands",
+      "name": "Nichollstown and Berry Islands",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-north_abaco",
+      "name": "North Abaco",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-north_andros",
+      "name": "North Andros",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-north_eleuthera",
+      "name": "North Eleuthera",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-ragged_island",
+      "name": "Ragged Island",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-rock_sound",
+      "name": "Rock Sound",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-rum_cay_district",
+      "name": "Rum Cay District",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-san_salvador_island",
+      "name": "San Salvador Island",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-san_salvador_and_rum_cay",
+      "name": "San Salvador and Rum Cay",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-sandy_point",
+      "name": "Sandy Point",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-south_abaco",
+      "name": "South Abaco",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-south_andros",
+      "name": "South Andros",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-south_eleuthera",
+      "name": "South Eleuthera",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-spanish_wells",
+      "name": "Spanish Wells",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BS-west_grand_bahama",
+      "name": "West Grand Bahama",
+      "countryIso2": "BS"
+    },
+    {
+      "id": "BT-bumthang_district",
+      "name": "Bumthang District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-chukha_district",
+      "name": "Chukha District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-dagana_district",
+      "name": "Dagana District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-gasa_district",
+      "name": "Gasa District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-haa_district",
+      "name": "Haa District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-lhuntse_district",
+      "name": "Lhuntse District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-mongar_district",
+      "name": "Mongar District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-paro_district",
+      "name": "Paro District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-pemagatshel_district",
+      "name": "Pemagatshel District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-punakha_district",
+      "name": "Punakha District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-samdrup_jongkhar_district",
+      "name": "Samdrup Jongkhar District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-samtse_district",
+      "name": "Samtse District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-sarpang_district",
+      "name": "Sarpang District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-thimphu_district",
+      "name": "Thimphu District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-trashigang_district",
+      "name": "Trashigang District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-trongsa_district",
+      "name": "Trongsa District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-tsirang_district",
+      "name": "Tsirang District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-wangdue_phodrang_district",
+      "name": "Wangdue Phodrang District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BT-zhemgang_district",
+      "name": "Zhemgang District",
+      "countryIso2": "BT"
+    },
+    {
+      "id": "BW-central_district",
+      "name": "Central District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-ghanzi_district",
+      "name": "Ghanzi District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-kgalagadi_district",
+      "name": "Kgalagadi District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-kgatleng_district",
+      "name": "Kgatleng District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-kweneng_district",
+      "name": "Kweneng District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-ngamiland",
+      "name": "Ngamiland",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-north_east_district",
+      "name": "North-East District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-north_west_district",
+      "name": "North-West District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-south_east_district",
+      "name": "South-East District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BW-southern_district",
+      "name": "Southern District",
+      "countryIso2": "BW"
+    },
+    {
+      "id": "BY-brest_region",
+      "name": "Brest Region",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BY-gomel_region",
+      "name": "Gomel Region",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BY-grodno_region",
+      "name": "Grodno Region",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BY-minsk",
+      "name": "Minsk",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BY-minsk_region",
+      "name": "Minsk Region",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BY-mogilev_region",
+      "name": "Mogilev Region",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BY-vitebsk_region",
+      "name": "Vitebsk Region",
+      "countryIso2": "BY"
+    },
+    {
+      "id": "BZ-belize_district",
+      "name": "Belize District",
+      "countryIso2": "BZ"
+    },
+    {
+      "id": "BZ-cayo_district",
+      "name": "Cayo District",
+      "countryIso2": "BZ"
+    },
+    {
+      "id": "BZ-corozal_district",
+      "name": "Corozal District",
+      "countryIso2": "BZ"
+    },
+    {
+      "id": "BZ-orange_walk_district",
+      "name": "Orange Walk District",
+      "countryIso2": "BZ"
+    },
+    {
+      "id": "BZ-stann_creek_district",
+      "name": "Stann Creek District",
+      "countryIso2": "BZ"
+    },
+    {
+      "id": "BZ-toledo_district",
+      "name": "Toledo District",
+      "countryIso2": "BZ"
+    }
+  ]
+}

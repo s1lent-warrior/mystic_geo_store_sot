@@ -1,0 +1,1120 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CR",
+  "cities": [
+    {
+      "id": "CR-guanacaste_province-abangares",
+      "name": "Abangares",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-acosta",
+      "name": "Acosta",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-alajuela",
+      "name": "Alajuela",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-alajuelita",
+      "name": "Alajuelita",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-alvarado",
+      "name": "Alvarado",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-aserri",
+      "name": "Aserrí",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-atenas",
+      "name": "Atenas",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-bagaces",
+      "name": "Bagaces",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-barva",
+      "name": "Barva",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-batan",
+      "name": "Batán",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-belen",
+      "name": "Belén",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-belen",
+      "name": "Belén",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-bijagua",
+      "name": "Bijagua",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-calle_blancos",
+      "name": "Calle Blancos",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-canoas",
+      "name": "Canoas",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-carrillo",
+      "name": "Carrillo",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-carrillos",
+      "name": "Carrillos",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-cartago",
+      "name": "Cartago",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-canas",
+      "name": "Cañas",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-chacarita",
+      "name": "Chacarita",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-ciudad_cortes",
+      "name": "Ciudad Cortés",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-colima",
+      "name": "Colima",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-colon",
+      "name": "Colón",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-concepcion",
+      "name": "Concepción",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-corredor",
+      "name": "Corredor",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-corredores",
+      "name": "Corredores",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-cot",
+      "name": "Cot",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-coto_brus",
+      "name": "Coto Brus",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-curridabat",
+      "name": "Curridabat",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-daniel_flores",
+      "name": "Daniel Flores",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-desamparados",
+      "name": "Desamparados",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-desamparados",
+      "name": "Desamparados",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-dota",
+      "name": "Dota",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-el_guarco",
+      "name": "El Guarco",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-escazu",
+      "name": "Escazú",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-esparza",
+      "name": "Esparza",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-esquipulas",
+      "name": "Esquipulas",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-flores",
+      "name": "Flores",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-fortuna",
+      "name": "Fortuna",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-garabito",
+      "name": "Garabito",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-goicoechea",
+      "name": "Goicoechea",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-golfito",
+      "name": "Golfito",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-granadilla",
+      "name": "Granadilla",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-grecia",
+      "name": "Grecia",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-guadalupe",
+      "name": "Guadalupe",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-guatuso",
+      "name": "Guatuso",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-guacimo",
+      "name": "Guácimo",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-guapiles",
+      "name": "Guápiles",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-heredia",
+      "name": "Heredia",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-hojancha",
+      "name": "Hojancha",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-ipis",
+      "name": "Ipís",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-jaco",
+      "name": "Jacó",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-jimenez",
+      "name": "Jiménez",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-juntas",
+      "name": "Juntas",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-la_asuncion",
+      "name": "La Asunción",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-la_cruz",
+      "name": "La Cruz",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-la_fortuna",
+      "name": "La Fortuna",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-la_suiza",
+      "name": "La Suiza",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-la_union",
+      "name": "La Unión",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-leon_cortes",
+      "name": "León Cortés",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-liberia",
+      "name": "Liberia",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-limon",
+      "name": "Limón",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-llorente",
+      "name": "Llorente",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-los_chiles",
+      "name": "Los Chiles",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-matina",
+      "name": "Matina",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-mercedes",
+      "name": "Mercedes",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-mercedes",
+      "name": "Mercedes",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-miramar",
+      "name": "Miramar",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-montes_de_oca",
+      "name": "Montes de Oca",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-montes_de_oro",
+      "name": "Montes de Oro",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-mora",
+      "name": "Mora",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-moravia",
+      "name": "Moravia",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-nandayure",
+      "name": "Nandayure",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-naranjo",
+      "name": "Naranjo",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-nicoya",
+      "name": "Nicoya",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-oreamuno",
+      "name": "Oreamuno",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-orosi",
+      "name": "Orosí",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-orotina",
+      "name": "Orotina",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-osa",
+      "name": "Osa",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-pacayas",
+      "name": "Pacayas",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-palmares",
+      "name": "Palmares",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-palmichal",
+      "name": "Palmichal",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-paquera",
+      "name": "Paquera",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-paraiso",
+      "name": "Paraíso",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-parrita",
+      "name": "Parrita",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-patarra",
+      "name": "Patarrá",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-pejibaye",
+      "name": "Pejibaye",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-pital",
+      "name": "Pital",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-pococi",
+      "name": "Pococí",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-pocora",
+      "name": "Pocora",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-pocosol",
+      "name": "Pocosol",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-poas",
+      "name": "Poás",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-puntarenas",
+      "name": "Puntarenas",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-puriscal",
+      "name": "Puriscal",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-purral",
+      "name": "Purral",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-perez_zeledon",
+      "name": "Pérez Zeledón",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-quepos",
+      "name": "Quepos",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-quesada",
+      "name": "Quesada",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-roxana",
+      "name": "Roxana",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-rio_segundo",
+      "name": "Río Segundo",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-sabanilla",
+      "name": "Sabanilla",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-sabanilla",
+      "name": "Sabanilla",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-salitral",
+      "name": "Salitral",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-salitrillos",
+      "name": "Salitrillos",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-san_diego",
+      "name": "San Diego",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_felipe",
+      "name": "San Felipe",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_ignacio",
+      "name": "San Ignacio",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-san_isidro",
+      "name": "San Isidro",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_isidro",
+      "name": "San Isidro",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-san_josecito",
+      "name": "San Josecito",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-san_jose",
+      "name": "San José",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_jose",
+      "name": "San José",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-san_juan",
+      "name": "San Juan",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_juan",
+      "name": "San Juan",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_juan_de_dios",
+      "name": "San Juan de Dios",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_marcos",
+      "name": "San Marcos",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-san_mateo",
+      "name": "San Mateo",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-san_pablo",
+      "name": "San Pablo",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_pedro",
+      "name": "San Pedro",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-san_rafael",
+      "name": "San Rafael",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-san_rafael",
+      "name": "San Rafael",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_rafael",
+      "name": "San Rafael",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_rafael_abajo",
+      "name": "San Rafael Abajo",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_rafael_arriba",
+      "name": "San Rafael Arriba",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-san_ramon",
+      "name": "San Ramón",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_vicente",
+      "name": "San Vicente",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-san_vicente_de_moravia",
+      "name": "San Vicente de Moravia",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-puntarenas_province-san_vito",
+      "name": "San Vito",
+      "countryIso2": "CR",
+      "stateId": "CR-puntarenas_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-santa_barbara",
+      "name": "Santa Bárbara",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-santiago",
+      "name": "Santiago",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-santiago",
+      "name": "Santiago",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-santo_domingo",
+      "name": "Santo Domingo",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-sarapiqui",
+      "name": "Sarapiquí",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-sardinal",
+      "name": "Sardinal",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-siquirres",
+      "name": "Siquirres",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-sixaola",
+      "name": "Sixaola",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-samara",
+      "name": "Sámara",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-limon_province-talamanca",
+      "name": "Talamanca",
+      "countryIso2": "CR",
+      "stateId": "CR-limon_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-tarrazu",
+      "name": "Tarrazú",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-tejar",
+      "name": "Tejar",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-tibas",
+      "name": "Tibás",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-guanacaste_province-tilaran",
+      "name": "Tilarán",
+      "countryIso2": "CR",
+      "stateId": "CR-guanacaste_province",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-tobosi",
+      "name": "Tobosi",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-tres_rios",
+      "name": "Tres Ríos",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-tucurrique",
+      "name": "Tucurrique",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-provincia_de_cartago-turrialba",
+      "name": "Turrialba",
+      "countryIso2": "CR",
+      "stateId": "CR-provincia_de_cartago",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-turrubares",
+      "name": "Turrubares",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-upala",
+      "name": "Upala",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-valverde_vega",
+      "name": "Valverde Vega",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-san_jose_province-vazquez_de_coronado",
+      "name": "Vázquez de Coronado",
+      "countryIso2": "CR",
+      "stateId": "CR-san_jose_province",
+      "iata": null
+    },
+    {
+      "id": "CR-alajuela_province-zarcero",
+      "name": "Zarcero",
+      "countryIso2": "CR",
+      "stateId": "CR-alajuela_province",
+      "iata": null
+    },
+    {
+      "id": "CR-heredia_province-angeles",
+      "name": "Ángeles",
+      "countryIso2": "CR",
+      "stateId": "CR-heredia_province",
+      "iata": null
+    }
+  ]
+}

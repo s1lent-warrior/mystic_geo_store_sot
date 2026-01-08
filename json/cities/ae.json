@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AE",
+  "cities": [
+    {
+      "id": "AE-abu_dhabi_emirate-abu_dhabi_island_and_internal_islands_city",
+      "name": "Abu Dhabi Island and Internal Islands City",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-abu_dhabi_municipality",
+      "name": "Abu Dhabi Municipality",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-adh_dhayd",
+      "name": "Adh Dhayd",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-ajman_emirate-ajman",
+      "name": "Ajman",
+      "countryIso2": "AE",
+      "stateId": "AE-ajman_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-ajman_emirate-ajman_city",
+      "name": "Ajman City",
+      "countryIso2": "AE",
+      "stateId": "AE-ajman_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-al_ain_city",
+      "name": "Al Ain City",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-al_ain_municipality",
+      "name": "Al Ain Municipality",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-al_batayih",
+      "name": "Al Batayih",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-al_dhafra",
+      "name": "Al Dhafra",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-fujairah-al_fujairah_city",
+      "name": "Al Fujairah City",
+      "countryIso2": "AE",
+      "stateId": "AE-fujairah",
+      "iata": null
+    },
+    {
+      "id": "AE-fujairah-al_fujairah_municipality",
+      "name": "Al Fujairah Municipality",
+      "countryIso2": "AE",
+      "stateId": "AE-fujairah",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-al_hamriyah",
+      "name": "Al Hamriyah",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-al_madam",
+      "name": "Al Madam",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-al_shamkhah_city",
+      "name": "Al Shamkhah City",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-ar_ruways",
+      "name": "Ar Ruways",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-bani_yas_city",
+      "name": "Bani Yas City",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-dhaid",
+      "name": "Dhaid",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-fujairah-dibba_al_fujairah_municipality",
+      "name": "Dibba Al Fujairah Municipality",
+      "countryIso2": "AE",
+      "stateId": "AE-fujairah",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-dibba_al_hesn",
+      "name": "Dibba Al Hesn",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-fujairah-dibba_al_fujairah",
+      "name": "Dibba Al-Fujairah",
+      "countryIso2": "AE",
+      "stateId": "AE-fujairah",
+      "iata": null
+    },
+    {
+      "id": "AE-fujairah-dibba_al_hisn",
+      "name": "Dibba Al-Hisn",
+      "countryIso2": "AE",
+      "stateId": "AE-fujairah",
+      "iata": null
+    },
+    {
+      "id": "AE-dubai-dubai",
+      "name": "Dubai",
+      "countryIso2": "AE",
+      "stateId": "AE-dubai",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-kalba",
+      "name": "Kalba",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-khalifah_a_city",
+      "name": "Khalifah A City",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-khawr_fakkan",
+      "name": "Khawr Fakkān",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-khor_fakkan",
+      "name": "Khor Fakkan",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-ajman_emirate-manama",
+      "name": "Manama",
+      "countryIso2": "AE",
+      "stateId": "AE-ajman_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-ajman_emirate-masfout",
+      "name": "Masfout",
+      "countryIso2": "AE",
+      "stateId": "AE-ajman_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-milehah",
+      "name": "Milehah",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-murbah",
+      "name": "Murbaḩ",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-musaffah",
+      "name": "Musaffah",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-muzayri",
+      "name": "Muzayri‘",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-ras_al_khaimah-ras_al_khaimah",
+      "name": "Ras Al Khaimah",
+      "countryIso2": "AE",
+      "stateId": "AE-ras_al_khaimah",
+      "iata": null
+    },
+    {
+      "id": "AE-ras_al_khaimah-ras_al_khaimah_city",
+      "name": "Ras Al Khaimah City",
+      "countryIso2": "AE",
+      "stateId": "AE-ras_al_khaimah",
+      "iata": null
+    },
+    {
+      "id": "AE-fujairah-reef_al_fujairah_city",
+      "name": "Reef Al Fujairah City",
+      "countryIso2": "AE",
+      "stateId": "AE-fujairah",
+      "iata": null
+    },
+    {
+      "id": "AE-sharjah_emirate-sharjah",
+      "name": "Sharjah",
+      "countryIso2": "AE",
+      "stateId": "AE-sharjah_emirate",
+      "iata": null
+    },
+    {
+      "id": "AE-umm_al_quwain-umm_al_quwain",
+      "name": "Umm AL Quwain",
+      "countryIso2": "AE",
+      "stateId": "AE-umm_al_quwain",
+      "iata": null
+    },
+    {
+      "id": "AE-umm_al_quwain-umm_al_quwain_city",
+      "name": "Umm Al Quwain City",
+      "countryIso2": "AE",
+      "stateId": "AE-umm_al_quwain",
+      "iata": null
+    },
+    {
+      "id": "AE-abu_dhabi_emirate-zayed_city",
+      "name": "Zayed City",
+      "countryIso2": "AE",
+      "stateId": "AE-abu_dhabi_emirate",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,1638 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SK",
+  "cities": [
+    {
+      "id": "SK-banska_bystrica_region-banska_bystrica",
+      "name": "Banská Bystrica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-banska_stiavnica",
+      "name": "Banská Štiavnica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-bardejov",
+      "name": "Bardejov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-bojnice",
+      "name": "Bojnice",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-bratislava",
+      "name": "Bratislava",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-bratislava_vajnory",
+      "name": "Bratislava - Vajnory",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-brezno",
+      "name": "Brezno",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-brezova_pod_bradlom",
+      "name": "Brezová pod Bradlom",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-bytca",
+      "name": "Bytča",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-banovce_nad_bebravou",
+      "name": "Bánovce nad Bebravou",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-chlmec",
+      "name": "Chlmec",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-detva",
+      "name": "Detva",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-dobsina",
+      "name": "Dobšiná",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-dolny_kubin",
+      "name": "Dolný Kubín",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-dubnica_nad_vahom",
+      "name": "Dubnica nad Váhom",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-dudince",
+      "name": "Dudince",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-dunajska_luzna",
+      "name": "Dunajská Lužná",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-dunajska_streda",
+      "name": "Dunajská Streda",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-filakovo",
+      "name": "Fiľakovo",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-gabcikovo",
+      "name": "Gabčíkovo",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-galanta",
+      "name": "Galanta",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-gbely",
+      "name": "Gbely",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-gelnica",
+      "name": "Gelnica",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-giraltovce",
+      "name": "Giraltovce",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-handlova",
+      "name": "Handlová",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-hlohovec",
+      "name": "Hlohovec",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-holic",
+      "name": "Holíč",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-hrinova",
+      "name": "Hriňová",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-hrochot_slovakia",
+      "name": "Hrochoť,Slovakia",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-humenne",
+      "name": "Humenné",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-hurbanovo",
+      "name": "Hurbanovo",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-hybe",
+      "name": "Hybe",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-ilava",
+      "name": "Ilava",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-ivanka_pri_dunaji",
+      "name": "Ivanka pri Dunaji",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-kavecany",
+      "name": "Kavečany",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-kezmarok",
+      "name": "Kežmarok",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-kolarovo",
+      "name": "Kolárovo",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-komarno",
+      "name": "Komárno",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-kovacova",
+      "name": "Kováčová",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-kosice",
+      "name": "Košice",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-kosice_i",
+      "name": "Košice I",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-kosice_ii",
+      "name": "Košice II",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-kosice_iii",
+      "name": "Košice III",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-kosice_iv",
+      "name": "Košice IV",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-krasnany",
+      "name": "Krasňany",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-kremnica",
+      "name": "Kremnica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-krompachy",
+      "name": "Krompachy",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-krupina",
+      "name": "Krupina",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-kysucke_nove_mesto",
+      "name": "Kysucké Nové Mesto",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-lehota_pod_vtacnikom",
+      "name": "Lehota pod Vtáčnikom",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-leopoldov",
+      "name": "Leopoldov",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-levice",
+      "name": "Levice",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-levoca",
+      "name": "Levoča",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-lipany",
+      "name": "Lipany",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-liptovsky_hradok",
+      "name": "Liptovský Hrádok",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-liptovsky_mikulas",
+      "name": "Liptovský Mikuláš",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-lucenec",
+      "name": "Lučenec",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-lucky",
+      "name": "Lúčky",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-malacky",
+      "name": "Malacky",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-marianka",
+      "name": "Marianka",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-martin",
+      "name": "Martin",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-medzev",
+      "name": "Medzev",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-medzilaborce",
+      "name": "Medzilaborce",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-michalovce",
+      "name": "Michalovce",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-modra",
+      "name": "Modra",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-moldava_nad_bodvou",
+      "name": "Moldava nad Bodvou",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-myjava",
+      "name": "Myjava",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-nemsova",
+      "name": "Nemšová",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-nitra",
+      "name": "Nitra",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-nizna",
+      "name": "Nižná",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-nova_bana",
+      "name": "Nová Baňa",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-nova_dubnica",
+      "name": "Nová Dubnica",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-nova_lesna",
+      "name": "Nová Lesná",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-novaky",
+      "name": "Nováky",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-nove_mesto_nad_vahom",
+      "name": "Nové Mesto nad Váhom",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-nove_zamky",
+      "name": "Nové Zámky",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-namestovo",
+      "name": "Námestovo",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_banska_bystrica",
+      "name": "Okres Banská Bystrica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_banska_stiavnica",
+      "name": "Okres Banská Štiavnica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_bardejov",
+      "name": "Okres Bardejov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_bratislava_i",
+      "name": "Okres Bratislava I",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_bratislava_ii",
+      "name": "Okres Bratislava II",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_bratislava_iii",
+      "name": "Okres Bratislava III",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_bratislava_iv",
+      "name": "Okres Bratislava IV",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_bratislava_v",
+      "name": "Okres Bratislava V",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_brezno",
+      "name": "Okres Brezno",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_bytca",
+      "name": "Okres Bytča",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_banovce_nad_bebravou",
+      "name": "Okres Bánovce nad Bebravou",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_detva",
+      "name": "Okres Detva",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_dolny_kubin",
+      "name": "Okres Dolný Kubín",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_dunajska_streda",
+      "name": "Okres Dunajská Streda",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_galanta",
+      "name": "Okres Galanta",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_gelnica",
+      "name": "Okres Gelnica",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_hlohovec",
+      "name": "Okres Hlohovec",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_humenne",
+      "name": "Okres Humenné",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_ilava",
+      "name": "Okres Ilava",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_kezmarok",
+      "name": "Okres Kežmarok",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_komarno",
+      "name": "Okres Komárno",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_kosice_okolie",
+      "name": "Okres Kosice-okolie",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_krupina",
+      "name": "Okres Krupina",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_kysucke_nove_mesto",
+      "name": "Okres Kysucké Nové Mesto",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_levice",
+      "name": "Okres Levice",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_levoca",
+      "name": "Okres Levoča",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_liptovsky_mikulas",
+      "name": "Okres Liptovský Mikuláš",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_lucenec",
+      "name": "Okres Lučenec",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_malacky",
+      "name": "Okres Malacky",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_martin",
+      "name": "Okres Martin",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_medzilaborce",
+      "name": "Okres Medzilaborce",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_michalovce",
+      "name": "Okres Michalovce",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_myjava",
+      "name": "Okres Myjava",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_namestovo",
+      "name": "Okres Namestovo",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_nitra",
+      "name": "Okres Nitra",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_nove_mesto_nad_vahom",
+      "name": "Okres Nové Mesto nad Váhom",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_nove_zamky",
+      "name": "Okres Nové Zámky",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_partizanske",
+      "name": "Okres Partizánske",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_pezinok",
+      "name": "Okres Pezinok",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_piestany",
+      "name": "Okres Piešťany",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_poltar",
+      "name": "Okres Poltár",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_poprad",
+      "name": "Okres Poprad",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_povazska_bystrica",
+      "name": "Okres Považská Bystrica",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_presov",
+      "name": "Okres Prešov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_prievidza",
+      "name": "Okres Prievidza",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_puchov",
+      "name": "Okres Púchov",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_revuca",
+      "name": "Okres Revúca",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_roznava",
+      "name": "Okres Rožňava",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_ruzomberok",
+      "name": "Okres Ružomberok",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_sabinov",
+      "name": "Okres Sabinov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-okres_senec",
+      "name": "Okres Senec",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_senica",
+      "name": "Okres Senica",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_skalica",
+      "name": "Okres Skalica",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_snina",
+      "name": "Okres Snina",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_sobrance",
+      "name": "Okres Sobrance",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_spisska_nova_ves",
+      "name": "Okres Spišská Nová Ves",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_stara_lubovna",
+      "name": "Okres Stará Ĺubovňa",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_stropkov",
+      "name": "Okres Stropkov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_svidnik",
+      "name": "Okres Svidník",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_topolcany",
+      "name": "Okres Topoľčany",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-okres_trebisov",
+      "name": "Okres Trebišov",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-okres_trencin",
+      "name": "Okres Trenčín",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-okres_trnava",
+      "name": "Okres Trnava",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_turcianske_teplice",
+      "name": "Okres Turčianske Teplice",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_tvrdosin",
+      "name": "Okres Tvrdošín",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_velky_krtis",
+      "name": "Okres Veľký Krtíš",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-okres_vranov_nad_toplou",
+      "name": "Okres Vranov nad Topľou",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_zlate_moravce",
+      "name": "Okres Zlaté Moravce",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_zvolen",
+      "name": "Okres Zvolen",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_cadca",
+      "name": "Okres Čadca",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-okres_sala",
+      "name": "Okres Šaľa",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_zarnovica",
+      "name": "Okres Žarnovica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-okres_ziar_nad_hronom",
+      "name": "Okres Žiar nad Hronom",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-okres_zilina",
+      "name": "Okres Žilina",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-oravska_lesna",
+      "name": "Oravská Lesná",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-oravsky_podzamok",
+      "name": "Oravský Podzámok",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-partizanske",
+      "name": "Partizánske",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-pezinok",
+      "name": "Pezinok",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-piestany",
+      "name": "Piešťany",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-podolinec",
+      "name": "Podolínec",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-poltar",
+      "name": "Poltár",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-poprad",
+      "name": "Poprad",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-povazska_bystrica",
+      "name": "Považská Bystrica",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-presov",
+      "name": "Prešov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-pribylina",
+      "name": "Pribylina",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-prievidza",
+      "name": "Prievidza",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-puchov",
+      "name": "Púchov",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-rajec",
+      "name": "Rajec",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-revuca",
+      "name": "Revúca",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-rimavska_sobota",
+      "name": "Rimavská Sobota",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-roznava",
+      "name": "Rožňava",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-ruzomberok",
+      "name": "Ružomberok",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-sabinov",
+      "name": "Sabinov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-senec",
+      "name": "Senec",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-senica",
+      "name": "Senica",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-secovce",
+      "name": "Sečovce",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-skalica",
+      "name": "Skalica",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-sladkovicovo",
+      "name": "Sládkovičovo",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-smolenice",
+      "name": "Smolenice",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-snina",
+      "name": "Snina",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-sobrance",
+      "name": "Sobrance",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-spisska_bela",
+      "name": "Spišská Belá",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-spisska_nova_ves",
+      "name": "Spišská Nová Ves",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-spisske_podhradie",
+      "name": "Spišské Podhradie",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-stara_tura",
+      "name": "Stará Turá",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-stara_lubovna",
+      "name": "Stará Ľubovňa",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-stropkov",
+      "name": "Stropkov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-strazske",
+      "name": "Strážske",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-stupava",
+      "name": "Stupava",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-svidnik",
+      "name": "Svidník",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-svit",
+      "name": "Svit",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-svodin",
+      "name": "Svodín",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-svaty_anton",
+      "name": "Svätý Anton",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-svaty_jur",
+      "name": "Svätý Jur",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-terchova",
+      "name": "Terchová",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-tisovec",
+      "name": "Tisovec",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-tlmace",
+      "name": "Tlmače",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-topolcany",
+      "name": "Topoľčany",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-trebisov",
+      "name": "Trebišov",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-trencianske_teplice",
+      "name": "Trenčianske Teplice",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-trencin",
+      "name": "Trenčín",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-trnava",
+      "name": "Trnava",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-trstena",
+      "name": "Trstená",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-turzovka",
+      "name": "Turzovka",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-turcianske_teplice",
+      "name": "Turčianske Teplice",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-tvrdosin",
+      "name": "Tvrdošín",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-velky_krtis",
+      "name": "Veľký Krtíš",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-velky_meder",
+      "name": "Veľký Meder",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-vinne",
+      "name": "Vinné",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-bratislava_region-vinosady",
+      "name": "Vinosady",
+      "countryIso2": "SK",
+      "stateId": "SK-bratislava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-vranov_nad_toplou",
+      "name": "Vranov nad Topľou",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-vrbov",
+      "name": "Vrbov",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-vrbove",
+      "name": "Vrbové",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-vrable",
+      "name": "Vráble",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-vrutky",
+      "name": "Vrútky",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-vysoke_tatry",
+      "name": "Vysoké Tatry",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-vysne_ruzbachy",
+      "name": "Vyšné Ružbachy",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-zlate_moravce",
+      "name": "Zlaté Moravce",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-zvolen",
+      "name": "Zvolen",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trencin_region-cachtice",
+      "name": "Čachtice",
+      "countryIso2": "SK",
+      "stateId": "SK-trencin_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-cadca",
+      "name": "Čadca",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-cierna_nad_tisou",
+      "name": "Čierna nad Tisou",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-cierny_balog",
+      "name": "Čierny Balog",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-lubica",
+      "name": "Ľubica",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-sahy",
+      "name": "Šahy",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-trnava_region-samorin",
+      "name": "Šamorín",
+      "countryIso2": "SK",
+      "stateId": "SK-trnava_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-sala",
+      "name": "Šaľa",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-strba",
+      "name": "Štrba",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-sturovo",
+      "name": "Štúrovo",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-surany",
+      "name": "Šurany",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-zarnovica",
+      "name": "Žarnovica",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-presov_region-zdiar",
+      "name": "Ždiar",
+      "countryIso2": "SK",
+      "stateId": "SK-presov_region",
+      "iata": null
+    },
+    {
+      "id": "SK-kosice_region-zehra",
+      "name": "Žehra",
+      "countryIso2": "SK",
+      "stateId": "SK-kosice_region",
+      "iata": null
+    },
+    {
+      "id": "SK-nitra_region-zeliezovce",
+      "name": "Želiezovce",
+      "countryIso2": "SK",
+      "stateId": "SK-nitra_region",
+      "iata": null
+    },
+    {
+      "id": "SK-banska_bystrica_region-ziar_nad_hronom",
+      "name": "Žiar nad Hronom",
+      "countryIso2": "SK",
+      "stateId": "SK-banska_bystrica_region",
+      "iata": null
+    },
+    {
+      "id": "SK-zilina_region-zilina",
+      "name": "Žilina",
+      "countryIso2": "SK",
+      "stateId": "SK-zilina_region",
+      "iata": null
+    }
+  ]
+}

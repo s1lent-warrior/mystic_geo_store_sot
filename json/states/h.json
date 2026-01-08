@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "bucket": "H",
+  "states": [
+    {
+      "id": "HN-atlantida_department",
+      "name": "Atlántida Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-bay_islands_department",
+      "name": "Bay Islands Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-choluteca_department",
+      "name": "Choluteca Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-colon_department",
+      "name": "Colón Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-comayagua_department",
+      "name": "Comayagua Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-copan_department",
+      "name": "Copán Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-cortes_department",
+      "name": "Cortés Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-el_paraiso_department",
+      "name": "El Paraíso Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-francisco_morazan_department",
+      "name": "Francisco Morazán Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-gracias_a_dios_department",
+      "name": "Gracias a Dios Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-intibuca_department",
+      "name": "Intibucá Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-la_paz_department",
+      "name": "La Paz Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-lempira_department",
+      "name": "Lempira Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-ocotepeque_department",
+      "name": "Ocotepeque Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-olancho_department",
+      "name": "Olancho Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-santa_barbara_department",
+      "name": "Santa Bárbara Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-valle_department",
+      "name": "Valle Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HN-yoro_department",
+      "name": "Yoro Department",
+      "countryIso2": "HN"
+    },
+    {
+      "id": "HT-artibonite",
+      "name": "Artibonite",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-centre",
+      "name": "Centre",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-grand_anse",
+      "name": "Grand'Anse",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-nippes",
+      "name": "Nippes",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-nord",
+      "name": "Nord",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-nord_est",
+      "name": "Nord-Est",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-nord_ouest",
+      "name": "Nord-Ouest",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-ouest",
+      "name": "Ouest",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-sud",
+      "name": "Sud",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HT-sud_est",
+      "name": "Sud-Est",
+      "countryIso2": "HT"
+    },
+    {
+      "id": "HU-baranya_county",
+      "name": "Baranya County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county",
+      "name": "Borsod-Abaúj-Zemplén County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-budapest",
+      "name": "Budapest",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-bacs_kiskun_county",
+      "name": "Bács-Kiskun County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-bekes_county",
+      "name": "Békés County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-bekescsaba",
+      "name": "Békéscsaba",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-csongrad_county",
+      "name": "Csongrád County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-debrecen",
+      "name": "Debrecen",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-dunaujvaros",
+      "name": "Dunaújváros",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-eger",
+      "name": "Eger",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-fejer_county",
+      "name": "Fejér County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-gyor",
+      "name": "Győr",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county",
+      "name": "Győr-Moson-Sopron County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-hajdu_bihar_county",
+      "name": "Hajdú-Bihar County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-heves_county",
+      "name": "Heves County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-hodmezovasarhely",
+      "name": "Hódmezővásárhely",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county",
+      "name": "Jász-Nagykun-Szolnok County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-kaposvar",
+      "name": "Kaposvár",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-kecskemet",
+      "name": "Kecskemét",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-miskolc",
+      "name": "Miskolc",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-nagykanizsa",
+      "name": "Nagykanizsa",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-nyiregyhaza",
+      "name": "Nyíregyháza",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-nograd_county",
+      "name": "Nógrád County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-pest_county",
+      "name": "Pest County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-pecs",
+      "name": "Pécs",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-salgotarjan",
+      "name": "Salgótarján",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-somogy_county",
+      "name": "Somogy County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-sopron",
+      "name": "Sopron",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county",
+      "name": "Szabolcs-Szatmár-Bereg County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-szeged",
+      "name": "Szeged",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-szekszard",
+      "name": "Szekszárd",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-szolnok",
+      "name": "Szolnok",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-szombathely",
+      "name": "Szombathely",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-szekesfehervar",
+      "name": "Székesfehérvár",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-tatabanya",
+      "name": "Tatabánya",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-tolna_county",
+      "name": "Tolna County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-vas_county",
+      "name": "Vas County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-veszprem",
+      "name": "Veszprém",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-veszprem_county",
+      "name": "Veszprém County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-zala_county",
+      "name": "Zala County",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-zalaegerszeg",
+      "name": "Zalaegerszeg",
+      "countryIso2": "HU"
+    },
+    {
+      "id": "HU-erd",
+      "name": "Érd",
+      "countryIso2": "HU"
+    }
+  ]
+}

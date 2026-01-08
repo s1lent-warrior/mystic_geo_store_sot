@@ -1,0 +1,936 @@
+{
+  "schemaVersion": 1,
+  "bucket": "I",
+  "states": [
+    {
+      "id": "ID-aceh",
+      "name": "Aceh",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-bali",
+      "name": "Bali",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-bangka_belitung_islands",
+      "name": "Bangka Belitung Islands",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-banten",
+      "name": "Banten",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-bengkulu",
+      "name": "Bengkulu",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-central_java",
+      "name": "Central Java",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-central_kalimantan",
+      "name": "Central Kalimantan",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-central_sulawesi",
+      "name": "Central Sulawesi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-east_java",
+      "name": "East Java",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-east_kalimantan",
+      "name": "East Kalimantan",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-east_nusa_tenggara",
+      "name": "East Nusa Tenggara",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-gorontalo",
+      "name": "Gorontalo",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-jakarta",
+      "name": "Jakarta",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-jambi",
+      "name": "Jambi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-kalimantan",
+      "name": "Kalimantan",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-lampung",
+      "name": "Lampung",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-lesser_sunda_islands",
+      "name": "Lesser Sunda Islands",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-maluku",
+      "name": "Maluku",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-maluku_islands",
+      "name": "Maluku Islands",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-north_kalimantan",
+      "name": "North Kalimantan",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-north_maluku",
+      "name": "North Maluku",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-north_sulawesi",
+      "name": "North Sulawesi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-north_sumatra",
+      "name": "North Sumatra",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-papua",
+      "name": "Papua",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-riau",
+      "name": "Riau",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-riau_islands",
+      "name": "Riau Islands",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-south_kalimantan",
+      "name": "South Kalimantan",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-south_sulawesi",
+      "name": "South Sulawesi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-south_sumatra",
+      "name": "South Sumatra",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-southeast_sulawesi",
+      "name": "Southeast Sulawesi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta",
+      "name": "Special Region of Yogyakarta",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-sulawesi",
+      "name": "Sulawesi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-sumatra",
+      "name": "Sumatra",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-west_java",
+      "name": "West Java",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-west_nusa_tenggara",
+      "name": "West Nusa Tenggara",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-west_papua",
+      "name": "West Papua",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-west_sulawesi",
+      "name": "West Sulawesi",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "ID-west_sumatra",
+      "name": "West Sumatra",
+      "countryIso2": "ID"
+    },
+    {
+      "id": "IE-connacht",
+      "name": "Connacht",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_carlow",
+      "name": "County Carlow",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_cavan",
+      "name": "County Cavan",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_clare",
+      "name": "County Clare",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_cork",
+      "name": "County Cork",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_donegal",
+      "name": "County Donegal",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_dublin",
+      "name": "County Dublin",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_galway",
+      "name": "County Galway",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_kerry",
+      "name": "County Kerry",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_kildare",
+      "name": "County Kildare",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_kilkenny",
+      "name": "County Kilkenny",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_laois",
+      "name": "County Laois",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_limerick",
+      "name": "County Limerick",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_longford",
+      "name": "County Longford",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_louth",
+      "name": "County Louth",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_mayo",
+      "name": "County Mayo",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_meath",
+      "name": "County Meath",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_monaghan",
+      "name": "County Monaghan",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_offaly",
+      "name": "County Offaly",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_roscommon",
+      "name": "County Roscommon",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_sligo",
+      "name": "County Sligo",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_tipperary",
+      "name": "County Tipperary",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_waterford",
+      "name": "County Waterford",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_westmeath",
+      "name": "County Westmeath",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_wexford",
+      "name": "County Wexford",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-county_wicklow",
+      "name": "County Wicklow",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-leinster",
+      "name": "Leinster",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-munster",
+      "name": "Munster",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IE-ulster",
+      "name": "Ulster",
+      "countryIso2": "IE"
+    },
+    {
+      "id": "IL-central_district",
+      "name": "Central District",
+      "countryIso2": "IL"
+    },
+    {
+      "id": "IL-haifa_district",
+      "name": "Haifa District",
+      "countryIso2": "IL"
+    },
+    {
+      "id": "IL-jerusalem_district",
+      "name": "Jerusalem District",
+      "countryIso2": "IL"
+    },
+    {
+      "id": "IL-northern_district",
+      "name": "Northern District",
+      "countryIso2": "IL"
+    },
+    {
+      "id": "IL-southern_district",
+      "name": "Southern District",
+      "countryIso2": "IL"
+    },
+    {
+      "id": "IL-tel_aviv_district",
+      "name": "Tel Aviv District",
+      "countryIso2": "IL"
+    },
+    {
+      "id": "IN-andaman_and_nicobar_islands",
+      "name": "Andaman and Nicobar Islands",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-andhra_pradesh",
+      "name": "Andhra Pradesh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-arunachal_pradesh",
+      "name": "Arunachal Pradesh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-assam",
+      "name": "Assam",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-bihar",
+      "name": "Bihar",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-chandigarh",
+      "name": "Chandigarh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-chhattisgarh",
+      "name": "Chhattisgarh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-dadra_and_nagar_haveli",
+      "name": "Dadra and Nagar Haveli",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-daman_and_diu",
+      "name": "Daman and Diu",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-delhi",
+      "name": "Delhi",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-goa",
+      "name": "Goa",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-gujarat",
+      "name": "Gujarat",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-haryana",
+      "name": "Haryana",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-himachal_pradesh",
+      "name": "Himachal Pradesh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-jammu_and_kashmir",
+      "name": "Jammu and Kashmir",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-jharkhand",
+      "name": "Jharkhand",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-karnataka",
+      "name": "Karnataka",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-kerala",
+      "name": "Kerala",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-ladakh",
+      "name": "Ladakh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-lakshadweep",
+      "name": "Lakshadweep",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-madhya_pradesh",
+      "name": "Madhya Pradesh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-maharashtra",
+      "name": "Maharashtra",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-manipur",
+      "name": "Manipur",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-meghalaya",
+      "name": "Meghalaya",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-mizoram",
+      "name": "Mizoram",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-nagaland",
+      "name": "Nagaland",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-odisha",
+      "name": "Odisha",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-puducherry",
+      "name": "Puducherry",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-punjab",
+      "name": "Punjab",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-rajasthan",
+      "name": "Rajasthan",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-sikkim",
+      "name": "Sikkim",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-tamil_nadu",
+      "name": "Tamil Nadu",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-telangana",
+      "name": "Telangana",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-tripura",
+      "name": "Tripura",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-uttar_pradesh",
+      "name": "Uttar Pradesh",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-uttarakhand",
+      "name": "Uttarakhand",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IN-west_bengal",
+      "name": "West Bengal",
+      "countryIso2": "IN"
+    },
+    {
+      "id": "IQ-al_anbar_governorate",
+      "name": "Al Anbar Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-al_muthanna_governorate",
+      "name": "Al Muthanna Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-al_qadisiyyah_governorate",
+      "name": "Al-Qādisiyyah Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-babylon_governorate",
+      "name": "Babylon Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-baghdad_governorate",
+      "name": "Baghdad Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-basra_governorate",
+      "name": "Basra Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-dhi_qar_governorate",
+      "name": "Dhi Qar Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-diyala_governorate",
+      "name": "Diyala Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-dohuk_governorate",
+      "name": "Dohuk Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-erbil_governorate",
+      "name": "Erbil Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-karbala_governorate",
+      "name": "Karbala Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-kirkuk_governorate",
+      "name": "Kirkuk Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-maysan_governorate",
+      "name": "Maysan Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-najaf_governorate",
+      "name": "Najaf Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-nineveh_governorate",
+      "name": "Nineveh Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-saladin_governorate",
+      "name": "Saladin Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-sulaymaniyah_governorate",
+      "name": "Sulaymaniyah Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IQ-wasit_governorate",
+      "name": "Wasit Governorate",
+      "countryIso2": "IQ"
+    },
+    {
+      "id": "IR-alborz_province",
+      "name": "Alborz Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-ardabil_province",
+      "name": "Ardabil Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-bushehr_province",
+      "name": "Bushehr Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province",
+      "name": "Chaharmahal and Bakhtiari Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-east_azerbaijan_province",
+      "name": "East Azerbaijan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-fars_province",
+      "name": "Fars Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-gilan_province",
+      "name": "Gilan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-golestan_province",
+      "name": "Golestan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-hormozgan_province",
+      "name": "Hormozgan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-ilam_province",
+      "name": "Ilam Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-isfahan_province",
+      "name": "Isfahan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-kerman_province",
+      "name": "Kerman Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-kermanshah_province",
+      "name": "Kermanshah Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-khuzestan_province",
+      "name": "Khuzestan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "name": "Kohgiluyeh and Boyer-Ahmad Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-kurdistan_province",
+      "name": "Kurdistan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-lorestan_province",
+      "name": "Lorestan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-markazi_province",
+      "name": "Markazi Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-mazandaran_province",
+      "name": "Mazandaran Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-north_khorasan_province",
+      "name": "North Khorasan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-qazvin_province",
+      "name": "Qazvin Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-qom_province",
+      "name": "Qom Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-razavi_khorasan_province",
+      "name": "Razavi Khorasan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-semnan_province",
+      "name": "Semnan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-sistan_and_baluchestan",
+      "name": "Sistan and Baluchestan",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-south_khorasan_province",
+      "name": "South Khorasan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-tehran_province",
+      "name": "Tehran Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-west_azarbaijan_province",
+      "name": "West Azarbaijan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-yazd_province",
+      "name": "Yazd Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IR-zanjan_province",
+      "name": "Zanjan Province",
+      "countryIso2": "IR"
+    },
+    {
+      "id": "IS-capital_region",
+      "name": "Capital Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-eastern_region",
+      "name": "Eastern Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-northeastern_region",
+      "name": "Northeastern Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-northwestern_region",
+      "name": "Northwestern Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-southern_peninsula_region",
+      "name": "Southern Peninsula Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-southern_region",
+      "name": "Southern Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-western_region",
+      "name": "Western Region",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IS-westfjords",
+      "name": "Westfjords",
+      "countryIso2": "IS"
+    },
+    {
+      "id": "IT-abruzzo",
+      "name": "Abruzzo",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-basilicata",
+      "name": "Basilicata",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-calabria",
+      "name": "Calabria",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-campania",
+      "name": "Campania",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-emilia_romagna",
+      "name": "Emilia-Romagna",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-friuli_venezia_giulia",
+      "name": "Friuli–Venezia Giulia",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-lazio",
+      "name": "Lazio",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-liguria",
+      "name": "Liguria",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-lombardia",
+      "name": "Lombardia",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-marche",
+      "name": "Marche",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-molise",
+      "name": "Molise",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-piemonte",
+      "name": "Piemonte",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-puglia",
+      "name": "Puglia",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-sardegna",
+      "name": "Sardegna",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-sicilia",
+      "name": "Sicilia",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-toscana",
+      "name": "Toscana",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-trentino_alto_adige",
+      "name": "Trentino-Alto Adige",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-umbria",
+      "name": "Umbria",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-valle_d_aosta",
+      "name": "Valle d'Aosta",
+      "countryIso2": "IT"
+    },
+    {
+      "id": "IT-veneto",
+      "name": "Veneto",
+      "countryIso2": "IT"
+    }
+  ]
+}

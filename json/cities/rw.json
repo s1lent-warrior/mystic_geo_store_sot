@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "RW",
+  "cities": [
+    {
+      "id": "RW-southern_province-butare",
+      "name": "Butare",
+      "countryIso2": "RW",
+      "stateId": "RW-southern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-northern_province-byumba",
+      "name": "Byumba",
+      "countryIso2": "RW",
+      "stateId": "RW-northern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-western_province-cyangugu",
+      "name": "Cyangugu",
+      "countryIso2": "RW",
+      "stateId": "RW-western_province",
+      "iata": null
+    },
+    {
+      "id": "RW-southern_province-eglise_catholique_centrale_giko",
+      "name": "Eglise Catholique, Centrale GIKO",
+      "countryIso2": "RW",
+      "stateId": "RW-southern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-western_province-gisenyi",
+      "name": "Gisenyi",
+      "countryIso2": "RW",
+      "stateId": "RW-western_province",
+      "iata": null
+    },
+    {
+      "id": "RW-southern_province-gitarama",
+      "name": "Gitarama",
+      "countryIso2": "RW",
+      "stateId": "RW-southern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-eastern_province-kibungo",
+      "name": "Kibungo",
+      "countryIso2": "RW",
+      "stateId": "RW-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-western_province-kibuye",
+      "name": "Kibuye",
+      "countryIso2": "RW",
+      "stateId": "RW-western_province",
+      "iata": null
+    },
+    {
+      "id": "RW-kigali_district-kigali",
+      "name": "Kigali",
+      "countryIso2": "RW",
+      "stateId": "RW-kigali_district",
+      "iata": null
+    },
+    {
+      "id": "RW-northern_province-musanze",
+      "name": "Musanze",
+      "countryIso2": "RW",
+      "stateId": "RW-northern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-southern_province-nzega",
+      "name": "Nzega",
+      "countryIso2": "RW",
+      "stateId": "RW-southern_province",
+      "iata": null
+    },
+    {
+      "id": "RW-eastern_province-rwamagana",
+      "name": "Rwamagana",
+      "countryIso2": "RW",
+      "stateId": "RW-eastern_province",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AO",
+  "cities": [
+    {
+      "id": "AO-luanda_province-belas",
+      "name": "Belas",
+      "countryIso2": "AO",
+      "stateId": "AO-luanda_province",
+      "iata": null
+    },
+    {
+      "id": "AO-benguela_province-benguela",
+      "name": "Benguela",
+      "countryIso2": "AO",
+      "stateId": "AO-benguela_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cabinda_province-cabinda",
+      "name": "Cabinda",
+      "countryIso2": "AO",
+      "stateId": "AO-cabinda_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-caconda",
+      "name": "Caconda",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-caluquembe",
+      "name": "Caluquembe",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cuanza_norte_province-camabatela",
+      "name": "Camabatela",
+      "countryIso2": "AO",
+      "stateId": "AO-cuanza_norte_province",
+      "iata": null
+    },
+    {
+      "id": "AO-bie_province-camacupa",
+      "name": "Camacupa",
+      "countryIso2": "AO",
+      "stateId": "AO-bie_province",
+      "iata": null
+    },
+    {
+      "id": "AO-bie_province-catabola",
+      "name": "Catabola",
+      "countryIso2": "AO",
+      "stateId": "AO-bie_province",
+      "iata": null
+    },
+    {
+      "id": "AO-benguela_province-catumbela",
+      "name": "Catumbela",
+      "countryIso2": "AO",
+      "stateId": "AO-benguela_province",
+      "iata": null
+    },
+    {
+      "id": "AO-bengo_province-caxito",
+      "name": "Caxito",
+      "countryIso2": "AO",
+      "stateId": "AO-bengo_province",
+      "iata": null
+    },
+    {
+      "id": "AO-lunda_sul_province-cazaji",
+      "name": "Cazaji",
+      "countryIso2": "AO",
+      "stateId": "AO-lunda_sul_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huambo_province-caala",
+      "name": "Caála",
+      "countryIso2": "AO",
+      "stateId": "AO-huambo_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huambo_province-chela",
+      "name": "Chela",
+      "countryIso2": "AO",
+      "stateId": "AO-huambo_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-chibia",
+      "name": "Chibia",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-chicomba",
+      "name": "Chicomba",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-chipindo",
+      "name": "Chipindo",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-bie_province-chissamba",
+      "name": "Chissamba",
+      "countryIso2": "AO",
+      "stateId": "AO-bie_province",
+      "iata": null
+    },
+    {
+      "id": "AO-bie_province-cuito",
+      "name": "Cuito",
+      "countryIso2": "AO",
+      "stateId": "AO-bie_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-cuvango",
+      "name": "Cuvango",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-gambos",
+      "name": "Gambos",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huambo_province-huambo",
+      "name": "Huambo",
+      "countryIso2": "AO",
+      "stateId": "AO-huambo_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-humpata",
+      "name": "Humpata",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-luanda_province-icolo_e_bengo",
+      "name": "Icolo e Bengo",
+      "countryIso2": "AO",
+      "stateId": "AO-luanda_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-jamba",
+      "name": "Jamba",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-benguela_province-lobito",
+      "name": "Lobito",
+      "countryIso2": "AO",
+      "stateId": "AO-benguela_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huambo_province-longonjo",
+      "name": "Longonjo",
+      "countryIso2": "AO",
+      "stateId": "AO-huambo_province",
+      "iata": null
+    },
+    {
+      "id": "AO-luanda_province-luanda",
+      "name": "Luanda",
+      "countryIso2": "AO",
+      "stateId": "AO-luanda_province",
+      "iata": null
+    },
+    {
+      "id": "AO-moxico_province-luau",
+      "name": "Luau",
+      "countryIso2": "AO",
+      "stateId": "AO-moxico_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-lubango",
+      "name": "Lubango",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-lunda_norte_province-lucapa",
+      "name": "Lucapa",
+      "countryIso2": "AO",
+      "stateId": "AO-lunda_norte_province",
+      "iata": null
+    },
+    {
+      "id": "AO-moxico_province-luena",
+      "name": "Luena",
+      "countryIso2": "AO",
+      "stateId": "AO-moxico_province",
+      "iata": null
+    },
+    {
+      "id": "AO-moxico_province-lumeje",
+      "name": "Lumeje",
+      "countryIso2": "AO",
+      "stateId": "AO-moxico_province",
+      "iata": null
+    },
+    {
+      "id": "AO-moxico_province-leua",
+      "name": "Léua",
+      "countryIso2": "AO",
+      "stateId": "AO-moxico_province",
+      "iata": null
+    },
+    {
+      "id": "AO-malanje_province-malanje",
+      "name": "Malanje",
+      "countryIso2": "AO",
+      "stateId": "AO-malanje_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-matala",
+      "name": "Matala",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-zaire_province-mbanza_congo",
+      "name": "Mbanza Congo",
+      "countryIso2": "AO",
+      "stateId": "AO-zaire_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cuando_cubango_province-menongue",
+      "name": "Menongue",
+      "countryIso2": "AO",
+      "stateId": "AO-cuando_cubango_province",
+      "iata": null
+    },
+    {
+      "id": "AO-zaire_province-n_zeto",
+      "name": "N'zeto",
+      "countryIso2": "AO",
+      "stateId": "AO-zaire_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cuanza_norte_province-n_dalatando",
+      "name": "N’dalatando",
+      "countryIso2": "AO",
+      "stateId": "AO-cuanza_norte_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cunene_province-ondjiva",
+      "name": "Ondjiva",
+      "countryIso2": "AO",
+      "stateId": "AO-cunene_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cuanza_sul-quibala",
+      "name": "Quibala",
+      "countryIso2": "AO",
+      "stateId": "AO-cuanza_sul",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-quilengues",
+      "name": "Quilengues",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-huila_province-quipungo",
+      "name": "Quipungo",
+      "countryIso2": "AO",
+      "stateId": "AO-huila_province",
+      "iata": null
+    },
+    {
+      "id": "AO-lunda_sul_province-saurimo",
+      "name": "Saurimo",
+      "countryIso2": "AO",
+      "stateId": "AO-lunda_sul_province",
+      "iata": null
+    },
+    {
+      "id": "AO-zaire_province-soio",
+      "name": "Soio",
+      "countryIso2": "AO",
+      "stateId": "AO-zaire_province",
+      "iata": null
+    },
+    {
+      "id": "AO-cuanza_sul-sumbe",
+      "name": "Sumbe",
+      "countryIso2": "AO",
+      "stateId": "AO-cuanza_sul",
+      "iata": null
+    },
+    {
+      "id": "AO-cuanza_sul-uacu_cungo",
+      "name": "Uacu Cungo",
+      "countryIso2": "AO",
+      "stateId": "AO-cuanza_sul",
+      "iata": null
+    },
+    {
+      "id": "AO-uige_province-uige",
+      "name": "Uíge",
+      "countryIso2": "AO",
+      "stateId": "AO-uige_province",
+      "iata": null
+    }
+  ]
+}

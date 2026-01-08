@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "bucket": "E",
+  "states": [
+    {
+      "id": "EC-azuay_province",
+      "name": "Azuay Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-bolivar_province",
+      "name": "Bolívar Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-carchi_province",
+      "name": "Carchi Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-canar_province",
+      "name": "Cañar Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-chimborazo_province",
+      "name": "Chimborazo Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-cotopaxi_province",
+      "name": "Cotopaxi Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-el_oro_province",
+      "name": "El Oro Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-esmeraldas",
+      "name": "Esmeraldas",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-galapagos_province",
+      "name": "Galápagos Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-guayas_province",
+      "name": "Guayas Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-imbabura_province",
+      "name": "Imbabura Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-los_rios_province",
+      "name": "Los Ríos Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-manabi_province",
+      "name": "Manabí Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-morona_santiago_province",
+      "name": "Morona-Santiago Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-napo_province",
+      "name": "Napo Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-orellana_province",
+      "name": "Orellana Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-pastaza_province",
+      "name": "Pastaza Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-pichincha_province",
+      "name": "Pichincha Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-santa_elena_province",
+      "name": "Santa Elena Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-santo_domingo_de_los_tsachilas_province",
+      "name": "Santo Domingo de los Tsáchilas Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-sucumbios_province",
+      "name": "Sucumbíos Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-tungurahua_province",
+      "name": "Tungurahua Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EC-zamora_chinchipe_province",
+      "name": "Zamora-Chinchipe Province",
+      "countryIso2": "EC"
+    },
+    {
+      "id": "EE-harju_county",
+      "name": "Harju County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-hiiu_county",
+      "name": "Hiiu County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-ida_viru_county",
+      "name": "Ida-Viru County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-jarva_county",
+      "name": "Järva County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-jogeva_county",
+      "name": "Jõgeva County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-laane_county",
+      "name": "Lääne County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-laane_viru_county",
+      "name": "Lääne-Viru County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-parnu_county",
+      "name": "Pärnu County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-polva_county",
+      "name": "Põlva County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-rapla_county",
+      "name": "Rapla County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-saare_county",
+      "name": "Saare County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-tartu_county",
+      "name": "Tartu County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-valga_county",
+      "name": "Valga County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-viljandi_county",
+      "name": "Viljandi County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EE-voru_county",
+      "name": "Võru County",
+      "countryIso2": "EE"
+    },
+    {
+      "id": "EG-alexandria_governorate",
+      "name": "Alexandria Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-aswan_governorate",
+      "name": "Aswan Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-asyut_governorate",
+      "name": "Asyut Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-beheira_governorate",
+      "name": "Beheira Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-beni_suef_governorate",
+      "name": "Beni Suef Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-cairo_governorate",
+      "name": "Cairo Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-dakahlia_governorate",
+      "name": "Dakahlia Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-damietta_governorate",
+      "name": "Damietta Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-faiyum_governorate",
+      "name": "Faiyum Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-gharbia_governorate",
+      "name": "Gharbia Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-giza_governorate",
+      "name": "Giza Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-ismailia_governorate",
+      "name": "Ismailia Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate",
+      "name": "Kafr el-Sheikh Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-luxor_governorate",
+      "name": "Luxor Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-matrouh_governorate",
+      "name": "Matrouh Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-minya_governorate",
+      "name": "Minya Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-monufia_governorate",
+      "name": "Monufia Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-new_valley_governorate",
+      "name": "New Valley Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-north_sinai_governorate",
+      "name": "North Sinai Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-port_said_governorate",
+      "name": "Port Said Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-qalyubia_governorate",
+      "name": "Qalyubia Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-qena_governorate",
+      "name": "Qena Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-red_sea_governorate",
+      "name": "Red Sea Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-sohag_governorate",
+      "name": "Sohag Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-south_sinai_governorate",
+      "name": "South Sinai Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "EG-suez_governorate",
+      "name": "Suez Governorate",
+      "countryIso2": "EG"
+    },
+    {
+      "id": "ER-anseba_region",
+      "name": "Anseba Region",
+      "countryIso2": "ER"
+    },
+    {
+      "id": "ER-debub_region",
+      "name": "Debub Region",
+      "countryIso2": "ER"
+    },
+    {
+      "id": "ER-gash_barka_region",
+      "name": "Gash-Barka Region",
+      "countryIso2": "ER"
+    },
+    {
+      "id": "ER-maekel_region",
+      "name": "Maekel Region",
+      "countryIso2": "ER"
+    },
+    {
+      "id": "ER-northern_red_sea_region",
+      "name": "Northern Red Sea Region",
+      "countryIso2": "ER"
+    },
+    {
+      "id": "ER-southern_red_sea_region",
+      "name": "Southern Red Sea Region",
+      "countryIso2": "ER"
+    },
+    {
+      "id": "ET-addis_ababa",
+      "name": "Addis Ababa",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-afar_region",
+      "name": "Afar Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-amhara_region",
+      "name": "Amhara Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-benishangul_gumuz_region",
+      "name": "Benishangul-Gumuz Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-dire_dawa",
+      "name": "Dire Dawa",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-gambela_region",
+      "name": "Gambela Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-harari_region",
+      "name": "Harari Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-oromia_region",
+      "name": "Oromia Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-somali_region",
+      "name": "Somali Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region",
+      "name": "Southern Nations, Nationalities, and Peoples' Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "ET-tigray_region",
+      "name": "Tigray Region",
+      "countryIso2": "ET"
+    },
+    {
+      "id": "GQ-annobon_province",
+      "name": "Annobón Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-bioko_norte_province",
+      "name": "Bioko Norte Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-bioko_sur_province",
+      "name": "Bioko Sur Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-centro_sur_province",
+      "name": "Centro Sur Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-insular_region",
+      "name": "Insular Region",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-kie_ntem_province",
+      "name": "Kié-Ntem Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-litoral_province",
+      "name": "Litoral Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-rio_muni",
+      "name": "Río Muni",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "GQ-wele_nzas_province",
+      "name": "Wele-Nzas Province",
+      "countryIso2": "GQ"
+    },
+    {
+      "id": "SV-ahuachapan_department",
+      "name": "Ahuachapán Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-cabanas_department",
+      "name": "Cabañas Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-chalatenango_department",
+      "name": "Chalatenango Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-cuscatlan_department",
+      "name": "Cuscatlán Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-la_libertad_department",
+      "name": "La Libertad Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-la_paz_department",
+      "name": "La Paz Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-la_union_department",
+      "name": "La Unión Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-morazan_department",
+      "name": "Morazán Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-san_miguel_department",
+      "name": "San Miguel Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-san_salvador_department",
+      "name": "San Salvador Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-san_vicente_department",
+      "name": "San Vicente Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-santa_ana_department",
+      "name": "Santa Ana Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-sonsonate_department",
+      "name": "Sonsonate Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "SV-usulutan_department",
+      "name": "Usulután Department",
+      "countryIso2": "SV"
+    },
+    {
+      "id": "TL-aileu_municipality",
+      "name": "Aileu municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-ainaro_municipality",
+      "name": "Ainaro Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-baucau_municipality",
+      "name": "Baucau Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-bobonaro_municipality",
+      "name": "Bobonaro Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-cova_lima_municipality",
+      "name": "Cova Lima Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-dili_municipality",
+      "name": "Dili municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-ermera_district",
+      "name": "Ermera District",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-lautem_municipality",
+      "name": "Lautém Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-liquica_municipality",
+      "name": "Liquiçá Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-manatuto_district",
+      "name": "Manatuto District",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-manufahi_municipality",
+      "name": "Manufahi Municipality",
+      "countryIso2": "TL"
+    },
+    {
+      "id": "TL-viqueque_municipality",
+      "name": "Viqueque Municipality",
+      "countryIso2": "TL"
+    }
+  ]
+}

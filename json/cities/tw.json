@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TW",
+  "cities": [
+    {
+      "id": "TW-taipei-banqiao",
+      "name": "Banqiao",
+      "countryIso2": "TW",
+      "stateId": "TW-taipei",
+      "iata": null
+    },
+    {
+      "id": "TW-changhua_county-changhua",
+      "name": "Changhua",
+      "countryIso2": "TW",
+      "stateId": "TW-changhua_county",
+      "iata": null
+    },
+    {
+      "id": "TW-chiayi_county-chiayi",
+      "name": "Chiayi",
+      "countryIso2": "TW",
+      "stateId": "TW-chiayi_county",
+      "iata": null
+    },
+    {
+      "id": "TW-chiayi_city-chiayi_county",
+      "name": "Chiayi County",
+      "countryIso2": "TW",
+      "stateId": "TW-chiayi_city",
+      "iata": null
+    },
+    {
+      "id": "TW-taoyuan_city-daxi",
+      "name": "Daxi",
+      "countryIso2": "TW",
+      "stateId": "TW-taoyuan_city",
+      "iata": null
+    },
+    {
+      "id": "TW-pingtung_county-donggang",
+      "name": "Donggang",
+      "countryIso2": "TW",
+      "stateId": "TW-pingtung_county",
+      "iata": null
+    },
+    {
+      "id": "TW-yunlin_county-douliu",
+      "name": "Douliu",
+      "countryIso2": "TW",
+      "stateId": "TW-yunlin_county",
+      "iata": null
+    },
+    {
+      "id": "TW-pingtung_county-hengchun",
+      "name": "Hengchun",
+      "countryIso2": "TW",
+      "stateId": "TW-pingtung_county",
+      "iata": null
+    },
+    {
+      "id": "TW-hsinchu_county-hsinchu",
+      "name": "Hsinchu",
+      "countryIso2": "TW",
+      "stateId": "TW-hsinchu_county",
+      "iata": null
+    },
+    {
+      "id": "TW-hsinchu-hsinchu_county",
+      "name": "Hsinchu County",
+      "countryIso2": "TW",
+      "stateId": "TW-hsinchu",
+      "iata": null
+    },
+    {
+      "id": "TW-hualien_county-hualien",
+      "name": "Hualien",
+      "countryIso2": "TW",
+      "stateId": "TW-hualien_county",
+      "iata": null
+    },
+    {
+      "id": "TW-hualien_county-hualien_city",
+      "name": "Hualien City",
+      "countryIso2": "TW",
+      "stateId": "TW-hualien_county",
+      "iata": null
+    },
+    {
+      "id": "TW-kinmen-jincheng",
+      "name": "Jincheng",
+      "countryIso2": "TW",
+      "stateId": "TW-kinmen",
+      "iata": null
+    },
+    {
+      "id": "TW-taipei-jiufen",
+      "name": "Jiufen",
+      "countryIso2": "TW",
+      "stateId": "TW-taipei",
+      "iata": null
+    },
+    {
+      "id": "TW-kaohsiung-kaohsiung",
+      "name": "Kaohsiung",
+      "countryIso2": "TW",
+      "stateId": "TW-kaohsiung",
+      "iata": null
+    },
+    {
+      "id": "TW-kinmen-kinmen_county",
+      "name": "Kinmen County",
+      "countryIso2": "TW",
+      "stateId": "TW-kinmen",
+      "iata": null
+    },
+    {
+      "id": "TW-lienchiang_county-lienchiang",
+      "name": "Lienchiang",
+      "countryIso2": "TW",
+      "stateId": "TW-lienchiang_county",
+      "iata": null
+    },
+    {
+      "id": "TW-nantou_county-lugu",
+      "name": "Lugu",
+      "countryIso2": "TW",
+      "stateId": "TW-nantou_county",
+      "iata": null
+    },
+    {
+      "id": "TW-penghu_county-magong",
+      "name": "Magong",
+      "countryIso2": "TW",
+      "stateId": "TW-penghu_county",
+      "iata": null
+    },
+    {
+      "id": "TW-miaoli_county-miaoli",
+      "name": "Miaoli",
+      "countryIso2": "TW",
+      "stateId": "TW-miaoli_county",
+      "iata": null
+    },
+    {
+      "id": "TW-lienchiang_county-nangan",
+      "name": "Nangan",
+      "countryIso2": "TW",
+      "stateId": "TW-lienchiang_county",
+      "iata": null
+    },
+    {
+      "id": "TW-nantou_county-nantou",
+      "name": "Nantou",
+      "countryIso2": "TW",
+      "stateId": "TW-nantou_county",
+      "iata": null
+    },
+    {
+      "id": "TW-penghu_county-penghu_county",
+      "name": "Penghu County",
+      "countryIso2": "TW",
+      "stateId": "TW-penghu_county",
+      "iata": null
+    },
+    {
+      "id": "TW-pingtung_county-pingtung",
+      "name": "Pingtung",
+      "countryIso2": "TW",
+      "stateId": "TW-pingtung_county",
+      "iata": null
+    },
+    {
+      "id": "TW-chiayi_county-pizitou",
+      "name": "Pizitou",
+      "countryIso2": "TW",
+      "stateId": "TW-chiayi_county",
+      "iata": null
+    },
+    {
+      "id": "TW-nantou_county-puli",
+      "name": "Puli",
+      "countryIso2": "TW",
+      "stateId": "TW-nantou_county",
+      "iata": null
+    },
+    {
+      "id": "TW-taichung-taichung",
+      "name": "Taichung",
+      "countryIso2": "TW",
+      "stateId": "TW-taichung",
+      "iata": null
+    },
+    {
+      "id": "TW-taichung-taichung_city",
+      "name": "Taichung City",
+      "countryIso2": "TW",
+      "stateId": "TW-taichung",
+      "iata": null
+    },
+    {
+      "id": "TW-tainan-tainan",
+      "name": "Tainan",
+      "countryIso2": "TW",
+      "stateId": "TW-tainan",
+      "iata": null
+    },
+    {
+      "id": "TW-taipei-taipei",
+      "name": "Taipei",
+      "countryIso2": "TW",
+      "stateId": "TW-taipei",
+      "iata": null
+    },
+    {
+      "id": "TW-taipei-taipei_city",
+      "name": "Taipei City",
+      "countryIso2": "TW",
+      "stateId": "TW-taipei",
+      "iata": null
+    },
+    {
+      "id": "TW-taitung_county-taitung",
+      "name": "Taitung",
+      "countryIso2": "TW",
+      "stateId": "TW-taitung_county",
+      "iata": null
+    },
+    {
+      "id": "TW-taitung_county-taitung_city",
+      "name": "Taitung City",
+      "countryIso2": "TW",
+      "stateId": "TW-taitung_county",
+      "iata": null
+    },
+    {
+      "id": "TW-taoyuan_city-taoyuan",
+      "name": "Taoyuan",
+      "countryIso2": "TW",
+      "stateId": "TW-taoyuan_city",
+      "iata": null
+    },
+    {
+      "id": "TW-taoyuan_city-taoyuan_city",
+      "name": "Taoyuan City",
+      "countryIso2": "TW",
+      "stateId": "TW-taoyuan_city",
+      "iata": null
+    },
+    {
+      "id": "TW-yilan_county-yilan",
+      "name": "Yilan",
+      "countryIso2": "TW",
+      "stateId": "TW-yilan_county",
+      "iata": null
+    },
+    {
+      "id": "TW-changhua_county-yuanlin",
+      "name": "Yuanlin",
+      "countryIso2": "TW",
+      "stateId": "TW-changhua_county",
+      "iata": null
+    },
+    {
+      "id": "TW-tainan-yujing",
+      "name": "Yujing",
+      "countryIso2": "TW",
+      "stateId": "TW-tainan",
+      "iata": null
+    },
+    {
+      "id": "TW-yunlin_county-yunlin",
+      "name": "Yunlin",
+      "countryIso2": "TW",
+      "stateId": "TW-yunlin_county",
+      "iata": null
+    },
+    {
+      "id": "TW-nantou_county-zhongxing_new_village",
+      "name": "Zhongxing New Village",
+      "countryIso2": "TW",
+      "stateId": "TW-nantou_county",
+      "iata": null
+    }
+  ]
+}

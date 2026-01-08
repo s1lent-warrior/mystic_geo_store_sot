@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LS",
+  "cities": [
+    {
+      "id": "LS-butha_buthe_district-butha_buthe",
+      "name": "Butha-Buthe",
+      "countryIso2": "LS",
+      "stateId": "LS-butha_buthe_district",
+      "iata": null
+    },
+    {
+      "id": "LS-leribe_district-leribe",
+      "name": "Leribe",
+      "countryIso2": "LS",
+      "stateId": "LS-leribe_district",
+      "iata": null
+    },
+    {
+      "id": "LS-mafeteng_district-mafeteng",
+      "name": "Mafeteng",
+      "countryIso2": "LS",
+      "stateId": "LS-mafeteng_district",
+      "iata": null
+    },
+    {
+      "id": "LS-leribe_district-maputsoe",
+      "name": "Maputsoe",
+      "countryIso2": "LS",
+      "stateId": "LS-leribe_district",
+      "iata": null
+    },
+    {
+      "id": "LS-maseru_district-maseru",
+      "name": "Maseru",
+      "countryIso2": "LS",
+      "stateId": "LS-maseru_district",
+      "iata": null
+    },
+    {
+      "id": "LS-mohale_s_hoek_district-mohale_s_hoek",
+      "name": "Mohale’s Hoek",
+      "countryIso2": "LS",
+      "stateId": "LS-mohale_s_hoek_district",
+      "iata": null
+    },
+    {
+      "id": "LS-mokhotlong_district-mokhotlong",
+      "name": "Mokhotlong",
+      "countryIso2": "LS",
+      "stateId": "LS-mokhotlong_district",
+      "iata": null
+    },
+    {
+      "id": "LS-maseru_district-nako",
+      "name": "Nako",
+      "countryIso2": "LS",
+      "stateId": "LS-maseru_district",
+      "iata": null
+    },
+    {
+      "id": "LS-qacha_s_nek_district-qacha_s_nek",
+      "name": "Qacha’s Nek",
+      "countryIso2": "LS",
+      "stateId": "LS-qacha_s_nek_district",
+      "iata": null
+    },
+    {
+      "id": "LS-quthing_district-quthing",
+      "name": "Quthing",
+      "countryIso2": "LS",
+      "stateId": "LS-quthing_district",
+      "iata": null
+    },
+    {
+      "id": "LS-berea_district-teyateyaneng",
+      "name": "Teyateyaneng",
+      "countryIso2": "LS",
+      "stateId": "LS-berea_district",
+      "iata": null
+    },
+    {
+      "id": "LS-thaba_tseka_district-thaba_tseka",
+      "name": "Thaba-Tseka",
+      "countryIso2": "LS",
+      "stateId": "LS-thaba_tseka_district",
+      "iata": null
+    }
+  ]
+}

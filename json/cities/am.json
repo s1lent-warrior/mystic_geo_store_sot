@@ -1,0 +1,2163 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AM",
+  "cities": [
+    {
+      "id": "AM-ararat_province-abovyan",
+      "name": "Abovyan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-abovyan",
+      "name": "Abovyan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-agarak",
+      "name": "Agarak",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-agarak",
+      "name": "Agarak",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-agarakadzor",
+      "name": "Agarakadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-agarakavan",
+      "name": "Agarakavan",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-aghavnadzor",
+      "name": "Aghavnadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-aghavnadzor",
+      "name": "Aghavnadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-aghavnatun",
+      "name": "Aghavnatun",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-akht_ala",
+      "name": "Akht’ala",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-akhuryan",
+      "name": "Akhuryan",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-aknalich",
+      "name": "Aknalich",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-aknashen",
+      "name": "Aknashen",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-akner",
+      "name": "Akner",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-akunk",
+      "name": "Akunk’",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-akunk",
+      "name": "Akunk’",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-alashkert",
+      "name": "Alashkert",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-alaverdi",
+      "name": "Alaverdi",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-amasia",
+      "name": "Amasia",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-angeghakot",
+      "name": "Angeghakot’",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-anushavan",
+      "name": "Anushavan",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-apaga",
+      "name": "Apaga",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-aparan",
+      "name": "Aparan",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-yerevan-arabkir",
+      "name": "Arabkir",
+      "countryIso2": "AM",
+      "stateId": "AM-yerevan",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-aragats",
+      "name": "Aragats",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-arak_s",
+      "name": "Arak’s",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-aralez",
+      "name": "Aralez",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-aramus",
+      "name": "Aramus",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-ararat",
+      "name": "Ararat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-arazap",
+      "name": "Arazap’",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-arbat",
+      "name": "Arbat’",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-archis",
+      "name": "Archis",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-areni",
+      "name": "Areni",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-arevabuyr",
+      "name": "Arevabuyr",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-arevashat",
+      "name": "Arevashat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-arevashogh",
+      "name": "Arevashogh",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-arevik",
+      "name": "Arevik",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-arevik",
+      "name": "Arevik",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-arevshat",
+      "name": "Arevshat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-arevshat",
+      "name": "Arevshat",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-argavand",
+      "name": "Argavand",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-yerevan-argavand",
+      "name": "Argavand",
+      "countryIso2": "AM",
+      "stateId": "AM-yerevan",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-argel",
+      "name": "Argel",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-armash",
+      "name": "Armash",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-armavir",
+      "name": "Armavir",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-arrap_i",
+      "name": "Arrap’i",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-arshaluys",
+      "name": "Arshaluys",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-artashat",
+      "name": "Artashat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-arteni",
+      "name": "Arteni",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-artimet",
+      "name": "Artimet",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-artsvaberd",
+      "name": "Artsvaberd",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-arzakan",
+      "name": "Arzakan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-arzni",
+      "name": "Arzni",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-ashnak",
+      "name": "Ashnak",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-ashtarak",
+      "name": "Ashtarak",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-astghadzor",
+      "name": "Astghadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-avshar",
+      "name": "Avshar",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-aygavan",
+      "name": "Aygavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-aygehovit",
+      "name": "Aygehovit",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-aygek",
+      "name": "Aygek",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-aygepat",
+      "name": "Aygepat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-aygeshat",
+      "name": "Aygeshat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-aygestan",
+      "name": "Aygestan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-aygezard",
+      "name": "Aygezard",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-azatamut",
+      "name": "Azatamut",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-azatan",
+      "name": "Azatan",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-baghramyan",
+      "name": "Baghramyan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-bagratashen",
+      "name": "Bagratashen",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-balahovit",
+      "name": "Balahovit",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-bambakashat",
+      "name": "Bambakashat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-bardzrashen",
+      "name": "Bardzrashen",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-basen",
+      "name": "Basen",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-bazum",
+      "name": "Bazum",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-berd",
+      "name": "Berd",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-berdavan",
+      "name": "Berdavan",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-berk_anush",
+      "name": "Berk’anush",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-bjni",
+      "name": "Bjni",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-brrnakot",
+      "name": "Brrnakot’",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-burastan",
+      "name": "Burastan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-buzhakan",
+      "name": "Buzhakan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-byurakan",
+      "name": "Byurakan",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-byuravan",
+      "name": "Byuravan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-byureghavan",
+      "name": "Byureghavan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-chambarak",
+      "name": "Chambarak",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-chochkan",
+      "name": "Chochkan",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-dalar",
+      "name": "Dalar",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-dalarik",
+      "name": "Dalarik",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-darakert",
+      "name": "Darakert",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-darpas",
+      "name": "Darpas",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-dashtavan",
+      "name": "Dashtavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-ddmashen",
+      "name": "Ddmashen",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-dilijan",
+      "name": "Dilijan",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-dimitrov",
+      "name": "Dimitrov",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-doghs",
+      "name": "Doghs",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-drakhtik",
+      "name": "Drakhtik",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-dsegh",
+      "name": "Dsegh",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-dvin",
+      "name": "Dvin",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-dzit_hank_ov",
+      "name": "Dzit’hank’ov",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-dzoraghbyur",
+      "name": "Dzoraghbyur",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-dzoragyugh",
+      "name": "Dzoragyugh",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-dzorastan",
+      "name": "Dzorastan",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-fantan",
+      "name": "Fantan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-fioletovo",
+      "name": "Fioletovo",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-gagarin",
+      "name": "Gagarin",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-gandzak",
+      "name": "Gandzak",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-garrni",
+      "name": "Garrni",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-gavarr",
+      "name": "Gavarr",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-gay",
+      "name": "Gay",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-geghakert",
+      "name": "Geghakert",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-geghamasar",
+      "name": "Geghamasar",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-geghamavan",
+      "name": "Geghamavan",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-geghanist",
+      "name": "Geghanist",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-getap",
+      "name": "Getap’",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-getashen",
+      "name": "Getashen",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-getazat",
+      "name": "Getazat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-ghukasavan",
+      "name": "Ghukasavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-gladzor",
+      "name": "Gladzor",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-gmbet",
+      "name": "Gmbet’",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-gogaran",
+      "name": "Gogaran",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-goght",
+      "name": "Goght’",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-goravan",
+      "name": "Goravan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-goris",
+      "name": "Goris",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-griboyedov",
+      "name": "Griboyedov",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-gugark",
+      "name": "Gugark’",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-gyulagarak",
+      "name": "Gyulagarak",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-gyumri",
+      "name": "Gyumri",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-haghartsin",
+      "name": "Haghartsin",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-hats_avan",
+      "name": "Hats’avan",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-hayanist",
+      "name": "Hayanist",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-haykashen",
+      "name": "Haykashen",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-haykavan",
+      "name": "Haykavan",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-hnaberd",
+      "name": "Hnaberd",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-horrom",
+      "name": "Horrom",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-hovtamej",
+      "name": "Hovtamej",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-hovtashat",
+      "name": "Hovtashat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-hovtashen",
+      "name": "Hovtashen",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-hrazdan",
+      "name": "Hrazdan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-ijevan",
+      "name": "Ijevan",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-janfida",
+      "name": "Janfida",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-jermuk",
+      "name": "Jermuk",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-jrahovit",
+      "name": "Jrahovit",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-jrashen",
+      "name": "Jrashen",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-yerevan-jrashen",
+      "name": "Jrashen",
+      "countryIso2": "AM",
+      "stateId": "AM-yerevan",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-kamo",
+      "name": "Kamo",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-kapan",
+      "name": "Kapan",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-kaputan",
+      "name": "Kaputan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-karanlukh",
+      "name": "Karanlukh",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-karbi",
+      "name": "Karbi",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-karchaghbyur",
+      "name": "Karchaghbyur",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-kasakh",
+      "name": "Kasakh",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-khasht_arrak",
+      "name": "Khasht’arrak",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-khndzoresk",
+      "name": "Khndzoresk",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-khoronk",
+      "name": "Khoronk’",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-kosh",
+      "name": "Kosh",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-kotayk",
+      "name": "Kotayk’",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-yerevan-k_anak_erravan",
+      "name": "K’anak’erravan",
+      "countryIso2": "AM",
+      "stateId": "AM-yerevan",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-lanjaghbyur",
+      "name": "Lanjaghbyur",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-lchap",
+      "name": "Lchap’",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-lchashen",
+      "name": "Lchashen",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-lenughi",
+      "name": "Lenughi",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-lerrnakert",
+      "name": "Lerrnakert",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-lerrnanist",
+      "name": "Lerrnanist",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-lerrnants_k",
+      "name": "Lerrnants’k’",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-lerrnapat",
+      "name": "Lerrnapat",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-lerrnavan",
+      "name": "Lerrnavan",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-lichk",
+      "name": "Lichk’",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-lorut",
+      "name": "Lorut",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-lukashin",
+      "name": "Lukashin",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-lusarrat",
+      "name": "Lusarrat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-madina",
+      "name": "Madina",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-malishka",
+      "name": "Malishka",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-maralik",
+      "name": "Maralik",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-margahovit",
+      "name": "Margahovit",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-margara",
+      "name": "Margara",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-marmarashen",
+      "name": "Marmarashen",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-marmashen",
+      "name": "Marmashen",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-martuni",
+      "name": "Martuni",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-masis",
+      "name": "Masis",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-mayakovski",
+      "name": "Mayakovski",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-mayisyan",
+      "name": "Mayisyan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-mayisyan",
+      "name": "Mayisyan",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-meghradzor",
+      "name": "Meghradzor",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-meghrashen",
+      "name": "Meghrashen",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-meghri",
+      "name": "Meghri",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-merdzavan",
+      "name": "Merdzavan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-mets_mant_ash",
+      "name": "Mets Mant’ash",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-mets_masrik",
+      "name": "Mets Masrik",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-mets_parni",
+      "name": "Mets Parni",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-metsamor",
+      "name": "Metsamor",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-metsavan",
+      "name": "Metsavan",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-mosesgegh",
+      "name": "Mosesgegh",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-mrganush",
+      "name": "Mrganush",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-mrgashat",
+      "name": "Mrgashat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-mrgashen",
+      "name": "Mrgashen",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-mrgavan",
+      "name": "Mrgavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-mrgavet",
+      "name": "Mrgavet",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-musalerr",
+      "name": "Musalerr",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-myasnikyan",
+      "name": "Myasnikyan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-nalbandyan",
+      "name": "Nalbandyan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-navur",
+      "name": "Navur",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-nerk_in_getashen",
+      "name": "Nerk’in Getashen",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-nizami",
+      "name": "Nizami",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-nor_armavir",
+      "name": "Nor Armavir",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-nor_geghi",
+      "name": "Nor Geghi",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-nor_gyugh",
+      "name": "Nor Gyugh",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-nor_yerznka",
+      "name": "Nor Yerznka",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-norabats",
+      "name": "Norabats’",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-norakert",
+      "name": "Norakert",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-noramarg",
+      "name": "Noramarg",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-norashen",
+      "name": "Norashen",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-norashen",
+      "name": "Norashen",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-noratus",
+      "name": "Noratus",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-noyakert",
+      "name": "Noyakert",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-noyemberyan",
+      "name": "Noyemberyan",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-nshavan",
+      "name": "Nshavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-odzun",
+      "name": "Odzun",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-oshakan",
+      "name": "Oshakan",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-parravak_ar",
+      "name": "Parravak’ar",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-pemzashen",
+      "name": "Pemzashen",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-prroshyan",
+      "name": "Prroshyan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-ptghni",
+      "name": "Ptghni",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-ptghunk",
+      "name": "Ptghunk’",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-p_ok_r_mant_ash",
+      "name": "P’ok’r Mant’ash",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-p_shatavan",
+      "name": "P’shatavan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-rrind",
+      "name": "Rrind",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-sarahart",
+      "name": "Sarahart’",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-saramej",
+      "name": "Saramej",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-saratak",
+      "name": "Saratak",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-sardarapat",
+      "name": "Sardarapat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-sarigyugh",
+      "name": "Sarigyugh",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-sarukhan",
+      "name": "Sarukhan",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-sasunik",
+      "name": "Sasunik",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-sayat_nova",
+      "name": "Sayat’-Nova",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-sevan",
+      "name": "Sevan",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-shaghat",
+      "name": "Shaghat",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-shahumyan",
+      "name": "Shahumyan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-shahumyan",
+      "name": "Shahumyan",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-shatin",
+      "name": "Shatin",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-shenavan",
+      "name": "Shenavan",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-shenavan",
+      "name": "Shenavan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-shinuhayr",
+      "name": "Shinuhayr",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-shirak",
+      "name": "Shirak",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-shirakamut",
+      "name": "Shirakamut",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-shnogh",
+      "name": "Shnogh",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-sis",
+      "name": "Sis",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-sisavan",
+      "name": "Sisavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-solak",
+      "name": "Solak",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-spandaryan",
+      "name": "Spandaryan",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-spitak",
+      "name": "Spitak",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-step_anavan",
+      "name": "Step’anavan",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-surenavan",
+      "name": "Surenavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-tandzut",
+      "name": "Tandzut",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-taronik",
+      "name": "Taronik",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-tashir",
+      "name": "Tashir",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-tegh",
+      "name": "Tegh",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-tsaghkaber",
+      "name": "Tsaghkaber",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-tsaghkadzor",
+      "name": "Tsaghkadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-tsaghkahovit",
+      "name": "Tsaghkahovit",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-tsaghkunk",
+      "name": "Tsaghkunk’",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-tsiatsan",
+      "name": "Tsiatsan",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-tsovagyugh",
+      "name": "Tsovagyugh",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-tsovak",
+      "name": "Tsovak",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-tsovasar",
+      "name": "Tsovasar",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-tsovazard",
+      "name": "Tsovazard",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-tsovinar",
+      "name": "Tsovinar",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-t_alin",
+      "name": "T’alin",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-urrut",
+      "name": "Urrut",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-ushi",
+      "name": "Ushi",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-vagharshapat",
+      "name": "Vagharshapat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-vaghashen",
+      "name": "Vaghashen",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-vahagni",
+      "name": "Vahagni",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-vahan",
+      "name": "Vahan",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-vanadzor",
+      "name": "Vanadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-vardablur",
+      "name": "Vardablur",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-yerevan-vardadzor",
+      "name": "Vardadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-yerevan",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-vardenik",
+      "name": "Vardenik",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-vardenis",
+      "name": "Vardenis",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-varser",
+      "name": "Varser",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-vayk",
+      "name": "Vayk’",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-vedi",
+      "name": "Vedi",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-verin_artashat",
+      "name": "Verin Artashat",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-verin_dvin",
+      "name": "Verin Dvin",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-verin_getashen",
+      "name": "Verin Getashen",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-syunik_province-verishen",
+      "name": "Verishen",
+      "countryIso2": "AM",
+      "stateId": "AM-syunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-vernashen",
+      "name": "Vernashen",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-voskehask",
+      "name": "Voskehask",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-voskehat",
+      "name": "Voskehat",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-vosketap",
+      "name": "Vosketap’",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-tavush_region-voskevan",
+      "name": "Voskevan",
+      "countryIso2": "AM",
+      "stateId": "AM-tavush_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-voskevaz",
+      "name": "Voskevaz",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-vostan",
+      "name": "Vostan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-yeghegis",
+      "name": "Yeghegis",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-yeghegnadzor",
+      "name": "Yeghegnadzor",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-yeghegnavan",
+      "name": "Yeghegnavan",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-yeghegnut",
+      "name": "Yeghegnut",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-lori_region-yeghegnut",
+      "name": "Yeghegnut",
+      "countryIso2": "AM",
+      "stateId": "AM-lori_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-yeghvard",
+      "name": "Yeghvard",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-gegharkunik_province-yeranos",
+      "name": "Yeranos",
+      "countryIso2": "AM",
+      "stateId": "AM-gegharkunik_province",
+      "iata": null
+    },
+    {
+      "id": "AM-armavir_region-yeraskhahun",
+      "name": "Yeraskhahun",
+      "countryIso2": "AM",
+      "stateId": "AM-armavir_region",
+      "iata": null
+    },
+    {
+      "id": "AM-shirak_region-yerazgavors",
+      "name": "Yerazgavors",
+      "countryIso2": "AM",
+      "stateId": "AM-shirak_region",
+      "iata": null
+    },
+    {
+      "id": "AM-yerevan-yerevan",
+      "name": "Yerevan",
+      "countryIso2": "AM",
+      "stateId": "AM-yerevan",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-zangakatun",
+      "name": "Zangakatun",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-zarr",
+      "name": "Zarr",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-vayots_dzor_region-zarrit_ap",
+      "name": "Zarrit’ap’",
+      "countryIso2": "AM",
+      "stateId": "AM-vayots_dzor_region",
+      "iata": null
+    },
+    {
+      "id": "AM-ararat_province-zorak",
+      "name": "Zorak",
+      "countryIso2": "AM",
+      "stateId": "AM-ararat_province",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-zoravan",
+      "name": "Zoravan",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-kotayk_region-zovaber",
+      "name": "Zovaber",
+      "countryIso2": "AM",
+      "stateId": "AM-kotayk_region",
+      "iata": null
+    },
+    {
+      "id": "AM-aragatsotn_region-zovuni",
+      "name": "Zovuni",
+      "countryIso2": "AM",
+      "stateId": "AM-aragatsotn_region",
+      "iata": null
+    }
+  ]
+}

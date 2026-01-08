@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "OM",
+  "cities": [
+    {
+      "id": "OM-ad_dakhiliyah_governorate-adam",
+      "name": "Adam",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dakhiliyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_buraimi_governorate-al_buraymi",
+      "name": "Al Buraymī",
+      "countryIso2": "OM",
+      "stateId": "OM-al_buraimi_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_north_governorate-al_khaburah",
+      "name": "Al Khābūrah",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_north_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_north_governorate-as_suwayq",
+      "name": "As Suwayq",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_north_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dakhiliyah_governorate-bahla",
+      "name": "Bahlā’",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dakhiliyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_region-barka",
+      "name": "Barkā’",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_region",
+      "iata": null
+    },
+    {
+      "id": "OM-muscat_governorate-bawshar",
+      "name": "Bawshar",
+      "countryIso2": "OM",
+      "stateId": "OM-muscat_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_region-bayt_al_awabi",
+      "name": "Bayt al ‘Awābī",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_region",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dakhiliyah_governorate-bidbid",
+      "name": "Bidbid",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dakhiliyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-musandam_governorate-dib_dibba",
+      "name": "Dib Dibba",
+      "countryIso2": "OM",
+      "stateId": "OM-musandam_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_wusta_governorate-hayma",
+      "name": "Haymā’",
+      "countryIso2": "OM",
+      "stateId": "OM-al_wusta_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dakhiliyah_governorate-izki",
+      "name": "Izkī",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dakhiliyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-musandam_governorate-khasab",
+      "name": "Khasab",
+      "countryIso2": "OM",
+      "stateId": "OM-musandam_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_north_governorate-liwa",
+      "name": "Liwá",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_north_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-musandam_governorate-madha_al_jadidah",
+      "name": "Madḩā’ al Jadīdah",
+      "countryIso2": "OM",
+      "stateId": "OM-musandam_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-muscat_governorate-muscat",
+      "name": "Muscat",
+      "countryIso2": "OM",
+      "stateId": "OM-muscat_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dakhiliyah_governorate-nizwa",
+      "name": "Nizwá",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dakhiliyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_region-oman_smart_future_city",
+      "name": "Oman Smart Future City",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_region",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_region-rustaq",
+      "name": "Rustaq",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_region",
+      "iata": null
+    },
+    {
+      "id": "OM-muscat_governorate-seeb",
+      "name": "Seeb",
+      "countryIso2": "OM",
+      "stateId": "OM-muscat_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_north_governorate-shinas",
+      "name": "Shināş",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_north_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_north_governorate-sohar",
+      "name": "Sohar",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_north_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dakhiliyah_governorate-sufalat_sama_il",
+      "name": "Sufālat Samā’il",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dakhiliyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-ash_sharqiyah_region-sur",
+      "name": "Sur",
+      "countryIso2": "OM",
+      "stateId": "OM-ash_sharqiyah_region",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dhahirah_governorate-yanqul",
+      "name": "Yanqul",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dhahirah_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-dhofar_governorate-salalah",
+      "name": "Şalālah",
+      "countryIso2": "OM",
+      "stateId": "OM-dhofar_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-al_batinah_north_governorate-saham",
+      "name": "Şaḩam",
+      "countryIso2": "OM",
+      "stateId": "OM-al_batinah_north_governorate",
+      "iata": null
+    },
+    {
+      "id": "OM-ad_dhahirah_governorate-ibri",
+      "name": "‘Ibrī",
+      "countryIso2": "OM",
+      "stateId": "OM-ad_dhahirah_governorate",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 1,
+  "bucket": "T",
+  "states": [
+    {
+      "id": "TG-centrale_region",
+      "name": "Centrale Region",
+      "countryIso2": "TG"
+    },
+    {
+      "id": "TG-kara_region",
+      "name": "Kara Region",
+      "countryIso2": "TG"
+    },
+    {
+      "id": "TG-maritime",
+      "name": "Maritime",
+      "countryIso2": "TG"
+    },
+    {
+      "id": "TG-plateaux_region",
+      "name": "Plateaux Region",
+      "countryIso2": "TG"
+    },
+    {
+      "id": "TG-savanes_region",
+      "name": "Savanes Region",
+      "countryIso2": "TG"
+    },
+    {
+      "id": "TH-amnat_charoen",
+      "name": "Amnat Charoen",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-ang_thong",
+      "name": "Ang Thong",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-bangkok",
+      "name": "Bangkok",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-bueng_kan",
+      "name": "Bueng Kan",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-buri_ram",
+      "name": "Buri Ram",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chachoengsao",
+      "name": "Chachoengsao",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chai_nat",
+      "name": "Chai Nat",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chanthaburi",
+      "name": "Chanthaburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chiang_mai",
+      "name": "Chiang Mai",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chiang_rai",
+      "name": "Chiang Rai",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chon_buri",
+      "name": "Chon Buri",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-chumphon",
+      "name": "Chumphon",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-kalasin",
+      "name": "Kalasin",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-kamphaeng_phet",
+      "name": "Kamphaeng Phet",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-kanchanaburi",
+      "name": "Kanchanaburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-khon_kaen",
+      "name": "Khon Kaen",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-krabi",
+      "name": "Krabi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-lampang",
+      "name": "Lampang",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-lamphun",
+      "name": "Lamphun",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-loei",
+      "name": "Loei",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-lopburi",
+      "name": "Lopburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-mae_hong_son",
+      "name": "Mae Hong Son",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-maha_sarakham",
+      "name": "Maha Sarakham",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-mukdahan",
+      "name": "Mukdahan",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nakhon_nayok",
+      "name": "Nakhon Nayok",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nakhon_pathom",
+      "name": "Nakhon Pathom",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nakhon_phanom",
+      "name": "Nakhon Phanom",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nakhon_ratchasima",
+      "name": "Nakhon Ratchasima",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nakhon_sawan",
+      "name": "Nakhon Sawan",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nakhon_si_thammarat",
+      "name": "Nakhon Si Thammarat",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nan",
+      "name": "Nan",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-narathiwat",
+      "name": "Narathiwat",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nong_bua_lam_phu",
+      "name": "Nong Bua Lam Phu",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nong_khai",
+      "name": "Nong Khai",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-nonthaburi",
+      "name": "Nonthaburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-pathum_thani",
+      "name": "Pathum Thani",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-pattani",
+      "name": "Pattani",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-pattaya",
+      "name": "Pattaya",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phang_nga",
+      "name": "Phang Nga",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phatthalung",
+      "name": "Phatthalung",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phayao",
+      "name": "Phayao",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phetchabun",
+      "name": "Phetchabun",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phetchaburi",
+      "name": "Phetchaburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phichit",
+      "name": "Phichit",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phitsanulok",
+      "name": "Phitsanulok",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phra_nakhon_si_ayutthaya",
+      "name": "Phra Nakhon Si Ayutthaya",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phrae",
+      "name": "Phrae",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-phuket",
+      "name": "Phuket",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-prachin_buri",
+      "name": "Prachin Buri",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-prachuap_khiri_khan",
+      "name": "Prachuap Khiri Khan",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-ranong",
+      "name": "Ranong",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-ratchaburi",
+      "name": "Ratchaburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-rayong",
+      "name": "Rayong",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-roi_et",
+      "name": "Roi Et",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-sa_kaeo",
+      "name": "Sa Kaeo",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-sakon_nakhon",
+      "name": "Sakon Nakhon",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-samut_prakan",
+      "name": "Samut Prakan",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-samut_sakhon",
+      "name": "Samut Sakhon",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-samut_songkhram",
+      "name": "Samut Songkhram",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-saraburi",
+      "name": "Saraburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-satun",
+      "name": "Satun",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-si_sa_ket",
+      "name": "Si Sa Ket",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-sing_buri",
+      "name": "Sing Buri",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-songkhla",
+      "name": "Songkhla",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-sukhothai",
+      "name": "Sukhothai",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-suphanburi",
+      "name": "Suphanburi",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-surat_thani",
+      "name": "Surat Thani",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-surin",
+      "name": "Surin",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-tak",
+      "name": "Tak",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-trang",
+      "name": "Trang",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-trat",
+      "name": "Trat",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-ubon_ratchathani",
+      "name": "Ubon Ratchathani",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-udon_thani",
+      "name": "Udon Thani",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-uthai_thani",
+      "name": "Uthai Thani",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-uttaradit",
+      "name": "Uttaradit",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-yala",
+      "name": "Yala",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TH-yasothon",
+      "name": "Yasothon",
+      "countryIso2": "TH"
+    },
+    {
+      "id": "TJ-gorno_badakhshan_autonomous_province",
+      "name": "Gorno-Badakhshan Autonomous Province",
+      "countryIso2": "TJ"
+    },
+    {
+      "id": "TJ-khatlon_province",
+      "name": "Khatlon Province",
+      "countryIso2": "TJ"
+    },
+    {
+      "id": "TJ-sughd_province",
+      "name": "Sughd Province",
+      "countryIso2": "TJ"
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination",
+      "name": "districts of Republican Subordination",
+      "countryIso2": "TJ"
+    },
+    {
+      "id": "TM-ahal_region",
+      "name": "Ahal Region",
+      "countryIso2": "TM"
+    },
+    {
+      "id": "TM-ashgabat",
+      "name": "Ashgabat",
+      "countryIso2": "TM"
+    },
+    {
+      "id": "TM-balkan_region",
+      "name": "Balkan Region",
+      "countryIso2": "TM"
+    },
+    {
+      "id": "TM-dasoguz_region",
+      "name": "Daşoguz Region",
+      "countryIso2": "TM"
+    },
+    {
+      "id": "TM-lebap_region",
+      "name": "Lebap Region",
+      "countryIso2": "TM"
+    },
+    {
+      "id": "TM-mary_region",
+      "name": "Mary Region",
+      "countryIso2": "TM"
+    },
+    {
+      "id": "TN-ariana_governorate",
+      "name": "Ariana Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-ben_arous_governorate",
+      "name": "Ben Arous Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-bizerte_governorate",
+      "name": "Bizerte Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-gabes_governorate",
+      "name": "Gabès Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-gafsa_governorate",
+      "name": "Gafsa Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-jendouba_governorate",
+      "name": "Jendouba Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-kairouan_governorate",
+      "name": "Kairouan Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-kasserine_governorate",
+      "name": "Kasserine Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-kassrine",
+      "name": "Kassrine",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-kebili_governorate",
+      "name": "Kebili Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-kef_governorate",
+      "name": "Kef Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-mahdia_governorate",
+      "name": "Mahdia Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-manouba_governorate",
+      "name": "Manouba Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-medenine_governorate",
+      "name": "Medenine Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-monastir_governorate",
+      "name": "Monastir Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-sfax_governorate",
+      "name": "Sfax Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-sidi_bouzid_governorate",
+      "name": "Sidi Bouzid Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-siliana_governorate",
+      "name": "Siliana Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-sousse_governorate",
+      "name": "Sousse Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-tataouine_governorate",
+      "name": "Tataouine Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-tozeur_governorate",
+      "name": "Tozeur Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-tunis_governorate",
+      "name": "Tunis Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TN-zaghouan_governorate",
+      "name": "Zaghouan Governorate",
+      "countryIso2": "TN"
+    },
+    {
+      "id": "TO-ha_apai",
+      "name": "Haʻapai",
+      "countryIso2": "TO"
+    },
+    {
+      "id": "TO-niuas",
+      "name": "Niuas",
+      "countryIso2": "TO"
+    },
+    {
+      "id": "TO-tongatapu",
+      "name": "Tongatapu",
+      "countryIso2": "TO"
+    },
+    {
+      "id": "TO-vava_u",
+      "name": "Vavaʻu",
+      "countryIso2": "TO"
+    },
+    {
+      "id": "TO-eua",
+      "name": "ʻEua",
+      "countryIso2": "TO"
+    },
+    {
+      "id": "TR-adana_province",
+      "name": "Adana Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-ad_yaman_province",
+      "name": "Adıyaman Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-afyonkarahisar_province",
+      "name": "Afyonkarahisar Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-aksaray_province",
+      "name": "Aksaray Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-amasya_province",
+      "name": "Amasya Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-ankara_province",
+      "name": "Ankara Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-antalya_province",
+      "name": "Antalya Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-ardahan_province",
+      "name": "Ardahan Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-artvin_province",
+      "name": "Artvin Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-ayd_n_province",
+      "name": "Aydın Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-agr_province",
+      "name": "Ağrı Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bal_kesir_province",
+      "name": "Balıkesir Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bart_n_province",
+      "name": "Bartın Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-batman_province",
+      "name": "Batman Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bayburt_province",
+      "name": "Bayburt Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bilecik_province",
+      "name": "Bilecik Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bingol_province",
+      "name": "Bingöl Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bitlis_province",
+      "name": "Bitlis Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bolu_province",
+      "name": "Bolu Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-burdur_province",
+      "name": "Burdur Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-bursa_province",
+      "name": "Bursa Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-denizli_province",
+      "name": "Denizli Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-diyarbak_r_province",
+      "name": "Diyarbakır Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-duzce_province",
+      "name": "Düzce Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-edirne_province",
+      "name": "Edirne Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-elaz_g_province",
+      "name": "Elazığ Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-erzincan_province",
+      "name": "Erzincan Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-erzurum_province",
+      "name": "Erzurum Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-eskisehir_province",
+      "name": "Eskişehir Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-gaziantep_province",
+      "name": "Gaziantep Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-giresun_province",
+      "name": "Giresun Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-gumushane_province",
+      "name": "Gümüşhane Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-hakkari_province",
+      "name": "Hakkâri Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-hatay_province",
+      "name": "Hatay Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-isparta_province",
+      "name": "Isparta Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-istanbul_province",
+      "name": "Istanbul Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-igd_r_province",
+      "name": "Iğdır Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kahramanmaras_province",
+      "name": "Kahramanmaraş Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-karabuk_province",
+      "name": "Karabük Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-karaman_province",
+      "name": "Karaman Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kars_province",
+      "name": "Kars Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kastamonu_province",
+      "name": "Kastamonu Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kayseri_province",
+      "name": "Kayseri Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kilis_province",
+      "name": "Kilis Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kocaeli_province",
+      "name": "Kocaeli Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-konya_province",
+      "name": "Konya Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-kutahya_province",
+      "name": "Kütahya Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-k_rklareli_province",
+      "name": "Kırklareli Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-k_r_kkale_province",
+      "name": "Kırıkkale Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-k_rsehir_province",
+      "name": "Kırşehir Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-malatya_province",
+      "name": "Malatya Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-manisa_province",
+      "name": "Manisa Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-mardin_province",
+      "name": "Mardin Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-mersin_province",
+      "name": "Mersin Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-mugla_province",
+      "name": "Muğla Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-mus_province",
+      "name": "Muş Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-nevsehir_province",
+      "name": "Nevşehir Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-nigde_province",
+      "name": "Niğde Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-ordu_province",
+      "name": "Ordu Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-osmaniye_province",
+      "name": "Osmaniye Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-rize_province",
+      "name": "Rize Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-sakarya_province",
+      "name": "Sakarya Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-samsun_province",
+      "name": "Samsun Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-siirt_province",
+      "name": "Siirt Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-sinop_province",
+      "name": "Sinop Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-sivas_province",
+      "name": "Sivas Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-tekirdag_province",
+      "name": "Tekirdağ Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-tokat_province",
+      "name": "Tokat Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-trabzon_province",
+      "name": "Trabzon Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-tunceli_province",
+      "name": "Tunceli Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-usak_province",
+      "name": "Uşak Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-van_province",
+      "name": "Van Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-yalova_province",
+      "name": "Yalova Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-yozgat_province",
+      "name": "Yozgat Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-zonguldak_province",
+      "name": "Zonguldak Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-canakkale_province",
+      "name": "Çanakkale Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-cank_r_province",
+      "name": "Çankırı Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-corum_province",
+      "name": "Çorum Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-izmir_province",
+      "name": "İzmir Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-sanl_urfa_province",
+      "name": "Şanlıurfa Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TR-s_rnak_province",
+      "name": "Şırnak Province",
+      "countryIso2": "TR"
+    },
+    {
+      "id": "TT-arima",
+      "name": "Arima",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-chaguanas",
+      "name": "Chaguanas",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-couva_tabaquite_talparo_regional_corporation",
+      "name": "Couva-Tabaquite-Talparo Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-diego_martin_regional_corporation",
+      "name": "Diego Martin Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-eastern_tobago",
+      "name": "Eastern Tobago",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-penal_debe_regional_corporation",
+      "name": "Penal-Debe Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-point_fortin",
+      "name": "Point Fortin",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-port_of_spain",
+      "name": "Port of Spain",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-princes_town_regional_corporation",
+      "name": "Princes Town Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-rio_claro_mayaro_regional_corporation",
+      "name": "Rio Claro-Mayaro Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-san_fernando",
+      "name": "San Fernando",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-san_juan_laventille_regional_corporation",
+      "name": "San Juan-Laventille Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-sangre_grande_regional_corporation",
+      "name": "Sangre Grande Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-siparia_regional_corporation",
+      "name": "Siparia Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-tunapuna_piarco_regional_corporation",
+      "name": "Tunapuna-Piarco Regional Corporation",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TT-western_tobago",
+      "name": "Western Tobago",
+      "countryIso2": "TT"
+    },
+    {
+      "id": "TV-funafuti",
+      "name": "Funafuti",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-nanumanga",
+      "name": "Nanumanga",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-nanumea",
+      "name": "Nanumea",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-niutao_island_council",
+      "name": "Niutao Island Council",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-nui",
+      "name": "Nui",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-nukufetau",
+      "name": "Nukufetau",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-nukulaelae",
+      "name": "Nukulaelae",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TV-vaitupu",
+      "name": "Vaitupu",
+      "countryIso2": "TV"
+    },
+    {
+      "id": "TW-changhua_county",
+      "name": "Changhua County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-chiayi_city",
+      "name": "Chiayi City",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-chiayi_county",
+      "name": "Chiayi County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-hsinchu",
+      "name": "Hsinchu",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-hsinchu_county",
+      "name": "Hsinchu County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-hualien_county",
+      "name": "Hualien County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-kaohsiung",
+      "name": "Kaohsiung",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-kaohsiung_county",
+      "name": "Kaohsiung County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-kinmen",
+      "name": "Kinmen",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-lienchiang_county",
+      "name": "Lienchiang County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-miaoli_county",
+      "name": "Miaoli County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-nantou_county",
+      "name": "Nantou County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-penghu_county",
+      "name": "Penghu County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-pingtung_county",
+      "name": "Pingtung County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-taichung",
+      "name": "Taichung",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-taichung_county",
+      "name": "Taichung County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-tainan",
+      "name": "Tainan",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-tainan_county",
+      "name": "Tainan County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-taipei",
+      "name": "Taipei",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-taitung_county",
+      "name": "Taitung County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-taoyuan_city",
+      "name": "Taoyuan City",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-yilan_county",
+      "name": "Yilan County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TW-yunlin_county",
+      "name": "Yunlin County",
+      "countryIso2": "TW"
+    },
+    {
+      "id": "TZ-arusha_region",
+      "name": "Arusha Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-dar_es_salaam_region",
+      "name": "Dar es Salaam Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-dodoma_region",
+      "name": "Dodoma Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-geita_region",
+      "name": "Geita Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-iringa_region",
+      "name": "Iringa Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-kagera_region",
+      "name": "Kagera Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-katavi_region",
+      "name": "Katavi Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-kigoma_region",
+      "name": "Kigoma Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-kilimanjaro_region",
+      "name": "Kilimanjaro Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-lindi_region",
+      "name": "Lindi Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-manyara_region",
+      "name": "Manyara Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-mara_region",
+      "name": "Mara Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-morogoro_region",
+      "name": "Morogoro Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-mtwara_region",
+      "name": "Mtwara Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-mwanza_region",
+      "name": "Mwanza Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-njombe_region",
+      "name": "Njombe Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-north_pemba_region",
+      "name": "North Pemba Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-pwani_region",
+      "name": "Pwani Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-rukwa_region",
+      "name": "Rukwa Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-ruvuma_region",
+      "name": "Ruvuma Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-shinyanga_region",
+      "name": "Shinyanga Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-simiyu_region",
+      "name": "Simiyu Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-singida_region",
+      "name": "Singida Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-south_pemba_region",
+      "name": "South Pemba Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-tabora_region",
+      "name": "Tabora Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-tanga_region",
+      "name": "Tanga Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-zanzibar_central_south_region",
+      "name": "Zanzibar Central/South Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-zanzibar_north_region",
+      "name": "Zanzibar North Region",
+      "countryIso2": "TZ"
+    },
+    {
+      "id": "TZ-zanzibar_urban_west_region",
+      "name": "Zanzibar Urban/West Region",
+      "countryIso2": "TZ"
+    }
+  ]
+}

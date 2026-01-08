@@ -1,0 +1,6748 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AR",
+  "cities": [
+    {
+      "id": "AR-santa_cruz_province-28_de_noviembre",
+      "name": "28 de Noviembre",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-abra_pampa",
+      "name": "Abra Pampa",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-achiras",
+      "name": "Achiras",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-adelia_maria",
+      "name": "Adelia María",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-agua_de_oro",
+      "name": "Agua de Oro",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-aguilares",
+      "name": "Aguilares",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-alba_posse",
+      "name": "Alba Posse",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-albardon",
+      "name": "Albardón",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-aldea_san_antonio",
+      "name": "Aldea San Antonio",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-alderetes",
+      "name": "Alderetes",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-alejandro_roca",
+      "name": "Alejandro Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-alejo_ledesma",
+      "name": "Alejo Ledesma",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-allen",
+      "name": "Allen",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-almafuerte",
+      "name": "Almafuerte",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-almafuerte",
+      "name": "Almafuerte",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-alpachiri",
+      "name": "Alpachiri",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-alta_gracia",
+      "name": "Alta Gracia",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-alta_italia",
+      "name": "Alta Italia",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-alto_rio_senguer",
+      "name": "Alto Río Senguer",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-altos_de_chipion",
+      "name": "Altos de Chipión",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-alumine",
+      "name": "Aluminé",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-alvear",
+      "name": "Alvear",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-ancasti",
+      "name": "Ancasti",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-andacollo",
+      "name": "Andacollo",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-andalgala",
+      "name": "Andalgalá",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-anguil",
+      "name": "Anguil",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-antofagasta_de_la_sierra",
+      "name": "Antofagasta de la Sierra",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-apolinario_saravia",
+      "name": "Apolinario Saravia",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-aranguren",
+      "name": "Aranguren",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-arata",
+      "name": "Arata",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-arauco",
+      "name": "Arauco",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-arias",
+      "name": "Arias",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-aristobulo_del_valle",
+      "name": "Aristóbulo del Valle",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-armstrong",
+      "name": "Armstrong",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-arroyito",
+      "name": "Arroyito",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-arroyo_cabral",
+      "name": "Arroyo Cabral",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-arroyo_del_medio",
+      "name": "Arroyo del Medio",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-arroyo_seco",
+      "name": "Arroyo Seco",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-arrufo",
+      "name": "Arrufó",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-avellaneda",
+      "name": "Avellaneda",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-avia_terai",
+      "name": "Aviá Terai",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-azara",
+      "name": "Azara",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-anatuya",
+      "name": "Añatuya",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-anelo",
+      "name": "Añelo",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-balnearia",
+      "name": "Balnearia",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-balvanera",
+      "name": "Balvanera",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-barracas",
+      "name": "Barracas",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-barrancas",
+      "name": "Barrancas",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-barranqueras",
+      "name": "Barranqueras",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-basail",
+      "name": "Basail",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-belgrano",
+      "name": "Belgrano",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-bell_ville",
+      "name": "Bell Ville",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-bella_italia",
+      "name": "Bella Italia",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-bella_vista",
+      "name": "Bella Vista",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-beltran",
+      "name": "Beltrán",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-bernardo_de_irigoyen",
+      "name": "Bernardo de Irigoyen",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-bernardo_larroude",
+      "name": "Bernardo Larroudé",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-bernasconi",
+      "name": "Bernasconi",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-berrotaran",
+      "name": "Berrotarán",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-beron_de_astrada",
+      "name": "Berón de Astrada",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-boedo",
+      "name": "Boedo",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-bonpland",
+      "name": "Bonpland",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-bonpland",
+      "name": "Bonpland",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-bovril",
+      "name": "Bovril",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-brinkmann",
+      "name": "Brinkmann",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-buchardo",
+      "name": "Buchardo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-buena_esperanza",
+      "name": "Buena Esperanza",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-burruyacu",
+      "name": "Burruyacú",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-buta_ranquil",
+      "name": "Buta Ranquil",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-cachi",
+      "name": "Cachí",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-cafayate",
+      "name": "Cafayate",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-caimancito",
+      "name": "Caimancito",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-calchaqui",
+      "name": "Calchaquí",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-caleta_olivia",
+      "name": "Caleta Olivia",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-caleufu",
+      "name": "Caleufú",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-calilegua",
+      "name": "Calilegua",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-calingasta",
+      "name": "Calingasta",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-camarones",
+      "name": "Camarones",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-camilo_aldao",
+      "name": "Camilo Aldao",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-campo_gallo",
+      "name": "Campo Gallo",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-campo_grande",
+      "name": "Campo Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-campo_largo",
+      "name": "Campo Largo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-campo_quijano",
+      "name": "Campo Quijano",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-campo_ramon",
+      "name": "Campo Ramón",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-campo_viera",
+      "name": "Campo Viera",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-canals",
+      "name": "Canals",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-candelaria",
+      "name": "Candelaria",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-candelaria",
+      "name": "Candelaria",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-capayan",
+      "name": "Capayán",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-capilla_del_monte",
+      "name": "Capilla del Monte",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-capiovi",
+      "name": "Capioví",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-capitan_bermudez",
+      "name": "Capitán Bermúdez",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-capitan_solari",
+      "name": "Capitán Solari",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-caraguatay",
+      "name": "Caraguatay",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-carcarana",
+      "name": "Carcarañá",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-carnerillo",
+      "name": "Carnerillo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-carrilobo",
+      "name": "Carrilobo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-caseros",
+      "name": "Caseros",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-casilda",
+      "name": "Casilda",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-castelli",
+      "name": "Castelli",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-castro_barros",
+      "name": "Castro Barros",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-catriel",
+      "name": "Catriel",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-catrilo",
+      "name": "Catriló",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-caucete",
+      "name": "Caucete",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cavanagh",
+      "name": "Cavanagh",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-canada_de_gomez",
+      "name": "Cañada de Gómez",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-canada_de_luque",
+      "name": "Cañada de Luque",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-ceibas",
+      "name": "Ceibas",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-centenario",
+      "name": "Centenario",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-ceres",
+      "name": "Ceres",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-cerro_azul",
+      "name": "Cerro Azul",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-cerro_cora",
+      "name": "Cerro Corá",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-cervantes",
+      "name": "Cervantes",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-chajari",
+      "name": "Chajarí",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-chamical",
+      "name": "Chamical",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-charadai",
+      "name": "Charadai",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-charata",
+      "name": "Charata",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-charras",
+      "name": "Charras",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-chavarria",
+      "name": "Chavarría",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-chazon",
+      "name": "Chazón",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-chanar_ladeado",
+      "name": "Chañar Ladeado",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-chichinales",
+      "name": "Chichinales",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-chicoana",
+      "name": "Chicoana",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-chilecito",
+      "name": "Chilecito",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-chimbas",
+      "name": "Chimbas",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-chimpay",
+      "name": "Chimpay",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-choele_choel",
+      "name": "Choele Choel",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-chorotis",
+      "name": "Chorotis",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-chos_malal",
+      "name": "Chos Malal",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-ciervo_petiso",
+      "name": "Ciervo Petiso",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-cinco_saltos",
+      "name": "Cinco Saltos",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cintra",
+      "name": "Cintra",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-cipolletti",
+      "name": "Cipolletti",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-clodomira",
+      "name": "Clodomira",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-clorinda",
+      "name": "Clorinda",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-colegiales",
+      "name": "Colegiales",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-colonia_aurora",
+      "name": "Colonia Aurora",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-colonia_baron",
+      "name": "Colonia Barón",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-colonia_benitez",
+      "name": "Colonia Benítez",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-colonia_dora",
+      "name": "Colonia Dora",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-colonia_elisa",
+      "name": "Colonia Elisa",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-colonia_elia",
+      "name": "Colonia Elía",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-colonia_la_tordilla",
+      "name": "Colonia La Tordilla",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-colonia_san_bartolome",
+      "name": "Colonia San Bartolomé",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-colonias_unidas",
+      "name": "Colonias Unidas",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-colon",
+      "name": "Colón",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-comallo",
+      "name": "Comallo",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-comandante_fontana",
+      "name": "Comandante Fontana",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-comandante_luis_piedra_buena",
+      "name": "Comandante Luis Piedra Buena",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-comodoro_rivadavia",
+      "name": "Comodoro Rivadavia",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-concaran",
+      "name": "Concarán",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-concepcion",
+      "name": "Concepción",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-concepcion_de_la_sierra",
+      "name": "Concepción de la Sierra",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-concepcion_del_bermejo",
+      "name": "Concepción del Bermejo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-concepcion_del_uruguay",
+      "name": "Concepción del Uruguay",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-concordia",
+      "name": "Concordia",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-conscripto_bernardi",
+      "name": "Conscripto Bernardi",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-contraalmirante_cordero",
+      "name": "Contraalmirante Cordero",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-coronda",
+      "name": "Coronda",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-coronel_baigorria",
+      "name": "Coronel Baigorria",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-coronel_belisle",
+      "name": "Coronel Belisle",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-coronel_du_graty",
+      "name": "Coronel Du Graty",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-coronel_moldes",
+      "name": "Coronel Moldes",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-corral_de_bustos",
+      "name": "Corral de Bustos",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-corralito",
+      "name": "Corralito",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-corrientes",
+      "name": "Corrientes",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-corzuela",
+      "name": "Corzuela",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cosquin",
+      "name": "Cosquín",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-costa_sacate",
+      "name": "Costa Sacate",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-cote_lai",
+      "name": "Coté-Lai",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-crespo",
+      "name": "Crespo",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cruz_alta",
+      "name": "Cruz Alta",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-cruz_de_los_milagros",
+      "name": "Cruz de los Milagros",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cruz_del_eje",
+      "name": "Cruz del Eje",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cuesta_blanca",
+      "name": "Cuesta Blanca",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-curuzu_cuatia",
+      "name": "Curuzú Cuatiá",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-cutral_co",
+      "name": "Cutral-Có",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-cordoba",
+      "name": "Córdoba",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-dalmacio_velez_sarsfield",
+      "name": "Dalmacio Vélez Sársfield",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-darwin",
+      "name": "Darwin",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-del_campillo",
+      "name": "Del Campillo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_capital",
+      "name": "Departamento Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_aguirre",
+      "name": "Departamento de Aguirre",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_albardon",
+      "name": "Departamento de Albardón",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_almirante_brown",
+      "name": "Departamento de Almirante Brown",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_alumine",
+      "name": "Departamento de Aluminé",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_ambato",
+      "name": "Departamento de Ambato",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_ancasti",
+      "name": "Departamento de Ancasti",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_andalgala",
+      "name": "Departamento de Andalgalá",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_angaco",
+      "name": "Departamento de Angaco",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_anta",
+      "name": "Departamento de Anta",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_antofagasta_de_la_sierra",
+      "name": "Departamento de Antofagasta de la Sierra",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_apostoles",
+      "name": "Departamento de Apóstoles",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-departamento_de_arauco",
+      "name": "Departamento de Arauco",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-departamento_de_avellaneda",
+      "name": "Departamento de Avellaneda",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_anelo",
+      "name": "Departamento de Añelo",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_banda",
+      "name": "Departamento de Banda",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_belgrano",
+      "name": "Departamento de Belgrano",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_bella_vista",
+      "name": "Departamento de Bella Vista",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_bermejo",
+      "name": "Departamento de Bermejo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_beron_de_astrada",
+      "name": "Departamento de Berón de Astrada",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_biedma",
+      "name": "Departamento de Biedma",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_burruyacu",
+      "name": "Departamento de Burruyacú",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_cainguas",
+      "name": "Departamento de Cainguás",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_calamuchita",
+      "name": "Departamento de Calamuchita",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-departamento_de_caleu_caleu",
+      "name": "Departamento de Caleu-Caleu",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_calingasta",
+      "name": "Departamento de Calingasta",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_candelaria",
+      "name": "Departamento de Candelaria",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_capayan",
+      "name": "Departamento de Capayán",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_capital",
+      "name": "Departamento de Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_capital",
+      "name": "Departamento de Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_capital",
+      "name": "Departamento de Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_capital",
+      "name": "Departamento de Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_capital",
+      "name": "Departamento de Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_capital",
+      "name": "Departamento de Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_caseros",
+      "name": "Departamento de Caseros",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_castellanos",
+      "name": "Departamento de Castellanos",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_catan_lil",
+      "name": "Departamento de Catán-Lil",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_caucete",
+      "name": "Departamento de Caucete",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_cerrillos",
+      "name": "Departamento de Cerrillos",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_chicoana",
+      "name": "Departamento de Chicoana",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_chimbas",
+      "name": "Departamento de Chimbas",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_chos_malal",
+      "name": "Departamento de Chos-Malal",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_choya",
+      "name": "Departamento de Choya",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-departamento_de_cochinoca",
+      "name": "Departamento de Cochinoca",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_collon_cura",
+      "name": "Departamento de Collón-Curá",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_colon",
+      "name": "Departamento de Colón",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_comandante_fernandez",
+      "name": "Departamento de Comandante Fernández",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_concepcion",
+      "name": "Departamento de Concepción",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_concepcion_de_la_sierra",
+      "name": "Departamento de Concepción de la Sierra",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_confluencia",
+      "name": "Departamento de Confluencia",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_constitucion",
+      "name": "Departamento de Constitución",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_cruz_alta",
+      "name": "Departamento de Cruz Alta",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_cruz_del_eje",
+      "name": "Departamento de Cruz del Eje",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_curuzu_cuatia",
+      "name": "Departamento de Curuzú Cuatiá",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_cushamen",
+      "name": "Departamento de Cushamen",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-departamento_de_deseado",
+      "name": "Departamento de Deseado",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_doce_de_octubre",
+      "name": "Departamento de Doce de Octubre",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_dos_de_abril",
+      "name": "Departamento de Dos de Abril",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_el_alto",
+      "name": "Departamento de El Alto",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_eldorado",
+      "name": "Departamento de Eldorado",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_empedrado",
+      "name": "Departamento de Empedrado",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_escalante",
+      "name": "Departamento de Escalante",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_esquina",
+      "name": "Departamento de Esquina",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_famailla",
+      "name": "Departamento de Famaillá",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_florentino_ameghino",
+      "name": "Departamento de Florentino Ameghino",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_fray_mamerto_esquiu",
+      "name": "Departamento de Fray Mamerto Esquiú",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_futaleufu",
+      "name": "Departamento de Futaleufú",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_gaiman",
+      "name": "Departamento de Gaimán",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_gastre",
+      "name": "Departamento de Gastre",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_general_alvear",
+      "name": "Departamento de General Alvear",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_general_alvear",
+      "name": "Departamento de General Alvear",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_general_donovan",
+      "name": "Departamento de General Donovan",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_general_guemes",
+      "name": "Departamento de General Güemes",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_general_guemes",
+      "name": "Departamento de General Güemes",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-departamento_de_general_lamadrid",
+      "name": "Departamento de General Lamadrid",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_general_manuel_belgrano",
+      "name": "Departamento de General Manuel Belgrano",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_general_paz",
+      "name": "Departamento de General Paz",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_general_roca",
+      "name": "Departamento de General Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_general_san_martin",
+      "name": "Departamento de General San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_godoy_cruz",
+      "name": "Departamento de Godoy Cruz",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_goya",
+      "name": "Departamento de Goya",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_graneros",
+      "name": "Departamento de Graneros",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_guachipas",
+      "name": "Departamento de Guachipas",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-departamento_de_gualeguaychu",
+      "name": "Departamento de Gualeguaychú",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_guarani",
+      "name": "Departamento de Guaraní",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_guasayan",
+      "name": "Departamento de Guasayán",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_guaymallen",
+      "name": "Departamento de Guaymallén",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-departamento_de_guer_aike",
+      "name": "Departamento de Güer Aike",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_iglesia",
+      "name": "Departamento de Iglesia",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_iguazu",
+      "name": "Departamento de Iguazú",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_independencia",
+      "name": "Departamento de Independencia",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-departamento_de_independencia",
+      "name": "Departamento de Independencia",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_iruya",
+      "name": "Departamento de Iruya",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_itati",
+      "name": "Departamento de Itatí",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_ituzaingo",
+      "name": "Departamento de Ituzaingó",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_juarez_celman",
+      "name": "Departamento de Juárez Celman",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_jachal",
+      "name": "Departamento de Jáchal",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_la_capital",
+      "name": "Departamento de La Capital",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_la_cocha",
+      "name": "Departamento de La Cocha",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_la_paz",
+      "name": "Departamento de La Paz",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_la_paz",
+      "name": "Departamento de La Paz",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_la_poma",
+      "name": "Departamento de La Poma",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_la_vina",
+      "name": "Departamento de La Viña",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-departamento_de_lago_argentino",
+      "name": "Departamento de Lago Argentino",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_languineo",
+      "name": "Departamento de Languiñeo",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_las_heras",
+      "name": "Departamento de Las Heras",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_lavalle",
+      "name": "Departamento de Lavalle",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_lavalle",
+      "name": "Departamento de Lavalle",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_leandro_n_alem",
+      "name": "Departamento de Leandro N. Alem",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_libertad",
+      "name": "Departamento de Libertad",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_libertador_general_san_martin",
+      "name": "Departamento de Libertador General San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_loreto",
+      "name": "Departamento de Loreto",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_los_andes",
+      "name": "Departamento de Los Andes",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_lujan",
+      "name": "Departamento de Luján",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_lules",
+      "name": "Departamento de Lules",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_lacar",
+      "name": "Departamento de Lácar",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-departamento_de_magallanes",
+      "name": "Departamento de Magallanes",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_maipu",
+      "name": "Departamento de Maipú",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_maipu",
+      "name": "Departamento de Maipú",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_malargue",
+      "name": "Departamento de Malargüe",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_marcos_juarez",
+      "name": "Departamento de Marcos Juárez",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_mburucuya",
+      "name": "Departamento de Mburucuyá",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_mercedes",
+      "name": "Departamento de Mercedes",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_metan",
+      "name": "Departamento de Metán",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_minas",
+      "name": "Departamento de Minas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_minas",
+      "name": "Departamento de Minas",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_monte_caseros",
+      "name": "Departamento de Monte Caseros",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_montecarlo",
+      "name": "Departamento de Montecarlo",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_monteros",
+      "name": "Departamento de Monteros",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_moreno",
+      "name": "Departamento de Moreno",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_martires",
+      "name": "Departamento de Mártires",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_nueve_de_julio",
+      "name": "Departamento de Nueve de Julio",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_nueve_de_julio",
+      "name": "Departamento de Nueve de Julio",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_nueve_de_julio",
+      "name": "Departamento de Nueve de Julio",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_obera",
+      "name": "Departamento de Oberá",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_o_higgins",
+      "name": "Departamento de O’Higgins",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-departamento_de_parana",
+      "name": "Departamento de Paraná",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_paso_de_indios",
+      "name": "Departamento de Paso de Indios",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_paso_de_los_libres",
+      "name": "Departamento de Paso de los Libres",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-departamento_de_pilcomayo",
+      "name": "Departamento de Pilcomayo",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_poman",
+      "name": "Departamento de Pomán",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_presidencia_de_la_plaza",
+      "name": "Departamento de Presidencia de la Plaza",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_presidente_roque_saenz_pena",
+      "name": "Departamento de Presidente Roque Sáenz Peña",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_quitilipi",
+      "name": "Departamento de Quitilipi",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_rawson",
+      "name": "Departamento de Rawson",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_rawson",
+      "name": "Departamento de Rawson",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-departamento_de_rinconada",
+      "name": "Departamento de Rinconada",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_rivadavia",
+      "name": "Departamento de Rivadavia",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_rivadavia",
+      "name": "Departamento de Rivadavia",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_rivadavia",
+      "name": "Departamento de Rivadavia",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_robles",
+      "name": "Departamento de Robles",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_rosario_de_la_frontera",
+      "name": "Departamento de Rosario de la Frontera",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_rosario_de_lerma",
+      "name": "Departamento de Rosario de Lerma",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-departamento_de_rio_chico",
+      "name": "Departamento de Río Chico",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_rio_chico",
+      "name": "Departamento de Río Chico",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_rio_cuarto",
+      "name": "Departamento de Río Cuarto",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_rio_hondo",
+      "name": "Departamento de Río Hondo",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_rio_primero",
+      "name": "Departamento de Río Primero",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_rio_seco",
+      "name": "Departamento de Río Seco",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_rio_segundo",
+      "name": "Departamento de Río Segundo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_rio_senguerr",
+      "name": "Departamento de Río Senguerr",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_saladas",
+      "name": "Departamento de Saladas",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_san_alberto",
+      "name": "Departamento de San Alberto",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_san_carlos",
+      "name": "Departamento de San Carlos",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-departamento_de_san_carlos",
+      "name": "Departamento de San Carlos",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_san_cosme",
+      "name": "Departamento de San Cosme",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_san_cristobal",
+      "name": "Departamento de San Cristóbal",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_san_fernando",
+      "name": "Departamento de San Fernando",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_san_ignacio",
+      "name": "Departamento de San Ignacio",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_san_javier",
+      "name": "Departamento de San Javier",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_san_javier",
+      "name": "Departamento de San Javier",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_san_javier",
+      "name": "Departamento de San Javier",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_san_justo",
+      "name": "Departamento de San Justo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_san_justo",
+      "name": "Departamento de San Justo",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_san_lorenzo",
+      "name": "Departamento de San Lorenzo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_san_lorenzo",
+      "name": "Departamento de San Lorenzo",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_san_luis_del_palmar",
+      "name": "Departamento de San Luis del Palmar",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_san_martin",
+      "name": "Departamento de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_san_martin",
+      "name": "Departamento de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_san_martin",
+      "name": "Departamento de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_san_martin",
+      "name": "Departamento de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_san_martin",
+      "name": "Departamento de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_san_miguel",
+      "name": "Departamento de San Miguel",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_san_pedro",
+      "name": "Departamento de San Pedro",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_san_rafael",
+      "name": "Departamento de San Rafael",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_san_roque",
+      "name": "Departamento de San Roque",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_santa_lucia",
+      "name": "Departamento de Santa Lucía",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_santa_maria",
+      "name": "Departamento de Santa María",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_santa_rosa",
+      "name": "Departamento de Santa Rosa",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_santa_rosa",
+      "name": "Departamento de Santa Rosa",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_santo_tome",
+      "name": "Departamento de Santo Tomé",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_sargento_cabral",
+      "name": "Departamento de Sargento Cabral",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_sarmiento",
+      "name": "Departamento de Sarmiento",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_sarmiento",
+      "name": "Departamento de Sarmiento",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-departamento_de_sarmiento",
+      "name": "Departamento de Sarmiento",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-departamento_de_sauce",
+      "name": "Departamento de Sauce",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_simoca",
+      "name": "Departamento de Simoca",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_sobremonte",
+      "name": "Departamento de Sobremonte",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-departamento_de_tapenaga",
+      "name": "Departamento de Tapenagá",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_tehuelches",
+      "name": "Departamento de Tehuelches",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-departamento_de_telsen",
+      "name": "Departamento de Telsen",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_tinogasta",
+      "name": "Departamento de Tinogasta",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-departamento_de_toay",
+      "name": "Departamento de Toay",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_totoral",
+      "name": "Departamento de Totoral",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_trancas",
+      "name": "Departamento de Trancas",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_tulumba",
+      "name": "Departamento de Tulumba",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-departamento_de_tumbaya",
+      "name": "Departamento de Tumbaya",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_tunuyan",
+      "name": "Departamento de Tunuyán",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-departamento_de_tupungato",
+      "name": "Departamento de Tupungato",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_ullum",
+      "name": "Departamento de Ullúm",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-departamento_de_union",
+      "name": "Departamento de Unión",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-departamento_de_valle_viejo",
+      "name": "Departamento de Valle Viejo",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-departamento_de_veinticinco_de_mayo",
+      "name": "Departamento de Veinticinco de Mayo",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-departamento_de_veinticinco_de_mayo",
+      "name": "Departamento de Veinticinco de Mayo",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-departamento_de_vera",
+      "name": "Departamento de Vera",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-departamento_de_yerba_buena",
+      "name": "Departamento de Yerba Buena",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-departamento_de_zapala",
+      "name": "Departamento de Zapala",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-departamento_de_zonda",
+      "name": "Departamento de Zonda",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-despenaderos",
+      "name": "Despeñaderos",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-devoto",
+      "name": "Devoto",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-dean_funes",
+      "name": "Deán Funes",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-diamante",
+      "name": "Diamante",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-doblas",
+      "name": "Doblas",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-dolavon",
+      "name": "Dolavón",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-dominguez",
+      "name": "Domínguez",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-dos_arroyos",
+      "name": "Dos Arroyos",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-dos_de_mayo",
+      "name": "Dos de Mayo",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-eduardo_castex",
+      "name": "Eduardo Castex",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-el_aguilar",
+      "name": "El Aguilar",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-el_alcazar",
+      "name": "El Alcázar",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-el_aranado",
+      "name": "El Arañado",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-el_bolson",
+      "name": "El Bolsón",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-el_calafate",
+      "name": "El Calafate",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-el_carril",
+      "name": "El Carril",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-el_colorado",
+      "name": "El Colorado",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-el_cuy",
+      "name": "El Cuy",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-el_galpon",
+      "name": "El Galpón",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-el_hoyo",
+      "name": "El Hoyo",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-el_huecu",
+      "name": "El Huecú",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-el_maiten",
+      "name": "El Maitén",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-el_quebrachal",
+      "name": "El Quebrachal",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-el_rodeo",
+      "name": "El Rodeo",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-el_soberbio",
+      "name": "El Soberbio",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-el_trebol",
+      "name": "El Trébol",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-el_tio",
+      "name": "El Tío",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-elena",
+      "name": "Elena",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-embajador_martini",
+      "name": "Embajador Martini",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-embalse",
+      "name": "Embalse",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-embarcacion",
+      "name": "Embarcación",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-empedrado",
+      "name": "Empedrado",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-esperanza",
+      "name": "Esperanza",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-esquel",
+      "name": "Esquel",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-esquina",
+      "name": "Esquina",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-estanislao_del_campo",
+      "name": "Estanislao del Campo",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-etruria",
+      "name": "Etruria",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-famailla",
+      "name": "Famaillá",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-federacion",
+      "name": "Federación",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-federal",
+      "name": "Federal",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-felipe_yofre",
+      "name": "Felipe Yofré",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-fiambala",
+      "name": "Fiambalá",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-firmat",
+      "name": "Firmat",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-florentino_ameghino",
+      "name": "Florentino Ameghino",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-fontana",
+      "name": "Fontana",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-formosa",
+      "name": "Formosa",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-fraile_pintado",
+      "name": "Fraile Pintado",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-fray_luis_a_beltran",
+      "name": "Fray Luis A. Beltrán",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-fray_luis_beltran",
+      "name": "Fray Luis Beltrán",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-funes",
+      "name": "Funes",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-gaiman",
+      "name": "Gaimán",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-gancedo",
+      "name": "Gancedo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-garruchos",
+      "name": "Garruchos",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-garuhape",
+      "name": "Garuhapé",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-garupa",
+      "name": "Garupá",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-gastre",
+      "name": "Gastre",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-gato_colorado",
+      "name": "Gato Colorado",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-general_acha",
+      "name": "General Acha",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-general_alvear",
+      "name": "General Alvear",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-general_baldissera",
+      "name": "General Baldissera",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-general_cabrera",
+      "name": "General Cabrera",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-general_campos",
+      "name": "General Campos",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-general_conesa",
+      "name": "General Conesa",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-general_enrique_godoy",
+      "name": "General Enrique Godoy",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-general_enrique_mosconi",
+      "name": "General Enrique Mosconi",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-general_enrique_mosconi",
+      "name": "General Enrique Mosconi",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-general_fernandez_oro",
+      "name": "General Fernández Oro",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-general_galarza",
+      "name": "General Galarza",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-general_jose_de_san_martin",
+      "name": "General José de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-general_levalle",
+      "name": "General Levalle",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-general_manuel_j_campos",
+      "name": "General Manuel J. Campos",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-general_pico",
+      "name": "General Pico",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-general_pinedo",
+      "name": "General Pinedo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-general_ramirez",
+      "name": "General Ramírez",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-general_roca",
+      "name": "General Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-general_roca",
+      "name": "General Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-general_san_martin",
+      "name": "General San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-general_vedia",
+      "name": "General Vedia",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-gobernador_costa",
+      "name": "Gobernador Costa",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-gobernador_gregores",
+      "name": "Gobernador Gregores",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-gobernador_galvez",
+      "name": "Gobernador Gálvez",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-gobernador_juan_e_martinez",
+      "name": "Gobernador Juan E. Martínez",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-gobernador_mansilla",
+      "name": "Gobernador Mansilla",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-gobernador_roca",
+      "name": "Gobernador Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-gobernador_virasora",
+      "name": "Gobernador Virasora",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-godoy_cruz",
+      "name": "Godoy Cruz",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-goya",
+      "name": "Goya",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-granadero_baigorria",
+      "name": "Granadero Baigorria",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-graneros",
+      "name": "Graneros",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-gualeguay",
+      "name": "Gualeguay",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-gualeguaychu",
+      "name": "Gualeguaychú",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-guarani",
+      "name": "Guaraní",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-guatimozin",
+      "name": "Guatimozín",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-guatrache",
+      "name": "Guatraché",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-galvez",
+      "name": "Gálvez",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-hasenkamp",
+      "name": "Hasenkamp",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-helvecia",
+      "name": "Helvecia",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-herlitzka",
+      "name": "Herlitzka",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-hermoso_campo",
+      "name": "Hermoso Campo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-hernando",
+      "name": "Hernando",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-hernandez",
+      "name": "Hernández",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-herradura",
+      "name": "Herradura",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-herrera",
+      "name": "Herrera",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-hersilia",
+      "name": "Hersilia",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-hoyo_de_epuyen",
+      "name": "Hoyo de Epuyén",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-hualfin",
+      "name": "Hualfín",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-huanchillas",
+      "name": "Huanchillas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-huerta_grande",
+      "name": "Huerta Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-huillapima",
+      "name": "Huillapima",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-huinca_renanco",
+      "name": "Huinca Renancó",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-humahuaca",
+      "name": "Humahuaca",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-ibarreta",
+      "name": "Ibarreta",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-icano",
+      "name": "Icaño",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-idiazabal",
+      "name": "Idiazábal",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-ingeniero_guillermo_n_juarez",
+      "name": "Ingeniero Guillermo N. Juárez",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-ingeniero_jacobacci",
+      "name": "Ingeniero Jacobacci",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-ingeniero_luiggi",
+      "name": "Ingeniero Luiggi",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-ingeniero_luis_a_huergo",
+      "name": "Ingeniero Luis A. Huergo",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-ingenio_la_esperanza",
+      "name": "Ingenio La Esperanza",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-inriville",
+      "name": "Inriville",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-intendente_alvear",
+      "name": "Intendente Alvear",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-iriondo_department",
+      "name": "Iriondo Department",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-isla_verde",
+      "name": "Isla Verde",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-italo",
+      "name": "Italó",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-itati",
+      "name": "Itatí",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-ituzaingo",
+      "name": "Ituzaingó",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-ita_ibate",
+      "name": "Itá Ibaté",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-jacinto_arauz",
+      "name": "Jacinto Arauz",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-james_craik",
+      "name": "James Craik",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-jardin_america",
+      "name": "Jardín América",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-jesus_maria",
+      "name": "Jesús María",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-joaquin_v_gonzalez",
+      "name": "Joaquín V. González",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-jose_de_san_martin",
+      "name": "José de San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-juan_martin_de_pueyrredon",
+      "name": "Juan Martín de Pueyrredón",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-juan_pujol",
+      "name": "Juan Pujol",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-junin_de_los_andes",
+      "name": "Junín de los Andes",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-justiniano_posse",
+      "name": "Justiniano Posse",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-justo_daract",
+      "name": "Justo Daract",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-la_adela",
+      "name": "La Adela",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-la_banda",
+      "name": "La Banda",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-la_caldera",
+      "name": "La Caldera",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_calera",
+      "name": "La Calera",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_carlota",
+      "name": "La Carlota",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_cesira",
+      "name": "La Cesira",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-la_clotilde",
+      "name": "La Clotilde",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-la_cocha",
+      "name": "La Cocha",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-la_criolla",
+      "name": "La Criolla",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-la_cruz",
+      "name": "La Cruz",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_cumbre",
+      "name": "La Cumbre",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-la_eduvigis",
+      "name": "La Eduvigis",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-la_escondida",
+      "name": "La Escondida",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_falda",
+      "name": "La Falda",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_francia",
+      "name": "La Francia",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_granja",
+      "name": "La Granja",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-la_leonesa",
+      "name": "La Leonesa",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-la_maruja",
+      "name": "La Maruja",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-la_mendieta",
+      "name": "La Mendieta",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_para",
+      "name": "La Para",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-la_paz",
+      "name": "La Paz",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-la_playosa",
+      "name": "La Playosa",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-la_puerta_de_san_jose",
+      "name": "La Puerta de San José",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-la_punta",
+      "name": "La Punta",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-la_quiaca",
+      "name": "La Quiaca",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-la_rioja",
+      "name": "La Rioja",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-la_tigra",
+      "name": "La Tigra",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-la_toma",
+      "name": "La Toma",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-la_verde",
+      "name": "La Verde",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-laborde",
+      "name": "Laborde",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-laboulaye",
+      "name": "Laboulaye",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-lago_puelo",
+      "name": "Lago Puelo",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-laguna_larga",
+      "name": "Laguna Larga",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-laguna_limpia",
+      "name": "Laguna Limpia",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-laguna_naick_neck",
+      "name": "Laguna Naick-Neck",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-laguna_paiva",
+      "name": "Laguna Paiva",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-laguna_yema",
+      "name": "Laguna Yema",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-lamarque",
+      "name": "Lamarque",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-lapachito",
+      "name": "Lapachito",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-larroque",
+      "name": "Larroque",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-las_acequias",
+      "name": "Las Acequias",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-las_brenas",
+      "name": "Las Breñas",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-las_coloradas",
+      "name": "Las Coloradas",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-las_garcitas",
+      "name": "Las Garcitas",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-las_heras",
+      "name": "Las Heras",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-las_heras",
+      "name": "Las Heras",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-las_higueras",
+      "name": "Las Higueras",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-las_junturas",
+      "name": "Las Junturas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-las_lajas",
+      "name": "Las Lajas",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-las_lajitas",
+      "name": "Las Lajitas",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-las_lomitas",
+      "name": "Las Lomitas",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-las_ovejas",
+      "name": "Las Ovejas",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-las_parejas",
+      "name": "Las Parejas",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-las_perdices",
+      "name": "Las Perdices",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-las_plumas",
+      "name": "Las Plumas",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-las_rosas",
+      "name": "Las Rosas",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-las_toscas",
+      "name": "Las Toscas",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-las_varas",
+      "name": "Las Varas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-las_varillas",
+      "name": "Las Varillas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-leones",
+      "name": "Leones",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-libertad",
+      "name": "Libertad",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-libertador_general_san_martin",
+      "name": "Libertador General San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-lomas_de_vallejos",
+      "name": "Lomas de Vallejos",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-loncopue",
+      "name": "Loncopué",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-londres",
+      "name": "Londres",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-lonquimay",
+      "name": "Lonquimay",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-loreto",
+      "name": "Loreto",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-loreto",
+      "name": "Loreto",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-los_altos",
+      "name": "Los Altos",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-los_antiguos",
+      "name": "Los Antiguos",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-los_charruas",
+      "name": "Los Charrúas",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-los_cocos",
+      "name": "Los Cocos",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-los_conquistadores",
+      "name": "Los Conquistadores",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-los_condores",
+      "name": "Los Cóndores",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-los_frentones",
+      "name": "Los Frentones",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-los_helechos",
+      "name": "Los Helechos",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-los_juries",
+      "name": "Los Juríes",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-los_laureles",
+      "name": "Los Laureles",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-los_menucos",
+      "name": "Los Menucos",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-los_surgentes",
+      "name": "Los Surgentes",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-los_telares",
+      "name": "Los Telares",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-los_varela",
+      "name": "Los Varela",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-lucas_gonzalez",
+      "name": "Lucas González",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-lujan",
+      "name": "Luján",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-macachin",
+      "name": "Macachín",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-machagai",
+      "name": "Machagai",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-macia",
+      "name": "Maciá",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-maimara",
+      "name": "Maimará",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-mainque",
+      "name": "Mainque",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-makalle",
+      "name": "Makallé",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-malabrigo",
+      "name": "Malabrigo",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-malagueno",
+      "name": "Malagueño",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-malvinas_argentinas",
+      "name": "Malvinas Argentinas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-maquinchao",
+      "name": "Maquinchao",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-marcos_juarez",
+      "name": "Marcos Juárez",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-margarita_belen",
+      "name": "Margarita Belén",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-mariano_i_loza",
+      "name": "Mariano I. Loza",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-mariano_moreno",
+      "name": "Mariano Moreno",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-marull",
+      "name": "Marull",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-mattaldi",
+      "name": "Mattaldi",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-mburucuya",
+      "name": "Mburucuyá",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-melincue",
+      "name": "Melincué",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-mendiolaza",
+      "name": "Mendiolaza",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-mendoza",
+      "name": "Mendoza",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-mercedes",
+      "name": "Mercedes",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-merlo",
+      "name": "Merlo",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-miguel_riglos",
+      "name": "Miguel Riglos",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-mina_clavero",
+      "name": "Mina Clavero",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-miramar",
+      "name": "Miramar",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-mocoreta",
+      "name": "Mocoretá",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-mojon_grande",
+      "name": "Mojón Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-monte_buey",
+      "name": "Monte Buey",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-monte_caseros",
+      "name": "Monte Caseros",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-monte_cristo",
+      "name": "Monte Cristo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-monte_maiz",
+      "name": "Monte Maíz",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-montecarlo",
+      "name": "Montecarlo",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-monteros",
+      "name": "Monteros",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-morrison",
+      "name": "Morrison",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-morteros",
+      "name": "Morteros",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-mutquin",
+      "name": "Mutquín",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-martires",
+      "name": "Mártires",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-napenay",
+      "name": "Napenay",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-naschel",
+      "name": "Naschel",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-neuquen",
+      "name": "Neuquén",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-noetinger",
+      "name": "Noetinger",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-nogoya",
+      "name": "Nogoyá",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-nuestra_senora_del_rosario_de_caa_cati",
+      "name": "Nuestra Señora del Rosario de Caa Catí",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-nueve_de_julio",
+      "name": "Nueve de Julio",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-nueve_de_julio",
+      "name": "Nueve de Julio",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-obera",
+      "name": "Oberá",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-obispo_trejo",
+      "name": "Obispo Trejo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-oliva",
+      "name": "Oliva",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-oncativo",
+      "name": "Oncativo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-ordonez",
+      "name": "Ordóñez",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-oro_verde",
+      "name": "Oro Verde",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-palma_sola",
+      "name": "Palma Sola",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-palmar_grande",
+      "name": "Palmar Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-palo_santo",
+      "name": "Palo Santo",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-palpala",
+      "name": "Palpalá",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-pampa_almiron",
+      "name": "Pampa Almirón",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-pampa_de_los_guanacos",
+      "name": "Pampa de los Guanacos",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-pampa_del_indio",
+      "name": "Pampa del Indio",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-pampa_del_infierno",
+      "name": "Pampa del Infierno",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-panambi",
+      "name": "Panambí",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-parana",
+      "name": "Paraná",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-parera",
+      "name": "Parera",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-pascanas",
+      "name": "Pascanas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-pasco",
+      "name": "Pasco",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-paso_de_la_patria",
+      "name": "Paso de la Patria",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-paso_de_los_libres",
+      "name": "Paso de los Libres",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-pedro_r_fernandez",
+      "name": "Pedro R. Fernández",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-perito_moreno",
+      "name": "Perito Moreno",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-perugorria",
+      "name": "Perugorría",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-picada_gobernador_lopez",
+      "name": "Picada Gobernador López",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-pico_truncado",
+      "name": "Pico Truncado",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-picun_leufu",
+      "name": "Picún Leufú",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-piedra_del_aguila",
+      "name": "Piedra del Águila",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-piedras_blancas",
+      "name": "Piedras Blancas",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-pilar",
+      "name": "Pilar",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-pilcaniyeu",
+      "name": "Pilcaniyeu",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-piquillin",
+      "name": "Piquillín",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-pirane",
+      "name": "Pirané",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-plaza_huincul",
+      "name": "Plaza Huincul",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-plottier",
+      "name": "Plottier",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-pocito",
+      "name": "Pocito",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-poman",
+      "name": "Pomán",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-portena",
+      "name": "Porteña",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-posadas",
+      "name": "Posadas",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-pozo_del_molle",
+      "name": "Pozo del Molle",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-pozo_del_tigre",
+      "name": "Pozo del Tigre",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-presidencia_de_la_plaza",
+      "name": "Presidencia de la Plaza",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-presidencia_roca",
+      "name": "Presidencia Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-presidencia_roque_saenz_pena",
+      "name": "Presidencia Roque Sáenz Peña",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-pronunciamiento",
+      "name": "Pronunciamiento",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-pueblo_libertador",
+      "name": "Pueblo Libertador",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-puerta_de_corral_quemado",
+      "name": "Puerta de Corral Quemado",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-puerto_bermejo",
+      "name": "Puerto Bermejo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-puerto_deseado",
+      "name": "Puerto Deseado",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_eldorado",
+      "name": "Puerto Eldorado",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_esperanza",
+      "name": "Puerto Esperanza",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-puerto_ibicuy",
+      "name": "Puerto Ibicuy",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_iguazu",
+      "name": "Puerto Iguazú",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_leoni",
+      "name": "Puerto Leoni",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_libertad",
+      "name": "Puerto Libertad",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-puerto_madryn",
+      "name": "Puerto Madryn",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_piray",
+      "name": "Puerto Piray",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-puerto_rico",
+      "name": "Puerto Rico",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-puerto_santa_cruz",
+      "name": "Puerto Santa Cruz",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-puerto_tirol",
+      "name": "Puerto Tirol",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-puerto_vilelas",
+      "name": "Puerto Vilelas",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-puerto_yerua",
+      "name": "Puerto Yeruá",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-perez",
+      "name": "Pérez",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-quemu_quemu",
+      "name": "Quemú Quemú",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-quilino",
+      "name": "Quilino",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-quimili",
+      "name": "Quimilí",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-quitilipi",
+      "name": "Quitilipi",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-rada_tilly",
+      "name": "Rada Tilly",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-rafaela",
+      "name": "Rafaela",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-rancul",
+      "name": "Rancul",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-rawson",
+      "name": "Rawson",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-realico",
+      "name": "Realicó",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-reconquista",
+      "name": "Reconquista",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-recreo",
+      "name": "Recreo",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-recreo",
+      "name": "Recreo",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-resistencia",
+      "name": "Resistencia",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-retiro",
+      "name": "Retiro",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-riacho_eh_eh",
+      "name": "Riacho Eh-Eh",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-riachuelo",
+      "name": "Riachuelo",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-roldan",
+      "name": "Roldán",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-rosario",
+      "name": "Rosario",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-rosario_del_tala",
+      "name": "Rosario del Tala",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-rufino",
+      "name": "Rufino",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-ruiz_de_montoya",
+      "name": "Ruiz de Montoya",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-rio_ceballos",
+      "name": "Río Ceballos",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-rio_colorado",
+      "name": "Río Colorado",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-rio_cuarto",
+      "name": "Río Cuarto",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-rio_gallegos",
+      "name": "Río Gallegos",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tierra_del_fuego_province-rio_grande",
+      "name": "Río Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-tierra_del_fuego_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-rio_mayo",
+      "name": "Río Mayo",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-rio_pico",
+      "name": "Río Pico",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-rio_segundo",
+      "name": "Río Segundo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-rio_tercero",
+      "name": "Río Tercero",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-rio_turbio",
+      "name": "Río Turbio",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-sacanta",
+      "name": "Sacanta",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-saladas",
+      "name": "Saladas",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-saldan",
+      "name": "Saldán",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-salsacate",
+      "name": "Salsacate",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-salsipuedes",
+      "name": "Salsipuedes",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-salta",
+      "name": "Salta",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-sampacho",
+      "name": "Sampacho",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-samuhu",
+      "name": "Samuhú",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_agustin",
+      "name": "San Agustín",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-san_agustin_de_valle_fertil",
+      "name": "San Agustín de Valle Fértil",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_antonio_de_litin",
+      "name": "San Antonio de Litín",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-san_antonio_de_los_cobres",
+      "name": "San Antonio de los Cobres",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-san_antonio_oeste",
+      "name": "San Antonio Oeste",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_basilio",
+      "name": "San Basilio",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-san_benito",
+      "name": "San Benito",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-san_bernardo",
+      "name": "San Bernardo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-san_carlos_centro",
+      "name": "San Carlos Centro",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-san_carlos_de_bariloche",
+      "name": "San Carlos de Bariloche",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-san_cosme",
+      "name": "San Cosme",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-san_cristobal",
+      "name": "San Cristóbal",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-san_fernando_del_valle_de_catamarca",
+      "name": "San Fernando del Valle de Catamarca",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-san_francisco_de_laishi",
+      "name": "San Francisco de Laishí",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_francisco_del_chanar",
+      "name": "San Francisco del Chañar",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-san_francisco_del_monte_de_oro",
+      "name": "San Francisco del Monte de Oro",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-san_gustavo",
+      "name": "San Gustavo",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-san_javier",
+      "name": "San Javier",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-san_jorge",
+      "name": "San Jorge",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-san_jose",
+      "name": "San José",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-san_jose_de_feliciano",
+      "name": "San José de Feliciano",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-san_jose_de_jachal",
+      "name": "San José de Jáchal",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-san_jose_de_la_dormida",
+      "name": "San José de la Dormida",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-san_juan",
+      "name": "San Juan",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-san_julian",
+      "name": "San Julián",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-san_justo",
+      "name": "San Justo",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-san_justo",
+      "name": "San Justo",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-san_luis",
+      "name": "San Luis",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-san_luis_del_palmar",
+      "name": "San Luis del Palmar",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-san_martin",
+      "name": "San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-san_martin",
+      "name": "San Martín",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-san_martin_de_los_andes",
+      "name": "San Martín de los Andes",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-san_miguel_de_tucuman",
+      "name": "San Miguel de Tucumán",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-san_pedro",
+      "name": "San Pedro",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-san_pedro",
+      "name": "San Pedro",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-san_pedro_de_jujuy",
+      "name": "San Pedro de Jujuy",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-mendoza-san_rafael",
+      "name": "San Rafael",
+      "countryIso2": "AR",
+      "stateId": "AR-mendoza",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-san_ramon_de_la_nueva_oran",
+      "name": "San Ramón de la Nueva Orán",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-san_salvador",
+      "name": "San Salvador",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-san_salvador_de_jujuy",
+      "name": "San Salvador de Jujuy",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-san_vicente",
+      "name": "San Vicente",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-santa_anita",
+      "name": "Santa Anita",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-santa_clara",
+      "name": "Santa Clara",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-santa_elena",
+      "name": "Santa Elena",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-santa_eufemia",
+      "name": "Santa Eufemia",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-santa_fe",
+      "name": "Santa Fe",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-santa_isabel",
+      "name": "Santa Isabel",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-santa_magdalena",
+      "name": "Santa Magdalena",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-santa_maria",
+      "name": "Santa María",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-santa_maria",
+      "name": "Santa María",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-santa_rosa_de_calamuchita",
+      "name": "Santa Rosa de Calamuchita",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-santa_rosa_de_rio_primero",
+      "name": "Santa Rosa de Río Primero",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-santa_rosa_de_tastil",
+      "name": "Santa Rosa de Tastil",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-santa_rosa_del_conlara",
+      "name": "Santa Rosa del Conlara",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-santa_sylvina",
+      "name": "Santa Sylvina",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-santiago_del_estero",
+      "name": "Santiago del Estero",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-santiago_temple",
+      "name": "Santiago Temple",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-santo_pipo",
+      "name": "Santo Pipó",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-santo_tome",
+      "name": "Santo Tomé",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-santo_tome",
+      "name": "Santo Tomé",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-sarmiento",
+      "name": "Sarmiento",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-sastre",
+      "name": "Sastre",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-saturnino_m_laspiur",
+      "name": "Saturnino M. Laspiur",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-sauce_de_luna",
+      "name": "Sauce de Luna",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-sebastian_elcano",
+      "name": "Sebastián Elcano",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-segui",
+      "name": "Seguí",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-senillosa",
+      "name": "Senillosa",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-serrano",
+      "name": "Serrano",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-serrezuela",
+      "name": "Serrezuela",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-sierra_colorada",
+      "name": "Sierra Colorada",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-sierra_grande",
+      "name": "Sierra Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-simoca",
+      "name": "Simoca",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-sumampa",
+      "name": "Sumampa",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-sunchales",
+      "name": "Sunchales",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-suncho_corral",
+      "name": "Suncho Corral",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-tabossi",
+      "name": "Tabossi",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-taco_pozo",
+      "name": "Taco Pozo",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-tacuarendi",
+      "name": "Tacuarendí",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-tafi_del_valle",
+      "name": "Tafí del Valle",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-tafi_viejo",
+      "name": "Tafí Viejo",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-tancacha",
+      "name": "Tancacha",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-salta_province-tartagal",
+      "name": "Tartagal",
+      "countryIso2": "AR",
+      "stateId": "AR-salta_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-tecka",
+      "name": "Tecka",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-telen",
+      "name": "Telén",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-termas_de_rio_hondo",
+      "name": "Termas de Río Hondo",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-ticino",
+      "name": "Ticino",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-tilcara",
+      "name": "Tilcara",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-tilisarao",
+      "name": "Tilisarao",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-catamarca_province-tinogasta",
+      "name": "Tinogasta",
+      "countryIso2": "AR",
+      "stateId": "AR-catamarca_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-tintina",
+      "name": "Tintina",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-toledo",
+      "name": "Toledo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tierra_del_fuego_province-tolhuin",
+      "name": "Tolhuin",
+      "countryIso2": "AR",
+      "stateId": "AR-tierra_del_fuego_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-tostado",
+      "name": "Tostado",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-totoras",
+      "name": "Totoras",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-trancas",
+      "name": "Trancas",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-trelew",
+      "name": "Trelew",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-trenel",
+      "name": "Trenel",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-tres_capones",
+      "name": "Tres Capones",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-tres_isletas",
+      "name": "Tres Isletas",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chubut_province-trevelin",
+      "name": "Trevelin",
+      "countryIso2": "AR",
+      "stateId": "AR-chubut_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-tio_pujio",
+      "name": "Tío Pujio",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-ubajay",
+      "name": "Ubajay",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-ucacha",
+      "name": "Ucacha",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-union",
+      "name": "Unión",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-unquillo",
+      "name": "Unquillo",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-urdinarrain",
+      "name": "Urdinarrain",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-uriburu",
+      "name": "Uriburu",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-tierra_del_fuego_province-ushuaia",
+      "name": "Ushuaia",
+      "countryIso2": "AR",
+      "stateId": "AR-tierra_del_fuego_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-valcheta",
+      "name": "Valcheta",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-valle_hermoso",
+      "name": "Valle Hermoso",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-veinticinco_de_mayo",
+      "name": "Veinticinco de Mayo",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-veinticinco_de_mayo",
+      "name": "Veinticinco de Mayo",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-venado_tuerto",
+      "name": "Venado Tuerto",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-vera",
+      "name": "Vera",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-viale",
+      "name": "Viale",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-viamonte",
+      "name": "Viamonte",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-victoria",
+      "name": "Victoria",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-victorica",
+      "name": "Victorica",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-vicuna_mackenna",
+      "name": "Vicuña Mackenna",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-viedma",
+      "name": "Viedma",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_allende",
+      "name": "Villa Allende",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_ascasubi",
+      "name": "Villa Ascasubi",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-villa_atamisqui",
+      "name": "Villa Atamisqui",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-villa_basilio_nievas",
+      "name": "Villa Basilio Nievas",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_berna",
+      "name": "Villa Berna",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-villa_berthet",
+      "name": "Villa Berthet",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-villa_bustos",
+      "name": "Villa Bustos",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_carlos_paz",
+      "name": "Villa Carlos Paz",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-villa_canas",
+      "name": "Villa Cañás",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_concepcion_del_tio",
+      "name": "Villa Concepción del Tío",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-villa_constitucion",
+      "name": "Villa Constitución",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_cura_brochero",
+      "name": "Villa Cura Brochero",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_de_soto",
+      "name": "Villa de Soto",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_del_dique",
+      "name": "Villa del Dique",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_del_rosario",
+      "name": "Villa del Rosario",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_del_rosario",
+      "name": "Villa del Rosario",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_del_totoral",
+      "name": "Villa del Totoral",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_dolores",
+      "name": "Villa Dolores",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_elisa",
+      "name": "Villa Elisa",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-villa_escolar",
+      "name": "Villa Escolar",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_general_belgrano",
+      "name": "Villa General Belgrano",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-formosa_province-villa_general_guemes",
+      "name": "Villa General Guemes",
+      "countryIso2": "AR",
+      "stateId": "AR-formosa_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-villa_general_mitre",
+      "name": "Villa General Mitre",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-villa_general_roca",
+      "name": "Villa General Roca",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_giardino",
+      "name": "Villa Giardino",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_hernandarias",
+      "name": "Villa Hernandarias",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_huidobro",
+      "name": "Villa Huidobro",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-villa_la_angostura",
+      "name": "Villa La Angostura",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_las_rosas",
+      "name": "Villa Las Rosas",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-villa_lugano",
+      "name": "Villa Lugano",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_mantero",
+      "name": "Villa Mantero",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_maria",
+      "name": "Villa María",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_maria_grande",
+      "name": "Villa María Grande",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_luis_province-villa_mercedes",
+      "name": "Villa Mercedes",
+      "countryIso2": "AR",
+      "stateId": "AR-san_luis_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-villa_mugueta",
+      "name": "Villa Mugueta",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_nueva",
+      "name": "Villa Nueva",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-villa_ocampo",
+      "name": "Villa Ocampo",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santiago_del_estero_province-villa_ojo_de_agua",
+      "name": "Villa Ojo de Agua",
+      "countryIso2": "AR",
+      "stateId": "AR-santiago_del_estero_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-villa_ortuzar",
+      "name": "Villa Ortúzar",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_paranacito",
+      "name": "Villa Paranacito",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-san_juan_province-villa_paula_de_sarmiento",
+      "name": "Villa Paula de Sarmiento",
+      "countryIso2": "AR",
+      "stateId": "AR-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_reduccion",
+      "name": "Villa Reducción",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-villa_regina",
+      "name": "Villa Regina",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_rumipal",
+      "name": "Villa Rumipal",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-buenos_aires_province-villa_santa_rita",
+      "name": "Villa Santa Rita",
+      "countryIso2": "AR",
+      "stateId": "AR-buenos_aires_province",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_fe_province-villa_trinidad",
+      "name": "Villa Trinidad",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_fe_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_tulumba",
+      "name": "Villa Tulumba",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villa_urquiza",
+      "name": "Villa Urquiza",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-villa_valeria",
+      "name": "Villa Valeria",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-chaco_province-villa_angela",
+      "name": "Villa Ángela",
+      "countryIso2": "AR",
+      "stateId": "AR-chaco_province",
+      "iata": null
+    },
+    {
+      "id": "AR-entre_rios_province-villaguay",
+      "name": "Villaguay",
+      "countryIso2": "AR",
+      "stateId": "AR-entre_rios_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_rioja_province-vinchina",
+      "name": "Vinchina",
+      "countryIso2": "AR",
+      "stateId": "AR-la_rioja_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-vista_alegre",
+      "name": "Vista Alegre",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-misiones_province-wanda",
+      "name": "Wanda",
+      "countryIso2": "AR",
+      "stateId": "AR-misiones_province",
+      "iata": null
+    },
+    {
+      "id": "AR-cordoba_province-wenceslao_escalante",
+      "name": "Wenceslao Escalante",
+      "countryIso2": "AR",
+      "stateId": "AR-cordoba_province",
+      "iata": null
+    },
+    {
+      "id": "AR-la_pampa-winifreda",
+      "name": "Winifreda",
+      "countryIso2": "AR",
+      "stateId": "AR-la_pampa",
+      "iata": null
+    },
+    {
+      "id": "AR-santa_cruz_province-yacimiento_rio_turbio",
+      "name": "Yacimiento Río Turbio",
+      "countryIso2": "AR",
+      "stateId": "AR-santa_cruz_province",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-yapeyu",
+      "name": "Yapeyú",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-corrientes-yataity_calle",
+      "name": "Yataity Calle",
+      "countryIso2": "AR",
+      "stateId": "AR-corrientes",
+      "iata": null
+    },
+    {
+      "id": "AR-tucuman_province-yerba_buena",
+      "name": "Yerba Buena",
+      "countryIso2": "AR",
+      "stateId": "AR-tucuman_province",
+      "iata": null
+    },
+    {
+      "id": "AR-jujuy_province-yuto",
+      "name": "Yuto",
+      "countryIso2": "AR",
+      "stateId": "AR-jujuy_province",
+      "iata": null
+    },
+    {
+      "id": "AR-neuquen_province-zapala",
+      "name": "Zapala",
+      "countryIso2": "AR",
+      "stateId": "AR-neuquen_province",
+      "iata": null
+    },
+    {
+      "id": "AR-rio_negro_province-norquinco",
+      "name": "Ñorquinco",
+      "countryIso2": "AR",
+      "stateId": "AR-rio_negro_province",
+      "iata": null
+    }
+  ]
+}

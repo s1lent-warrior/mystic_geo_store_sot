@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CI",
+  "cities": [
+    {
+      "id": "CI-comoe_district-abengourou",
+      "name": "Abengourou",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-abidjan-abidjan",
+      "name": "Abidjan",
+      "countryIso2": "CI",
+      "stateId": "CI-abidjan",
+      "iata": null
+    },
+    {
+      "id": "CI-abidjan-abobo",
+      "name": "Abobo",
+      "countryIso2": "CI",
+      "stateId": "CI-abidjan",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-aboisso",
+      "name": "Aboisso",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-adiake",
+      "name": "Adiaké",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-adzope",
+      "name": "Adzopé",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-affery",
+      "name": "Affery",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-agboville",
+      "name": "Agboville",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-agnibilekrou",
+      "name": "Agnibilékrou",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-agneby_tiassa",
+      "name": "Agnéby-Tiassa",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-akoupe",
+      "name": "Akoupé",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-abidjan-anyama",
+      "name": "Anyama",
+      "countryIso2": "CI",
+      "stateId": "CI-abidjan",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-arrah",
+      "name": "Arrah",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-ayame",
+      "name": "Ayamé",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-woroba_district-bafing",
+      "name": "Bafing",
+      "countryIso2": "CI",
+      "stateId": "CI-woroba_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-bangolo",
+      "name": "Bangolo",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-biankouma",
+      "name": "Biankouma",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-abidjan-bingerville",
+      "name": "Bingerville",
+      "countryIso2": "CI",
+      "stateId": "CI-abidjan",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-bocanda",
+      "name": "Bocanda",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-zanzan_region-bondoukou",
+      "name": "Bondoukou",
+      "countryIso2": "CI",
+      "stateId": "CI-zanzan_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-bongouanou",
+      "name": "Bongouanou",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-bonoua",
+      "name": "Bonoua",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-botro",
+      "name": "Botro",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-bouafle",
+      "name": "Bouaflé",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-bouake",
+      "name": "Bouaké",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-zanzan_region-bouna",
+      "name": "Bouna",
+      "countryIso2": "CI",
+      "stateId": "CI-zanzan_region",
+      "iata": null
+    },
+    {
+      "id": "CI-zanzan_region-bounkani",
+      "name": "Bounkani",
+      "countryIso2": "CI",
+      "stateId": "CI-zanzan_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-belier",
+      "name": "Bélier",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-beoumi",
+      "name": "Béoumi",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-woroba_district-bere",
+      "name": "Béré",
+      "countryIso2": "CI",
+      "stateId": "CI-woroba_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-cavally",
+      "name": "Cavally",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-dabakala",
+      "name": "Dabakala",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-dabou",
+      "name": "Dabou",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-daloa",
+      "name": "Daloa",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-danane",
+      "name": "Danané",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-daoukro",
+      "name": "Daoukro",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-dimbokro",
+      "name": "Dimbokro",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-divo",
+      "name": "Divo",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-duekoue",
+      "name": "Duekoué",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-denguele_district-folon",
+      "name": "Folon",
+      "countryIso2": "CI",
+      "stateId": "CI-denguele_district",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-gagnoa",
+      "name": "Gagnoa",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-gbeke",
+      "name": "Gbêkê",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-bas_sassandra_district-gbokle",
+      "name": "Gbôklé",
+      "countryIso2": "CI",
+      "stateId": "CI-bas_sassandra_district",
+      "iata": null
+    },
+    {
+      "id": "CI-zanzan_region-gontougo",
+      "name": "Gontougo",
+      "countryIso2": "CI",
+      "stateId": "CI-zanzan_region",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-grand_bassam",
+      "name": "Grand-Bassam",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-grand_lahou",
+      "name": "Grand-Lahou",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-grands_ponts",
+      "name": "Grands-Ponts",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-guiberoua",
+      "name": "Guibéroua",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-guiglo",
+      "name": "Guiglo",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-guemon",
+      "name": "Guémon",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-goh",
+      "name": "Gôh",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-hambol",
+      "name": "Hambol",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-haut_sassandra",
+      "name": "Haut-Sassandra",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-iffou",
+      "name": "Iffou",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-indenie_djuablin",
+      "name": "Indénié-Djuablin",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-issia",
+      "name": "Issia",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    },
+    {
+      "id": "CI-denguele_district-kabadougou",
+      "name": "Kabadougou",
+      "countryIso2": "CI",
+      "stateId": "CI-denguele_district",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-katiola",
+      "name": "Katiola",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-lakota",
+      "name": "Lakota",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-loh_djiboua",
+      "name": "Lôh-Djiboua",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-man",
+      "name": "Man",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-woroba_district-mankono",
+      "name": "Mankono",
+      "countryIso2": "CI",
+      "stateId": "CI-woroba_district",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-marahoue",
+      "name": "Marahoué",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-moronou",
+      "name": "Moronou",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-n_zi",
+      "name": "N'Zi",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-bas_sassandra_district-nawa",
+      "name": "Nawa",
+      "countryIso2": "CI",
+      "stateId": "CI-bas_sassandra_district",
+      "iata": null
+    },
+    {
+      "id": "CI-denguele_district-odienne",
+      "name": "Odienné",
+      "countryIso2": "CI",
+      "stateId": "CI-denguele_district",
+      "iata": null
+    },
+    {
+      "id": "CI-goh_djiboua_district-oume",
+      "name": "Oumé",
+      "countryIso2": "CI",
+      "stateId": "CI-goh_djiboua_district",
+      "iata": null
+    },
+    {
+      "id": "CI-vallee_du_bandama_region-sakassou",
+      "name": "Sakassou",
+      "countryIso2": "CI",
+      "stateId": "CI-vallee_du_bandama_region",
+      "iata": null
+    },
+    {
+      "id": "CI-bas_sassandra_district-san_pedro",
+      "name": "San-Pédro",
+      "countryIso2": "CI",
+      "stateId": "CI-bas_sassandra_district",
+      "iata": null
+    },
+    {
+      "id": "CI-bas_sassandra_district-sassandra",
+      "name": "Sassandra",
+      "countryIso2": "CI",
+      "stateId": "CI-bas_sassandra_district",
+      "iata": null
+    },
+    {
+      "id": "CI-zanzan_region-sinfra",
+      "name": "Sinfra",
+      "countryIso2": "CI",
+      "stateId": "CI-zanzan_region",
+      "iata": null
+    },
+    {
+      "id": "CI-comoe_district-sud_comoe",
+      "name": "Sud-Comoé",
+      "countryIso2": "CI",
+      "stateId": "CI-comoe_district",
+      "iata": null
+    },
+    {
+      "id": "CI-woroba_district-seguela",
+      "name": "Séguéla",
+      "countryIso2": "CI",
+      "stateId": "CI-woroba_district",
+      "iata": null
+    },
+    {
+      "id": "CI-bas_sassandra_district-tabou",
+      "name": "Tabou",
+      "countryIso2": "CI",
+      "stateId": "CI-bas_sassandra_district",
+      "iata": null
+    },
+    {
+      "id": "CI-zanzan_region-tanda",
+      "name": "Tanda",
+      "countryIso2": "CI",
+      "stateId": "CI-zanzan_region",
+      "iata": null
+    },
+    {
+      "id": "CI-lagunes_region-tiassale",
+      "name": "Tiassalé",
+      "countryIso2": "CI",
+      "stateId": "CI-lagunes_region",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-tonkpi",
+      "name": "Tonkpi",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-woroba_district-touba",
+      "name": "Touba",
+      "countryIso2": "CI",
+      "stateId": "CI-woroba_district",
+      "iata": null
+    },
+    {
+      "id": "CI-dix_huit_montagnes-toulepleu_guere",
+      "name": "Toulépleu Gueré",
+      "countryIso2": "CI",
+      "stateId": "CI-dix_huit_montagnes",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-toumodi",
+      "name": "Toumodi",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-vavoua",
+      "name": "Vavoua",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    },
+    {
+      "id": "CI-woroba_district-worodougou",
+      "name": "Worodougou",
+      "countryIso2": "CI",
+      "stateId": "CI-woroba_district",
+      "iata": null
+    },
+    {
+      "id": "CI-lacs_region-yamoussoukro",
+      "name": "Yamoussoukro",
+      "countryIso2": "CI",
+      "stateId": "CI-lacs_region",
+      "iata": null
+    },
+    {
+      "id": "CI-sassandra_marahoue_district-zuenoula",
+      "name": "Zuénoula",
+      "countryIso2": "CI",
+      "stateId": "CI-sassandra_marahoue_district",
+      "iata": null
+    }
+  ]
+}

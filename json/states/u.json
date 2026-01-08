@@ -1,0 +1,2521 @@
+{
+  "schemaVersion": 1,
+  "bucket": "U",
+  "states": [
+    {
+      "id": "AE-abu_dhabi_emirate",
+      "name": "Abu Dhabi Emirate",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "AE-ajman_emirate",
+      "name": "Ajman Emirate",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "AE-dubai",
+      "name": "Dubai",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "AE-fujairah",
+      "name": "Fujairah",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "AE-ras_al_khaimah",
+      "name": "Ras al-Khaimah",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "AE-sharjah_emirate",
+      "name": "Sharjah Emirate",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "AE-umm_al_quwain",
+      "name": "Umm al-Quwain",
+      "countryIso2": "AE"
+    },
+    {
+      "id": "GB-aberdeen",
+      "name": "Aberdeen",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-aberdeenshire",
+      "name": "Aberdeenshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-angus",
+      "name": "Angus",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-antrim",
+      "name": "Antrim",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-antrim_and_newtownabbey",
+      "name": "Antrim and Newtownabbey",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-ards",
+      "name": "Ards",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-ards_and_north_down",
+      "name": "Ards and North Down",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-argyll_and_bute",
+      "name": "Argyll and Bute",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-armagh_city_and_district_council",
+      "name": "Armagh City and District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-armagh_banbridge_and_craigavon",
+      "name": "Armagh, Banbridge and Craigavon",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-ascension_island",
+      "name": "Ascension Island",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-ballymena_borough",
+      "name": "Ballymena Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-ballymoney",
+      "name": "Ballymoney",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-banbridge",
+      "name": "Banbridge",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-barnsley",
+      "name": "Barnsley",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bath_and_north_east_somerset",
+      "name": "Bath and North East Somerset",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bedford",
+      "name": "Bedford",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-belfast_district",
+      "name": "Belfast district",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-birmingham",
+      "name": "Birmingham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-blackburn_with_darwen",
+      "name": "Blackburn with Darwen",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-blackpool",
+      "name": "Blackpool",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-blaenau_gwent_county_borough",
+      "name": "Blaenau Gwent County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bolton",
+      "name": "Bolton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bournemouth",
+      "name": "Bournemouth",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bracknell_forest",
+      "name": "Bracknell Forest",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bradford",
+      "name": "Bradford",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bridgend_county_borough",
+      "name": "Bridgend County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-brighton_and_hove",
+      "name": "Brighton and Hove",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-buckinghamshire",
+      "name": "Buckinghamshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-bury",
+      "name": "Bury",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-caerphilly_county_borough",
+      "name": "Caerphilly County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-calderdale",
+      "name": "Calderdale",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-cambridgeshire",
+      "name": "Cambridgeshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-carmarthenshire",
+      "name": "Carmarthenshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-carrickfergus_borough_council",
+      "name": "Carrickfergus Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-castlereagh",
+      "name": "Castlereagh",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-causeway_coast_and_glens",
+      "name": "Causeway Coast and Glens",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-central_bedfordshire",
+      "name": "Central Bedfordshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-ceredigion",
+      "name": "Ceredigion",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-cheshire_east",
+      "name": "Cheshire East",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-cheshire_west_and_chester",
+      "name": "Cheshire West and Chester",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_and_county_of_cardiff",
+      "name": "City and County of Cardiff",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_and_county_of_swansea",
+      "name": "City and County of Swansea",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_bristol",
+      "name": "City of Bristol",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_derby",
+      "name": "City of Derby",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_kingston_upon_hull",
+      "name": "City of Kingston upon Hull",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_leicester",
+      "name": "City of Leicester",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_london",
+      "name": "City of London",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_nottingham",
+      "name": "City of Nottingham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_peterborough",
+      "name": "City of Peterborough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_plymouth",
+      "name": "City of Plymouth",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_portsmouth",
+      "name": "City of Portsmouth",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_southampton",
+      "name": "City of Southampton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_stoke_on_trent",
+      "name": "City of Stoke-on-Trent",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_sunderland",
+      "name": "City of Sunderland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_westminster",
+      "name": "City of Westminster",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_wolverhampton",
+      "name": "City of Wolverhampton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-city_of_york",
+      "name": "City of York",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-clackmannanshire",
+      "name": "Clackmannanshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-coleraine_borough_council",
+      "name": "Coleraine Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-conwy_county_borough",
+      "name": "Conwy County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-cookstown_district_council",
+      "name": "Cookstown District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-cornwall",
+      "name": "Cornwall",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-county_durham",
+      "name": "County Durham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-coventry",
+      "name": "Coventry",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-craigavon_borough_council",
+      "name": "Craigavon Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-cumbria",
+      "name": "Cumbria",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-darlington",
+      "name": "Darlington",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-denbighshire",
+      "name": "Denbighshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-derbyshire",
+      "name": "Derbyshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-derry_city_council",
+      "name": "Derry City Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-derry_city_and_strabane",
+      "name": "Derry City and Strabane",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-devon",
+      "name": "Devon",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-doncaster",
+      "name": "Doncaster",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-dorset",
+      "name": "Dorset",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-down_district_council",
+      "name": "Down District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-dudley",
+      "name": "Dudley",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-dumfries_and_galloway",
+      "name": "Dumfries and Galloway",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-dundee",
+      "name": "Dundee",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-dungannon_and_south_tyrone_borough_council",
+      "name": "Dungannon and South Tyrone Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-east_ayrshire",
+      "name": "East Ayrshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-east_dunbartonshire",
+      "name": "East Dunbartonshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-east_lothian",
+      "name": "East Lothian",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-east_renfrewshire",
+      "name": "East Renfrewshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-east_riding_of_yorkshire",
+      "name": "East Riding of Yorkshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-east_sussex",
+      "name": "East Sussex",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-edinburgh",
+      "name": "Edinburgh",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-england",
+      "name": "England",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-essex",
+      "name": "Essex",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-falkirk",
+      "name": "Falkirk",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-fermanagh_district_council",
+      "name": "Fermanagh District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-fermanagh_and_omagh",
+      "name": "Fermanagh and Omagh",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-fife",
+      "name": "Fife",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-flintshire",
+      "name": "Flintshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-gateshead",
+      "name": "Gateshead",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-glasgow",
+      "name": "Glasgow",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-gloucestershire",
+      "name": "Gloucestershire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-gwynedd",
+      "name": "Gwynedd",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-halton",
+      "name": "Halton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-hampshire",
+      "name": "Hampshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-hartlepool",
+      "name": "Hartlepool",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-herefordshire",
+      "name": "Herefordshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-hertfordshire",
+      "name": "Hertfordshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-highland",
+      "name": "Highland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-inverclyde",
+      "name": "Inverclyde",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-isle_of_wight",
+      "name": "Isle of Wight",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-isles_of_scilly",
+      "name": "Isles of Scilly",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-kent",
+      "name": "Kent",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-kirklees",
+      "name": "Kirklees",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-knowsley",
+      "name": "Knowsley",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-lancashire",
+      "name": "Lancashire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-larne_borough_council",
+      "name": "Larne Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-leeds",
+      "name": "Leeds",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-leicestershire",
+      "name": "Leicestershire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-limavady_borough_council",
+      "name": "Limavady Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-lincolnshire",
+      "name": "Lincolnshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-lisburn_city_council",
+      "name": "Lisburn City Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-lisburn_and_castlereagh",
+      "name": "Lisburn and Castlereagh",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-liverpool",
+      "name": "Liverpool",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_barking_and_dagenham",
+      "name": "London Borough of Barking and Dagenham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_barnet",
+      "name": "London Borough of Barnet",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_bexley",
+      "name": "London Borough of Bexley",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_brent",
+      "name": "London Borough of Brent",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_bromley",
+      "name": "London Borough of Bromley",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_camden",
+      "name": "London Borough of Camden",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_croydon",
+      "name": "London Borough of Croydon",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_ealing",
+      "name": "London Borough of Ealing",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_enfield",
+      "name": "London Borough of Enfield",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_hackney",
+      "name": "London Borough of Hackney",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_hammersmith_and_fulham",
+      "name": "London Borough of Hammersmith and Fulham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_haringey",
+      "name": "London Borough of Haringey",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_harrow",
+      "name": "London Borough of Harrow",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_havering",
+      "name": "London Borough of Havering",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_hillingdon",
+      "name": "London Borough of Hillingdon",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_hounslow",
+      "name": "London Borough of Hounslow",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_islington",
+      "name": "London Borough of Islington",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_lambeth",
+      "name": "London Borough of Lambeth",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_lewisham",
+      "name": "London Borough of Lewisham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_merton",
+      "name": "London Borough of Merton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_newham",
+      "name": "London Borough of Newham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_redbridge",
+      "name": "London Borough of Redbridge",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_richmond_upon_thames",
+      "name": "London Borough of Richmond upon Thames",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_southwark",
+      "name": "London Borough of Southwark",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_sutton",
+      "name": "London Borough of Sutton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_tower_hamlets",
+      "name": "London Borough of Tower Hamlets",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_waltham_forest",
+      "name": "London Borough of Waltham Forest",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-london_borough_of_wandsworth",
+      "name": "London Borough of Wandsworth",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-magherafelt_district_council",
+      "name": "Magherafelt District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-manchester",
+      "name": "Manchester",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-medway",
+      "name": "Medway",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-merthyr_tydfil_county_borough",
+      "name": "Merthyr Tydfil County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-metropolitan_borough_of_wigan",
+      "name": "Metropolitan Borough of Wigan",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-mid_ulster",
+      "name": "Mid Ulster",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-mid_and_east_antrim",
+      "name": "Mid and East Antrim",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-middlesbrough",
+      "name": "Middlesbrough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-midlothian",
+      "name": "Midlothian",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-milton_keynes",
+      "name": "Milton Keynes",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-monmouthshire",
+      "name": "Monmouthshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-moray",
+      "name": "Moray",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-moyle_district_council",
+      "name": "Moyle District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-neath_port_talbot_county_borough",
+      "name": "Neath Port Talbot County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-newcastle_upon_tyne",
+      "name": "Newcastle upon Tyne",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-newport",
+      "name": "Newport",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-newry_and_mourne_district_council",
+      "name": "Newry and Mourne District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-newry_mourne_and_down",
+      "name": "Newry, Mourne and Down",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-newtownabbey_borough_council",
+      "name": "Newtownabbey Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-norfolk",
+      "name": "Norfolk",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_ayrshire",
+      "name": "North Ayrshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_down_borough_council",
+      "name": "North Down Borough Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_east_lincolnshire",
+      "name": "North East Lincolnshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_lanarkshire",
+      "name": "North Lanarkshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_lincolnshire",
+      "name": "North Lincolnshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_somerset",
+      "name": "North Somerset",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_tyneside",
+      "name": "North Tyneside",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-north_yorkshire",
+      "name": "North Yorkshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-northamptonshire",
+      "name": "Northamptonshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-northern_ireland",
+      "name": "Northern Ireland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-northumberland",
+      "name": "Northumberland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-nottinghamshire",
+      "name": "Nottinghamshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-oldham",
+      "name": "Oldham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-omagh_district_council",
+      "name": "Omagh District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-orkney_islands",
+      "name": "Orkney Islands",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-outer_hebrides",
+      "name": "Outer Hebrides",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-oxfordshire",
+      "name": "Oxfordshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-pembrokeshire",
+      "name": "Pembrokeshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-perth_and_kinross",
+      "name": "Perth and Kinross",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-poole",
+      "name": "Poole",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-powys",
+      "name": "Powys",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-reading",
+      "name": "Reading",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-redcar_and_cleveland",
+      "name": "Redcar and Cleveland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-renfrewshire",
+      "name": "Renfrewshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-rhondda_cynon_taf",
+      "name": "Rhondda Cynon Taf",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-rochdale",
+      "name": "Rochdale",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-rotherham",
+      "name": "Rotherham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-royal_borough_of_greenwich",
+      "name": "Royal Borough of Greenwich",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-royal_borough_of_kensington_and_chelsea",
+      "name": "Royal Borough of Kensington and Chelsea",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-royal_borough_of_kingston_upon_thames",
+      "name": "Royal Borough of Kingston upon Thames",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-rutland",
+      "name": "Rutland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-saint_helena",
+      "name": "Saint Helena",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-salford",
+      "name": "Salford",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-sandwell",
+      "name": "Sandwell",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-scotland",
+      "name": "Scotland",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-scottish_borders",
+      "name": "Scottish Borders",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-sefton",
+      "name": "Sefton",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-sheffield",
+      "name": "Sheffield",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-shetland_islands",
+      "name": "Shetland Islands",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-shropshire",
+      "name": "Shropshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-slough",
+      "name": "Slough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-solihull",
+      "name": "Solihull",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-somerset",
+      "name": "Somerset",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-south_ayrshire",
+      "name": "South Ayrshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-south_gloucestershire",
+      "name": "South Gloucestershire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-south_lanarkshire",
+      "name": "South Lanarkshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-south_tyneside",
+      "name": "South Tyneside",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-southend_on_sea",
+      "name": "Southend-on-Sea",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-st_helens",
+      "name": "St Helens",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-staffordshire",
+      "name": "Staffordshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-stirling",
+      "name": "Stirling",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-stockport",
+      "name": "Stockport",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-stockton_on_tees",
+      "name": "Stockton-on-Tees",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-strabane_district_council",
+      "name": "Strabane District Council",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-suffolk",
+      "name": "Suffolk",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-surrey",
+      "name": "Surrey",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-swindon",
+      "name": "Swindon",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-tameside",
+      "name": "Tameside",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-telford_and_wrekin",
+      "name": "Telford and Wrekin",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-thurrock",
+      "name": "Thurrock",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-torbay",
+      "name": "Torbay",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-torfaen",
+      "name": "Torfaen",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-trafford",
+      "name": "Trafford",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-united_kingdom",
+      "name": "United Kingdom",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-vale_of_glamorgan",
+      "name": "Vale of Glamorgan",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-wakefield",
+      "name": "Wakefield",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-wales",
+      "name": "Wales",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-walsall",
+      "name": "Walsall",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-warrington",
+      "name": "Warrington",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-warwickshire",
+      "name": "Warwickshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-west_berkshire",
+      "name": "West Berkshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-west_dunbartonshire",
+      "name": "West Dunbartonshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-west_lothian",
+      "name": "West Lothian",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-west_sussex",
+      "name": "West Sussex",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-wiltshire",
+      "name": "Wiltshire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-windsor_and_maidenhead",
+      "name": "Windsor and Maidenhead",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-wirral",
+      "name": "Wirral",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-wokingham",
+      "name": "Wokingham",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-worcestershire",
+      "name": "Worcestershire",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "GB-wrexham_county_borough",
+      "name": "Wrexham County Borough",
+      "countryIso2": "GB"
+    },
+    {
+      "id": "UA-autonomous_republic_of_crimea",
+      "name": "Autonomous Republic of Crimea",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-cherkasy_oblast",
+      "name": "Cherkasy Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-chernihiv_oblast",
+      "name": "Chernihiv Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-chernivtsi_oblast",
+      "name": "Chernivtsi Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-dnipropetrovsk_oblast",
+      "name": "Dnipropetrovsk Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-donetsk_oblast",
+      "name": "Donetsk Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-ivano_frankivsk_oblast",
+      "name": "Ivano-Frankivsk Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-kharkiv_oblast",
+      "name": "Kharkiv Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-kherson_oblast",
+      "name": "Kherson Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-khmelnytsky_oblast",
+      "name": "Khmelnytsky Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-kiev",
+      "name": "Kiev",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-kirovohrad_oblast",
+      "name": "Kirovohrad Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-kyiv_oblast",
+      "name": "Kyiv Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-luhansk_oblast",
+      "name": "Luhansk Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-lviv_oblast",
+      "name": "Lviv Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-mykolaiv_oblast",
+      "name": "Mykolaiv Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-odessa_oblast",
+      "name": "Odessa Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-rivne_oblast",
+      "name": "Rivne Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-sumy_oblast",
+      "name": "Sumy Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-ternopil_oblast",
+      "name": "Ternopil Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-vinnytsia_oblast",
+      "name": "Vinnytsia Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-volyn_oblast",
+      "name": "Volyn Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-zakarpattia_oblast",
+      "name": "Zakarpattia Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-zaporizhzhya_oblast",
+      "name": "Zaporizhzhya Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UA-zhytomyr_oblast",
+      "name": "Zhytomyr Oblast",
+      "countryIso2": "UA"
+    },
+    {
+      "id": "UG-abim_district",
+      "name": "Abim District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-adjumani_district",
+      "name": "Adjumani District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-agago_district",
+      "name": "Agago District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-alebtong_district",
+      "name": "Alebtong District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-amolatar_district",
+      "name": "Amolatar District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-amudat_district",
+      "name": "Amudat District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-amuria_district",
+      "name": "Amuria District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-amuru_district",
+      "name": "Amuru District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-apac_district",
+      "name": "Apac District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-arua_district",
+      "name": "Arua District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-budaka_district",
+      "name": "Budaka District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bududa_district",
+      "name": "Bududa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bugiri_district",
+      "name": "Bugiri District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-buhweju_district",
+      "name": "Buhweju District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-buikwe_district",
+      "name": "Buikwe District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bukedea_district",
+      "name": "Bukedea District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bukomansimbi_district",
+      "name": "Bukomansimbi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bukwo_district",
+      "name": "Bukwo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bulambuli_district",
+      "name": "Bulambuli District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-buliisa_district",
+      "name": "Buliisa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bundibugyo_district",
+      "name": "Bundibugyo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bunyangabu_district",
+      "name": "Bunyangabu District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-bushenyi_district",
+      "name": "Bushenyi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-busia_district",
+      "name": "Busia District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-butaleja_district",
+      "name": "Butaleja District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-butambala_district",
+      "name": "Butambala District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-butebo_district",
+      "name": "Butebo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-buvuma_district",
+      "name": "Buvuma District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-buyende_district",
+      "name": "Buyende District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-central_region",
+      "name": "Central Region",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-dokolo_district",
+      "name": "Dokolo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-eastern_region",
+      "name": "Eastern Region",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-gomba_district",
+      "name": "Gomba District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-gulu_district",
+      "name": "Gulu District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-ibanda_district",
+      "name": "Ibanda District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-iganga_district",
+      "name": "Iganga District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-isingiro_district",
+      "name": "Isingiro District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-jinja_district",
+      "name": "Jinja District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kaabong_district",
+      "name": "Kaabong District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kabale_district",
+      "name": "Kabale District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kabarole_district",
+      "name": "Kabarole District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kaberamaido_district",
+      "name": "Kaberamaido District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kagadi_district",
+      "name": "Kagadi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kakumiro_district",
+      "name": "Kakumiro District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kalangala_district",
+      "name": "Kalangala District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kaliro_district",
+      "name": "Kaliro District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kalungu_district",
+      "name": "Kalungu District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kampala_district",
+      "name": "Kampala District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kamuli_district",
+      "name": "Kamuli District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kamwenge_district",
+      "name": "Kamwenge District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kanungu_district",
+      "name": "Kanungu District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kapchorwa_district",
+      "name": "Kapchorwa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kasese_district",
+      "name": "Kasese District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-katakwi_district",
+      "name": "Katakwi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kayunga_district",
+      "name": "Kayunga District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kibaale_district",
+      "name": "Kibaale District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kiboga_district",
+      "name": "Kiboga District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kibuku_district",
+      "name": "Kibuku District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kiruhura_district",
+      "name": "Kiruhura District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kiryandongo_district",
+      "name": "Kiryandongo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kisoro_district",
+      "name": "Kisoro District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kitgum_district",
+      "name": "Kitgum District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-koboko_district",
+      "name": "Koboko District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kole_district",
+      "name": "Kole District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kotido_district",
+      "name": "Kotido District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kumi_district",
+      "name": "Kumi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kween_district",
+      "name": "Kween District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kyankwanzi_district",
+      "name": "Kyankwanzi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kyegegwa_district",
+      "name": "Kyegegwa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kyenjojo_district",
+      "name": "Kyenjojo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-kyotera_district",
+      "name": "Kyotera District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-lamwo_district",
+      "name": "Lamwo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-lira_district",
+      "name": "Lira District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-luuka_district",
+      "name": "Luuka District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-luwero_district",
+      "name": "Luwero District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-lwengo_district",
+      "name": "Lwengo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-lyantonde_district",
+      "name": "Lyantonde District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-manafwa_district",
+      "name": "Manafwa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-maracha_district",
+      "name": "Maracha District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-masaka_district",
+      "name": "Masaka District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-masindi_district",
+      "name": "Masindi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mayuge_district",
+      "name": "Mayuge District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mbale_district",
+      "name": "Mbale District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mbarara_district",
+      "name": "Mbarara District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mitooma_district",
+      "name": "Mitooma District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mityana_district",
+      "name": "Mityana District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-moroto_district",
+      "name": "Moroto District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-moyo_district",
+      "name": "Moyo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mpigi_district",
+      "name": "Mpigi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mubende_district",
+      "name": "Mubende District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-mukono_district",
+      "name": "Mukono District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-nakapiripirit_district",
+      "name": "Nakapiripirit District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-nakaseke_district",
+      "name": "Nakaseke District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-nakasongola_district",
+      "name": "Nakasongola District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-namayingo_district",
+      "name": "Namayingo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-namisindwa_district",
+      "name": "Namisindwa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-namutumba_district",
+      "name": "Namutumba District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-napak_district",
+      "name": "Napak District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-nebbi_district",
+      "name": "Nebbi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-ngora_district",
+      "name": "Ngora District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-northern_region",
+      "name": "Northern Region",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-ntoroko_district",
+      "name": "Ntoroko District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-ntungamo_district",
+      "name": "Ntungamo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-nwoya_district",
+      "name": "Nwoya District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-omoro_district",
+      "name": "Omoro District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-otuke_district",
+      "name": "Otuke District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-oyam_district",
+      "name": "Oyam District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-pader_district",
+      "name": "Pader District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-pakwach_district",
+      "name": "Pakwach District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-pallisa_district",
+      "name": "Pallisa District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-rakai_district",
+      "name": "Rakai District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-rubanda_district",
+      "name": "Rubanda District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-rubirizi_district",
+      "name": "Rubirizi District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-rukiga_district",
+      "name": "Rukiga District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-rukungiri_district",
+      "name": "Rukungiri District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-sembabule_district",
+      "name": "Sembabule District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-serere_district",
+      "name": "Serere District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-sheema_district",
+      "name": "Sheema District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-sironko_district",
+      "name": "Sironko District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-soroti_district",
+      "name": "Soroti District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-tororo_district",
+      "name": "Tororo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-wakiso_district",
+      "name": "Wakiso District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-western_region",
+      "name": "Western Region",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-yumbe_district",
+      "name": "Yumbe District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "UG-zombo_district",
+      "name": "Zombo District",
+      "countryIso2": "UG"
+    },
+    {
+      "id": "US-alabama",
+      "name": "Alabama",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-alaska",
+      "name": "Alaska",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-american_samoa",
+      "name": "American Samoa",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-arizona",
+      "name": "Arizona",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-arkansas",
+      "name": "Arkansas",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-baker_island",
+      "name": "Baker Island",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-california",
+      "name": "California",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-colorado",
+      "name": "Colorado",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-connecticut",
+      "name": "Connecticut",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-delaware",
+      "name": "Delaware",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-district_of_columbia",
+      "name": "District of Columbia",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-florida",
+      "name": "Florida",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-georgia",
+      "name": "Georgia",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-guam",
+      "name": "Guam",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-hawaii",
+      "name": "Hawaii",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-howland_island",
+      "name": "Howland Island",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-idaho",
+      "name": "Idaho",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-illinois",
+      "name": "Illinois",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-indiana",
+      "name": "Indiana",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-iowa",
+      "name": "Iowa",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-jarvis_island",
+      "name": "Jarvis Island",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-johnston_atoll",
+      "name": "Johnston Atoll",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-kansas",
+      "name": "Kansas",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-kentucky",
+      "name": "Kentucky",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-kingman_reef",
+      "name": "Kingman Reef",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-louisiana",
+      "name": "Louisiana",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-maine",
+      "name": "Maine",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-maryland",
+      "name": "Maryland",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-massachusetts",
+      "name": "Massachusetts",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-michigan",
+      "name": "Michigan",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-midway_atoll",
+      "name": "Midway Atoll",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-minnesota",
+      "name": "Minnesota",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-mississippi",
+      "name": "Mississippi",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-missouri",
+      "name": "Missouri",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-montana",
+      "name": "Montana",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-navassa_island",
+      "name": "Navassa Island",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-nebraska",
+      "name": "Nebraska",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-nevada",
+      "name": "Nevada",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-new_hampshire",
+      "name": "New Hampshire",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-new_jersey",
+      "name": "New Jersey",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-new_mexico",
+      "name": "New Mexico",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-new_york",
+      "name": "New York",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-north_carolina",
+      "name": "North Carolina",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-north_dakota",
+      "name": "North Dakota",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-northern_mariana_islands",
+      "name": "Northern Mariana Islands",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-ohio",
+      "name": "Ohio",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-oklahoma",
+      "name": "Oklahoma",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-oregon",
+      "name": "Oregon",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-palmyra_atoll",
+      "name": "Palmyra Atoll",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-pennsylvania",
+      "name": "Pennsylvania",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-puerto_rico",
+      "name": "Puerto Rico",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-rhode_island",
+      "name": "Rhode Island",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-south_carolina",
+      "name": "South Carolina",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-south_dakota",
+      "name": "South Dakota",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-tennessee",
+      "name": "Tennessee",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-texas",
+      "name": "Texas",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-united_states_minor_outlying_islands",
+      "name": "United States Minor Outlying Islands",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-united_states_virgin_islands",
+      "name": "United States Virgin Islands",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-utah",
+      "name": "Utah",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-vermont",
+      "name": "Vermont",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-virginia",
+      "name": "Virginia",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-wake_island",
+      "name": "Wake Island",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-washington",
+      "name": "Washington",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-west_virginia",
+      "name": "West Virginia",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-wisconsin",
+      "name": "Wisconsin",
+      "countryIso2": "US"
+    },
+    {
+      "id": "US-wyoming",
+      "name": "Wyoming",
+      "countryIso2": "US"
+    },
+    {
+      "id": "UY-artigas_department",
+      "name": "Artigas Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-canelones_department",
+      "name": "Canelones Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-cerro_largo_department",
+      "name": "Cerro Largo Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-colonia_department",
+      "name": "Colonia Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-durazno_department",
+      "name": "Durazno Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-flores_department",
+      "name": "Flores Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-florida_department",
+      "name": "Florida Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-lavalleja_department",
+      "name": "Lavalleja Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-maldonado_department",
+      "name": "Maldonado Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-montevideo_department",
+      "name": "Montevideo Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-paysandu_department",
+      "name": "Paysandú Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-rivera_department",
+      "name": "Rivera Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-rocha_department",
+      "name": "Rocha Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-rio_negro_department",
+      "name": "Río Negro Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-salto_department",
+      "name": "Salto Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-san_jose_department",
+      "name": "San José Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-soriano_department",
+      "name": "Soriano Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-tacuarembo_department",
+      "name": "Tacuarembó Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UY-treinta_y_tres_department",
+      "name": "Treinta y Tres Department",
+      "countryIso2": "UY"
+    },
+    {
+      "id": "UZ-andijan_region",
+      "name": "Andijan Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-bukhara_region",
+      "name": "Bukhara Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-fergana_region",
+      "name": "Fergana Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-jizzakh_region",
+      "name": "Jizzakh Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-karakalpakstan",
+      "name": "Karakalpakstan",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-namangan_region",
+      "name": "Namangan Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-navoiy_region",
+      "name": "Navoiy Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-qashqadaryo_region",
+      "name": "Qashqadaryo Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-samarqand_region",
+      "name": "Samarqand Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-sirdaryo_region",
+      "name": "Sirdaryo Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-surxondaryo_region",
+      "name": "Surxondaryo Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-tashkent",
+      "name": "Tashkent",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-tashkent_region",
+      "name": "Tashkent Region",
+      "countryIso2": "UZ"
+    },
+    {
+      "id": "UZ-xorazm_region",
+      "name": "Xorazm Region",
+      "countryIso2": "UZ"
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "FM",
+  "cities": [
+    {
+      "id": "FM-yap_state-colonia",
+      "name": "Colonia",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-dalipebinaw_municipality",
+      "name": "Dalipebinaw Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-eot_municipality",
+      "name": "Eot Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-ettal_municipality",
+      "name": "Ettal Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-fais",
+      "name": "Fais",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-fais_municipality",
+      "name": "Fais Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-fananu_municipality",
+      "name": "Fananu Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-fanapanges_municipality",
+      "name": "Fanapanges Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-fanif_municipality",
+      "name": "Fanif Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-faraulep_municipality",
+      "name": "Faraulep Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-fefen_municipality",
+      "name": "Fefen Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-fonoton_municipality",
+      "name": "Fonoton Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-gagil_municipality",
+      "name": "Gagil Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-gilman_municipality",
+      "name": "Gilman Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-houk_municipality",
+      "name": "Houk Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-kanifay_municipality",
+      "name": "Kanifay Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-kitti_municipality",
+      "name": "Kitti Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-kolonia",
+      "name": "Kolonia",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-kolonia_municipality",
+      "name": "Kolonia Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-kolonia_town",
+      "name": "Kolonia Town",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-kuttu_municipality",
+      "name": "Kuttu Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-lamotrek_municipality",
+      "name": "Lamotrek Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-lekinioch_municipality",
+      "name": "Lekinioch Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-kosrae_state-lelu_municipality",
+      "name": "Lelu Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-kosrae_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-losap_municipality",
+      "name": "Losap Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-maap_municipality",
+      "name": "Maap Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-madolenihm_municipality",
+      "name": "Madolenihm Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-makur_municipality",
+      "name": "Makur Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-kosrae_state-malem_municipality",
+      "name": "Malem Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-kosrae_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-moch_municipality",
+      "name": "Moch Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-mokil_municipality",
+      "name": "Mokil Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-murilo",
+      "name": "Murilo",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-murilo_municipality",
+      "name": "Murilo Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-namoluk_municipality",
+      "name": "Namoluk Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-nema",
+      "name": "Nema",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-nema_municipality",
+      "name": "Nema Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-nett_municipality",
+      "name": "Nett Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-ngatik",
+      "name": "Ngatik",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-ngulu_municipality",
+      "name": "Ngulu Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-nomwin_municipality",
+      "name": "Nomwin Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-nukuoro_municipality",
+      "name": "Nukuoro Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-oneop_municipality",
+      "name": "Oneop Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-onou_municipality",
+      "name": "Onou Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-onoun_municipality",
+      "name": "Onoun Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-paata_tupunion_municipality",
+      "name": "Paata-Tupunion Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-palikir_national_government_center",
+      "name": "Palikir - National Government Center",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-parem_municipality",
+      "name": "Parem Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-piherarh_municipality",
+      "name": "Piherarh Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-piis_emwar_municipality",
+      "name": "Piis-Emwar Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-piis_panewu_municipality",
+      "name": "Piis-Panewu Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-pingelap_municipality",
+      "name": "Pingelap Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-pollap_municipality",
+      "name": "Pollap Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-polowat_municipality",
+      "name": "Polowat Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-pwene_municipality",
+      "name": "Pwene Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-ramanum_municipality",
+      "name": "Ramanum Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-rull_municipality",
+      "name": "Rull Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-rumung_municipality",
+      "name": "Rumung Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-ruo_municipality",
+      "name": "Ruo Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-sapwuahfik_municipality",
+      "name": "Sapwuahfik Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-satawal_municipality",
+      "name": "Satawal Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-satowan_municipality",
+      "name": "Satowan Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-siis_municipality",
+      "name": "Siis Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-sokehs_municipality",
+      "name": "Sokehs Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-ta_municipality",
+      "name": "Ta Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-kosrae_state-tafunsak_municipality",
+      "name": "Tafunsak Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-kosrae_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-tamatam_municipality",
+      "name": "Tamatam Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-kosrae_state-tofol",
+      "name": "Tofol",
+      "countryIso2": "FM",
+      "stateId": "FM-kosrae_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-tolensom_municipality",
+      "name": "Tolensom Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-tomil_municipality",
+      "name": "Tomil Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-tonoas_municipality",
+      "name": "Tonoas Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-pohnpei_state-u_municipality",
+      "name": "U Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-pohnpei_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-udot_fonuweisom_municipality",
+      "name": "Udot-Fonuweisom Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-ulithi_municipality",
+      "name": "Ulithi Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-uman_fonuweisom_municipality",
+      "name": "Uman-Fonuweisom Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-unanu_municipality",
+      "name": "Unanu Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-kosrae_state-utwe_municipality",
+      "name": "Utwe Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-kosrae_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-weloy_municipality",
+      "name": "Weloy Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-weno",
+      "name": "Weno",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-weno_municipality",
+      "name": "Weno Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    },
+    {
+      "id": "FM-yap_state-woleai_municipality",
+      "name": "Woleai Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-yap_state",
+      "iata": null
+    },
+    {
+      "id": "FM-chuuk_state-wonei_municipality",
+      "name": "Wonei Municipality",
+      "countryIso2": "FM",
+      "stateId": "FM-chuuk_state",
+      "iata": null
+    }
+  ]
+}

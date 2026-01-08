@@ -1,0 +1,6230 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ID",
+  "cities": [
+    {
+      "id": "ID-papua-abepura",
+      "name": "Abepura",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-adiwerna",
+      "name": "Adiwerna",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-amahai",
+      "name": "Amahai",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-ambarawa",
+      "name": "Ambarawa",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-ambarita",
+      "name": "Ambarita",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-ambon",
+      "name": "Ambon",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-amlapura",
+      "name": "Amlapura",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-amlapura_city",
+      "name": "Amlapura city",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-amuntai",
+      "name": "Amuntai",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-arjawinangun",
+      "name": "Arjawinangun",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-astanajapura",
+      "name": "Astanajapura",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-atambua",
+      "name": "Atambua",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-babat",
+      "name": "Babat",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-baekrajan",
+      "name": "Baekrajan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-baki",
+      "name": "Baki",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-balaipungut",
+      "name": "Balaipungut",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-balapulang",
+      "name": "Balapulang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-balikpapan",
+      "name": "Balikpapan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-balung",
+      "name": "Balung",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-bambanglipuro",
+      "name": "Bambanglipuro",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-banda_aceh",
+      "name": "Banda Aceh",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-bandar",
+      "name": "Bandar",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-bandar_lampung",
+      "name": "Bandar Lampung",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-bandung",
+      "name": "Bandung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-bangil",
+      "name": "Bangil",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-bangkalan",
+      "name": "Bangkalan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-banjar",
+      "name": "Banjar",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-banjar",
+      "name": "Banjar",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-banjar_wangsian",
+      "name": "Banjar Wangsian",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-banjaran",
+      "name": "Banjaran",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-banjarmasin",
+      "name": "Banjarmasin",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-bantul",
+      "name": "Bantul",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-banyumas",
+      "name": "Banyumas",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-banyuwangi",
+      "name": "Banyuwangi",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-barabai",
+      "name": "Barabai",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-batam",
+      "name": "Batam",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-batang",
+      "name": "Batang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-batu",
+      "name": "Batu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-baturaden",
+      "name": "Baturaden",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-baturaja",
+      "name": "Baturaja",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-bedugul",
+      "name": "Bedugul",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-bejubang_dua",
+      "name": "Bejubang Dua",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-bekasi",
+      "name": "Bekasi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-belawan",
+      "name": "Belawan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-bengkulu",
+      "name": "Bengkulu",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-berastagi",
+      "name": "Berastagi",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-besuki",
+      "name": "Besuki",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-biak",
+      "name": "Biak",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-bima",
+      "name": "Bima",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-binjai",
+      "name": "Binjai",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-bireun",
+      "name": "Bireun",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-blitar",
+      "name": "Blitar",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-blora",
+      "name": "Blora",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-bogor",
+      "name": "Bogor",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-bojonegoro",
+      "name": "Bojonegoro",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-bondowoso",
+      "name": "Bondowoso",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-bontang",
+      "name": "Bontang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-boyolali",
+      "name": "Boyolali",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-boyolangu",
+      "name": "Boyolangu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-buaran",
+      "name": "Buaran",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-buduran",
+      "name": "Buduran",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-bukittinggi",
+      "name": "Bukittinggi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-bulakamba",
+      "name": "Bulakamba",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-candi_prambanan",
+      "name": "Candi Prambanan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-caringin",
+      "name": "Caringin",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-ceper",
+      "name": "Ceper",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-cepu",
+      "name": "Cepu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-ciamis",
+      "name": "Ciamis",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-ciampea",
+      "name": "Ciampea",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cibinong",
+      "name": "Cibinong",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cicurug",
+      "name": "Cicurug",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cikampek",
+      "name": "Cikampek",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cikarang",
+      "name": "Cikarang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cikupa",
+      "name": "Cikupa",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cileungsir",
+      "name": "Cileungsir",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cileunyi",
+      "name": "Cileunyi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cimahi",
+      "name": "Cimahi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-ciputat",
+      "name": "Ciputat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-ciranjang_hilir",
+      "name": "Ciranjang-hilir",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-cirebon",
+      "name": "Cirebon",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-citeureup",
+      "name": "Citeureup",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-city_of_balikpapan",
+      "name": "City of Balikpapan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-colomadu",
+      "name": "Colomadu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-comal",
+      "name": "Comal",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-curug",
+      "name": "Curug",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-curup",
+      "name": "Curup",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-dampit",
+      "name": "Dampit",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-delanggu",
+      "name": "Delanggu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-deli_tua",
+      "name": "Deli Tua",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-demak",
+      "name": "Demak",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-denpasar",
+      "name": "Denpasar",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-depok",
+      "name": "Depok",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-depok",
+      "name": "Depok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-diwek",
+      "name": "Diwek",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-dompu",
+      "name": "Dompu",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-driyorejo",
+      "name": "Driyorejo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-dukuhturi",
+      "name": "Dukuhturi",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-dumai",
+      "name": "Dumai",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-east_halmahera_regency",
+      "name": "East Halmahera Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-ende",
+      "name": "Ende",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-galesong",
+      "name": "Galesong",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-gambiran_satu",
+      "name": "Gambiran Satu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-gampengrejo",
+      "name": "Gampengrejo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-gamping_lor",
+      "name": "Gamping Lor",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-gatak",
+      "name": "Gatak",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-gebog",
+      "name": "Gebog",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-gedangan",
+      "name": "Gedangan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-genteng",
+      "name": "Genteng",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-gili_air",
+      "name": "Gili Air",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-godean",
+      "name": "Godean",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-gombong",
+      "name": "Gombong",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-gongdanglegi_kulon",
+      "name": "Gongdanglegi Kulon",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-gorontalo",
+      "name": "Gorontalo",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-gresik",
+      "name": "Gresik",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-gresik_regency",
+      "name": "Gresik Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-grogol",
+      "name": "Grogol",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-gunung_kendil",
+      "name": "Gunung Kendil",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-gunungsitoli",
+      "name": "Gunungsitoli",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-indramayu",
+      "name": "Indramayu",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-insrom",
+      "name": "Insrom",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-jakarta-jakarta",
+      "name": "Jakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-jakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-jambi_city",
+      "name": "Jambi City",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-jaten",
+      "name": "Jaten",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-jatibarang",
+      "name": "Jatibarang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-jatiroto",
+      "name": "Jatiroto",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-jatiwangi",
+      "name": "Jatiwangi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-jayapura",
+      "name": "Jayapura",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-jekulo",
+      "name": "Jekulo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-jember",
+      "name": "Jember",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-jimbaran",
+      "name": "Jimbaran",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-jogonalan",
+      "name": "Jogonalan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-jombang",
+      "name": "Jombang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-juwana",
+      "name": "Juwana",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabanjahe",
+      "name": "Kabanjahe",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_barat",
+      "name": "Kabupaten Aceh Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_barat_daya",
+      "name": "Kabupaten Aceh Barat Daya",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_besar",
+      "name": "Kabupaten Aceh Besar",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_jaya",
+      "name": "Kabupaten Aceh Jaya",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_selatan",
+      "name": "Kabupaten Aceh Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_singkil",
+      "name": "Kabupaten Aceh Singkil",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_tamiang",
+      "name": "Kabupaten Aceh Tamiang",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_tengah",
+      "name": "Kabupaten Aceh Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_tenggara",
+      "name": "Kabupaten Aceh Tenggara",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_timur",
+      "name": "Kabupaten Aceh Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_aceh_utara",
+      "name": "Kabupaten Aceh Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_agam",
+      "name": "Kabupaten Agam",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_alor",
+      "name": "Kabupaten Alor",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_asahan",
+      "name": "Kabupaten Asahan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_asmat",
+      "name": "Kabupaten Asmat",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_badung",
+      "name": "Kabupaten Badung",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_balangan",
+      "name": "Kabupaten Balangan",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_bandung",
+      "name": "Kabupaten Bandung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_bandung_barat",
+      "name": "Kabupaten Bandung Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_banggai",
+      "name": "Kabupaten Banggai",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_banggai_kepulauan",
+      "name": "Kabupaten Banggai Kepulauan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_banggai_laut",
+      "name": "Kabupaten Banggai Laut",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kabupaten_bangka",
+      "name": "Kabupaten Bangka",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kabupaten_bangka_barat",
+      "name": "Kabupaten Bangka Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kabupaten_bangka_selatan",
+      "name": "Kabupaten Bangka Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kabupaten_bangka_tengah",
+      "name": "Kabupaten Bangka Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_bangkalan",
+      "name": "Kabupaten Bangkalan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_bangli",
+      "name": "Kabupaten Bangli",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_banjar",
+      "name": "Kabupaten Banjar",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_banjarnegara",
+      "name": "Kabupaten Banjarnegara",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_bantaeng",
+      "name": "Kabupaten Bantaeng",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-kabupaten_bantul",
+      "name": "Kabupaten Bantul",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_banyumas",
+      "name": "Kabupaten Banyumas",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_banyuwangi",
+      "name": "Kabupaten Banyuwangi",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_barito_kuala",
+      "name": "Kabupaten Barito Kuala",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_barito_selatan",
+      "name": "Kabupaten Barito Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_barito_timur",
+      "name": "Kabupaten Barito Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_barito_utara",
+      "name": "Kabupaten Barito Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_barru",
+      "name": "Kabupaten Barru",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_batang",
+      "name": "Kabupaten Batang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_batang_hari",
+      "name": "Kabupaten Batang Hari",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_batu_bara",
+      "name": "Kabupaten Batu Bara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_bekasi",
+      "name": "Kabupaten Bekasi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kabupaten_belitung",
+      "name": "Kabupaten Belitung",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kabupaten_belitung_timur",
+      "name": "Kabupaten Belitung Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_belu",
+      "name": "Kabupaten Belu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_bener_meriah",
+      "name": "Kabupaten Bener Meriah",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_bengkalis",
+      "name": "Kabupaten Bengkalis",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_bengkulu_selatan",
+      "name": "Kabupaten Bengkulu Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_bengkulu_tengah",
+      "name": "Kabupaten Bengkulu Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_bengkulu_utara",
+      "name": "Kabupaten Bengkulu Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_berau",
+      "name": "Kabupaten Berau",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_biak_numfor",
+      "name": "Kabupaten Biak Numfor",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_bima",
+      "name": "Kabupaten Bima",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kabupaten_bintan",
+      "name": "Kabupaten Bintan",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_bireuen",
+      "name": "Kabupaten Bireuen",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_blitar",
+      "name": "Kabupaten Blitar",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_blora",
+      "name": "Kabupaten Blora",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-kabupaten_boalemo",
+      "name": "Kabupaten Boalemo",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_bogor",
+      "name": "Kabupaten Bogor",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_bojonegoro",
+      "name": "Kabupaten Bojonegoro",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_bolaang_mongondow",
+      "name": "Kabupaten Bolaang Mongondow",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_bolaang_mongondow_selatan",
+      "name": "Kabupaten Bolaang Mongondow Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_bolaang_mongondow_timur",
+      "name": "Kabupaten Bolaang Mongondow Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_bolaang_mongondow_utara",
+      "name": "Kabupaten Bolaang Mongondow Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_bombana",
+      "name": "Kabupaten Bombana",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_bondowoso",
+      "name": "Kabupaten Bondowoso",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_bone",
+      "name": "Kabupaten Bone",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-kabupaten_bone_bolango",
+      "name": "Kabupaten Bone Bolango",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_boven_digoel",
+      "name": "Kabupaten Boven Digoel",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_boyolali",
+      "name": "Kabupaten Boyolali",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_brebes",
+      "name": "Kabupaten Brebes",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_buleleng",
+      "name": "Kabupaten Buleleng",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_bulukumba",
+      "name": "Kabupaten Bulukumba",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_kalimantan-kabupaten_bulungan",
+      "name": "Kabupaten Bulungan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_bungo",
+      "name": "Kabupaten Bungo",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_buol",
+      "name": "Kabupaten Buol",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_buru",
+      "name": "Kabupaten Buru",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_buru_selatan",
+      "name": "Kabupaten Buru Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_buton",
+      "name": "Kabupaten Buton",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_buton_selatan",
+      "name": "Kabupaten Buton Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_buton_tengah",
+      "name": "Kabupaten Buton Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_buton_utara",
+      "name": "Kabupaten Buton Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_ciamis",
+      "name": "Kabupaten Ciamis",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_cianjur",
+      "name": "Kabupaten Cianjur",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_cilacap",
+      "name": "Kabupaten Cilacap",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_cirebon",
+      "name": "Kabupaten Cirebon",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_dairi",
+      "name": "Kabupaten Dairi",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_deiyai",
+      "name": "Kabupaten Deiyai",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_deli_serdang",
+      "name": "Kabupaten Deli Serdang",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_demak",
+      "name": "Kabupaten Demak",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_dharmasraya",
+      "name": "Kabupaten Dharmasraya",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_dogiyai",
+      "name": "Kabupaten Dogiyai",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_dompu",
+      "name": "Kabupaten Dompu",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_donggala",
+      "name": "Kabupaten Donggala",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_empat_lawang",
+      "name": "Kabupaten Empat Lawang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_ende",
+      "name": "Kabupaten Ende",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_enrekang",
+      "name": "Kabupaten Enrekang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_fakfak",
+      "name": "Kabupaten Fakfak",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_flores_timur",
+      "name": "Kabupaten Flores Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_garut",
+      "name": "Kabupaten Garut",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_gayo_lues",
+      "name": "Kabupaten Gayo Lues",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_gianyar",
+      "name": "Kabupaten Gianyar",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-kabupaten_gorontalo",
+      "name": "Kabupaten Gorontalo",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-kabupaten_gorontalo_utara",
+      "name": "Kabupaten Gorontalo Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_gowa",
+      "name": "Kabupaten Gowa",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_grobogan",
+      "name": "Kabupaten Grobogan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-kabupaten_gunung_kidul",
+      "name": "Kabupaten Gunung Kidul",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_gunung_mas",
+      "name": "Kabupaten Gunung Mas",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_halmahera_barat",
+      "name": "Kabupaten Halmahera Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_halmahera_selatan",
+      "name": "Kabupaten Halmahera Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_halmahera_tengah",
+      "name": "Kabupaten Halmahera Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_halmahera_utara",
+      "name": "Kabupaten Halmahera Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_hulu_sungai_selatan",
+      "name": "Kabupaten Hulu Sungai Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_hulu_sungai_tengah",
+      "name": "Kabupaten Hulu Sungai Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_hulu_sungai_utara",
+      "name": "Kabupaten Hulu Sungai Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_humbang_hasundutan",
+      "name": "Kabupaten Humbang Hasundutan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_indragiri_hilir",
+      "name": "Kabupaten Indragiri Hilir",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_indragiri_hulu",
+      "name": "Kabupaten Indragiri Hulu",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_indramayu",
+      "name": "Kabupaten Indramayu",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_intan_jaya",
+      "name": "Kabupaten Intan Jaya",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_jayapura",
+      "name": "Kabupaten Jayapura",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_jayawijaya",
+      "name": "Kabupaten Jayawijaya",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_jember",
+      "name": "Kabupaten Jember",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_jembrana",
+      "name": "Kabupaten Jembrana",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_jeneponto",
+      "name": "Kabupaten Jeneponto",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_jepara",
+      "name": "Kabupaten Jepara",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_jombang",
+      "name": "Kabupaten Jombang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_kaimana",
+      "name": "Kabupaten Kaimana",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_kampar",
+      "name": "Kabupaten Kampar",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_kapuas",
+      "name": "Kabupaten Kapuas",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_karang_asem",
+      "name": "Kabupaten Karang Asem",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_karanganyar",
+      "name": "Kabupaten Karanganyar",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_karawang",
+      "name": "Kabupaten Karawang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kabupaten_karimun",
+      "name": "Kabupaten Karimun",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_karo",
+      "name": "Kabupaten Karo",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_katingan",
+      "name": "Kabupaten Katingan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_kaur",
+      "name": "Kabupaten Kaur",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_kebumen",
+      "name": "Kabupaten Kebumen",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_kediri",
+      "name": "Kabupaten Kediri",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_keerom",
+      "name": "Kabupaten Keerom",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_kendal",
+      "name": "Kabupaten Kendal",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_kepahiang",
+      "name": "Kabupaten Kepahiang",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kabupaten_kepulauan_anambas",
+      "name": "Kabupaten Kepulauan Anambas",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_kepulauan_aru",
+      "name": "Kabupaten Kepulauan Aru",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_kepulauan_mentawai",
+      "name": "Kabupaten Kepulauan Mentawai",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_kepulauan_meranti",
+      "name": "Kabupaten Kepulauan Meranti",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_kepulauan_sangihe",
+      "name": "Kabupaten Kepulauan Sangihe",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_kepulauan_sula",
+      "name": "Kabupaten Kepulauan Sula",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_kepulauan_talaud",
+      "name": "Kabupaten Kepulauan Talaud",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_kepulauan_yapen",
+      "name": "Kabupaten Kepulauan Yapen",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_kerinci",
+      "name": "Kabupaten Kerinci",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_klaten",
+      "name": "Kabupaten Klaten",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_klungkung",
+      "name": "Kabupaten Klungkung",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_kolaka",
+      "name": "Kabupaten Kolaka",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_kolaka_timur",
+      "name": "Kabupaten Kolaka Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_kolaka_utara",
+      "name": "Kabupaten Kolaka Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_konawe",
+      "name": "Kabupaten Konawe",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_konawe_kepulauan",
+      "name": "Kabupaten Konawe Kepulauan",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_konawe_selatan",
+      "name": "Kabupaten Konawe Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_konawe_utara",
+      "name": "Kabupaten Konawe Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_kota_baru",
+      "name": "Kabupaten Kota Baru",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_kotawaringin_barat",
+      "name": "Kabupaten Kotawaringin Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_kotawaringin_timur",
+      "name": "Kabupaten Kotawaringin Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_kuantan_singingi",
+      "name": "Kabupaten Kuantan Singingi",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_kudus",
+      "name": "Kabupaten Kudus",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-kabupaten_kulon_progo",
+      "name": "Kabupaten Kulon Progo",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_kuningan",
+      "name": "Kabupaten Kuningan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_kupang",
+      "name": "Kabupaten Kupang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_kutai_barat",
+      "name": "Kabupaten Kutai Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_kutai_kartanegara",
+      "name": "Kabupaten Kutai Kartanegara",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_kutai_timur",
+      "name": "Kabupaten Kutai Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_labuhan_batu",
+      "name": "Kabupaten Labuhan Batu",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_labuhan_batu_selatan",
+      "name": "Kabupaten Labuhan Batu Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_labuhan_batu_utara",
+      "name": "Kabupaten Labuhan Batu Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_lamandau",
+      "name": "Kabupaten Lamandau",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_lamongan",
+      "name": "Kabupaten Lamongan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_lampung_barat",
+      "name": "Kabupaten Lampung Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_lampung_selatan",
+      "name": "Kabupaten Lampung Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_lampung_tengah",
+      "name": "Kabupaten Lampung Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_lampung_timur",
+      "name": "Kabupaten Lampung Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_lampung_utara",
+      "name": "Kabupaten Lampung Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_langkat",
+      "name": "Kabupaten Langkat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_lanny_jaya",
+      "name": "Kabupaten Lanny Jaya",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kabupaten_lebak",
+      "name": "Kabupaten Lebak",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_lebong",
+      "name": "Kabupaten Lebong",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_lembata",
+      "name": "Kabupaten Lembata",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_lima_puluh_kota",
+      "name": "Kabupaten Lima Puluh Kota",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kabupaten_lingga",
+      "name": "Kabupaten Lingga",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_lombok_barat",
+      "name": "Kabupaten Lombok Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_lombok_tengah",
+      "name": "Kabupaten Lombok Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_lombok_timur",
+      "name": "Kabupaten Lombok Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_lombok_utara",
+      "name": "Kabupaten Lombok Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_lumajang",
+      "name": "Kabupaten Lumajang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_luwu",
+      "name": "Kabupaten Luwu",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_luwu_timur",
+      "name": "Kabupaten Luwu Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_luwu_utara",
+      "name": "Kabupaten Luwu Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_madiun",
+      "name": "Kabupaten Madiun",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_magelang",
+      "name": "Kabupaten Magelang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_magetan",
+      "name": "Kabupaten Magetan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_mahakam_hulu",
+      "name": "Kabupaten Mahakam Hulu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_majalengka",
+      "name": "Kabupaten Majalengka",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-kabupaten_majene",
+      "name": "Kabupaten Majene",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_malaka",
+      "name": "Kabupaten Malaka",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_malang",
+      "name": "Kabupaten Malang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_kalimantan-kabupaten_malinau",
+      "name": "Kabupaten Malinau",
+      "countryIso2": "ID",
+      "stateId": "ID-north_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_maluku_barat_daya",
+      "name": "Kabupaten Maluku Barat Daya",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_maluku_tengah",
+      "name": "Kabupaten Maluku Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_maluku_tenggara",
+      "name": "Kabupaten Maluku Tenggara",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_maluku_tenggara_barat",
+      "name": "Kabupaten Maluku Tenggara Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-kabupaten_mamasa",
+      "name": "Kabupaten Mamasa",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_mamberamo_raya",
+      "name": "Kabupaten Mamberamo Raya",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_mamberamo_tengah",
+      "name": "Kabupaten Mamberamo Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-kabupaten_mamuju",
+      "name": "Kabupaten Mamuju",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-kabupaten_mamuju_tengah",
+      "name": "Kabupaten Mamuju Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-kabupaten_mamuju_utara",
+      "name": "Kabupaten Mamuju Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_mandailing_natal",
+      "name": "Kabupaten Mandailing Natal",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_manggarai",
+      "name": "Kabupaten Manggarai",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_manggarai_barat",
+      "name": "Kabupaten Manggarai Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_manggarai_timur",
+      "name": "Kabupaten Manggarai Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_manokwari",
+      "name": "Kabupaten Manokwari",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_manokwari_selatan",
+      "name": "Kabupaten Manokwari Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_mappi",
+      "name": "Kabupaten Mappi",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_maros",
+      "name": "Kabupaten Maros",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_maybrat",
+      "name": "Kabupaten Maybrat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_merangin",
+      "name": "Kabupaten Merangin",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_merauke",
+      "name": "Kabupaten Merauke",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_mesuji",
+      "name": "Kabupaten Mesuji",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_mimika",
+      "name": "Kabupaten Mimika",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_minahasa",
+      "name": "Kabupaten Minahasa",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_minahasa_selatan",
+      "name": "Kabupaten Minahasa Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_minahasa_tenggara",
+      "name": "Kabupaten Minahasa Tenggara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_minahasa_utara",
+      "name": "Kabupaten Minahasa Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_mojokerto",
+      "name": "Kabupaten Mojokerto",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_morowali_utara",
+      "name": "Kabupaten Morowali Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_muara_enim",
+      "name": "Kabupaten Muara Enim",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_muaro_jambi",
+      "name": "Kabupaten Muaro Jambi",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_mukomuko",
+      "name": "Kabupaten Mukomuko",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_muna",
+      "name": "Kabupaten Muna",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kabupaten_muna_barat",
+      "name": "Kabupaten Muna Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_murung_raya",
+      "name": "Kabupaten Murung Raya",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_musi_banyuasin",
+      "name": "Kabupaten Musi Banyuasin",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_musi_rawas",
+      "name": "Kabupaten Musi Rawas",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_musi_rawas_utara",
+      "name": "Kabupaten Musi Rawas Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_nabire",
+      "name": "Kabupaten Nabire",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_nagan_raya",
+      "name": "Kabupaten Nagan Raya",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_nagekeo",
+      "name": "Kabupaten Nagekeo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kabupaten_natuna",
+      "name": "Kabupaten Natuna",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_nduga",
+      "name": "Kabupaten Nduga",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_ngada",
+      "name": "Kabupaten Ngada",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_nganjuk",
+      "name": "Kabupaten Nganjuk",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_ngawi",
+      "name": "Kabupaten Ngawi",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_nias",
+      "name": "Kabupaten Nias",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_nias_barat",
+      "name": "Kabupaten Nias Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_nias_utara",
+      "name": "Kabupaten Nias Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_kalimantan-kabupaten_nunukan",
+      "name": "Kabupaten Nunukan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_ogan_ilir",
+      "name": "Kabupaten Ogan Ilir",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_ogan_komering_ilir",
+      "name": "Kabupaten Ogan Komering Ilir",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_ogan_komering_ulu",
+      "name": "Kabupaten Ogan Komering Ulu",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_ogan_komering_ulu_selatan",
+      "name": "Kabupaten Ogan Komering Ulu Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_ogan_komering_ulu_timur",
+      "name": "Kabupaten Ogan Komering Ulu Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_pacitan",
+      "name": "Kabupaten Pacitan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_padang_lawas",
+      "name": "Kabupaten Padang Lawas",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_padang_lawas_utara",
+      "name": "Kabupaten Padang Lawas Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_padang_pariaman",
+      "name": "Kabupaten Padang Pariaman",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_pakpak_bharat",
+      "name": "Kabupaten Pakpak Bharat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_pamekasan",
+      "name": "Kabupaten Pamekasan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kabupaten_pandeglang",
+      "name": "Kabupaten Pandeglang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_pangandaran",
+      "name": "Kabupaten Pangandaran",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_pangkajene_dan_kepulauan",
+      "name": "Kabupaten Pangkajene Dan Kepulauan",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_paniai",
+      "name": "Kabupaten Paniai",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_parigi_moutong",
+      "name": "Kabupaten Parigi Moutong",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_pasaman",
+      "name": "Kabupaten Pasaman",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_pasaman_barat",
+      "name": "Kabupaten Pasaman Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_paser",
+      "name": "Kabupaten Paser",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_pasuruan",
+      "name": "Kabupaten Pasuruan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_pati",
+      "name": "Kabupaten Pati",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_pegunungan_bintang",
+      "name": "Kabupaten Pegunungan Bintang",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_pekalongan",
+      "name": "Kabupaten Pekalongan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_pelalawan",
+      "name": "Kabupaten Pelalawan",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_pemalang",
+      "name": "Kabupaten Pemalang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kabupaten_penajam_paser_utara",
+      "name": "Kabupaten Penajam Paser Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kabupaten_penukal_abab_lematang_ilir",
+      "name": "Kabupaten Penukal Abab Lematang Ilir",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_pesawaran",
+      "name": "Kabupaten Pesawaran",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_pesisir_barat",
+      "name": "Kabupaten Pesisir Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_pesisir_selatan",
+      "name": "Kabupaten Pesisir Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_pidie",
+      "name": "Kabupaten Pidie",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_pinrang",
+      "name": "Kabupaten Pinrang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-kabupaten_pohuwato",
+      "name": "Kabupaten Pohuwato",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-kabupaten_polewali_mandar",
+      "name": "Kabupaten Polewali Mandar",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_ponorogo",
+      "name": "Kabupaten Ponorogo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_poso",
+      "name": "Kabupaten Poso",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_pringsewu",
+      "name": "Kabupaten Pringsewu",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_probolinggo",
+      "name": "Kabupaten Probolinggo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_pulang_pisau",
+      "name": "Kabupaten Pulang Pisau",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_pulau_morotai",
+      "name": "Kabupaten Pulau Morotai",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kabupaten_pulau_taliabu",
+      "name": "Kabupaten Pulau Taliabu",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_puncak_jaya",
+      "name": "Kabupaten Puncak Jaya",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_purbalingga",
+      "name": "Kabupaten Purbalingga",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_purwakarta",
+      "name": "Kabupaten Purwakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_purworejo",
+      "name": "Kabupaten Purworejo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_raja_ampat",
+      "name": "Kabupaten Raja Ampat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_rejang_lebong",
+      "name": "Kabupaten Rejang Lebong",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_rembang",
+      "name": "Kabupaten Rembang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_rokan_hilir",
+      "name": "Kabupaten Rokan Hilir",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_rokan_hulu",
+      "name": "Kabupaten Rokan Hulu",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_rote_ndao",
+      "name": "Kabupaten Rote Ndao",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_sabu_raijua",
+      "name": "Kabupaten Sabu Raijua",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_samosir",
+      "name": "Kabupaten Samosir",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_sampang",
+      "name": "Kabupaten Sampang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_sarmi",
+      "name": "Kabupaten Sarmi",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_sarolangun",
+      "name": "Kabupaten Sarolangun",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kabupaten_seluma",
+      "name": "Kabupaten Seluma",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_semarang",
+      "name": "Kabupaten Semarang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_seram_bagian_barat",
+      "name": "Kabupaten Seram Bagian Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kabupaten_seram_bagian_timur",
+      "name": "Kabupaten Seram Bagian Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kabupaten_serang",
+      "name": "Kabupaten Serang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_serdang_bedagai",
+      "name": "Kabupaten Serdang Bedagai",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_seruyan",
+      "name": "Kabupaten Seruyan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kabupaten_siak",
+      "name": "Kabupaten Siak",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kabupaten_siau_tagulandang_biaro",
+      "name": "Kabupaten Siau Tagulandang Biaro",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_sidenreng_rappang",
+      "name": "Kabupaten Sidenreng Rappang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_sidoarjo",
+      "name": "Kabupaten Sidoarjo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_sigi",
+      "name": "Kabupaten Sigi",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_sijunjung",
+      "name": "Kabupaten Sijunjung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_sikka",
+      "name": "Kabupaten Sikka",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_simalungun",
+      "name": "Kabupaten Simalungun",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kabupaten_simeulue",
+      "name": "Kabupaten Simeulue",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_sinjai",
+      "name": "Kabupaten Sinjai",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_situbondo",
+      "name": "Kabupaten Situbondo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-kabupaten_sleman",
+      "name": "Kabupaten Sleman",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_solok",
+      "name": "Kabupaten Solok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_solok_selatan",
+      "name": "Kabupaten Solok Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_soppeng",
+      "name": "Kabupaten Soppeng",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_sorong",
+      "name": "Kabupaten Sorong",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_sorong_selatan",
+      "name": "Kabupaten Sorong Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_sragen",
+      "name": "Kabupaten Sragen",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_subang",
+      "name": "Kabupaten Subang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_sukabumi",
+      "name": "Kabupaten Sukabumi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kabupaten_sukamara",
+      "name": "Kabupaten Sukamara",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_sukoharjo",
+      "name": "Kabupaten Sukoharjo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_sumba_barat",
+      "name": "Kabupaten Sumba Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_sumba_barat_daya",
+      "name": "Kabupaten Sumba Barat Daya",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_sumba_tengah",
+      "name": "Kabupaten Sumba Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_sumba_timur",
+      "name": "Kabupaten Sumba Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_sumbawa",
+      "name": "Kabupaten Sumbawa",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kabupaten_sumbawa_barat",
+      "name": "Kabupaten Sumbawa Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_sumedang",
+      "name": "Kabupaten Sumedang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_sumenep",
+      "name": "Kabupaten Sumenep",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_supiori",
+      "name": "Kabupaten Supiori",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_tabalong",
+      "name": "Kabupaten Tabalong",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kabupaten_tabanan",
+      "name": "Kabupaten Tabanan",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_takalar",
+      "name": "Kabupaten Takalar",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_tambrauw",
+      "name": "Kabupaten Tambrauw",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-north_kalimantan-kabupaten_tana_tidung",
+      "name": "Kabupaten Tana Tidung",
+      "countryIso2": "ID",
+      "stateId": "ID-north_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_tana_toraja",
+      "name": "Kabupaten Tana Toraja",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_tanah_bumbu",
+      "name": "Kabupaten Tanah Bumbu",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kabupaten_tanah_datar",
+      "name": "Kabupaten Tanah Datar",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_tanah_laut",
+      "name": "Kabupaten Tanah Laut",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kabupaten_tangerang",
+      "name": "Kabupaten Tangerang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_tanggamus",
+      "name": "Kabupaten Tanggamus",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_tanjung_jabung_barat",
+      "name": "Kabupaten Tanjung Jabung Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_tanjung_jabung_timur",
+      "name": "Kabupaten Tanjung Jabung Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_tapanuli_selatan",
+      "name": "Kabupaten Tapanuli Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_tapanuli_tengah",
+      "name": "Kabupaten Tapanuli Tengah",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kabupaten_tapanuli_utara",
+      "name": "Kabupaten Tapanuli Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kabupaten_tapin",
+      "name": "Kabupaten Tapin",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kabupaten_tasikmalaya",
+      "name": "Kabupaten Tasikmalaya",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kabupaten_tebo",
+      "name": "Kabupaten Tebo",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_tegal",
+      "name": "Kabupaten Tegal",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_teluk_bintuni",
+      "name": "Kabupaten Teluk Bintuni",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kabupaten_teluk_wondama",
+      "name": "Kabupaten Teluk Wondama",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_temanggung",
+      "name": "Kabupaten Temanggung",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_timor_tengah_selatan",
+      "name": "Kabupaten Timor Tengah Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kabupaten_timor_tengah_utara",
+      "name": "Kabupaten Timor Tengah Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kabupaten_toli_toli",
+      "name": "Kabupaten Toli-Toli",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_tolikara",
+      "name": "Kabupaten Tolikara",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_toraja_utara",
+      "name": "Kabupaten Toraja Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_trenggalek",
+      "name": "Kabupaten Trenggalek",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_tuban",
+      "name": "Kabupaten Tuban",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_tulangbawang",
+      "name": "Kabupaten Tulangbawang",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kabupaten_tulungagung",
+      "name": "Kabupaten Tulungagung",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kabupaten_wajo",
+      "name": "Kabupaten Wajo",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_waropen",
+      "name": "Kabupaten Waropen",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kabupaten_way_kanan",
+      "name": "Kabupaten Way Kanan",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_wonogiri",
+      "name": "Kabupaten Wonogiri",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kabupaten_wonosobo",
+      "name": "Kabupaten Wonosobo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_yahukimo",
+      "name": "Kabupaten Yahukimo",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kabupaten_yalimo",
+      "name": "Kabupaten Yalimo",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kalianget",
+      "name": "Kalianget",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kamal",
+      "name": "Kamal",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-karangampel",
+      "name": "Karangampel",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-karanganom",
+      "name": "Karanganom",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-karangsembung",
+      "name": "Karangsembung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kartasura",
+      "name": "Kartasura",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-kasihan",
+      "name": "Kasihan",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-katabu",
+      "name": "Katabu",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kawalu",
+      "name": "Kawalu",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kebomas",
+      "name": "Kebomas",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kebonarun",
+      "name": "Kebonarun",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kediri",
+      "name": "Kediri",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kedungwaru",
+      "name": "Kedungwaru",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kedungwuni",
+      "name": "Kedungwuni",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kefamenanu",
+      "name": "Kefamenanu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kencong",
+      "name": "Kencong",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kendari",
+      "name": "Kendari",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kepanjen",
+      "name": "Kepanjen",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kertosono",
+      "name": "Kertosono",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-ketanggungan",
+      "name": "Ketanggungan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kijang",
+      "name": "Kijang",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kisaran",
+      "name": "Kisaran",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-klangenan",
+      "name": "Klangenan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-klaten",
+      "name": "Klaten",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-klungkung",
+      "name": "Klungkung",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-komodo",
+      "name": "Komodo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-jakarta-kota_administrasi_jakarta_barat",
+      "name": "Kota Administrasi Jakarta Barat",
+      "countryIso2": "ID",
+      "stateId": "ID-jakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-jakarta-kota_administrasi_jakarta_pusat",
+      "name": "Kota Administrasi Jakarta Pusat",
+      "countryIso2": "ID",
+      "stateId": "ID-jakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-jakarta-kota_administrasi_jakarta_selatan",
+      "name": "Kota Administrasi Jakarta Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-jakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-jakarta-kota_administrasi_jakarta_timur",
+      "name": "Kota Administrasi Jakarta Timur",
+      "countryIso2": "ID",
+      "stateId": "ID-jakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-jakarta-kota_administrasi_jakarta_utara",
+      "name": "Kota Administrasi Jakarta Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-jakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kota_ambon",
+      "name": "Kota Ambon",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kota_balikpapan",
+      "name": "Kota Balikpapan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kota_banda_aceh",
+      "name": "Kota Banda Aceh",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kota_bandar_lampung",
+      "name": "Kota Bandar Lampung",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_bandung",
+      "name": "Kota Bandung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_banjar",
+      "name": "Kota Banjar",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kota_banjar_baru",
+      "name": "Kota Banjar Baru",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-kota_banjarmasin",
+      "name": "Kota Banjarmasin",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kota_batam",
+      "name": "Kota Batam",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_batu",
+      "name": "Kota Batu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kota_baubau",
+      "name": "Kota Baubau",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_bekasi",
+      "name": "Kota Bekasi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bengkulu-kota_bengkulu",
+      "name": "Kota Bengkulu",
+      "countryIso2": "ID",
+      "stateId": "ID-bengkulu",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kota_bima",
+      "name": "Kota Bima",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_binjai",
+      "name": "Kota Binjai",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kota_bitung",
+      "name": "Kota Bitung",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_blitar",
+      "name": "Kota Blitar",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_bogor",
+      "name": "Kota Bogor",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kota_bontang",
+      "name": "Kota Bontang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_bukittinggi",
+      "name": "Kota Bukittinggi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kota_cilegon",
+      "name": "Kota Cilegon",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_cimahi",
+      "name": "Kota Cimahi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_cirebon",
+      "name": "Kota Cirebon",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kota_denpasar",
+      "name": "Kota Denpasar",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_depok",
+      "name": "Kota Depok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kota_dumai",
+      "name": "Kota Dumai",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-gorontalo-kota_gorontalo",
+      "name": "Kota Gorontalo",
+      "countryIso2": "ID",
+      "stateId": "ID-gorontalo",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_gunungsitoli",
+      "name": "Kota Gunungsitoli",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kota_jambi",
+      "name": "Kota Jambi",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-kota_jayapura",
+      "name": "Kota Jayapura",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_kediri",
+      "name": "Kota Kediri",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-kota_kendari",
+      "name": "Kota Kendari",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kota_kotamobagu",
+      "name": "Kota Kotamobagu",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kota_kupang",
+      "name": "Kota Kupang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kota_langsa",
+      "name": "Kota Langsa",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kota_lhokseumawe",
+      "name": "Kota Lhokseumawe",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kota_lubuklinggau",
+      "name": "Kota Lubuklinggau",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_madiun",
+      "name": "Kota Madiun",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kota_magelang",
+      "name": "Kota Magelang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kota_makassar",
+      "name": "Kota Makassar",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_malang",
+      "name": "Kota Malang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kota_manado",
+      "name": "Kota Manado",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-kota_mataram",
+      "name": "Kota Mataram",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_medan",
+      "name": "Kota Medan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kota_metro",
+      "name": "Kota Metro",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_mojokerto",
+      "name": "Kota Mojokerto",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_padang",
+      "name": "Kota Padang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_padang_panjang",
+      "name": "Kota Padang Panjang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_padangsidimpuan",
+      "name": "Kota Padangsidimpuan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kota_pagar_alam",
+      "name": "Kota Pagar Alam",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kota_palangka_raya",
+      "name": "Kota Palangka Raya",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kota_palembang",
+      "name": "Kota Palembang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kota_palopo",
+      "name": "Kota Palopo",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-kota_palu",
+      "name": "Kota Palu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-kota_pangkal_pinang",
+      "name": "Kota Pangkal Pinang",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-kota_parepare",
+      "name": "Kota Parepare",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_pariaman",
+      "name": "Kota Pariaman",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_pasuruan",
+      "name": "Kota Pasuruan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_payakumbuh",
+      "name": "Kota Payakumbuh",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kota_pekalongan",
+      "name": "Kota Pekalongan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-kota_pekanbaru",
+      "name": "Kota Pekanbaru",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_pematang_siantar",
+      "name": "Kota Pematang Siantar",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-kota_prabumulih",
+      "name": "Kota Prabumulih",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_probolinggo",
+      "name": "Kota Probolinggo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kota_sabang",
+      "name": "Kota Sabang",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kota_salatiga",
+      "name": "Kota Salatiga",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-kota_samarinda",
+      "name": "Kota Samarinda",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_sawah_lunto",
+      "name": "Kota Sawah Lunto",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kota_semarang",
+      "name": "Kota Semarang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kota_serang",
+      "name": "Kota Serang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_sibolga",
+      "name": "Kota Sibolga",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-kota_solok",
+      "name": "Kota Solok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-kota_sorong",
+      "name": "Kota Sorong",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-kota_subulussalam",
+      "name": "Kota Subulussalam",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_sukabumi",
+      "name": "Kota Sukabumi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kota_sungai_penuh",
+      "name": "Kota Sungai Penuh",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kota_surabaya",
+      "name": "Kota Surabaya",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kota_surakarta",
+      "name": "Kota Surakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kota_tangerang",
+      "name": "Kota Tangerang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-kota_tangerang_selatan",
+      "name": "Kota Tangerang Selatan",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_tanjung_balai",
+      "name": "Kota Tanjung Balai",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-kota_tanjung_pinang",
+      "name": "Kota Tanjung Pinang",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kota_tasikmalaya",
+      "name": "Kota Tasikmalaya",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-kota_tebing_tinggi",
+      "name": "Kota Tebing Tinggi",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kota_tegal",
+      "name": "Kota Tegal",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kota_ternate",
+      "name": "Kota Ternate",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-kota_tidore_kepulauan",
+      "name": "Kota Tidore Kepulauan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-kota_tomohon",
+      "name": "Kota Tomohon",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-kota_tual",
+      "name": "Kota Tual",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-kota_yogyakarta",
+      "name": "Kota Yogyakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-kotabumi",
+      "name": "Kotabumi",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-kraksaan",
+      "name": "Kraksaan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kresek",
+      "name": "Kresek",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-krian",
+      "name": "Krian",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kroya",
+      "name": "Kroya",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-kuala_tungkal",
+      "name": "Kuala Tungkal",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-kualakapuas",
+      "name": "Kualakapuas",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kudus",
+      "name": "Kudus",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-kuningan",
+      "name": "Kuningan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-kupang",
+      "name": "Kupang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-kuta",
+      "name": "Kuta",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-kutoarjo",
+      "name": "Kutoarjo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-labuan",
+      "name": "Labuan",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-labuan_bajo",
+      "name": "Labuan Bajo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-labuan_lombok",
+      "name": "Labuan Lombok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-labuhan_deli",
+      "name": "Labuhan Deli",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-lahat",
+      "name": "Lahat",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-lahat_regency",
+      "name": "Lahat Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-laikit_laikit_ii_dimembe",
+      "name": "Laikit, Laikit II (Dimembe)",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-lamongan",
+      "name": "Lamongan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-langsa",
+      "name": "Langsa",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-lasem",
+      "name": "Lasem",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-lawang",
+      "name": "Lawang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-lebaksiu",
+      "name": "Lebaksiu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-legian",
+      "name": "Legian",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-lembang",
+      "name": "Lembang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-lembar",
+      "name": "Lembar",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-lhokseumawe",
+      "name": "Lhokseumawe",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-loa_janan",
+      "name": "Loa Janan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-lovina",
+      "name": "Lovina",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-lubuklinggau",
+      "name": "Lubuklinggau",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-lumajang",
+      "name": "Lumajang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-luwuk",
+      "name": "Luwuk",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-madiun",
+      "name": "Madiun",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-magelang",
+      "name": "Magelang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-majalengka",
+      "name": "Majalengka",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-majenang",
+      "name": "Majenang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-majene",
+      "name": "Majene",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-makassar",
+      "name": "Makassar",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-malang",
+      "name": "Malang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-mamuju",
+      "name": "Mamuju",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-manado",
+      "name": "Manado",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-manggar",
+      "name": "Manggar",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-manokwari",
+      "name": "Manokwari",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-margahayukencana",
+      "name": "Margahayukencana",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-margasari",
+      "name": "Margasari",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-maros",
+      "name": "Maros",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-south_kalimantan-martapura",
+      "name": "Martapura",
+      "countryIso2": "ID",
+      "stateId": "ID-south_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-mataram",
+      "name": "Mataram",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-maumere",
+      "name": "Maumere",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-medan",
+      "name": "Medan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-melati",
+      "name": "Melati",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-mendaha",
+      "name": "Mendaha",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-mertoyudan",
+      "name": "Mertoyudan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-metro",
+      "name": "Metro",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-meulaboh",
+      "name": "Meulaboh",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-mlonggo",
+      "name": "Mlonggo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-mojoagung",
+      "name": "Mojoagung",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-mojokerto",
+      "name": "Mojokerto",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-morowali_regency",
+      "name": "Morowali Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-mranggen",
+      "name": "Mranggen",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-muncar",
+      "name": "Muncar",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-munduk",
+      "name": "Munduk",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-muntilan",
+      "name": "Muntilan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-muntok",
+      "name": "Muntok",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-papua-nabire",
+      "name": "Nabire",
+      "countryIso2": "ID",
+      "stateId": "ID-papua",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-naisano_dua",
+      "name": "Naisano Dua",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-negara",
+      "name": "Negara",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-nganjuk",
+      "name": "Nganjuk",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-ngawi",
+      "name": "Ngawi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-ngemplak",
+      "name": "Ngemplak",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-ngoro",
+      "name": "Ngoro",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-ngunut",
+      "name": "Ngunut",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-nusa_dua",
+      "name": "Nusa Dua",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-paciran",
+      "name": "Paciran",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-padalarang",
+      "name": "Padalarang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-padang",
+      "name": "Padang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-padangsidempuan",
+      "name": "Padangsidempuan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-pagar_alam",
+      "name": "Pagar Alam",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-pakisaji",
+      "name": "Pakisaji",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-palangkaraya",
+      "name": "Palangkaraya",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-palembang",
+      "name": "Palembang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-palimanan",
+      "name": "Palimanan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-palopo",
+      "name": "Palopo",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-palu",
+      "name": "Palu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-pamanukan",
+      "name": "Pamanukan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-pamekasan",
+      "name": "Pamekasan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-pameungpeuk",
+      "name": "Pameungpeuk",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-pamulang",
+      "name": "Pamulang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-panarukan",
+      "name": "Panarukan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-pandaan",
+      "name": "Pandaan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-pandak",
+      "name": "Pandak",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-pandeglang",
+      "name": "Pandeglang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-pangkalan_brandan",
+      "name": "Pangkalan Brandan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-pangkalanbuun",
+      "name": "Pangkalanbuun",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-pangkalpinang",
+      "name": "Pangkalpinang",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-panji",
+      "name": "Panji",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-parapat",
+      "name": "Parapat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-pare",
+      "name": "Pare",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-parepare",
+      "name": "Parepare",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-pariaman",
+      "name": "Pariaman",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-parung",
+      "name": "Parung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-pasarkemis",
+      "name": "Pasarkemis",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-paseh",
+      "name": "Paseh",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-pasuruan",
+      "name": "Pasuruan",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-pati",
+      "name": "Pati",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-payakumbuh",
+      "name": "Payakumbuh",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-pecangaan",
+      "name": "Pecangaan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-pekalongan",
+      "name": "Pekalongan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-pekan_bahapal",
+      "name": "Pekan Bahapal",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-riau-pekanbaru",
+      "name": "Pekanbaru",
+      "countryIso2": "ID",
+      "stateId": "ID-riau",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-pelabuhanratu",
+      "name": "Pelabuhanratu",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-pemalang",
+      "name": "Pemalang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-pematangsiantar",
+      "name": "Pematangsiantar",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-pemenang",
+      "name": "Pemenang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-perbaungan",
+      "name": "Perbaungan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-percut",
+      "name": "Percut",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-plumbon",
+      "name": "Plumbon",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sulawesi-polewali",
+      "name": "Polewali",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-ponorogo",
+      "name": "Ponorogo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-poso",
+      "name": "Poso",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-pototano",
+      "name": "Pototano",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-prabumulih",
+      "name": "Prabumulih",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-praya",
+      "name": "Praya",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-prigen",
+      "name": "Prigen",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-probolinggo",
+      "name": "Probolinggo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-pundong",
+      "name": "Pundong",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-purbalingga",
+      "name": "Purbalingga",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-purwakarta",
+      "name": "Purwakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-purwodadi",
+      "name": "Purwodadi",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-purwokerto",
+      "name": "Purwokerto",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-rajapolah",
+      "name": "Rajapolah",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-randudongkal",
+      "name": "Randudongkal",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-rangkasbitung",
+      "name": "Rangkasbitung",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-rantauprapat",
+      "name": "Rantauprapat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-rantepao",
+      "name": "Rantepao",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-rembangan",
+      "name": "Rembangan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-rengasdengklok",
+      "name": "Rengasdengklok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-reuleuet",
+      "name": "Reuleuet",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-ruteng",
+      "name": "Ruteng",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-sabang",
+      "name": "Sabang",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-salatiga",
+      "name": "Salatiga",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_kalimantan-samarinda",
+      "name": "Samarinda",
+      "countryIso2": "ID",
+      "stateId": "ID-east_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-sampang",
+      "name": "Sampang",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_kalimantan-sampit",
+      "name": "Sampit",
+      "countryIso2": "ID",
+      "stateId": "ID-central_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-sawangan",
+      "name": "Sawangan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-selayar_islands_regency",
+      "name": "Selayar Islands Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-selogiri",
+      "name": "Selogiri",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-semarang",
+      "name": "Semarang",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-senggigi",
+      "name": "Senggigi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-sengkang",
+      "name": "Sengkang",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-sepatan",
+      "name": "Sepatan",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-serang",
+      "name": "Serang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-seririt",
+      "name": "Seririt",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-serpong",
+      "name": "Serpong",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-sewon",
+      "name": "Sewon",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-sibolga",
+      "name": "Sibolga",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-sidareja",
+      "name": "Sidareja",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-sidoarjo",
+      "name": "Sidoarjo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-sigli",
+      "name": "Sigli",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-sijunjung",
+      "name": "Sijunjung",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-simpang",
+      "name": "Simpang",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-sinabang",
+      "name": "Sinabang",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-singaparna",
+      "name": "Singaparna",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-singaraja",
+      "name": "Singaraja",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-aceh-singkil",
+      "name": "Singkil",
+      "countryIso2": "ID",
+      "stateId": "ID-aceh",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-singojuruh",
+      "name": "Singojuruh",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-singosari",
+      "name": "Singosari",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-sinjai",
+      "name": "Sinjai",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-situbondo",
+      "name": "Situbondo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-slawi",
+      "name": "Slawi",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-sleman",
+      "name": "Sleman",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-soe",
+      "name": "Soe",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-sofifi",
+      "name": "Sofifi",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-sokaraja",
+      "name": "Sokaraja",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-soko",
+      "name": "Soko",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_sumatra-solok",
+      "name": "Solok",
+      "countryIso2": "ID",
+      "stateId": "ID-west_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-soreang",
+      "name": "Soreang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_papua-sorong",
+      "name": "Sorong",
+      "countryIso2": "ID",
+      "stateId": "ID-west_papua",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-south_tangerang",
+      "name": "South Tangerang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-sragen",
+      "name": "Sragen",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-srandakan",
+      "name": "Srandakan",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-srono",
+      "name": "Srono",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-stabat",
+      "name": "Stabat",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-sukabumi",
+      "name": "Sukabumi",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_nusa_tenggara-sumbawa_besar",
+      "name": "Sumbawa Besar",
+      "countryIso2": "ID",
+      "stateId": "ID-west_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-sumber",
+      "name": "Sumber",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-sumberpucung",
+      "name": "Sumberpucung",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-sumedang",
+      "name": "Sumedang",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-sumedang_utara",
+      "name": "Sumedang Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-sumenep",
+      "name": "Sumenep",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-jambi-sungai_penuh",
+      "name": "Sungai Penuh",
+      "countryIso2": "ID",
+      "stateId": "ID-jambi",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-sungailiat",
+      "name": "Sungailiat",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-sunggal",
+      "name": "Sunggal",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-surabaya",
+      "name": "Surabaya",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-surakarta",
+      "name": "Surakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-tabanan",
+      "name": "Tabanan",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-banten-tangerang",
+      "name": "Tangerang",
+      "countryIso2": "ID",
+      "stateId": "ID-banten",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-tanggul",
+      "name": "Tanggul",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-tanggulangin",
+      "name": "Tanggulangin",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bangka_belitung_islands-tanjung_pandan",
+      "name": "Tanjung Pandan",
+      "countryIso2": "ID",
+      "stateId": "ID-bangka_belitung_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-riau_islands-tanjung_pinang",
+      "name": "Tanjung Pinang",
+      "countryIso2": "ID",
+      "stateId": "ID-riau_islands",
+      "iata": null
+    },
+    {
+      "id": "ID-north_kalimantan-tanjung_selor",
+      "name": "Tanjung Selor",
+      "countryIso2": "ID",
+      "stateId": "ID-north_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sumatra-tanjungagung",
+      "name": "Tanjungagung",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-tanjungbalai",
+      "name": "Tanjungbalai",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-tanjungtiram",
+      "name": "Tanjungtiram",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_kalimantan-tarakan",
+      "name": "Tarakan",
+      "countryIso2": "ID",
+      "stateId": "ID-north_kalimantan",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-tarub",
+      "name": "Tarub",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-tasikmalaya",
+      "name": "Tasikmalaya",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-tayu",
+      "name": "Tayu",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-tebingtinggi",
+      "name": "Tebingtinggi",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-tegal",
+      "name": "Tegal",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-teluk_nibung",
+      "name": "Teluk Nibung",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-teluknaga",
+      "name": "Teluknaga",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-lampung-terbanggi_besar",
+      "name": "Terbanggi Besar",
+      "countryIso2": "ID",
+      "stateId": "ID-lampung",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-ternate",
+      "name": "Ternate",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-north_maluku-tobelo",
+      "name": "Tobelo",
+      "countryIso2": "ID",
+      "stateId": "ID-north_maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-central_sulawesi-tojo_una_una_regency",
+      "name": "Tojo Una-Una Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-central_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-tomohon",
+      "name": "Tomohon",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-tomok_bolon",
+      "name": "Tomok Bolon",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sulawesi-tondano",
+      "name": "Tondano",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-tongging",
+      "name": "Tongging",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-trenggalek",
+      "name": "Trenggalek",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-trucuk",
+      "name": "Trucuk",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-maluku-tual",
+      "name": "Tual",
+      "countryIso2": "ID",
+      "stateId": "ID-maluku",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-tuban",
+      "name": "Tuban",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-north_sumatra-tuktuk_sonak",
+      "name": "Tuktuk Sonak",
+      "countryIso2": "ID",
+      "stateId": "ID-north_sumatra",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-tulangan_utara",
+      "name": "Tulangan Utara",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-tulungagung",
+      "name": "Tulungagung",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-bali-ubud",
+      "name": "Ubud",
+      "countryIso2": "ID",
+      "stateId": "ID-bali",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-ungaran",
+      "name": "Ungaran",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_nusa_tenggara-waingapu",
+      "name": "Waingapu",
+      "countryIso2": "ID",
+      "stateId": "ID-east_nusa_tenggara",
+      "iata": null
+    },
+    {
+      "id": "ID-southeast_sulawesi-wakatobi_regency",
+      "name": "Wakatobi Regency",
+      "countryIso2": "ID",
+      "stateId": "ID-southeast_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-wanaraja",
+      "name": "Wanaraja",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-wangon",
+      "name": "Wangon",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-south_sulawesi-watampone",
+      "name": "Watampone",
+      "countryIso2": "ID",
+      "stateId": "ID-south_sulawesi",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-wedi",
+      "name": "Wedi",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-welahan",
+      "name": "Welahan",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-weleri",
+      "name": "Weleri",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-west_java-weru",
+      "name": "Weru",
+      "countryIso2": "ID",
+      "stateId": "ID-west_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-wiradesa",
+      "name": "Wiradesa",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-east_java-wongsorejo",
+      "name": "Wongsorejo",
+      "countryIso2": "ID",
+      "stateId": "ID-east_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-wonopringgo",
+      "name": "Wonopringgo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-central_java-wonosobo",
+      "name": "Wonosobo",
+      "countryIso2": "ID",
+      "stateId": "ID-central_java",
+      "iata": null
+    },
+    {
+      "id": "ID-special_region_of_yogyakarta-yogyakarta",
+      "name": "Yogyakarta",
+      "countryIso2": "ID",
+      "stateId": "ID-special_region_of_yogyakarta",
+      "iata": null
+    }
+  ]
+}

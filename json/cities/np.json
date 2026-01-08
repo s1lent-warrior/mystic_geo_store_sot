@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NP",
+  "cities": [
+    {
+      "id": "NP-central_region-banepa",
+      "name": "Banepā",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-bhadrapur",
+      "name": "Bhadrapur",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-bharatpur",
+      "name": "Bharatpur",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-bhattarai_danda",
+      "name": "Bhattarai Danda",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-bhojpur",
+      "name": "Bhojpur",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-bhojpur",
+      "name": "Bhojpur",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-biratnagar",
+      "name": "Biratnagar",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-birendranagar",
+      "name": "Birendranagar",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-birganj",
+      "name": "Birgañj",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-butwal",
+      "name": "Butwāl",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-baglung",
+      "name": "Bāglung",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-chitre",
+      "name": "Chitre",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-far_western_development_region-dadeldhura",
+      "name": "Dadeldhurā",
+      "countryIso2": "NP",
+      "stateId": "NP-far_western_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-dailekh",
+      "name": "Dailekh",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-far_western_development_region-dhangadhi",
+      "name": "Dhangaḍhi̇̄",
+      "countryIso2": "NP",
+      "stateId": "NP-far_western_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-dhankuta",
+      "name": "Dhankutā",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-dharan",
+      "name": "Dharān",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-dhulikhel",
+      "name": "Dhulikhel",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-dihi",
+      "name": "Dihi",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-far_western_development_region-dipayal",
+      "name": "Dipayal",
+      "countryIso2": "NP",
+      "stateId": "NP-far_western_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-darchula",
+      "name": "Dārchulā",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-gaur",
+      "name": "Gaur",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-gulariya",
+      "name": "Gulariyā",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-hari_bdr_tamang_house",
+      "name": "Hari Bdr Tamang House",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-hetauda",
+      "name": "Hetauda",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-ilam",
+      "name": "Ilām",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-inaruwa",
+      "name": "Inaruwa",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-jaleshwar",
+      "name": "Jaleshwar",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-janakpur",
+      "name": "Janakpur",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-jumla",
+      "name": "Jumla",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-kankrabari_dovan",
+      "name": "kankrabari Dovan",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-kathmandu",
+      "name": "Kathmandu",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-khanbari",
+      "name": "Khanbari",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-kirtipur",
+      "name": "Kirtipur",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-lahan",
+      "name": "Lahān",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-lobujya",
+      "name": "Lobujya",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-madhyapur_thimi",
+      "name": "Madhyapur Thimi",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-far_western_development_region-mahendranagar",
+      "name": "Mahendranagar",
+      "countryIso2": "NP",
+      "stateId": "NP-far_western_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-malangawa",
+      "name": "Malaṅgawā",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-nagarkot",
+      "name": "Nagarkot",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-namche_bazar",
+      "name": "Namche Bazar",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-nepalgunj",
+      "name": "Nepalgunj",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-panauti",
+      "name": "Panauti",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-panauti",
+      "name": "Panauti̇̄",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-pokhara",
+      "name": "Pokhara",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-patan",
+      "name": "Pātan",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-rajbiraj",
+      "name": "Rājbirāj",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-central_region-ramechhap",
+      "name": "Rāmechhāp",
+      "countryIso2": "NP",
+      "stateId": "NP-central_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-siddharthanagar",
+      "name": "Siddharthanagar",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-siraha",
+      "name": "Siraha",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-titahari",
+      "name": "Titahari",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-eastern_development_region-triyuga",
+      "name": "Triyuga",
+      "countryIso2": "NP",
+      "stateId": "NP-eastern_development_region",
+      "iata": null
+    },
+    {
+      "id": "NP-mid_western_region-tulsipur",
+      "name": "Tulsīpur",
+      "countryIso2": "NP",
+      "stateId": "NP-mid_western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-tansen",
+      "name": "Tānsen",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-western_region-walin",
+      "name": "Wāliṅ",
+      "countryIso2": "NP",
+      "stateId": "NP-western_region",
+      "iata": null
+    },
+    {
+      "id": "NP-far_western_development_region-tikapur",
+      "name": "Ṭikāpur",
+      "countryIso2": "NP",
+      "stateId": "NP-far_western_development_region",
+      "iata": null
+    }
+  ]
+}

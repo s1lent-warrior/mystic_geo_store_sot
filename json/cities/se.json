@@ -1,0 +1,7511 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SE",
+  "cities": [
+    {
+      "id": "SE-dalarna_county-abborrberget",
+      "name": "Abborrberget",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-akalla",
+      "name": "Akalla",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-alafors",
+      "name": "Alafors",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-alby",
+      "name": "Alby",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ale_kommun",
+      "name": "Ale Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-alfta",
+      "name": "Alfta",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-alingsas",
+      "name": "Alingsås",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-alingsas_kommun",
+      "name": "Alingsås Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-alsike",
+      "name": "Alsike",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-alunda",
+      "name": "Alunda",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-alvesta",
+      "name": "Alvesta",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-alvesta_kommun",
+      "name": "Alvesta Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-andalen",
+      "name": "Andalen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-anderslov",
+      "name": "Anderslöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-anderstorp",
+      "name": "Anderstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-anderstorp",
+      "name": "Anderstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-aneby",
+      "name": "Aneby",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-aneby_kommun",
+      "name": "Aneby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-angered",
+      "name": "Angered",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-ankarsrum",
+      "name": "Ankarsrum",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-anneberg",
+      "name": "Anneberg",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-annelund",
+      "name": "Annelund",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-arboga",
+      "name": "Arboga",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-arboga_kommun",
+      "name": "Arboga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-arbra",
+      "name": "Arbrå",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-arjeplog",
+      "name": "Arjeplog",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-arjeplogs_kommun",
+      "name": "Arjeplogs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-arlov",
+      "name": "Arlöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-arno",
+      "name": "Arnö",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-arno",
+      "name": "Arnö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-arvidsjaur",
+      "name": "Arvidsjaur",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-arvidsjaurs_kommun",
+      "name": "Arvidsjaurs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-arvika",
+      "name": "Arvika",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-arvika_kommun",
+      "name": "Arvika Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-askersund",
+      "name": "Askersund",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-askersunds_kommun",
+      "name": "Askersunds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-asmundtorp",
+      "name": "Asmundtorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-avesta",
+      "name": "Avesta",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-avesta_kommun",
+      "name": "Avesta Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-axvall",
+      "name": "Axvall",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-backa",
+      "name": "Backa",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-bankeryd",
+      "name": "Bankeryd",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bara",
+      "name": "Bara",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-bara",
+      "name": "Bara",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-barkaro",
+      "name": "Barkarö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bengtsfors",
+      "name": "Bengtsfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bengtsfors_kommun",
+      "name": "Bengtsfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-berg",
+      "name": "Berg",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-bergby",
+      "name": "Bergby",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-bergeforsen",
+      "name": "Bergeforsen",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-bergkvara",
+      "name": "Bergkvara",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-bergnaset",
+      "name": "Bergnäset",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-bergshamra",
+      "name": "Bergshamra",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-bergsjo",
+      "name": "Bergsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-bergsviken",
+      "name": "Bergsviken",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-billdal",
+      "name": "Billdal",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-billeberga",
+      "name": "Billeberga",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-billesholm",
+      "name": "Billesholm",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-billingsfors",
+      "name": "Billingsfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-bjurholm",
+      "name": "Bjurholm",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-bjurholms_kommun",
+      "name": "Bjurholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-bjursas",
+      "name": "Bjursås",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bjuv",
+      "name": "Bjuv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bjuvs_kommun",
+      "name": "Bjuvs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bjarnum",
+      "name": "Bjärnum",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bjarred",
+      "name": "Bjärred",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-bjasta",
+      "name": "Bjästa",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bjorboholm",
+      "name": "Björboholm",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-bjorklinge",
+      "name": "Björklinge",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-bjorkskatan",
+      "name": "Björkskatan",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bjorko",
+      "name": "Björkö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bjorlanda",
+      "name": "Björlanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-bjorneborg",
+      "name": "Björneborg",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-blentarp",
+      "name": "Blentarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-blomstermala",
+      "name": "Blomstermåla",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-bodafors",
+      "name": "Bodafors",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-boden",
+      "name": "Boden",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-bodens_kommun",
+      "name": "Bodens Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-boliden",
+      "name": "Boliden",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bollebygd",
+      "name": "Bollebygd",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bollebygds_kommun",
+      "name": "Bollebygds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-bollmora",
+      "name": "Bollmora",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-bollnas",
+      "name": "Bollnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-bollnas_kommun",
+      "name": "Bollnäs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-bollstabruk",
+      "name": "Bollstabruk",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-boo",
+      "name": "Boo",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-bor",
+      "name": "Bor",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-borensberg",
+      "name": "Borensberg",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-borgholm",
+      "name": "Borgholm",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-borgholms_kommun",
+      "name": "Borgholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-borlange",
+      "name": "Borlänge",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-borlange_kommun",
+      "name": "Borlänge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-boras",
+      "name": "Borås",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-botkyrka_kommun",
+      "name": "Botkyrka Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-boxholm",
+      "name": "Boxholm",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-boxholms_kommun",
+      "name": "Boxholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-brastad",
+      "name": "Brastad",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-braas",
+      "name": "Braås",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-bredaryd",
+      "name": "Bredaryd",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-bredbyn",
+      "name": "Bredbyn",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-brevik",
+      "name": "Brevik",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-bro",
+      "name": "Bro",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-broby",
+      "name": "Broby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-bromma",
+      "name": "Bromma",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bromolla",
+      "name": "Bromölla",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bromolla_kommun",
+      "name": "Bromölla Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-brunn",
+      "name": "Brunn",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-brunna",
+      "name": "Brunna",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-brunna",
+      "name": "Brunna",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-brakne_hoby",
+      "name": "Bräkne-Hoby",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-bralanda",
+      "name": "Brålanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-bua",
+      "name": "Bua",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bunkeflostrand",
+      "name": "Bunkeflostrand",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-burea",
+      "name": "Bureå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-burlovs_kommun",
+      "name": "Burlövs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-burtrask",
+      "name": "Burträsk",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-byske",
+      "name": "Byske",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-balinge",
+      "name": "Bälinge",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-balsta",
+      "name": "Bålsta",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-barslov",
+      "name": "Bårslöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bastad",
+      "name": "Båstad",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-bastads_kommun",
+      "name": "Båstads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-charlottenberg",
+      "name": "Charlottenberg",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-dalaro",
+      "name": "Dalarö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-dalby",
+      "name": "Dalby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-dals_langed",
+      "name": "Dals Långed",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-dals_ed_kommun",
+      "name": "Dals-Ed Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-dalsjofors",
+      "name": "Dalsjöfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-danderyds_kommun",
+      "name": "Danderyds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-degeberga",
+      "name": "Degeberga",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-degerfors",
+      "name": "Degerfors",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-degerfors_kommun",
+      "name": "Degerfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-deje",
+      "name": "Deje",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-delsbo",
+      "name": "Delsbo",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-dingtuna",
+      "name": "Dingtuna",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-diserod",
+      "name": "Diseröd",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-djursholm",
+      "name": "Djursholm",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-djuras",
+      "name": "Djurås",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-djuro",
+      "name": "Djurö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-donso",
+      "name": "Donsö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-dorotea",
+      "name": "Dorotea",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-dorotea_kommun",
+      "name": "Dorotea Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ed",
+      "name": "Ed",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-eda_kommun",
+      "name": "Eda kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-edsbyn",
+      "name": "Edsbyn",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ekeby",
+      "name": "Ekeby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-ekeby_almby",
+      "name": "Ekeby-Almby",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-ekenassjon",
+      "name": "Ekenässjön",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-ekero",
+      "name": "Ekerö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-ekero_kommun",
+      "name": "Ekerö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-eksharad",
+      "name": "Ekshärad",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-eksjo",
+      "name": "Eksjö",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-eksjo_kommun",
+      "name": "Eksjö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-ekangen",
+      "name": "Ekängen",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ellos",
+      "name": "Ellös",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-emmaboda",
+      "name": "Emmaboda",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-emmaboda_kommun",
+      "name": "Emmaboda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-enbacka",
+      "name": "Enbacka",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-enebyberg",
+      "name": "Enebyberg",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-enhagen_ekbacken",
+      "name": "Enhagen-Ekbacken",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-enkoping",
+      "name": "Enköping",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-enkopings_kommun",
+      "name": "Enköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-eriksberg",
+      "name": "Eriksberg",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-eriksbo",
+      "name": "Eriksbo",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-ersmark",
+      "name": "Ersmark",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-eskilstuna",
+      "name": "Eskilstuna",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-eskilstuna_kommun",
+      "name": "Eskilstuna Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-eslov",
+      "name": "Eslöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-eslovs_kommun",
+      "name": "Eslövs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-essunga_kommun",
+      "name": "Essunga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-fagersta",
+      "name": "Fagersta",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-fagersta_kommun",
+      "name": "Fagersta Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-falkenberg",
+      "name": "Falkenberg",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-falkenbergs_kommun",
+      "name": "Falkenbergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-falkoping",
+      "name": "Falköping",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-falkopings_kommun",
+      "name": "Falköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-falu_kommun",
+      "name": "Falu kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-falun",
+      "name": "Falun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-fellingsbro",
+      "name": "Fellingsbro",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-filipstad",
+      "name": "Filipstad",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-filipstads_kommun",
+      "name": "Filipstads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-finspang",
+      "name": "Finspång",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-finspangs_kommun",
+      "name": "Finspångs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-fisksatra",
+      "name": "Fisksätra",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-fittja",
+      "name": "Fittja",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-fjugesta",
+      "name": "Fjugesta",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-fjalkinge",
+      "name": "Fjälkinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-fjaras_kyrkby",
+      "name": "Fjärås kyrkby",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-flen",
+      "name": "Flen",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-flens_kommun",
+      "name": "Flens Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-floby",
+      "name": "Floby",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-forsbacka",
+      "name": "Forsbacka",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-forsbacka",
+      "name": "Forsbacka",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-forserum",
+      "name": "Forserum",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-forshaga",
+      "name": "Forshaga",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-forshaga_kommun",
+      "name": "Forshaga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-forsheda",
+      "name": "Forsheda",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-frillesas",
+      "name": "Frillesås",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-fristad",
+      "name": "Fristad",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-fritsla",
+      "name": "Fritsla",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-fransta",
+      "name": "Fränsta",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-frosakull",
+      "name": "Frösakull",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-frovi",
+      "name": "Frövi",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-furulund",
+      "name": "Furulund",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-furulund",
+      "name": "Furulund",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-fyllinge",
+      "name": "Fyllinge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-fargelanda",
+      "name": "Färgelanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-fargelanda_kommun",
+      "name": "Färgelanda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-farila",
+      "name": "Färila",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-farjestaden",
+      "name": "Färjestaden",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-farlov",
+      "name": "Färlöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-forslov",
+      "name": "Förslöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-gagnef",
+      "name": "Gagnef",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-gagnefs_kommun",
+      "name": "Gagnefs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-gamla_stan",
+      "name": "Gamla Stan",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-gamla_uppsala",
+      "name": "Gamla Uppsala",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-gamleby",
+      "name": "Gamleby",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-gammelstad",
+      "name": "Gammelstad",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-gantofta",
+      "name": "Gantofta",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-garphyttan",
+      "name": "Garphyttan",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-gemla",
+      "name": "Gemla",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-genarp",
+      "name": "Genarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-getinge",
+      "name": "Getinge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-gimo",
+      "name": "Gimo",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-gislaved",
+      "name": "Gislaved",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-gislaveds_kommun",
+      "name": "Gislaveds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-glimakra",
+      "name": "Glimåkra",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-glommen",
+      "name": "Glommen",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-glumslov",
+      "name": "Glumslöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-gnarp",
+      "name": "Gnarp",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-gnesta",
+      "name": "Gnesta",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-gnesta_kommun",
+      "name": "Gnesta Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-gnosjo",
+      "name": "Gnosjö",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-gnosjo_kommun",
+      "name": "Gnosjö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gotland_county-gotland",
+      "name": "Gotland",
+      "countryIso2": "SE",
+      "stateId": "SE-gotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-grebbestad",
+      "name": "Grebbestad",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-grebo",
+      "name": "Grebo",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-grillby",
+      "name": "Grillby",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-grums",
+      "name": "Grums",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-grums_kommun",
+      "name": "Grums Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-grycksbo",
+      "name": "Grycksbo",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-grangesberg",
+      "name": "Grängesberg",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-granna",
+      "name": "Gränna",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-grastorp",
+      "name": "Grästorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-grastorps_kommun",
+      "name": "Grästorps Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-grabo",
+      "name": "Gråbo",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-gullbrandstorp",
+      "name": "Gullbrandstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-gullspang",
+      "name": "Gullspång",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-gullspangs_kommun",
+      "name": "Gullspångs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-gunnebo",
+      "name": "Gunnebo",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-gustavsberg",
+      "name": "Gustavsberg",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-gusum",
+      "name": "Gusum",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-gallivare",
+      "name": "Gällivare",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-gallivare_kommun",
+      "name": "Gällivare kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-garsnas",
+      "name": "Gärsnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-gavle",
+      "name": "Gävle",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-gavle_kommun",
+      "name": "Gävle Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ganghester",
+      "name": "Gånghester",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-gardsten",
+      "name": "Gårdsten",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-gota",
+      "name": "Göta",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-goteborg",
+      "name": "Göteborg",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-goteborgs_stad",
+      "name": "Göteborgs stad",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-gotene",
+      "name": "Götene",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-gotene_kommun",
+      "name": "Götene Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-habo",
+      "name": "Habo",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-habo_kommun",
+      "name": "Habo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-hagfors",
+      "name": "Hagfors",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-hagfors_kommun",
+      "name": "Hagfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-hallsberg",
+      "name": "Hallsberg",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-hallsbergs_kommun",
+      "name": "Hallsbergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-hallstahammar",
+      "name": "Hallstahammar",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-hallstahammars_kommun",
+      "name": "Hallstahammars Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-hallstavik",
+      "name": "Hallstavik",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-halmstad",
+      "name": "Halmstad",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-halmstads_kommun",
+      "name": "Halmstads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hammar",
+      "name": "Hammar",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hammarkullen",
+      "name": "Hammarkullen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-hammaro_kommun",
+      "name": "Hammarö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hanaskog",
+      "name": "Hanaskog",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-handen",
+      "name": "Handen",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-haninge",
+      "name": "Haninge",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-haninge_kommun",
+      "name": "Haninge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-haparanda",
+      "name": "Haparanda",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-haparanda_kommun",
+      "name": "Haparanda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-harplinge",
+      "name": "Harplinge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-hasslo",
+      "name": "Hasslö",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-haverdal",
+      "name": "Haverdal",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-heby",
+      "name": "Heby",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-heby_kommun",
+      "name": "Heby kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-hedemora",
+      "name": "Hedemora",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-hedemora_kommun",
+      "name": "Hedemora Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-hedesunda",
+      "name": "Hedesunda",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-helsingborg",
+      "name": "Helsingborg",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-hemmesta",
+      "name": "Hemmesta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gotland_county-hemse",
+      "name": "Hemse",
+      "countryIso2": "SE",
+      "stateId": "SE-gotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-henan",
+      "name": "Henån",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-herrestad",
+      "name": "Herrestad",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-herrljunga",
+      "name": "Herrljunga",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-herrljunga_kommun",
+      "name": "Herrljunga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-hestra",
+      "name": "Hestra",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-hillerstorp",
+      "name": "Hillerstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hindas",
+      "name": "Hindås",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hittarp",
+      "name": "Hittarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hjo",
+      "name": "Hjo",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hjo_kommun",
+      "name": "Hjo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hjuvik",
+      "name": "Hjuvik",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hjarnarp",
+      "name": "Hjärnarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hjarup",
+      "name": "Hjärup",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-hofors",
+      "name": "Hofors",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-hofors_kommun",
+      "name": "Hofors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hofterup",
+      "name": "Hofterup",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-holmsund",
+      "name": "Holmsund",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-horndal",
+      "name": "Horndal",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-horred",
+      "name": "Horred",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-hortlax",
+      "name": "Hortlax",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hova",
+      "name": "Hova",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-hovmantorp",
+      "name": "Hovmantorp",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-hovsta",
+      "name": "Hovsta",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-huddinge",
+      "name": "Huddinge",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-huddinge_kommun",
+      "name": "Huddinge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-hudiksvall",
+      "name": "Hudiksvall",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-hudiksvalls_kommun",
+      "name": "Hudiksvalls Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-hultsfred",
+      "name": "Hultsfred",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-hultsfreds_kommun",
+      "name": "Hultsfreds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hunnebostrand",
+      "name": "Hunnebostrand",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-huskvarna",
+      "name": "Huskvarna",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-husum",
+      "name": "Husum",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hyllinge",
+      "name": "Hyllinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-hylte_kommun",
+      "name": "Hylte Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-hyltebruk",
+      "name": "Hyltebruk",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-haljarp",
+      "name": "Häljarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-hallabrottet",
+      "name": "Hällabrottet",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-hallbybrunn",
+      "name": "Hällbybrunn",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-hallefors",
+      "name": "Hällefors",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-hallefors_kommun",
+      "name": "Hällefors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-halleforsnas",
+      "name": "Hälleforsnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-hallevik",
+      "name": "Hällevik",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-harnosand",
+      "name": "Härnösand",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-harnosands_kommun",
+      "name": "Härnösands Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-harryda_kommun",
+      "name": "Härryda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hassleholm",
+      "name": "Hässleholm",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hassleholms_kommun",
+      "name": "Hässleholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hastveda",
+      "name": "Hästveda",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-habo_kommun",
+      "name": "Håbo kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hoganas",
+      "name": "Höganäs",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hoganas_kommun",
+      "name": "Höganäs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-hogsby",
+      "name": "Högsby",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-hogsby_kommun",
+      "name": "Högsby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-hokasen",
+      "name": "Hökåsen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hokopinge",
+      "name": "Hököpinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hollviken",
+      "name": "Höllviken",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-holo",
+      "name": "Hölö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hono",
+      "name": "Hönö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-horby",
+      "name": "Hörby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-horby_kommun",
+      "name": "Hörby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-hornefors",
+      "name": "Hörnefors",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-hoviksnas",
+      "name": "Höviksnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hoor",
+      "name": "Höör",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-hoors_kommun",
+      "name": "Höörs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-iggesund",
+      "name": "Iggesund",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ingared",
+      "name": "Ingared",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-ingelstad",
+      "name": "Ingelstad",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-insjon",
+      "name": "Insjön",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-insjon",
+      "name": "Insjön",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-irsta",
+      "name": "Irsta",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-irsta",
+      "name": "Irsta",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-jakobsberg",
+      "name": "Jakobsberg",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-johannedal",
+      "name": "Johannedal",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-jokkmokk",
+      "name": "Jokkmokk",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-jokkmokks_kommun",
+      "name": "Jokkmokks Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-jonstorp",
+      "name": "Jonstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-jonstorp",
+      "name": "Jonstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-jordbro",
+      "name": "Jordbro",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-jursla",
+      "name": "Jursla",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-jamjo",
+      "name": "Jämjö",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-jamshog",
+      "name": "Jämshög",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-jarbo",
+      "name": "Järbo",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-jarfalla_kommun",
+      "name": "Järfälla kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-jarna",
+      "name": "Järna",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-jarna",
+      "name": "Järna",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-jarvso",
+      "name": "Järvsö",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-jonkoping",
+      "name": "Jönköping",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-jonkopings_kommun",
+      "name": "Jönköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-jorlanda",
+      "name": "Jörlanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-kalix",
+      "name": "Kalix",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-kalix_kommun",
+      "name": "Kalix Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-kallinge",
+      "name": "Kallinge",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-kalmar",
+      "name": "Kalmar",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-kalmar_kommun",
+      "name": "Kalmar Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-karlholmsbruk",
+      "name": "Karlholmsbruk",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-karlsborg",
+      "name": "Karlsborg",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-karlsborgs_kommun",
+      "name": "Karlsborgs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-karlshamn",
+      "name": "Karlshamn",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-karlshamns_kommun",
+      "name": "Karlshamns kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-karlskoga",
+      "name": "Karlskoga",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-karlskoga_kommun",
+      "name": "Karlskoga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-karlskrona",
+      "name": "Karlskrona",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-karlskrona_kommun",
+      "name": "Karlskrona Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-karlstad",
+      "name": "Karlstad",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-karlstads_kommun",
+      "name": "Karlstads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-katrineholm",
+      "name": "Katrineholm",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-katrineholms_kommun",
+      "name": "Katrineholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-kaxholmen",
+      "name": "Kaxholmen",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-kil",
+      "name": "Kil",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-kilafors",
+      "name": "Kilafors",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-kils_kommun",
+      "name": "Kils Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-kimstad",
+      "name": "Kimstad",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-kinda_kommun",
+      "name": "Kinda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kinna",
+      "name": "Kinna",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-kiruna",
+      "name": "Kiruna",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-kiruna_kommun",
+      "name": "Kiruna Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-kisa",
+      "name": "Kisa",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-kista",
+      "name": "Kista",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gotland_county-klintehamn",
+      "name": "Klintehamn",
+      "countryIso2": "SE",
+      "stateId": "SE-gotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-klippan",
+      "name": "Klippan",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-klippans_kommun",
+      "name": "Klippans Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-klagerup",
+      "name": "Klågerup",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-knislinge",
+      "name": "Knislinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-knivsta",
+      "name": "Knivsta",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-knivsta_kommun",
+      "name": "Knivsta Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-knared",
+      "name": "Knäred",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kode",
+      "name": "Kode",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-kolback",
+      "name": "Kolbäck",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-kolsva",
+      "name": "Kolsva",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-kopparberg",
+      "name": "Kopparberg",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-kopparmora",
+      "name": "Kopparmora",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-kramfors",
+      "name": "Kramfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-kramfors_kommun",
+      "name": "Kramfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-kristdala",
+      "name": "Kristdala",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kristianstad",
+      "name": "Kristianstad",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kristianstads_kommun",
+      "name": "Kristianstads kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-kristinehamn",
+      "name": "Kristinehamn",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-kristinehamns_kommun",
+      "name": "Kristinehamns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-krokek",
+      "name": "Krokek",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-krylbo",
+      "name": "Krylbo",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-kumla",
+      "name": "Kumla",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-kumla_kommun",
+      "name": "Kumla Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-kummelnas",
+      "name": "Kummelnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-kungsbacka",
+      "name": "Kungsbacka",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-kungsbacka_kommun",
+      "name": "Kungsbacka Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kungshamn",
+      "name": "Kungshamn",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-kungsholmen",
+      "name": "Kungsholmen",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-kungsangen",
+      "name": "Kungsängen",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-kungsor",
+      "name": "Kungsör",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-kungsors_kommun",
+      "name": "Kungsörs kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kungalv",
+      "name": "Kungälv",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kungalvs_kommun",
+      "name": "Kungälvs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-kvicksund",
+      "name": "Kvicksund",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kvidinge",
+      "name": "Kvidinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-kvissleby",
+      "name": "Kvissleby",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kvanum",
+      "name": "Kvänum",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kallby",
+      "name": "Källby",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kavlinge",
+      "name": "Kävlinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kavlinge_kommun",
+      "name": "Kävlinge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-kage",
+      "name": "Kåge",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kagerod",
+      "name": "Kågeröd",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-kallered",
+      "name": "Kållered",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-koping",
+      "name": "Köping",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-kopingebro",
+      "name": "Köpingebro",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-kopings_kommun",
+      "name": "Köpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-kopmanholmen",
+      "name": "Köpmanholmen",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-lagan",
+      "name": "Lagan",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-laholm",
+      "name": "Laholm",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-laholms_kommun",
+      "name": "Laholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-lammhult",
+      "name": "Lammhult",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-landsbro",
+      "name": "Landsbro",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-landskrona",
+      "name": "Landskrona",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-landvetter",
+      "name": "Landvetter",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-laxa",
+      "name": "Laxå",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-laxa_kommun",
+      "name": "Laxå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-lekebergs_kommun",
+      "name": "Lekebergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-leksand",
+      "name": "Leksand",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-leksands_kommun",
+      "name": "Leksands kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-lenhovda",
+      "name": "Lenhovda",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lerum",
+      "name": "Lerum",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lerums_kommun",
+      "name": "Lerums Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-lessebo",
+      "name": "Lessebo",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-lessebo_kommun",
+      "name": "Lessebo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-lidingo",
+      "name": "Lidingö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lidkoping",
+      "name": "Lidköping",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lidkopings_kommun",
+      "name": "Lidköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lilla_edet",
+      "name": "Lilla Edet",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lilla_edets_kommun",
+      "name": "Lilla Edets Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-limmared",
+      "name": "Limmared",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-lindesberg",
+      "name": "Lindesberg",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-lindesbergs_kommun",
+      "name": "Lindesbergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-lindholmen",
+      "name": "Lindholmen",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lindome",
+      "name": "Lindome",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-lindsdal",
+      "name": "Lindsdal",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-lindo",
+      "name": "Lindö",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-linghem",
+      "name": "Linghem",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-linkoping",
+      "name": "Linköping",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-linkopings_kommun",
+      "name": "Linköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-ljungby",
+      "name": "Ljungby",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-ljungby_kommun",
+      "name": "Ljungby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ljungbyhed",
+      "name": "Ljungbyhed",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-ljungbyholm",
+      "name": "Ljungbyholm",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ljunghusen",
+      "name": "Ljunghusen",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-ljungsbro",
+      "name": "Ljungsbro",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ljungskile",
+      "name": "Ljungskile",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-ljusdal",
+      "name": "Ljusdal",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-ljusdals_kommun",
+      "name": "Ljusdals Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-ljusnarsbergs_kommun",
+      "name": "Ljusnarsbergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-ljusne",
+      "name": "Ljusne",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-lomma",
+      "name": "Lomma",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-lomma_kommun",
+      "name": "Lomma Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-ludvika",
+      "name": "Ludvika",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-ludvika_kommun",
+      "name": "Ludvika Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-lulea",
+      "name": "Luleå",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-lulea_kommun",
+      "name": "Luleå kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-lund",
+      "name": "Lund",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-lunds_kommun",
+      "name": "Lunds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-lycksele",
+      "name": "Lycksele",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-lycksele_kommun",
+      "name": "Lycksele kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lysekil",
+      "name": "Lysekil",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lysekils_kommun",
+      "name": "Lysekils Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-langhem",
+      "name": "Länghem",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-langsele",
+      "name": "Långsele",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-langsele",
+      "name": "Långsele",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-langshyttan",
+      "name": "Långshyttan",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-langvik",
+      "name": "Långvik",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-loberod",
+      "name": "Löberöd",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-loddekopinge",
+      "name": "Löddeköpinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lodose",
+      "name": "Lödöse",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-lonsboda",
+      "name": "Lönsboda",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-lovgardet",
+      "name": "Lövgärdet",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-lovstalot",
+      "name": "Lövstalöt",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-majorna",
+      "name": "Majorna",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-malmberget",
+      "name": "Malmberget",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-malmback",
+      "name": "Malmbäck",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-malmkoping",
+      "name": "Malmköping",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-malmslatt",
+      "name": "Malmslätt",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-malmo",
+      "name": "Malmö",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-malung",
+      "name": "Malung",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-malung_salens_kommun",
+      "name": "Malung-Sälens kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-mala",
+      "name": "Malå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-mala_kommun",
+      "name": "Malå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-mantorp",
+      "name": "Mantorp",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-mariannelund",
+      "name": "Mariannelund",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-marieberg",
+      "name": "Marieberg",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-mariefred",
+      "name": "Mariefred",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-marieholm",
+      "name": "Marieholm",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-marieholm",
+      "name": "Marieholm",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-marielund",
+      "name": "Marielund",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-mariestad",
+      "name": "Mariestad",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-mariestads_kommun",
+      "name": "Mariestads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-markaryd",
+      "name": "Markaryd",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-markaryds_kommun",
+      "name": "Markaryds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-marks_kommun",
+      "name": "Marks Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-matfors",
+      "name": "Matfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-mellbystrand",
+      "name": "Mellbystrand",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-mellerud",
+      "name": "Mellerud",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-melleruds_kommun",
+      "name": "Melleruds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-mjallby",
+      "name": "Mjällby",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-mjallby",
+      "name": "Mjällby",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-mjolby",
+      "name": "Mjölby",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-mjolby_kommun",
+      "name": "Mjölby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-mockfjard",
+      "name": "Mockfjärd",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-moheda",
+      "name": "Moheda",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-molkom",
+      "name": "Molkom",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-mora",
+      "name": "Mora",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-mora_kommun",
+      "name": "Mora Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-morgongava",
+      "name": "Morgongåva",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-motala",
+      "name": "Motala",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-motala_kommun",
+      "name": "Motala Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-mullsjo",
+      "name": "Mullsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-mullsjo_kommun",
+      "name": "Mullsjö kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-munka_ljungby",
+      "name": "Munka-Ljungby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-munkedal",
+      "name": "Munkedal",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-munkedals_kommun",
+      "name": "Munkedals Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-munkfors",
+      "name": "Munkfors",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-munkfors_kommun",
+      "name": "Munkfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-myggenas",
+      "name": "Myggenäs",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-marsta",
+      "name": "Märsta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-malilla",
+      "name": "Målilla",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-molltorp",
+      "name": "Mölltorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-molnbo",
+      "name": "Mölnbo",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-molndal",
+      "name": "Mölndal",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-molndals_kommun",
+      "name": "Mölndals kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-molnlycke",
+      "name": "Mölnlycke",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-monsteras",
+      "name": "Mönsterås",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-monsteras_kommun",
+      "name": "Mönsterås Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-morarp",
+      "name": "Mörarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-morbylanga",
+      "name": "Mörbylånga",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-morbylanga_kommun",
+      "name": "Mörbylånga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-morrum",
+      "name": "Mörrum",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-mortnas",
+      "name": "Mörtnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-nacka",
+      "name": "Nacka",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-nacka_kommun",
+      "name": "Nacka Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-njurundabommen",
+      "name": "Njurundabommen",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-nolby",
+      "name": "Nolby",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-nolvik",
+      "name": "Nolvik",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-nora",
+      "name": "Nora",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-nora_kommun",
+      "name": "Nora Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-norberg",
+      "name": "Norberg",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-norbergs_kommun",
+      "name": "Norbergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-nordanstigs_kommun",
+      "name": "Nordanstigs kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-nordmaling",
+      "name": "Nordmaling",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-nordmalings_kommun",
+      "name": "Nordmalings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-norra_asum",
+      "name": "Norra Åsum",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-norrfjarden",
+      "name": "Norrfjärden",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-norrkoping",
+      "name": "Norrköping",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-norrkopings_kommun",
+      "name": "Norrköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-norrtalje",
+      "name": "Norrtälje",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-norrtalje_kommun",
+      "name": "Norrtälje Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-norsjo",
+      "name": "Norsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-norsjo_kommun",
+      "name": "Norsjö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-nossebro",
+      "name": "Nossebro",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-nybro",
+      "name": "Nybro",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-nybro_kommun",
+      "name": "Nybro Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-nyhammar",
+      "name": "Nyhammar",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-nykvarn",
+      "name": "Nykvarn",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-nykvarns_kommun",
+      "name": "Nykvarns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-nykoping",
+      "name": "Nyköping",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-nykopings_kommun",
+      "name": "Nyköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-nynashamn",
+      "name": "Nynäshamn",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-nynashamns_kommun",
+      "name": "Nynäshamns kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-nassjo",
+      "name": "Nässjö",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-nassjo_kommun",
+      "name": "Nässjö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-nasum",
+      "name": "Näsum",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-nattraby",
+      "name": "Nättraby",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-obbola",
+      "name": "Obbola",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-ockelbo",
+      "name": "Ockelbo",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-ockelbo_kommun",
+      "name": "Ockelbo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-odensbacken",
+      "name": "Odensbacken",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-odensjo",
+      "name": "Odensjö",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-olofstorp",
+      "name": "Olofstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-olofstrom",
+      "name": "Olofström",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-olofstroms_kommun",
+      "name": "Olofströms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-olstorp",
+      "name": "Olstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-olstorp",
+      "name": "Olstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-onsala",
+      "name": "Onsala",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-ornas",
+      "name": "Ornäs",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-orsa",
+      "name": "Orsa",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-orsa_kommun",
+      "name": "Orsa Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-orust",
+      "name": "Orust",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-osby",
+      "name": "Osby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-osby_kommun",
+      "name": "Osby kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-oskarshamn",
+      "name": "Oskarshamn",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-oskarshamns_kommun",
+      "name": "Oskarshamns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-oskarstrom",
+      "name": "Oskarström",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-ovanakers_kommun",
+      "name": "Ovanåkers Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-oxelosund",
+      "name": "Oxelösund",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-oxelosunds_kommun",
+      "name": "Oxelösunds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-oxie",
+      "name": "Oxie",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-pajala",
+      "name": "Pajala",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-pajala_kommun",
+      "name": "Pajala Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-partille",
+      "name": "Partille",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-partille_kommun",
+      "name": "Partille Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-pershagen",
+      "name": "Pershagen",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-perstorp",
+      "name": "Perstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-perstorps_kommun",
+      "name": "Perstorps Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-pitea",
+      "name": "Piteå",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-pitea_kommun",
+      "name": "Piteå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-paarp",
+      "name": "Påarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-palsboda",
+      "name": "Pålsboda",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-paskallavik",
+      "name": "Påskallavik",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-ramnas",
+      "name": "Ramnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-rannebergen",
+      "name": "Rannebergen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-reftele",
+      "name": "Reftele",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-resaro",
+      "name": "Resarö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-rimbo",
+      "name": "Rimbo",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-rimforsa",
+      "name": "Rimforsa",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-rindo",
+      "name": "Rindö",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-rinkabyholm",
+      "name": "Rinkabyholm",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-robertsfors",
+      "name": "Robertsfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-robertsfors_kommun",
+      "name": "Robertsfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-roknas",
+      "name": "Roknäs",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-rolfs",
+      "name": "Rolfs",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-romme",
+      "name": "Romme",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-ronneby",
+      "name": "Ronneby",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-ronneby_kommun",
+      "name": "Ronneby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-rosersberg",
+      "name": "Rosersberg",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-rosvik",
+      "name": "Rosvik",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-rottne",
+      "name": "Rottne",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-ryd",
+      "name": "Ryd",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-ryd",
+      "name": "Ryd",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-rydaholm",
+      "name": "Rydaholm",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-rydeback",
+      "name": "Rydebäck",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-rydsgard",
+      "name": "Rydsgård",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-rattvik",
+      "name": "Rättvik",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-rattviks_kommun",
+      "name": "Rättviks Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ravlanda",
+      "name": "Rävlanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-ranea",
+      "name": "Råneå",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-rasunda",
+      "name": "Råsunda",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-ratorp",
+      "name": "Råtorp",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-roback",
+      "name": "Röbäck",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-rodeby",
+      "name": "Rödeby",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-ronninge",
+      "name": "Rönninge",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ronnang",
+      "name": "Rönnäng",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-sala",
+      "name": "Sala",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-sala_kommun",
+      "name": "Sala kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-salems_kommun",
+      "name": "Salems Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-saltsjobaden",
+      "name": "Saltsjöbaden",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-sandared",
+      "name": "Sandared",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-sandarne",
+      "name": "Sandarne",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-sandviken",
+      "name": "Sandviken",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-sandvikens_kommun",
+      "name": "Sandvikens Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-saxtorpsskogen",
+      "name": "Saxtorpsskogen",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-segeltorp",
+      "name": "Segeltorp",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-sibbhult",
+      "name": "Sibbhult",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sigtuna",
+      "name": "Sigtuna",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sigtuna_kommun",
+      "name": "Sigtuna Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-siljansnas",
+      "name": "Siljansnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-simrishamn",
+      "name": "Simrishamn",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-simrishamns_kommun",
+      "name": "Simrishamns kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-sjuntorp",
+      "name": "Sjuntorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-sjobo",
+      "name": "Sjöbo",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-sjobo_kommun",
+      "name": "Sjöbo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-sjomarken",
+      "name": "Sjömarken",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-skanor_med_falsterbo",
+      "name": "Skanör med Falsterbo",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skara",
+      "name": "Skara",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skara_kommun",
+      "name": "Skara Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-skattkarr",
+      "name": "Skattkärr",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-skegrie",
+      "name": "Skegrie",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-skelleftehamn",
+      "name": "Skelleftehamn",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-skelleftea",
+      "name": "Skellefteå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-skelleftea_kommun",
+      "name": "Skellefteå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skepplanda",
+      "name": "Skepplanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-skillingaryd",
+      "name": "Skillingaryd",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-skinnskatteberg",
+      "name": "Skinnskatteberg",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-skinnskattebergs_kommun",
+      "name": "Skinnskattebergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-skivarp",
+      "name": "Skivarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-skoghall",
+      "name": "Skoghall",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-skogstorp",
+      "name": "Skogstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-skottsund",
+      "name": "Skottsund",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-skrea",
+      "name": "Skrea",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skultorp",
+      "name": "Skultorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-skultuna",
+      "name": "Skultuna",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-skurup",
+      "name": "Skurup",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-skurups_kommun",
+      "name": "Skurups Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-skutskar",
+      "name": "Skutskär",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-skanninge",
+      "name": "Skänninge",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-skanninge",
+      "name": "Skänninge",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-skarblacka",
+      "name": "Skärblacka",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skarhamn",
+      "name": "Skärhamn",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-skare",
+      "name": "Skåre",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-skare",
+      "name": "Skåre",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-skollersta",
+      "name": "Sköllersta",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skovde",
+      "name": "Skövde",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-skovde_kommun",
+      "name": "Skövde Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-slottsbron",
+      "name": "Slottsbron",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-smedby",
+      "name": "Smedby",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-smedby",
+      "name": "Smedby",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-smedjebacken",
+      "name": "Smedjebacken",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-smedjebackens_kommun",
+      "name": "Smedjebackens Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-smygehamn",
+      "name": "Smygehamn",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-smalandsstenar",
+      "name": "Smålandsstenar",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-smogen",
+      "name": "Smögen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-sollebrunn",
+      "name": "Sollebrunn",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-solleftea",
+      "name": "Sollefteå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-solleftea_kommun",
+      "name": "Sollefteå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sollentuna",
+      "name": "Sollentuna",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sollentuna_kommun",
+      "name": "Sollentuna Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-solna",
+      "name": "Solna",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-solna_kommun",
+      "name": "Solna Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-sorsele",
+      "name": "Sorsele",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-sorsele_kommun",
+      "name": "Sorsele Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-sotenas_kommun",
+      "name": "Sotenäs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-staffanstorp",
+      "name": "Staffanstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-staffanstorps_kommun",
+      "name": "Staffanstorps Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-stallarholmen",
+      "name": "Stallarholmen",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-stavsnas",
+      "name": "Stavsnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-stehag",
+      "name": "Stehag",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-stenhamra",
+      "name": "Stenhamra",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-steninge",
+      "name": "Steninge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stenkullen",
+      "name": "Stenkullen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-stenstorp",
+      "name": "Stenstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stenstorp",
+      "name": "Stenstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stenungsund",
+      "name": "Stenungsund",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stenungsunds_kommun",
+      "name": "Stenungsunds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-stigtomta",
+      "name": "Stigtomta",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-stockaryd",
+      "name": "Stockaryd",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-stockholm",
+      "name": "Stockholm",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-stockholms_kommun",
+      "name": "Stockholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-stockvik",
+      "name": "Stockvik",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stora_hoga",
+      "name": "Stora Höga",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-storebro",
+      "name": "Storebro",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-storfors",
+      "name": "Storfors",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-storfors_kommun",
+      "name": "Storfors Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-storuman",
+      "name": "Storuman",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-storumans_kommun",
+      "name": "Storumans Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-storvik",
+      "name": "Storvik",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-storvik",
+      "name": "Storvik",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-storvreta",
+      "name": "Storvreta",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-stora",
+      "name": "Storå",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-strangnas",
+      "name": "Strängnäs",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-strangnas_kommun",
+      "name": "Strängnäs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-stromma",
+      "name": "Strömma",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-stromsnasbruk",
+      "name": "Strömsnäsbruk",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stromstad",
+      "name": "Strömstad",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stromstads_kommun",
+      "name": "Strömstads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-strovelstorp",
+      "name": "Strövelstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-sturefors",
+      "name": "Sturefors",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-sturko",
+      "name": "Sturkö",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-styrso",
+      "name": "Styrsö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-stangby",
+      "name": "Stångby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-stopen",
+      "name": "Stöpen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sundbyberg",
+      "name": "Sundbyberg",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sundbybergs_kommun",
+      "name": "Sundbybergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-sundsbruk",
+      "name": "Sundsbruk",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-sundsvall",
+      "name": "Sundsvall",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-sundsvalls_kommun",
+      "name": "Sundsvalls Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-sunne",
+      "name": "Sunne",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-sunne_kommun",
+      "name": "Sunne Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-surahammar",
+      "name": "Surahammar",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-surahammars_kommun",
+      "name": "Surahammars Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-surte",
+      "name": "Surte",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-svalsta",
+      "name": "Svalsta",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-svalov",
+      "name": "Svalöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-svalovs_kommun",
+      "name": "Svalövs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-svanesund",
+      "name": "Svanesund",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-svedala",
+      "name": "Svedala",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-svedala_kommun",
+      "name": "Svedala Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-svenljunga",
+      "name": "Svenljunga",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-svenljunga_kommun",
+      "name": "Svenljunga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-svangsta",
+      "name": "Svängsta",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-svardsjo",
+      "name": "Svärdsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-svartinge",
+      "name": "Svärtinge",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-saffle",
+      "name": "Säffle",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-saffle_kommun",
+      "name": "Säffle Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-saro",
+      "name": "Särö",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-sater",
+      "name": "Säter",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-saters_kommun",
+      "name": "Säters Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-satila",
+      "name": "Sätila",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-satofta",
+      "name": "Sätofta",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-savar",
+      "name": "Sävar",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-savast",
+      "name": "Sävast",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-savja",
+      "name": "Sävja",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-savsjo",
+      "name": "Sävsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-savsjo_kommun",
+      "name": "Sävsjö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-salanda",
+      "name": "Sålanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-soderfors",
+      "name": "Söderfors",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-soderfors",
+      "name": "Söderfors",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-soderhamn",
+      "name": "Söderhamn",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-soderhamns_kommun",
+      "name": "Söderhamns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-soderkoping",
+      "name": "Söderköping",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-soderkopings_kommun",
+      "name": "Söderköpings Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sodermalm",
+      "name": "Södermalm",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sodertalje",
+      "name": "Södertälje",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-sodertalje_kommun",
+      "name": "Södertälje Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-sodra_sandby",
+      "name": "Södra Sandby",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-sodra_sandby",
+      "name": "Södra Sandby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-sodra_sunderbyn",
+      "name": "Södra Sunderbyn",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-sodra_vi",
+      "name": "Södra Vi",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-solvesborg",
+      "name": "Sölvesborg",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-blekinge-solvesborgs_kommun",
+      "name": "Sölvesborgs kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-blekinge",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-sorforsa",
+      "name": "Sörforsa",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-soraker",
+      "name": "Söråker",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-sosdala",
+      "name": "Sösdala",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-taberg",
+      "name": "Taberg",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-tallboda",
+      "name": "Tallboda",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tanums_kommun",
+      "name": "Tanums Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tanumshede",
+      "name": "Tanumshede",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-teckomatorp",
+      "name": "Teckomatorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-tenhult",
+      "name": "Tenhult",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-tensta",
+      "name": "Tensta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tibro",
+      "name": "Tibro",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tibro_kommun",
+      "name": "Tibro Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tidaholm",
+      "name": "Tidaholm",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tidaholms_kommun",
+      "name": "Tidaholms kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-tierp",
+      "name": "Tierp",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-tierps_kommun",
+      "name": "Tierps kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-tillberga",
+      "name": "Tillberga",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-timmernabben",
+      "name": "Timmernabben",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-timra",
+      "name": "Timrå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-timra_kommun",
+      "name": "Timrå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-tingsryd",
+      "name": "Tingsryd",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-tingsryds_kommun",
+      "name": "Tingsryds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tjuvkil",
+      "name": "Tjuvkil",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tjorns_kommun",
+      "name": "Tjörns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tollarp",
+      "name": "Tollarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tollarp1",
+      "name": "Tollarp1",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tomelilla",
+      "name": "Tomelilla",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tomelilla_kommun",
+      "name": "Tomelilla Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-torekov",
+      "name": "Torekov",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tormestorp",
+      "name": "Tormestorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-torsby",
+      "name": "Torsby",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-torsby_kommun",
+      "name": "Torsby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-torshalla",
+      "name": "Torshälla",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-torslanda",
+      "name": "Torslanda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-torsas",
+      "name": "Torsås",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-torsas_kommun",
+      "name": "Torsås Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-torup",
+      "name": "Torup",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tranemo",
+      "name": "Tranemo",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-tranemo_kommun",
+      "name": "Tranemo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-tranas",
+      "name": "Tranås",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-tranas_kommun",
+      "name": "Tranås Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-trekanten",
+      "name": "Trekanten",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-trelleborg",
+      "name": "Trelleborg",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-trelleborgs_kommun",
+      "name": "Trelleborgs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-trollhattan",
+      "name": "Trollhättan",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-trosa",
+      "name": "Trosa",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-trosa_kommun",
+      "name": "Trosa Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-traslovslage",
+      "name": "Träslövsläge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-tronninge",
+      "name": "Trönninge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-tullinge",
+      "name": "Tullinge",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-tumba",
+      "name": "Tumba",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-tvaaker",
+      "name": "Tvååker",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tygelsjo",
+      "name": "Tygelsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-tyreso_kommun",
+      "name": "Tyresö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-tyringe",
+      "name": "Tyringe",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-taby_kommun",
+      "name": "Täby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-taftea",
+      "name": "Täfteå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-tarnsjo",
+      "name": "Tärnsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-tocksfors",
+      "name": "Töcksfors",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-tore",
+      "name": "Töre",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-toreboda",
+      "name": "Töreboda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-toreboda_kommun",
+      "name": "Töreboda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-uddevalla",
+      "name": "Uddevalla",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-uddevalla_kommun",
+      "name": "Uddevalla Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ulricehamn",
+      "name": "Ulricehamn",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ulricehamns_kommun",
+      "name": "Ulricehamns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-umea",
+      "name": "Umeå",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-umea_kommun",
+      "name": "Umeå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-upplands_vasby",
+      "name": "Upplands Väsby",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-upplands_vasby_kommun",
+      "name": "Upplands Väsby kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-upplands_bro_kommun",
+      "name": "Upplands-Bro Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-uppsala",
+      "name": "Uppsala",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-uppsala_kommun",
+      "name": "Uppsala Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-uppvidinge_kommun",
+      "name": "Uppvidinge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-ursviken",
+      "name": "Ursviken",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-vadstena",
+      "name": "Vadstena",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-vadstena_kommun",
+      "name": "Vadstena Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-vaggeryd",
+      "name": "Vaggeryd",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-vaggeryds_kommun",
+      "name": "Vaggeryds Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-vagnharad",
+      "name": "Vagnhärad",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-valbo",
+      "name": "Valbo",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-valdemarsvik",
+      "name": "Valdemarsvik",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-valdemarsviks_kommun",
+      "name": "Valdemarsviks Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-valje",
+      "name": "Valje",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-valla",
+      "name": "Valla",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-vallda",
+      "name": "Vallda",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-vallentuna",
+      "name": "Vallentuna",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-vallentuna_kommun",
+      "name": "Vallentuna Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-vansbro",
+      "name": "Vansbro",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-vansbro_kommun",
+      "name": "Vansbro Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vara",
+      "name": "Vara",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vara_kommun",
+      "name": "Vara Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-varberg",
+      "name": "Varberg",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-varbergs_kommun",
+      "name": "Varbergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vargon",
+      "name": "Vargön",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-vasastan",
+      "name": "Vasastan",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-vattholma",
+      "name": "Vattholma",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-vaxholm",
+      "name": "Vaxholm",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-vaxholms_kommun",
+      "name": "Vaxholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-veberod",
+      "name": "Veberöd",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-veddige",
+      "name": "Veddige",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-veinge",
+      "name": "Veinge",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-vejbystrand",
+      "name": "Vejbystrand",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-vellinge",
+      "name": "Vellinge",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-vellinge_kommun",
+      "name": "Vellinge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-vetlanda",
+      "name": "Vetlanda",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-vetlanda_kommun",
+      "name": "Vetlanda kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-vi",
+      "name": "Vi",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gotland_county-vibble",
+      "name": "Vibble",
+      "countryIso2": "SE",
+      "stateId": "SE-gotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-vikarbyn",
+      "name": "Vikarbyn",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-viken",
+      "name": "Viken",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-viken",
+      "name": "Viken",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-vikingstad",
+      "name": "Vikingstad",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vilhelmina",
+      "name": "Vilhelmina",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vilhelmina_kommun",
+      "name": "Vilhelmina Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-vimmerby",
+      "name": "Vimmerby",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-vimmerby_kommun",
+      "name": "Vimmerby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vindeln",
+      "name": "Vindeln",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vindelns_kommun",
+      "name": "Vindelns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-vingaker",
+      "name": "Vingåker",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-vingakers_kommun",
+      "name": "Vingåkers Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vinninga",
+      "name": "Vinninga",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-vinslov",
+      "name": "Vinslöv",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-vintrosa",
+      "name": "Vintrosa",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-virserum",
+      "name": "Virserum",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gotland_county-visby",
+      "name": "Visby",
+      "countryIso2": "SE",
+      "stateId": "SE-gotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-viskafors",
+      "name": "Viskafors",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-vislanda",
+      "name": "Vislanda",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-vittsjo",
+      "name": "Vittsjö",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-vrigstad",
+      "name": "Vrigstad",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vanersborg",
+      "name": "Vänersborg",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vanersborgs_kommun",
+      "name": "Vänersborgs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vannas",
+      "name": "Vännäs",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vannas_kommun",
+      "name": "Vännäs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-vannasby",
+      "name": "Vännäsby",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-varmdo_kommun",
+      "name": "Värmdö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-varnamo",
+      "name": "Värnamo",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-jonkoping_county-varnamo_kommun",
+      "name": "Värnamo Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-jonkoping_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-vastervik",
+      "name": "Västervik",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-vasterviks_kommun",
+      "name": "Västerviks Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastmanland_county-vasteras",
+      "name": "Västerås",
+      "countryIso2": "SE",
+      "stateId": "SE-vastmanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vastra_frolunda",
+      "name": "Västra Frölunda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-vastra_hagen",
+      "name": "Västra Hagen",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-vaxjo",
+      "name": "Växjö",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-vaxjo_kommun",
+      "name": "Växjö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-valberg",
+      "name": "Vålberg",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-varby",
+      "name": "Vårby",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vargarda",
+      "name": "Vårgårda",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-vargarda_kommun",
+      "name": "Vårgårda Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-varsta",
+      "name": "Vårsta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-ydre_kommun",
+      "name": "Ydre Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ystad",
+      "name": "Ystad",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ystads_kommun",
+      "name": "Ystads Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-almhult",
+      "name": "Älmhult",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-almhults_kommun",
+      "name": "Älmhults Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-almsta",
+      "name": "Älmsta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-alta",
+      "name": "Älta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-alvdalen",
+      "name": "Älvdalen",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-dalarna_county-alvdalens_kommun",
+      "name": "Älvdalens kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-dalarna_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-alvkarleby",
+      "name": "Älvkarleby",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-alvkarleby_kommun",
+      "name": "Älvkarleby Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-alvsbyn",
+      "name": "Älvsbyn",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-alvsbyns_kommun",
+      "name": "Älvsbyns Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-alvangen",
+      "name": "Älvängen",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-angelholm",
+      "name": "Ängelholm",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-angelholms_kommun",
+      "name": "Ängelholms Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-arla",
+      "name": "Ärla",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-aby",
+      "name": "Åby",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ahus",
+      "name": "Åhus",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-akarp",
+      "name": "Åkarp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-akarp",
+      "name": "Åkarp",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-sodermanland_county-akers_styckebruk",
+      "name": "Åkers Styckebruk",
+      "countryIso2": "SE",
+      "stateId": "SE-sodermanland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-akersberga",
+      "name": "Åkersberga",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-aled",
+      "name": "Åled",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-amotfors",
+      "name": "Åmotfors",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-amal",
+      "name": "Åmål",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-amals_kommun",
+      "name": "Åmåls Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-ange",
+      "name": "Ånge",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-ange_kommun",
+      "name": "Ånge kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-arjang",
+      "name": "Årjäng",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-varmland_county-arjangs_kommun",
+      "name": "Årjängs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-varmland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-arsta",
+      "name": "Årsta",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-gavleborg_county-arsunda",
+      "name": "Årsunda",
+      "countryIso2": "SE",
+      "stateId": "SE-gavleborg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-as",
+      "name": "Ås",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-halland_county-asa",
+      "name": "Åsa",
+      "countryIso2": "SE",
+      "stateId": "SE-halland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-asbro",
+      "name": "Åsbro",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kronoberg_county-aseda",
+      "name": "Åseda",
+      "countryIso2": "SE",
+      "stateId": "SE-kronoberg_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-asele",
+      "name": "Åsele",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasterbotten_county-asele_kommun",
+      "name": "Åsele Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasterbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-astorp",
+      "name": "Åstorp",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-astorps_kommun",
+      "name": "Åstorps Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-atvidaberg",
+      "name": "Åtvidaberg",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-atvidabergs_kommun",
+      "name": "Åtvidabergs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ockero",
+      "name": "Öckerö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ockero_kommun",
+      "name": "Öckerö Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-odeshog",
+      "name": "Ödeshög",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-odeshogs_kommun",
+      "name": "Ödeshögs Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-odsmal",
+      "name": "Ödsmål",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-odakra",
+      "name": "Ödåkra",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vastra_gotaland_county-ojersjo",
+      "name": "Öjersjö",
+      "countryIso2": "SE",
+      "stateId": "SE-vastra_gotaland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-onnestad",
+      "name": "Önnestad",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-orbyhus",
+      "name": "Örbyhus",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-orebro",
+      "name": "Örebro",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-orebro_county-orebro_kommun",
+      "name": "Örebro Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-orebro_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-oregrund",
+      "name": "Öregrund",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-orkelljunga",
+      "name": "Örkelljunga",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-orkelljunga_kommun",
+      "name": "Örkelljunga Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-ornskoldsvik",
+      "name": "Örnsköldsvik",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-vasternorrland_county-ornskoldsviks_kommun",
+      "name": "Örnsköldsviks Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-vasternorrland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-orsundsbro",
+      "name": "Örsundsbro",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-osmo",
+      "name": "Ösmo",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-osterbybruk",
+      "name": "Österbybruk",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-ostergotland_county-osterbymo",
+      "name": "Österbymo",
+      "countryIso2": "SE",
+      "stateId": "SE-ostergotland_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-ostermalm",
+      "name": "Östermalm",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-ostervala",
+      "name": "Östervåla",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-stockholm_county-osterakers_kommun",
+      "name": "Österåkers Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-stockholm_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-osthammar",
+      "name": "Östhammar",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-uppsala_county-osthammars_kommun",
+      "name": "Östhammars Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-uppsala_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ostra_goinge_kommun",
+      "name": "Östra Göinge Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-skane_county-ostra_ljungby",
+      "name": "Östra Ljungby",
+      "countryIso2": "SE",
+      "stateId": "SE-skane_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-overkalix",
+      "name": "Överkalix",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-overkalix_kommun",
+      "name": "Överkalix Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-overtornea",
+      "name": "Övertorneå",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-norrbotten_county-overtornea_kommun",
+      "name": "Övertorneå Kommun",
+      "countryIso2": "SE",
+      "stateId": "SE-norrbotten_county",
+      "iata": null
+    },
+    {
+      "id": "SE-kalmar_county-overum",
+      "name": "Överum",
+      "countryIso2": "SE",
+      "stateId": "SE-kalmar_county",
+      "iata": null
+    }
+  ]
+}

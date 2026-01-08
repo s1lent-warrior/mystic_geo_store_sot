@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "WS",
+  "cities": [
+    {
+      "id": "WS-tuamasaga-afega",
+      "name": "Afega",
+      "countryIso2": "WS",
+      "stateId": "WS-tuamasaga",
+      "iata": null
+    },
+    {
+      "id": "WS-tuamasaga-apia",
+      "name": "Apia",
+      "countryIso2": "WS",
+      "stateId": "WS-tuamasaga",
+      "iata": null
+    },
+    {
+      "id": "WS-vaisigano-asau",
+      "name": "Asau",
+      "countryIso2": "WS",
+      "stateId": "WS-vaisigano",
+      "iata": null
+    },
+    {
+      "id": "WS-atua-falefa",
+      "name": "Falefa",
+      "countryIso2": "WS",
+      "stateId": "WS-atua",
+      "iata": null
+    },
+    {
+      "id": "WS-a_ana-fasito_outa",
+      "name": "Fasito‘outa",
+      "countryIso2": "WS",
+      "stateId": "WS-a_ana",
+      "iata": null
+    },
+    {
+      "id": "WS-palauli-gataivai",
+      "name": "Gataivai",
+      "countryIso2": "WS",
+      "stateId": "WS-palauli",
+      "iata": null
+    },
+    {
+      "id": "WS-a_ana-leulumoega",
+      "name": "Leulumoega",
+      "countryIso2": "WS",
+      "stateId": "WS-a_ana",
+      "iata": null
+    },
+    {
+      "id": "WS-atua-lotofaga",
+      "name": "Lotofagā",
+      "countryIso2": "WS",
+      "stateId": "WS-atua",
+      "iata": null
+    },
+    {
+      "id": "WS-atua-lufilufi",
+      "name": "Lufilufi",
+      "countryIso2": "WS",
+      "stateId": "WS-atua",
+      "iata": null
+    },
+    {
+      "id": "WS-tuamasaga-malie",
+      "name": "Malie",
+      "countryIso2": "WS",
+      "stateId": "WS-tuamasaga",
+      "iata": null
+    },
+    {
+      "id": "WS-gaga_ifomauga-matavai",
+      "name": "Matavai",
+      "countryIso2": "WS",
+      "stateId": "WS-gaga_ifomauga",
+      "iata": null
+    },
+    {
+      "id": "WS-aiga_i_le_tai-mulifanua",
+      "name": "Mulifanua",
+      "countryIso2": "WS",
+      "stateId": "WS-aiga_i_le_tai",
+      "iata": null
+    },
+    {
+      "id": "WS-a_ana-nofoali_i",
+      "name": "Nofoali‘i",
+      "countryIso2": "WS",
+      "stateId": "WS-a_ana",
+      "iata": null
+    },
+    {
+      "id": "WS-gaga_ifomauga-safotu",
+      "name": "Safotu",
+      "countryIso2": "WS",
+      "stateId": "WS-gaga_ifomauga",
+      "iata": null
+    },
+    {
+      "id": "WS-va_a_o_fonoti-samamea",
+      "name": "Samamea",
+      "countryIso2": "WS",
+      "stateId": "WS-va_a_o_fonoti",
+      "iata": null
+    },
+    {
+      "id": "WS-a_ana-satapuala",
+      "name": "Satapuala",
+      "countryIso2": "WS",
+      "stateId": "WS-a_ana",
+      "iata": null
+    },
+    {
+      "id": "WS-atua-solosolo",
+      "name": "Solosolo",
+      "countryIso2": "WS",
+      "stateId": "WS-atua",
+      "iata": null
+    },
+    {
+      "id": "WS-tuamasaga-vailima",
+      "name": "Vailima",
+      "countryIso2": "WS",
+      "stateId": "WS-tuamasaga",
+      "iata": null
+    },
+    {
+      "id": "WS-palauli-vailoa",
+      "name": "Vailoa",
+      "countryIso2": "WS",
+      "stateId": "WS-palauli",
+      "iata": null
+    },
+    {
+      "id": "WS-tuamasaga-vaiusu",
+      "name": "Vaiusu",
+      "countryIso2": "WS",
+      "stateId": "WS-tuamasaga",
+      "iata": null
+    }
+  ]
+}

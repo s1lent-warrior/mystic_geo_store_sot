@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TV",
+  "cities": [
+    {
+      "id": "TV-funafuti-alapi_village",
+      "name": "Alapi Village",
+      "countryIso2": "TV",
+      "stateId": "TV-funafuti",
+      "iata": null
+    },
+    {
+      "id": "TV-vaitupu-asau_village",
+      "name": "Asau Village",
+      "countryIso2": "TV",
+      "stateId": "TV-vaitupu",
+      "iata": null
+    },
+    {
+      "id": "TV-funafuti-fakaifou_village",
+      "name": "Fakaifou Village",
+      "countryIso2": "TV",
+      "stateId": "TV-funafuti",
+      "iata": null
+    },
+    {
+      "id": "TV-funafuti-funafuti",
+      "name": "Funafuti",
+      "countryIso2": "TV",
+      "stateId": "TV-funafuti",
+      "iata": null
+    },
+    {
+      "id": "TV-niutao_island_council-kulia_village",
+      "name": "Kulia Village",
+      "countryIso2": "TV",
+      "stateId": "TV-niutao_island_council",
+      "iata": null
+    },
+    {
+      "id": "TV-niutao_island_council-niulakita",
+      "name": "Niulakita",
+      "countryIso2": "TV",
+      "stateId": "TV-niutao_island_council",
+      "iata": null
+    },
+    {
+      "id": "TV-nukufetau-savave_village",
+      "name": "Savave Village",
+      "countryIso2": "TV",
+      "stateId": "TV-nukufetau",
+      "iata": null
+    },
+    {
+      "id": "TV-nui-tanrake_village",
+      "name": "Tanrake Village",
+      "countryIso2": "TV",
+      "stateId": "TV-nui",
+      "iata": null
+    },
+    {
+      "id": "TV-nanumanga-toga_village",
+      "name": "Toga Village",
+      "countryIso2": "TV",
+      "stateId": "TV-nanumanga",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,2681 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GT",
+  "cities": [
+    {
+      "id": "GT-chimaltenango_department-acatenango",
+      "name": "Acatenango",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-agua_blanca",
+      "name": "Agua Blanca",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-aguacatan",
+      "name": "Aguacatán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-almolonga",
+      "name": "Almolonga",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-alotenango",
+      "name": "Alotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-amatitlan",
+      "name": "Amatitlán",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-antigua_guatemala",
+      "name": "Antigua Guatemala",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-asuncion_mita",
+      "name": "Asunción Mita",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-atescatempa",
+      "name": "Atescatempa",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-barberena",
+      "name": "Barberena",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-barillas",
+      "name": "Barillas",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-cabrican",
+      "name": "Cabricán",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-cahabon",
+      "name": "Cahabón",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-cajola",
+      "name": "Cajolá",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-camotan",
+      "name": "Camotán",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-canilla",
+      "name": "Canillá",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-cantel",
+      "name": "Cantel",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-casillas",
+      "name": "Casillas",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-catarina",
+      "name": "Catarina",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-chahal_guatemala",
+      "name": "Chahal Guatemala",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-chajul",
+      "name": "Chajul",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-champerico",
+      "name": "Champerico",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-chiantla",
+      "name": "Chiantla",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-chicacao",
+      "name": "Chicacao",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-chicaman",
+      "name": "Chicamán",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-chichicastenango",
+      "name": "Chichicastenango",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-chiche",
+      "name": "Chiché",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-chimaltenango",
+      "name": "Chimaltenango",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-chinautla",
+      "name": "Chinautla",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-chinique",
+      "name": "Chinique",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-chiquimula",
+      "name": "Chiquimula",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-chiquimulilla",
+      "name": "Chiquimulilla",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-chisec",
+      "name": "Chisec",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-chuarrancho",
+      "name": "Chuarrancho",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-ciudad_tecun_uman",
+      "name": "Ciudad Tecún Umán",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-ciudad_vieja",
+      "name": "Ciudad Vieja",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-coatepeque",
+      "name": "Coatepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-coban",
+      "name": "Cobán",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-colomba",
+      "name": "Colomba",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-colotenango",
+      "name": "Colotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-comalapa",
+      "name": "Comalapa",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-comapa",
+      "name": "Comapa",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-comitancillo",
+      "name": "Comitancillo",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-concepcion",
+      "name": "Concepción",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-concepcion_chiquirichapa",
+      "name": "Concepción Chiquirichapa",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-concepcion_huista",
+      "name": "Concepción Huista",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-concepcion_las_minas",
+      "name": "Concepción Las Minas",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-concepcion_tutuapa",
+      "name": "Concepción Tutuapa",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-conguaco",
+      "name": "Conguaco",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-cubulco",
+      "name": "Cubulco",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-cuilapa",
+      "name": "Cuilapa",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-cuilco",
+      "name": "Cuilco",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-cunen",
+      "name": "Cunén",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-cuyotenango",
+      "name": "Cuyotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-dolores",
+      "name": "Dolores",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-el_adelanto",
+      "name": "El Adelanto",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-el_asintal",
+      "name": "El Asintal",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-el_chol",
+      "name": "El Chol",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-el_estor",
+      "name": "El Estor",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-el_jicaro",
+      "name": "El Jícaro",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-el_palmar",
+      "name": "El Palmar",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-el_progreso",
+      "name": "El Progreso",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-el_quetzal",
+      "name": "El Quetzal",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-el_rodeo",
+      "name": "El Rodeo",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-el_tejar",
+      "name": "El Tejar",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-el_tumbador",
+      "name": "El Tumbador",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-escuintla",
+      "name": "Escuintla",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-esquipulas",
+      "name": "Esquipulas",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-esquipulas_palo_gordo",
+      "name": "Esquipulas Palo Gordo",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-flores",
+      "name": "Flores",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-flores_costa_cuca",
+      "name": "Flores Costa Cuca",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-fraijanes",
+      "name": "Fraijanes",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-granados",
+      "name": "Granados",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-guanagazapa",
+      "name": "Guanagazapa",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-guastatoya",
+      "name": "Guastatoya",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-guatemala_city",
+      "name": "Guatemala City",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-guazacapan",
+      "name": "Guazacapán",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-genova",
+      "name": "Génova",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-huehuetenango",
+      "name": "Huehuetenango",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-huitan",
+      "name": "Huitán",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-ipala",
+      "name": "Ipala",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-ixchiguan",
+      "name": "Ixchiguán",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-ixtahuacan",
+      "name": "Ixtahuacán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-iztapa",
+      "name": "Iztapa",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-jacaltenango",
+      "name": "Jacaltenango",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-jalapa",
+      "name": "Jalapa",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-jalpatagua",
+      "name": "Jalpatagua",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-jerez",
+      "name": "Jerez",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-jocotenango",
+      "name": "Jocotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-jocotan",
+      "name": "Jocotán",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-joyabaj",
+      "name": "Joyabaj",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-jutiapa",
+      "name": "Jutiapa",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-la_democracia",
+      "name": "La Democracia",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-la_esperanza",
+      "name": "La Esperanza",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-la_gomera",
+      "name": "La Gomera",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-la_reforma",
+      "name": "La Reforma",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-la_tinta",
+      "name": "La Tinta",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-lanquin",
+      "name": "Lanquín",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-los_amates",
+      "name": "Los Amates",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-livingston",
+      "name": "Lívingston",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-magdalena_milpas_altas",
+      "name": "Magdalena Milpas Altas",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-malacatancito",
+      "name": "Malacatancito",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-malacatan",
+      "name": "Malacatán",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-masagua",
+      "name": "Masagua",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-mataquescuintla",
+      "name": "Mataquescuintla",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-mazatenango",
+      "name": "Mazatenango",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-melchor_de_mencos",
+      "name": "Melchor de Mencos",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-mixco",
+      "name": "Mixco",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-momostenango",
+      "name": "Momostenango",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-monjas",
+      "name": "Monjas",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-morales",
+      "name": "Morales",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-morazan",
+      "name": "Morazán",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-moyuta",
+      "name": "Moyuta",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_almolonga",
+      "name": "Municipio de Almolonga",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_alotenango",
+      "name": "Municipio de Alotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_antigua_guatemala",
+      "name": "Municipio de Antigua Guatemala",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-municipio_de_asuncion_mita",
+      "name": "Municipio de Asunción Mita",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_cabrican",
+      "name": "Municipio de Cabricán",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_canilla",
+      "name": "Municipio de Canillá",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_cantel",
+      "name": "Municipio de Cantel",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-municipio_de_casillas",
+      "name": "Municipio de Casillas",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_chajul",
+      "name": "Municipio de Chajul",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_chicaman",
+      "name": "Municipio de Chicaman",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_chichicastenango",
+      "name": "Municipio de Chichicastenango",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_chiche",
+      "name": "Municipio de Chiché",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_chinique",
+      "name": "Municipio de Chinique",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-municipio_de_chiquimulilla",
+      "name": "Municipio de Chiquimulilla",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_ciudad_vieja",
+      "name": "Municipio de Ciudad Vieja",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_coatepeque",
+      "name": "Municipio de Coatepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_colomba",
+      "name": "Municipio de Colomba",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_concepcion_chiquirichapa",
+      "name": "Municipio de Concepción Chiquirichapa",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-municipio_de_concepcion_tutuapa",
+      "name": "Municipio de Concepción Tutuapa",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_cunen",
+      "name": "Municipio de Cunén",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_flores",
+      "name": "Municipio de Flores",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_flores_costa_cuca",
+      "name": "Municipio de Flores Costa Cuca",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-municipio_de_guazacapan",
+      "name": "Municipio de Guazacapán",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_ixcan",
+      "name": "Municipio de Ixcan",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-municipio_de_jalapa",
+      "name": "Municipio de Jalapa",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_jocotenango",
+      "name": "Municipio de Jocotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_joyabaj",
+      "name": "Municipio de Joyabaj",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_magdalena_milpas_altas",
+      "name": "Municipio de Magdalena Milpas Altas",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-municipio_de_malacatan",
+      "name": "Municipio de Malacatán",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-municipio_de_mataquescuintla",
+      "name": "Municipio de Mataquescuintla",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-municipio_de_momostenango",
+      "name": "Municipio de Momostenango",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-municipio_de_morales",
+      "name": "Municipio de Morales",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-municipio_de_nahuala",
+      "name": "Municipio de Nahualá",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_pachalum",
+      "name": "Municipio de Pachalum",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-municipio_de_panajachel",
+      "name": "Municipio de Panajachel",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_patzite",
+      "name": "Municipio de Patzité",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_poptun",
+      "name": "Municipio de Poptún",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-municipio_de_puerto_barrios",
+      "name": "Municipio de Puerto Barrios",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_san_andres",
+      "name": "Municipio de San Andrés",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_san_andres_sajcabaja",
+      "name": "Municipio de San Andrés Sajcabajá",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_san_antonio_ilotenango",
+      "name": "Municipio de San Antonio Ilotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-municipio_de_san_antonio_suchitepequez",
+      "name": "Municipio de San Antonio Suchitepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_san_benito",
+      "name": "Municipio de San Benito",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-municipio_de_san_felipe",
+      "name": "Municipio de San Felipe",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_san_francisco",
+      "name": "Municipio de San Francisco",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_san_juan_cotzal",
+      "name": "Municipio de San Juan Cotzal",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-municipio_de_san_juan_ostuncalco",
+      "name": "Municipio de San Juan Ostuncalco",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-municipio_de_san_miguel_panan",
+      "name": "Municipio de San Miguel Panán",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_san_pedro_jocopilas",
+      "name": "Municipio de San Pedro Jocopilas",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_santa_ana",
+      "name": "Municipio de Santa Ana",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-municipio_de_santa_barbara",
+      "name": "Municipio de Santa Bárbara",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-municipio_de_santa_catarina_palopo",
+      "name": "Municipio de Santa Catarina Palopó",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-municipio_de_santa_cruz_la_laguna",
+      "name": "Municipio de Santa Cruz La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_santa_lucia_milpas_altas",
+      "name": "Municipio de Santa Lucía Milpas Altas",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-municipio_de_santa_maria_chiquimula",
+      "name": "Municipio de Santa María Chiquimula",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-municipio_de_santa_maria_de_jesus",
+      "name": "Municipio de Santa María de Jesús",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-municipio_de_sayaxche",
+      "name": "Municipio de Sayaxché",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-municipio_de_sipacapa",
+      "name": "Municipio de Sipacapa",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-municipio_de_tejutla",
+      "name": "Municipio de Tejutla",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-municipio_de_totonicapan",
+      "name": "Municipio de Totonicapán",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_uspantan",
+      "name": "Municipio de Uspantán",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-municipio_de_zacualpa",
+      "name": "Municipio de Zacualpa",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-nahuala",
+      "name": "Nahualá",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-nebaj",
+      "name": "Nebaj",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-nenton",
+      "name": "Nentón",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-nueva_concepcion",
+      "name": "Nueva Concepción",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-nueva_santa_rosa",
+      "name": "Nueva Santa Rosa",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-nuevo_progreso",
+      "name": "Nuevo Progreso",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-nuevo_san_carlos",
+      "name": "Nuevo San Carlos",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-ocos",
+      "name": "Ocós",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-olintepeque",
+      "name": "Olintepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-olopa",
+      "name": "Olopa",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-oratorio",
+      "name": "Oratorio",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-ostuncalco",
+      "name": "Ostuncalco",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-pachalum",
+      "name": "Pachalum",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-pajapita",
+      "name": "Pajapita",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-palencia",
+      "name": "Palencia",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-palestina_de_los_altos",
+      "name": "Palestina de los Altos",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-palin",
+      "name": "Palín",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-panajachel",
+      "name": "Panajachel",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-panzos",
+      "name": "Panzós",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-parramos",
+      "name": "Parramos",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-pasaco",
+      "name": "Pasaco",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-pastores",
+      "name": "Pastores",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-patulul",
+      "name": "Patulul",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-patzicia",
+      "name": "Patzicía",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-patzite",
+      "name": "Patzité",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-patzun",
+      "name": "Patzún",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-petapa",
+      "name": "Petapa",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-playa_grande",
+      "name": "Playa Grande",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-pochuta",
+      "name": "Pochuta",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-poptun",
+      "name": "Poptún",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-pueblo_nuevo_vinas",
+      "name": "Pueblo Nuevo Viñas",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-izabal_department-puerto_barrios",
+      "name": "Puerto Barrios",
+      "countryIso2": "GT",
+      "stateId": "GT-izabal_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-puerto_san_jose",
+      "name": "Puerto San José",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-purulha",
+      "name": "Purulhá",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-quesada",
+      "name": "Quesada",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-quetzaltenango",
+      "name": "Quetzaltenango",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-quezaltepeque",
+      "name": "Quezaltepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-rabinal",
+      "name": "Rabinal",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-retalhuleu",
+      "name": "Retalhuleu",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-rio_blanco",
+      "name": "Río Blanco",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-rio_bravo",
+      "name": "Río Bravo",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-sacapulas",
+      "name": "Sacapulas",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-salama",
+      "name": "Salamá",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-salcaja",
+      "name": "Salcajá",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-samayac",
+      "name": "Samayac",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-san_agustin_acasaguastlan",
+      "name": "San Agustín Acasaguastlán",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-san_andres",
+      "name": "San Andrés",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-san_andres_itzapa",
+      "name": "San Andrés Itzapa",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-san_andres_sajcabaja",
+      "name": "San Andrés Sajcabajá",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_andres_semetabaj",
+      "name": "San Andrés Semetabaj",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-san_andres_villa_seca",
+      "name": "San Andrés Villa Seca",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-san_andres_xecul",
+      "name": "San Andrés Xecul",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-san_antonio_aguas_calientes",
+      "name": "San Antonio Aguas Calientes",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_antonio_huista",
+      "name": "San Antonio Huista",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-san_antonio_ilotenango",
+      "name": "San Antonio Ilotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-san_antonio_la_paz",
+      "name": "San Antonio La Paz",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_antonio_palopo",
+      "name": "San Antonio Palopó",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_antonio_sacatepequez",
+      "name": "San Antonio Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_antonio_suchitepequez",
+      "name": "San Antonio Suchitepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-san_bartolo",
+      "name": "San Bartolo",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-san_bartolome_jocotenango",
+      "name": "San Bartolomé Jocotenango",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-san_bartolome_milpas_altas",
+      "name": "San Bartolomé Milpas Altas",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-san_benito",
+      "name": "San Benito",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_bernardino",
+      "name": "San Bernardino",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-san_carlos_sija",
+      "name": "San Carlos Sija",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-san_cristobal_acasaguastlan",
+      "name": "San Cristóbal Acasaguastlán",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_cristobal_cucho",
+      "name": "San Cristóbal Cucho",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-san_cristobal_totonicapan",
+      "name": "San Cristóbal Totonicapán",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-san_cristobal_verapaz",
+      "name": "San Cristóbal Verapaz",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-san_felipe",
+      "name": "San Felipe",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-san_francisco_el_alto",
+      "name": "San Francisco El Alto",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-san_francisco_la_union",
+      "name": "San Francisco la Unión",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_francisco_zapotitlan",
+      "name": "San Francisco Zapotitlán",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_gabriel",
+      "name": "San Gabriel",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_gaspar_ixchil",
+      "name": "San Gaspar Ixchil",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-san_jacinto",
+      "name": "San Jacinto",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-san_jeronimo",
+      "name": "San Jerónimo",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-san_jose",
+      "name": "San José",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-san_jose_acatempa",
+      "name": "San José Acatempa",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_jose_chacaya",
+      "name": "San José Chacayá",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-san_jose_del_golfo",
+      "name": "San José del Golfo",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_jose_el_idolo",
+      "name": "San José El Ídolo",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-san_jose_la_arada",
+      "name": "San José La Arada",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_jose_ojetenam",
+      "name": "San José Ojetenam",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_jose_ojetenan",
+      "name": "San José Ojetenán",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-san_jose_pinula",
+      "name": "San José Pinula",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-san_jose_poaquil",
+      "name": "San José Poaquil",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_juan_atitan",
+      "name": "San Juan Atitán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_juan_bautista",
+      "name": "San Juan Bautista",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-san_juan_chamelco",
+      "name": "San Juan Chamelco",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-san_juan_cotzal",
+      "name": "San Juan Cotzal",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chiquimula_department-san_juan_ermita",
+      "name": "San Juan Ermita",
+      "countryIso2": "GT",
+      "stateId": "GT-chiquimula_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_juan_ixcoy",
+      "name": "San Juan Ixcoy",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_juan_la_laguna",
+      "name": "San Juan La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-san_juan_sacatepequez",
+      "name": "San Juan Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-san_juan_tecuaco",
+      "name": "San Juan Tecuaco",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-san_lucas_sacatepequez",
+      "name": "San Lucas Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_lucas_toliman",
+      "name": "San Lucas Tolimán",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-san_luis",
+      "name": "San Luis",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-san_luis_ixcan",
+      "name": "San Luis Ixcán",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-san_luis_jilotepeque",
+      "name": "San Luis Jilotepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-san_manuel_chaparron",
+      "name": "San Manuel Chaparrón",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_marcos",
+      "name": "San Marcos",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_marcos_la_laguna",
+      "name": "San Marcos La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-san_martin_jilotepeque",
+      "name": "San Martín Jilotepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-san_martin_sacatepequez",
+      "name": "San Martín Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-san_martin_zapotitlan",
+      "name": "San Martín Zapotitlán",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-san_mateo",
+      "name": "San Mateo",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_mateo_ixtatan",
+      "name": "San Mateo Ixtatán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_miguel_acatan",
+      "name": "San Miguel Acatán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-baja_verapaz_department-san_miguel_chicaj",
+      "name": "San Miguel Chicaj",
+      "countryIso2": "GT",
+      "stateId": "GT-baja_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-san_miguel_duenas",
+      "name": "San Miguel Dueñas",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_miguel_ixtahuacan",
+      "name": "San Miguel Ixtahuacán",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_miguel_panan",
+      "name": "San Miguel Panán",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-san_miguel_siguila",
+      "name": "San Miguel Sigüilá",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_pablo",
+      "name": "San Pablo",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-san_pablo_jocopilas",
+      "name": "San Pablo Jocopilas",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_pablo_la_laguna",
+      "name": "San Pablo La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-san_pedro_ayampuc",
+      "name": "San Pedro Ayampuc",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-san_pedro_carcha",
+      "name": "San Pedro Carchá",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-san_pedro_la_laguna",
+      "name": "San Pedro La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_pedro_necta",
+      "name": "San Pedro Necta",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jalapa_department-san_pedro_pinula",
+      "name": "San Pedro Pinula",
+      "countryIso2": "GT",
+      "stateId": "GT-jalapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-san_pedro_sacatepequez",
+      "name": "San Pedro Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_pedro_sacatepequez",
+      "name": "San Pedro Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-san_pedro_jocopilas",
+      "name": "San Pédro Jocopilas",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_rafael_la_independencia",
+      "name": "San Rafael La Independencia",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-san_rafael_las_flores",
+      "name": "San Rafael Las Flores",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_rafael_petzal",
+      "name": "San Rafael Petzal",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-san_rafael_pie_de_la_cuesta",
+      "name": "San Rafael Pie de la Cuesta",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-san_raimundo",
+      "name": "San Raimundo",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-san_sebastian",
+      "name": "San Sebastián",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_sebastian_coatan",
+      "name": "San Sebastián Coatán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-san_sebastian_huehuetenango",
+      "name": "San Sebastián Huehuetenango",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-san_vicente_pacaya",
+      "name": "San Vicente Pacaya",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-sanarate",
+      "name": "Sanarate",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-el_progreso_department-sansare",
+      "name": "Sansare",
+      "countryIso2": "GT",
+      "stateId": "GT-el_progreso_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-santa_ana_huista",
+      "name": "Santa Ana Huista",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-santa_apolonia",
+      "name": "Santa Apolonia",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-santa_barbara",
+      "name": "Santa Bárbara",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-santa_barbara",
+      "name": "Santa Bárbara",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-santa_catarina_barahona",
+      "name": "Santa Catarina Barahona",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santa_catarina_ixtahuacan",
+      "name": "Santa Catarina Ixtahuacán",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-santa_catarina_mita",
+      "name": "Santa Catarina Mita",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santa_catarina_palopo",
+      "name": "Santa Catarina Palopó",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-santa_catarina_pinula",
+      "name": "Santa Catarina Pinula",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santa_clara_la_laguna",
+      "name": "Santa Clara La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-santa_cruz_balanya",
+      "name": "Santa Cruz Balanyá",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-santa_cruz_del_quiche",
+      "name": "Santa Cruz del Quiché",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santa_cruz_la_laguna",
+      "name": "Santa Cruz La Laguna",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-retalhuleu_department-santa_cruz_mulua",
+      "name": "Santa Cruz Muluá",
+      "countryIso2": "GT",
+      "stateId": "GT-retalhuleu_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-santa_cruz_naranjo",
+      "name": "Santa Cruz Naranjo",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-santa_cruz_verapaz",
+      "name": "Santa Cruz Verapaz",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-santa_eulalia",
+      "name": "Santa Eulalia",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-santa_lucia_la_reforma",
+      "name": "Santa Lucia La Reforma",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-santa_lucia_cotzumalguapa",
+      "name": "Santa Lucía Cotzumalguapa",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-santa_lucia_milpas_altas",
+      "name": "Santa Lucía Milpas Altas",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santa_lucia_utatlan",
+      "name": "Santa Lucía Utatlán",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-santa_maria_chiquimula",
+      "name": "Santa María Chiquimula",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-santa_maria_de_jesus",
+      "name": "Santa María de Jesús",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-santa_maria_ixhuatan",
+      "name": "Santa María Ixhuatán",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santa_maria_visitacion",
+      "name": "Santa María Visitación",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-santa_rosa_de_lima",
+      "name": "Santa Rosa de Lima",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-santiago_atitlan",
+      "name": "Santiago Atitlán",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-santiago_chimaltenango",
+      "name": "Santiago Chimaltenango",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-santiago_sacatepequez",
+      "name": "Santiago Sacatepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-santo_domingo_suchitepequez",
+      "name": "Santo Domingo Suchitepéquez",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-santo_domingo_xenacoj",
+      "name": "Santo Domingo Xenacoj",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-santo_tomas_la_union",
+      "name": "Santo Tomás La Unión",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-peten_department-sayaxche",
+      "name": "Sayaxché",
+      "countryIso2": "GT",
+      "stateId": "GT-peten_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-senahu",
+      "name": "Senahú",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-sibilia",
+      "name": "Sibilia",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-sibinal",
+      "name": "Sibinal",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-sipacapa",
+      "name": "Sipacapa",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-siquinala",
+      "name": "Siquinalá",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-solola_department-solola",
+      "name": "Sololá",
+      "countryIso2": "GT",
+      "stateId": "GT-solola_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-soloma",
+      "name": "Soloma",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-sacatepequez_department-sumpango",
+      "name": "Sumpango",
+      "countryIso2": "GT",
+      "stateId": "GT-sacatepequez_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-tacana",
+      "name": "Tacaná",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-tactic",
+      "name": "Tactic",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-tajumulco",
+      "name": "Tajumulco",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-tamahu",
+      "name": "Tamahú",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-santa_rosa_department-taxisco",
+      "name": "Taxisco",
+      "countryIso2": "GT",
+      "stateId": "GT-santa_rosa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-tecpan_guatemala",
+      "name": "Tecpán Guatemala",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-tectitan",
+      "name": "Tectitán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-san_marcos_department-tejutla",
+      "name": "Tejutla",
+      "countryIso2": "GT",
+      "stateId": "GT-san_marcos_department",
+      "iata": null
+    },
+    {
+      "id": "GT-escuintla_department-tiquisate",
+      "name": "Tiquisate",
+      "countryIso2": "GT",
+      "stateId": "GT-escuintla_department",
+      "iata": null
+    },
+    {
+      "id": "GT-huehuetenango_department-todos_santos_cuchumatan",
+      "name": "Todos Santos Cuchumatán",
+      "countryIso2": "GT",
+      "stateId": "GT-huehuetenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-totonicapan_department-totonicapan",
+      "name": "Totonicapán",
+      "countryIso2": "GT",
+      "stateId": "GT-totonicapan_department",
+      "iata": null
+    },
+    {
+      "id": "GT-alta_verapaz_department-tucuru",
+      "name": "Tucurú",
+      "countryIso2": "GT",
+      "stateId": "GT-alta_verapaz_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-uspantan",
+      "name": "Uspantán",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-villa_canales",
+      "name": "Villa Canales",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-guatemala_department-villa_nueva",
+      "name": "Villa Nueva",
+      "countryIso2": "GT",
+      "stateId": "GT-guatemala_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-yepocapa",
+      "name": "Yepocapa",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-yupiltepeque",
+      "name": "Yupiltepeque",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quiche_department-zacualpa",
+      "name": "Zacualpa",
+      "countryIso2": "GT",
+      "stateId": "GT-quiche_department",
+      "iata": null
+    },
+    {
+      "id": "GT-jutiapa_department-zapotitlan",
+      "name": "Zapotitlán",
+      "countryIso2": "GT",
+      "stateId": "GT-jutiapa_department",
+      "iata": null
+    },
+    {
+      "id": "GT-chimaltenango_department-zaragoza",
+      "name": "Zaragoza",
+      "countryIso2": "GT",
+      "stateId": "GT-chimaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-quetzaltenango_department-zunil",
+      "name": "Zunil",
+      "countryIso2": "GT",
+      "stateId": "GT-quetzaltenango_department",
+      "iata": null
+    },
+    {
+      "id": "GT-suchitepequez_department-zunilito",
+      "name": "Zunilito",
+      "countryIso2": "GT",
+      "stateId": "GT-suchitepequez_department",
+      "iata": null
+    }
+  ]
+}

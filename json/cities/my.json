@@ -1,0 +1,1260 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MY",
+  "cities": [
+    {
+      "id": "MY-melaka-alor_gajah",
+      "name": "Alor Gajah",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-alor_setar",
+      "name": "Alor Setar",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-ampang",
+      "name": "Ampang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-ayer_hangat",
+      "name": "Ayer Hangat",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-bagan_pulau_ketam",
+      "name": "Bagan Pulau Ketam",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-bagan_serai",
+      "name": "Bagan Serai",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-negeri_sembilan-bahau",
+      "name": "Bahau",
+      "countryIso2": "MY",
+      "stateId": "MY-negeri_sembilan",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-bakri",
+      "name": "Bakri",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-bandar_labuan",
+      "name": "Bandar Labuan",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-banting",
+      "name": "Banting",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-batang_berjuntai",
+      "name": "Batang Berjuntai",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-batu_arang",
+      "name": "Batu Arang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-batu_berendam",
+      "name": "Batu Berendam",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-batu_feringgi",
+      "name": "Batu Feringgi",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-batu_gajah",
+      "name": "Batu Gajah",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-batu_pahat",
+      "name": "Batu Pahat",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-beaufort",
+      "name": "Beaufort",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-bedong",
+      "name": "Bedong",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-bemban",
+      "name": "Bemban",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-bentong_town",
+      "name": "Bentong Town",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-bidur",
+      "name": "Bidur",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-bintulu",
+      "name": "Bintulu",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-bukit_mertajam",
+      "name": "Bukit Mertajam",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-bukit_rambai",
+      "name": "Bukit Rambai",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-buloh_kasap",
+      "name": "Buloh Kasap",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-butterworth",
+      "name": "Butterworth",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-chaah",
+      "name": "Chaah",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-cukai",
+      "name": "Cukai",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_batu_pahat",
+      "name": "Daerah Batu Pahat",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_johor_baharu",
+      "name": "Daerah Johor Baharu",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_keluang",
+      "name": "Daerah Keluang",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_kota_tinggi",
+      "name": "Daerah Kota Tinggi",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_mersing",
+      "name": "Daerah Mersing",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_muar",
+      "name": "Daerah Muar",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_pontian",
+      "name": "Daerah Pontian",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-daerah_segamat",
+      "name": "Daerah Segamat",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-data_kakus",
+      "name": "Data Kakus",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-donggongon",
+      "name": "Donggongon",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-george_town",
+      "name": "George Town",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-gua_musang",
+      "name": "Gua Musang",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-gurun",
+      "name": "Gurun",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-ipoh",
+      "name": "Ipoh",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-jenjarum",
+      "name": "Jenjarum",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-jerantut",
+      "name": "Jerantut",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-jertih",
+      "name": "Jertih",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-jitra",
+      "name": "Jitra",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-johor_bahru",
+      "name": "Johor Bahru",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-juru",
+      "name": "Juru",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-kampar",
+      "name": "Kampar",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-kampong_baharu_balakong",
+      "name": "Kampong Baharu Balakong",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-kampong_dungun",
+      "name": "Kampong Dungun",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-kampong_kadok",
+      "name": "Kampong Kadok",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-kampong_masjid_tanah",
+      "name": "Kampong Masjid Tanah",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-kampong_pangkal_kalong",
+      "name": "Kampong Pangkal Kalong",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-kampung_ayer_keroh",
+      "name": "Kampung Ayer Keroh",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-kampung_ayer_molek",
+      "name": "Kampung Ayer Molek",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-negeri_sembilan-kampung_baharu_nilai",
+      "name": "Kampung Baharu Nilai",
+      "countryIso2": "MY",
+      "stateId": "MY-negeri_sembilan",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-kampung_baru_subang",
+      "name": "Kampung Baru Subang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-kampung_batu_feringgi",
+      "name": "Kampung Batu Feringgi",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-kampung_bukit_baharu",
+      "name": "Kampung Bukit Baharu",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-kampung_bukit_tinggi_bentong",
+      "name": "Kampung Bukit Tinggi, Bentong",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-kampung_kilim",
+      "name": "Kampung Kilim",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-kampung_kok",
+      "name": "Kampung Kok",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-kampung_kuala_besut",
+      "name": "Kampung Kuala Besut",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-kampung_pasir_gudang_baru",
+      "name": "Kampung Pasir Gudang Baru",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-kampung_simpang_renggam",
+      "name": "Kampung Simpang Renggam",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-kampung_sungai_ara",
+      "name": "Kampung Sungai Ara",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-kampung_tanjung_karang",
+      "name": "Kampung Tanjung Karang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-kampung_tekek",
+      "name": "Kampung Tekek",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-perlis-kangar",
+      "name": "Kangar",
+      "countryIso2": "MY",
+      "stateId": "MY-perlis",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-kapit",
+      "name": "Kapit",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-kelapa_sawit",
+      "name": "Kelapa Sawit",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-keningau",
+      "name": "Keningau",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-kepala_batas",
+      "name": "Kepala Batas",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-kertih",
+      "name": "Kertih",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-kinarut",
+      "name": "Kinarut",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-klang",
+      "name": "Klang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-klebang_besar",
+      "name": "Klebang Besar",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-kluang",
+      "name": "Kluang",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-kota_belud",
+      "name": "Kota Belud",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-kota_bharu",
+      "name": "Kota Bharu",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-kota_kinabalu",
+      "name": "Kota Kinabalu",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-kota_tinggi",
+      "name": "Kota Tinggi",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-kuah",
+      "name": "Kuah",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-kuala_besut",
+      "name": "Kuala Besut",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-kuala_kangsar",
+      "name": "Kuala Kangsar",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-kuala_kedah",
+      "name": "Kuala Kedah",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-kuala_lipis",
+      "name": "Kuala Lipis",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-kuala_lumpur-kuala_lumpur",
+      "name": "Kuala Lumpur",
+      "countryIso2": "MY",
+      "stateId": "MY-kuala_lumpur",
+      "iata": null
+    },
+    {
+      "id": "MY-perlis-kuala_perlis",
+      "name": "Kuala Perlis",
+      "countryIso2": "MY",
+      "stateId": "MY-perlis",
+      "iata": null
+    },
+    {
+      "id": "MY-negeri_sembilan-kuala_pilah",
+      "name": "Kuala Pilah",
+      "countryIso2": "MY",
+      "stateId": "MY-negeri_sembilan",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-kuala_selangor",
+      "name": "Kuala Selangor",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-kuala_sungai_baru",
+      "name": "Kuala Sungai Baru",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-kuala_terengganu",
+      "name": "Kuala Terengganu",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-kuala_teriang",
+      "name": "Kuala Teriang",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-kuang",
+      "name": "Kuang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-kuantan",
+      "name": "Kuantan",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-kuching",
+      "name": "Kuching",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-kudat",
+      "name": "Kudat",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-kulai",
+      "name": "Kulai",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-kulim",
+      "name": "Kulim",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-labis",
+      "name": "Labis",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-labuan-labuan",
+      "name": "Labuan",
+      "countryIso2": "MY",
+      "stateId": "MY-labuan",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-ladang_seri_kundang",
+      "name": "Ladang Seri Kundang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-lahad_datu",
+      "name": "Lahad Datu",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-langkawi",
+      "name": "Langkawi",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-lawas",
+      "name": "Lawas",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-lidung_jelo",
+      "name": "Lidung Jelo",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-limbang",
+      "name": "Limbang",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-long_ampan_aing_or_abanang",
+      "name": "Long Ampan Aing or Abanang",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-lumut",
+      "name": "Lumut",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-malacca",
+      "name": "Malacca",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-marang",
+      "name": "Marang",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-marudi",
+      "name": "Marudi",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-mentekab",
+      "name": "Mentekab",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-mersing",
+      "name": "Mersing",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-miri",
+      "name": "Miri",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-muar",
+      "name": "Muar",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-mukah",
+      "name": "Mukah",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-nibong_tebal",
+      "name": "Nibong Tebal",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-padang_mat_sirat",
+      "name": "Padang Mat Sirat",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-terengganu-paka",
+      "name": "Paka",
+      "countryIso2": "MY",
+      "stateId": "MY-terengganu",
+      "iata": null
+    },
+    {
+      "id": "MY-perlis-pantai_cenang",
+      "name": "Pantai Cenang",
+      "countryIso2": "MY",
+      "stateId": "MY-perlis",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-pantai_remis",
+      "name": "Pantai Remis",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-papar",
+      "name": "Papar",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-parit_buntar",
+      "name": "Parit Buntar",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-parit_raja",
+      "name": "Parit Raja",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-pasir_mas",
+      "name": "Pasir Mas",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-pekan",
+      "name": "Pekan",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-pekan_nenas",
+      "name": "Pekan Nenas",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-pelabuhan_klang",
+      "name": "Pelabuhan Klang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-perai",
+      "name": "Perai",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-peringat",
+      "name": "Peringat",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-permatang_kuching",
+      "name": "Permatang Kuching",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-petaling_jaya",
+      "name": "Petaling Jaya",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-pontian_kechil",
+      "name": "Pontian Kechil",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-negeri_sembilan-port_dickson",
+      "name": "Port Dickson",
+      "countryIso2": "MY",
+      "stateId": "MY-negeri_sembilan",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-pulau_sebang",
+      "name": "Pulau Sebang",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-putatan",
+      "name": "Putatan",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-putra_heights",
+      "name": "Putra Heights",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-putrajaya-putrajaya",
+      "name": "Putrajaya",
+      "countryIso2": "MY",
+      "stateId": "MY-putrajaya",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-ranau",
+      "name": "Ranau",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-raub",
+      "name": "Raub",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-rawang",
+      "name": "Rawang",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-sandakan",
+      "name": "Sandakan",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-sarikei",
+      "name": "Sarikei",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-seberang_perai",
+      "name": "Seberang Perai",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-segamat",
+      "name": "Segamat",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-semenyih",
+      "name": "Semenyih",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-semporna",
+      "name": "Semporna",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-negeri_sembilan-seremban",
+      "name": "Seremban",
+      "countryIso2": "MY",
+      "stateId": "MY-negeri_sembilan",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-serendah",
+      "name": "Serendah",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-shah_alam",
+      "name": "Shah Alam",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-sibu",
+      "name": "Sibu",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-sarawak-simanggang",
+      "name": "Simanggang",
+      "countryIso2": "MY",
+      "stateId": "MY-sarawak",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-simpang_empat",
+      "name": "Simpang Empat",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-skudai",
+      "name": "Skudai",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-subang_jaya",
+      "name": "Subang Jaya",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-sungai_besar",
+      "name": "Sungai Besar",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-sungai_pelek_new_village",
+      "name": "Sungai Pelek New Village",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-kedah-sungai_petani",
+      "name": "Sungai Petani",
+      "countryIso2": "MY",
+      "stateId": "MY-kedah",
+      "iata": null
+    },
+    {
+      "id": "MY-melaka-sungai_udang",
+      "name": "Sungai Udang",
+      "countryIso2": "MY",
+      "stateId": "MY-melaka",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-taiping",
+      "name": "Taiping",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-taman_rajawali",
+      "name": "Taman Rajawali",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-taman_senai",
+      "name": "Taman Senai",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-negeri_sembilan-tampin",
+      "name": "Tampin",
+      "countryIso2": "MY",
+      "stateId": "MY-negeri_sembilan",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-tanah_rata",
+      "name": "Tanah Rata",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-tangkak",
+      "name": "Tangkak",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-selangor-tanjung_sepat",
+      "name": "Tanjung Sepat",
+      "countryIso2": "MY",
+      "stateId": "MY-selangor",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-tanjung_tokong",
+      "name": "Tanjung Tokong",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-tapah_road",
+      "name": "Tapah Road",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-tasek_glugor",
+      "name": "Tasek Glugor",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-sabah-tawau",
+      "name": "Tawau",
+      "countryIso2": "MY",
+      "stateId": "MY-sabah",
+      "iata": null
+    },
+    {
+      "id": "MY-penang-telaga_batu",
+      "name": "Telaga Batu",
+      "countryIso2": "MY",
+      "stateId": "MY-penang",
+      "iata": null
+    },
+    {
+      "id": "MY-perak-teluk_intan",
+      "name": "Teluk Intan",
+      "countryIso2": "MY",
+      "stateId": "MY-perak",
+      "iata": null
+    },
+    {
+      "id": "MY-pahang-temerluh",
+      "name": "Temerluh",
+      "countryIso2": "MY",
+      "stateId": "MY-pahang",
+      "iata": null
+    },
+    {
+      "id": "MY-kelantan-tumpat",
+      "name": "Tumpat",
+      "countryIso2": "MY",
+      "stateId": "MY-kelantan",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-ulu_tiram",
+      "name": "Ulu Tiram",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    },
+    {
+      "id": "MY-johor-yong_peng",
+      "name": "Yong Peng",
+      "countryIso2": "MY",
+      "stateId": "MY-johor",
+      "iata": null
+    }
+  ]
+}

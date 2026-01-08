@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TG",
+  "cities": [
+    {
+      "id": "TG-plateaux_region-amlame",
+      "name": "Amlamé",
+      "countryIso2": "TG",
+      "stateId": "TG-plateaux_region",
+      "iata": null
+    },
+    {
+      "id": "TG-maritime-aneho",
+      "name": "Aného",
+      "countryIso2": "TG",
+      "stateId": "TG-maritime",
+      "iata": null
+    },
+    {
+      "id": "TG-plateaux_region-atakpame",
+      "name": "Atakpamé",
+      "countryIso2": "TG",
+      "stateId": "TG-plateaux_region",
+      "iata": null
+    },
+    {
+      "id": "TG-plateaux_region-badou",
+      "name": "Badou",
+      "countryIso2": "TG",
+      "stateId": "TG-plateaux_region",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-bafilo",
+      "name": "Bafilo",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-bassar",
+      "name": "Bassar",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-savanes_region-dapaong",
+      "name": "Dapaong",
+      "countryIso2": "TG",
+      "stateId": "TG-savanes_region",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-kande",
+      "name": "Kandé",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-kara",
+      "name": "Kara",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-plateaux_region-kpalime",
+      "name": "Kpalimé",
+      "countryIso2": "TG",
+      "stateId": "TG-plateaux_region",
+      "iata": null
+    },
+    {
+      "id": "TG-maritime-lome",
+      "name": "Lomé",
+      "countryIso2": "TG",
+      "stateId": "TG-maritime",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-niamtougou",
+      "name": "Niamtougou",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-plateaux_region-notse",
+      "name": "Notsé",
+      "countryIso2": "TG",
+      "stateId": "TG-plateaux_region",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-pagouda",
+      "name": "Pagouda",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-kara_region-prefecture_de_bassar",
+      "name": "Préfecture de Bassar",
+      "countryIso2": "TG",
+      "stateId": "TG-kara_region",
+      "iata": null
+    },
+    {
+      "id": "TG-savanes_region-sansanne_mango",
+      "name": "Sansanné-Mango",
+      "countryIso2": "TG",
+      "stateId": "TG-savanes_region",
+      "iata": null
+    },
+    {
+      "id": "TG-centrale_region-sokode",
+      "name": "Sokodé",
+      "countryIso2": "TG",
+      "stateId": "TG-centrale_region",
+      "iata": null
+    },
+    {
+      "id": "TG-centrale_region-sotouboua",
+      "name": "Sotouboua",
+      "countryIso2": "TG",
+      "stateId": "TG-centrale_region",
+      "iata": null
+    },
+    {
+      "id": "TG-maritime-tabligbo",
+      "name": "Tabligbo",
+      "countryIso2": "TG",
+      "stateId": "TG-maritime",
+      "iata": null
+    },
+    {
+      "id": "TG-centrale_region-tchamba",
+      "name": "Tchamba",
+      "countryIso2": "TG",
+      "stateId": "TG-centrale_region",
+      "iata": null
+    },
+    {
+      "id": "TG-maritime-tsevie",
+      "name": "Tsévié",
+      "countryIso2": "TG",
+      "stateId": "TG-maritime",
+      "iata": null
+    },
+    {
+      "id": "TG-maritime-vogan",
+      "name": "Vogan",
+      "countryIso2": "TG",
+      "stateId": "TG-maritime",
+      "iata": null
+    }
+  ]
+}

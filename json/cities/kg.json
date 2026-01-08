@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KG",
+  "cities": [
+    {
+      "id": "KG-issyk_kul_region-ak_suu",
+      "name": "Ak-Suu",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-ala_buka",
+      "name": "Ala-Buka",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-alamudunskiy_rayon",
+      "name": "Alamudunskiy Rayon",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-naryn_region-at_bashi",
+      "name": "At-Bashi",
+      "countryIso2": "KG",
+      "stateId": "KG-naryn_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-aydarken",
+      "name": "Aydarken",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-issyk_kul_region-balykchy",
+      "name": "Balykchy",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-batken",
+      "name": "Batken",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-bazar_korgon",
+      "name": "Bazar-Korgon",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-belovodskoye",
+      "name": "Belovodskoye",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-bishkek-bishkek",
+      "name": "Bishkek",
+      "countryIso2": "KG",
+      "stateId": "KG-bishkek",
+      "iata": null
+    },
+    {
+      "id": "KG-issyk_kul_region-cholpon_ata",
+      "name": "Cholpon-Ata",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-chong_alay_district",
+      "name": "Chong-Alay District",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-chuyskiy_rayon",
+      "name": "Chuyskiy Rayon",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-daroot_korgon",
+      "name": "Daroot-Korgon",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-iradan",
+      "name": "Iradan",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-isfana",
+      "name": "Isfana",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-ivanovka",
+      "name": "Ivanovka",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-jalal_abad",
+      "name": "Jalal-Abad",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-naryn_region-jumgal",
+      "name": "Jumgal",
+      "countryIso2": "KG",
+      "stateId": "KG-naryn_region",
+      "iata": null
+    },
+    {
+      "id": "KG-issyk_kul_region-kadzhi_say",
+      "name": "Kadzhi-Say",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-kaindy",
+      "name": "Kaindy",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-kant",
+      "name": "Kant",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-kara_kulja",
+      "name": "Kara Kulja",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-kara_suu",
+      "name": "Kara Suu",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-kara_balta",
+      "name": "Kara-Balta",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-talas_region-kara_buurinskiy_rayon",
+      "name": "Kara-Buurinskiy Rayon",
+      "countryIso2": "KG",
+      "stateId": "KG-talas_region",
+      "iata": null
+    },
+    {
+      "id": "KG-issyk_kul_region-karakol",
+      "name": "Karakol",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-karavan",
+      "name": "Karavan",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-kazarman",
+      "name": "Kazarman",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-kemin",
+      "name": "Kemin",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-kerben",
+      "name": "Kerben",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-kochkor_ata",
+      "name": "Kochkor-Ata",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-kyzyl_eshme",
+      "name": "Kyzyl-Eshme",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-kyzyl_kyya",
+      "name": "Kyzyl-Kyya",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-issyk_kul_region-kyzyl_suu",
+      "name": "Kyzyl-Suu",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-lebedinovka",
+      "name": "Lebedinovka",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-naryn_region-naryn",
+      "name": "Naryn",
+      "countryIso2": "KG",
+      "stateId": "KG-naryn_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-nookat",
+      "name": "Nookat",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-osh",
+      "name": "Osh",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-sokulukskiy_rayon",
+      "name": "Sokulukskiy Rayon",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-sosnovka",
+      "name": "Sosnovka",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-batken_region-suluktu",
+      "name": "Suluktu",
+      "countryIso2": "KG",
+      "stateId": "KG-batken_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-suzak",
+      "name": "Suzak",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-talas_region-talas",
+      "name": "Talas",
+      "countryIso2": "KG",
+      "stateId": "KG-talas_region",
+      "iata": null
+    },
+    {
+      "id": "KG-talas_region-talasskiy_rayon",
+      "name": "Talasskiy Rayon",
+      "countryIso2": "KG",
+      "stateId": "KG-talas_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-tash_kumyr",
+      "name": "Tash-Kumyr",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-tokmok",
+      "name": "Tokmok",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-toktogul",
+      "name": "Toktogul",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-jalal_abad_region-toktogul_district",
+      "name": "Toktogul District",
+      "countryIso2": "KG",
+      "stateId": "KG-jalal_abad_region",
+      "iata": null
+    },
+    {
+      "id": "KG-issyk_kul_region-tyup",
+      "name": "Tyup",
+      "countryIso2": "KG",
+      "stateId": "KG-issyk_kul_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-uzgen",
+      "name": "Uzgen",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-osh_region-uzgen_district",
+      "name": "Uzgen District",
+      "countryIso2": "KG",
+      "stateId": "KG-osh_region",
+      "iata": null
+    },
+    {
+      "id": "KG-chuy_region-ysyk_ata",
+      "name": "Ysyk-Ata",
+      "countryIso2": "KG",
+      "stateId": "KG-chuy_region",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,2391 @@
+{
+  "schemaVersion": 1,
+  "bucket": "M",
+  "states": [
+    {
+      "id": "FM-chuuk_state",
+      "name": "Chuuk State",
+      "countryIso2": "FM"
+    },
+    {
+      "id": "FM-kosrae_state",
+      "name": "Kosrae State",
+      "countryIso2": "FM"
+    },
+    {
+      "id": "FM-pohnpei_state",
+      "name": "Pohnpei State",
+      "countryIso2": "FM"
+    },
+    {
+      "id": "FM-yap_state",
+      "name": "Yap State",
+      "countryIso2": "FM"
+    },
+    {
+      "id": "MA-al_haouz_province",
+      "name": "Al Haouz Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-al_hoceima_province",
+      "name": "Al Hoceïma Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-aousserd_province",
+      "name": "Aousserd Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-assa_zag_province",
+      "name": "Assa-Zag Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-azilal_province",
+      "name": "Azilal Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-ben_slimane_province",
+      "name": "Ben Slimane Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-berkane_province",
+      "name": "Berkane Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-boujdour_province",
+      "name": "Boujdour Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-boulemane_province",
+      "name": "Boulemane Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-beni_mellal_khenifra",
+      "name": "Béni Mellal-Khénifra",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-beni_mellal_province",
+      "name": "Béni-Mellal Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-casablanca_settat",
+      "name": "Casablanca-Settat",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-chefchaouen_province",
+      "name": "Chefchaouen Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-chichaoua_province",
+      "name": "Chichaoua Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-dakhla_oued_ed_dahab",
+      "name": "Dakhla-Oued Ed-Dahab",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-draa_tafilalet",
+      "name": "Drâa-Tafilalet",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-el_hajeb_province",
+      "name": "El Hajeb Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-el_jadida_province",
+      "name": "El Jadida Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-errachidia_province",
+      "name": "Errachidia Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-es_semara_province",
+      "name": "Es Semara Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-essaouira_province",
+      "name": "Essaouira Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-fahs_anjra_province",
+      "name": "Fahs Anjra Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-figuig_province",
+      "name": "Figuig Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-fes_meknes",
+      "name": "Fès-Meknès",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-guelmim_province",
+      "name": "Guelmim Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-guelmim_oued_noun",
+      "name": "Guelmim-Oued Noun",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-ifrane_province",
+      "name": "Ifrane Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-inezgane_ait_melloul_prefecture",
+      "name": "Inezgane-Aït Melloul Prefecture",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-jerada_province",
+      "name": "Jerada Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-kelaat_sraghna_province",
+      "name": "Kelaat Sraghna Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-khouribga_province",
+      "name": "Khouribga Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-khemisset_province",
+      "name": "Khémisset Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-khenifra_province",
+      "name": "Khénifra Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-kenitra_province",
+      "name": "Kénitra Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-larache_province",
+      "name": "Larache Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-laayoune_province",
+      "name": "Laâyoune Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra",
+      "name": "Laâyoune-Sakia El Hamra",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-marrakesh_safi",
+      "name": "Marrakesh-Safi",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-mediouna_province",
+      "name": "Mediouna Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-moulay_yacoub_province",
+      "name": "Moulay Yacoub Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-nador_province",
+      "name": "Nador Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-nouaceur_province",
+      "name": "Nouaceur Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-oriental",
+      "name": "Oriental",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-ouarzazate_province",
+      "name": "Ouarzazate Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-oued_ed_dahab_province",
+      "name": "Oued Ed-Dahab Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-safi_province",
+      "name": "Safi Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-sefrou_province",
+      "name": "Sefrou Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-settat_province",
+      "name": "Settat Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-shtouka_ait_baha_province",
+      "name": "Shtouka Ait Baha Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-sidi_kacem_province",
+      "name": "Sidi Kacem Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-sidi_youssef_ben_ali",
+      "name": "Sidi Youssef Ben Ali",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-souss_massa",
+      "name": "Souss-Massa",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-tan_tan_province",
+      "name": "Tan-Tan Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima",
+      "name": "Tanger-Tétouan-Al Hoceïma",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-taounate_province",
+      "name": "Taounate Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-taourirt_province",
+      "name": "Taourirt Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-taroudant_province",
+      "name": "Taroudant Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-tata_province",
+      "name": "Tata Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-taza_province",
+      "name": "Taza Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-tiznit_province",
+      "name": "Tiznit Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-tetouan_province",
+      "name": "Tétouan Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MA-zagora_province",
+      "name": "Zagora Province",
+      "countryIso2": "MA"
+    },
+    {
+      "id": "MD-anenii_noi_district",
+      "name": "Anenii Noi District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-basarabeasca_district",
+      "name": "Basarabeasca District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-bender_municipality",
+      "name": "Bender Municipality",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-briceni_district",
+      "name": "Briceni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-balti_municipality",
+      "name": "Bălți Municipality",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-cahul_district",
+      "name": "Cahul District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-cantemir_district",
+      "name": "Cantemir District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-chisinau_municipality",
+      "name": "Chișinău Municipality",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-cimislia_district",
+      "name": "Cimișlia District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-criuleni_district",
+      "name": "Criuleni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-calarasi_district",
+      "name": "Călărași District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-causeni_district",
+      "name": "Căușeni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-donduseni_district",
+      "name": "Dondușeni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-drochia_district",
+      "name": "Drochia District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-dubasari_district",
+      "name": "Dubăsari District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-edinet_district",
+      "name": "Edineț District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-floresti_district",
+      "name": "Florești District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-falesti_district",
+      "name": "Fălești District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-gagauzia",
+      "name": "Gagauzia",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-glodeni_district",
+      "name": "Glodeni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-hincesti_district",
+      "name": "Hîncești District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-ialoveni_district",
+      "name": "Ialoveni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-nisporeni_district",
+      "name": "Nisporeni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-ocnita_district",
+      "name": "Ocnița District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-orhei_district",
+      "name": "Orhei District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-rezina_district",
+      "name": "Rezina District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-riscani_district",
+      "name": "Rîșcani District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-soroca_district",
+      "name": "Soroca District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-straseni_district",
+      "name": "Strășeni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-singerei_district",
+      "name": "Sîngerei District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-taraclia_district",
+      "name": "Taraclia District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-telenesti_district",
+      "name": "Telenești District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit",
+      "name": "Transnistria autonomous territorial unit",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-ungheni_district",
+      "name": "Ungheni District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-soldanesti_district",
+      "name": "Șoldănești District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "MD-stefan_voda_district",
+      "name": "Ștefan Vodă District",
+      "countryIso2": "MD"
+    },
+    {
+      "id": "ME-andrijevica_municipality",
+      "name": "Andrijevica Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-bar_municipality",
+      "name": "Bar Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-berane_municipality",
+      "name": "Berane Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-bijelo_polje_municipality",
+      "name": "Bijelo Polje Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-budva_municipality",
+      "name": "Budva Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-danilovgrad_municipality",
+      "name": "Danilovgrad Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-gusinje_municipality",
+      "name": "Gusinje Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-kolasin_municipality",
+      "name": "Kolašin Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-kotor_municipality",
+      "name": "Kotor Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-mojkovac_municipality",
+      "name": "Mojkovac Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-niksic_municipality",
+      "name": "Nikšić Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-old_royal_capital_cetinje",
+      "name": "Old Royal Capital Cetinje",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-petnjica_municipality",
+      "name": "Petnjica Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-plav_municipality",
+      "name": "Plav Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-pljevlja_municipality",
+      "name": "Pljevlja Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-pluzine_municipality",
+      "name": "Plužine Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-podgorica_municipality",
+      "name": "Podgorica Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-rozaje_municipality",
+      "name": "Rožaje Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-tivat_municipality",
+      "name": "Tivat Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-ulcinj_municipality",
+      "name": "Ulcinj Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-savnik_municipality",
+      "name": "Šavnik Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "ME-zabljak_municipality",
+      "name": "Žabljak Municipality",
+      "countryIso2": "ME"
+    },
+    {
+      "id": "MG-antananarivo_province",
+      "name": "Antananarivo Province",
+      "countryIso2": "MG"
+    },
+    {
+      "id": "MG-antsiranana_province",
+      "name": "Antsiranana Province",
+      "countryIso2": "MG"
+    },
+    {
+      "id": "MG-fianarantsoa_province",
+      "name": "Fianarantsoa Province",
+      "countryIso2": "MG"
+    },
+    {
+      "id": "MG-mahajanga_province",
+      "name": "Mahajanga Province",
+      "countryIso2": "MG"
+    },
+    {
+      "id": "MG-toamasina_province",
+      "name": "Toamasina Province",
+      "countryIso2": "MG"
+    },
+    {
+      "id": "MG-toliara_province",
+      "name": "Toliara Province",
+      "countryIso2": "MG"
+    },
+    {
+      "id": "MH-ralik_chain",
+      "name": "Ralik Chain",
+      "countryIso2": "MH"
+    },
+    {
+      "id": "MH-ratak_chain",
+      "name": "Ratak Chain",
+      "countryIso2": "MH"
+    },
+    {
+      "id": "MK-aerodrom_municipality",
+      "name": "Aerodrom Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-aracinovo_municipality",
+      "name": "Aračinovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-berovo_municipality",
+      "name": "Berovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-bitola_municipality",
+      "name": "Bitola Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-bogdanci_municipality",
+      "name": "Bogdanci Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-bogovinje_municipality",
+      "name": "Bogovinje Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-bosilovo_municipality",
+      "name": "Bosilovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-brvenica_municipality",
+      "name": "Brvenica Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-butel_municipality",
+      "name": "Butel Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-centar_municipality",
+      "name": "Centar Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-centar_zupa_municipality",
+      "name": "Centar Župa Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-debarca_municipality",
+      "name": "Debarca Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-delcevo_municipality",
+      "name": "Delčevo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-demir_hisar_municipality",
+      "name": "Demir Hisar Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-demir_kapija_municipality",
+      "name": "Demir Kapija Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-dojran_municipality",
+      "name": "Dojran Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-dolneni_municipality",
+      "name": "Dolneni Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-drugovo_municipality",
+      "name": "Drugovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-gazi_baba_municipality",
+      "name": "Gazi Baba Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-gevgelija_municipality",
+      "name": "Gevgelija Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-gjorce_petrov_municipality",
+      "name": "Gjorče Petrov Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-gostivar_municipality",
+      "name": "Gostivar Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-gradsko_municipality",
+      "name": "Gradsko Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-greater_skopje",
+      "name": "Greater Skopje",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-ilinden_municipality",
+      "name": "Ilinden Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-jegunovce_municipality",
+      "name": "Jegunovce Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-karbinci",
+      "name": "Karbinci",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-karpos_municipality",
+      "name": "Karpoš Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kavadarci_municipality",
+      "name": "Kavadarci Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kisela_voda_municipality",
+      "name": "Kisela Voda Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kicevo_municipality",
+      "name": "Kičevo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-konce_municipality",
+      "name": "Konče Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kocani_municipality",
+      "name": "Kočani Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kratovo_municipality",
+      "name": "Kratovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kriva_palanka_municipality",
+      "name": "Kriva Palanka Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-krivogastani_municipality",
+      "name": "Krivogaštani Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-krusevo_municipality",
+      "name": "Kruševo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-kumanovo_municipality",
+      "name": "Kumanovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-lipkovo_municipality",
+      "name": "Lipkovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-lozovo_municipality",
+      "name": "Lozovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-makedonska_kamenica_municipality",
+      "name": "Makedonska Kamenica Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-makedonski_brod_municipality",
+      "name": "Makedonski Brod Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-mavrovo_and_rostusa_municipality",
+      "name": "Mavrovo and Rostuša Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-mogila_municipality",
+      "name": "Mogila Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-negotino_municipality",
+      "name": "Negotino Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-novaci_municipality",
+      "name": "Novaci Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-novo_selo_municipality",
+      "name": "Novo Selo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-ohrid_municipality",
+      "name": "Ohrid Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-oslomej_municipality",
+      "name": "Oslomej Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-pehcevo_municipality",
+      "name": "Pehčevo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-petrovec_municipality",
+      "name": "Petrovec Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-plasnica_municipality",
+      "name": "Plasnica Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-prilep_municipality",
+      "name": "Prilep Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-probistip_municipality",
+      "name": "Probištip Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-radovis_municipality",
+      "name": "Radoviš Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-rankovce_municipality",
+      "name": "Rankovce Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-resen_municipality",
+      "name": "Resen Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-rosoman_municipality",
+      "name": "Rosoman Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-saraj_municipality",
+      "name": "Saraj Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-sopiste_municipality",
+      "name": "Sopište Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-staro_nagoricane_municipality",
+      "name": "Staro Nagoričane Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-struga_municipality",
+      "name": "Struga Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-strumica_municipality",
+      "name": "Strumica Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-studenicani_municipality",
+      "name": "Studeničani Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-sveti_nikole_municipality",
+      "name": "Sveti Nikole Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-tearce_municipality",
+      "name": "Tearce Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-tetovo_municipality",
+      "name": "Tetovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-valandovo_municipality",
+      "name": "Valandovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-vasilevo_municipality",
+      "name": "Vasilevo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-veles_municipality",
+      "name": "Veles Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-vevcani_municipality",
+      "name": "Vevčani Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-vinica_municipality",
+      "name": "Vinica Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-vranestica_municipality",
+      "name": "Vraneštica Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-vrapciste_municipality",
+      "name": "Vrapčište Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-zajas_municipality",
+      "name": "Zajas Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-zelenikovo_municipality",
+      "name": "Zelenikovo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-zrnovci_municipality",
+      "name": "Zrnovci Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-cair_municipality",
+      "name": "Čair Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-caska_municipality",
+      "name": "Čaška Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-cesinovo_oblesevo_municipality",
+      "name": "Češinovo-Obleševo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-cucer_sandevo_municipality",
+      "name": "Čučer-Sandevo Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-stip_municipality",
+      "name": "Štip Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-suto_orizari_municipality",
+      "name": "Šuto Orizari Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "MK-zelino_municipality",
+      "name": "Želino Municipality",
+      "countryIso2": "MK"
+    },
+    {
+      "id": "ML-bamako",
+      "name": "Bamako",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-gao_region",
+      "name": "Gao Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-kayes_region",
+      "name": "Kayes Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-kidal_region",
+      "name": "Kidal Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-koulikoro_region",
+      "name": "Koulikoro Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-mopti_region",
+      "name": "Mopti Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-menaka_region",
+      "name": "Ménaka Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-sikasso_region",
+      "name": "Sikasso Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-segou_region",
+      "name": "Ségou Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-taoudenit_region",
+      "name": "Taoudénit Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "ML-tombouctou_region",
+      "name": "Tombouctou Region",
+      "countryIso2": "ML"
+    },
+    {
+      "id": "MM-ayeyarwady_region",
+      "name": "Ayeyarwady Region",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-bago",
+      "name": "Bago",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-chin_state",
+      "name": "Chin State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-kachin_state",
+      "name": "Kachin State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-kayah_state",
+      "name": "Kayah State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-kayin_state",
+      "name": "Kayin State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-magway_region",
+      "name": "Magway Region",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-mandalay_region",
+      "name": "Mandalay Region",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-mon_state",
+      "name": "Mon State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-naypyidaw_union_territory",
+      "name": "Naypyidaw Union Territory",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-rakhine_state",
+      "name": "Rakhine State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-sagaing_region",
+      "name": "Sagaing Region",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-shan_state",
+      "name": "Shan State",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-tanintharyi_region",
+      "name": "Tanintharyi Region",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MM-yangon_region",
+      "name": "Yangon Region",
+      "countryIso2": "MM"
+    },
+    {
+      "id": "MN-arkhangai_province",
+      "name": "Arkhangai Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-bayan_olgii_province",
+      "name": "Bayan-Ölgii Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-bayankhongor_province",
+      "name": "Bayankhongor Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-bulgan_province",
+      "name": "Bulgan Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-darkhan_uul_province",
+      "name": "Darkhan-Uul Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-dornod_province",
+      "name": "Dornod Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-dornogovi_province",
+      "name": "Dornogovi Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-dundgovi_province",
+      "name": "Dundgovi Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-govi_altai_province",
+      "name": "Govi-Altai Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-govisumber_province",
+      "name": "Govisümber Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-khentii_province",
+      "name": "Khentii Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-khovd_province",
+      "name": "Khovd Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-khovsgol_province",
+      "name": "Khövsgöl Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-orkhon_province",
+      "name": "Orkhon Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-selenge_province",
+      "name": "Selenge Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-sukhbaatar_province",
+      "name": "Sükhbaatar Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-tov_province",
+      "name": "Töv Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-uvs_province",
+      "name": "Uvs Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-zavkhan_province",
+      "name": "Zavkhan Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-omnogovi_province",
+      "name": "Ömnögovi Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MN-ovorkhangai_province",
+      "name": "Övörkhangai Province",
+      "countryIso2": "MN"
+    },
+    {
+      "id": "MR-adrar_region",
+      "name": "Adrar Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-assaba_region",
+      "name": "Assaba Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-brakna_region",
+      "name": "Brakna Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-dakhlet_nouadhibou",
+      "name": "Dakhlet Nouadhibou",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-gorgol_region",
+      "name": "Gorgol Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-guidimaka_region",
+      "name": "Guidimaka Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-hodh_ech_chargui_region",
+      "name": "Hodh Ech Chargui Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-hodh_el_gharbi_region",
+      "name": "Hodh El Gharbi Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-inchiri_region",
+      "name": "Inchiri Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-nouakchott_nord_region",
+      "name": "Nouakchott-Nord Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-nouakchott_ouest_region",
+      "name": "Nouakchott-Ouest Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-nouakchott_sud_region",
+      "name": "Nouakchott-Sud Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-tagant_region",
+      "name": "Tagant Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-tiris_zemmour_region",
+      "name": "Tiris Zemmour Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MR-trarza_region",
+      "name": "Trarza Region",
+      "countryIso2": "MR"
+    },
+    {
+      "id": "MT-attard",
+      "name": "Attard",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-balzan",
+      "name": "Balzan",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-birgu",
+      "name": "Birgu",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-birkirkara",
+      "name": "Birkirkara",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-birzebbuga",
+      "name": "Birżebbuġa",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-cospicua",
+      "name": "Cospicua",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-dingli",
+      "name": "Dingli",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-fgura",
+      "name": "Fgura",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-floriana",
+      "name": "Floriana",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-fontana",
+      "name": "Fontana",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-gudja",
+      "name": "Gudja",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-g_ajnsielem",
+      "name": "Għajnsielem",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-g_arb",
+      "name": "Għarb",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-g_arg_ur",
+      "name": "Għargħur",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-g_asri",
+      "name": "Għasri",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-g_axaq",
+      "name": "Għaxaq",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-gzira",
+      "name": "Gżira",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-iklin",
+      "name": "Iklin",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-kalkara",
+      "name": "Kalkara",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-kercem",
+      "name": "Kerċem",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-kirkop",
+      "name": "Kirkop",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-lija",
+      "name": "Lija",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-luqa",
+      "name": "Luqa",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-marsa",
+      "name": "Marsa",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-marsaskala",
+      "name": "Marsaskala",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-marsaxlokk",
+      "name": "Marsaxlokk",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-mdina",
+      "name": "Mdina",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-mellie_a",
+      "name": "Mellieħa",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-mosta",
+      "name": "Mosta",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-mqabba",
+      "name": "Mqabba",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-msida",
+      "name": "Msida",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-mtarfa",
+      "name": "Mtarfa",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-munxar",
+      "name": "Munxar",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-mgarr",
+      "name": "Mġarr",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-nadur",
+      "name": "Nadur",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-naxxar",
+      "name": "Naxxar",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-paola",
+      "name": "Paola",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-pembroke",
+      "name": "Pembroke",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-pieta",
+      "name": "Pietà",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-qala",
+      "name": "Qala",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-qormi",
+      "name": "Qormi",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-qrendi",
+      "name": "Qrendi",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-rabat",
+      "name": "Rabat",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-saint_lawrence",
+      "name": "Saint Lawrence",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-san_gwann",
+      "name": "San Ġwann",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-sannat",
+      "name": "Sannat",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-santa_lucija",
+      "name": "Santa Luċija",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-santa_venera",
+      "name": "Santa Venera",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-senglea",
+      "name": "Senglea",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-siggiewi",
+      "name": "Siġġiewi",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-sliema",
+      "name": "Sliema",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-st_julian_s",
+      "name": "St. Julian's",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-st_paul_s_bay",
+      "name": "St. Paul's Bay",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-swieqi",
+      "name": "Swieqi",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-ta_xbiex",
+      "name": "Ta' Xbiex",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-tarxien",
+      "name": "Tarxien",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-valletta",
+      "name": "Valletta",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-victoria",
+      "name": "Victoria",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-xag_ra",
+      "name": "Xagħra",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-xewkija",
+      "name": "Xewkija",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-xg_ajra",
+      "name": "Xgħajra",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-amrun",
+      "name": "Ħamrun",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-zabbar",
+      "name": "Żabbar",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-zebbug_gozo",
+      "name": "Żebbuġ Gozo",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-zebbug_malta",
+      "name": "Żebbuġ Malta",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-zejtun",
+      "name": "Żejtun",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MT-zurrieq",
+      "name": "Żurrieq",
+      "countryIso2": "MT"
+    },
+    {
+      "id": "MU-agalega",
+      "name": "Agaléga",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-beau_bassin_rose_hill",
+      "name": "Beau Bassin-Rose Hill",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-cargados_carajos",
+      "name": "Cargados Carajos",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-curepipe",
+      "name": "Curepipe",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-flacq_district",
+      "name": "Flacq District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-grand_port_district",
+      "name": "Grand Port District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-moka_district",
+      "name": "Moka District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-pamplemousses_district",
+      "name": "Pamplemousses District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-plaines_wilhems_district",
+      "name": "Plaines Wilhems District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-port_louis",
+      "name": "Port Louis",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-port_louis_district",
+      "name": "Port Louis District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-quatre_bornes",
+      "name": "Quatre Bornes",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-riviere_noire_district",
+      "name": "Rivière Noire District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-riviere_du_rempart_district",
+      "name": "Rivière du Rempart District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-rodrigues",
+      "name": "Rodrigues",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-savanne_district",
+      "name": "Savanne District",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MU-vacoas_phoenix",
+      "name": "Vacoas-Phoenix",
+      "countryIso2": "MU"
+    },
+    {
+      "id": "MV-addu_atoll",
+      "name": "Addu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-alif_alif_atoll",
+      "name": "Alif Alif Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-alif_dhaal_atoll",
+      "name": "Alif Dhaal Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-central_province",
+      "name": "Central Province",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-dhaalu_atoll",
+      "name": "Dhaalu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-faafu_atoll",
+      "name": "Faafu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-gaafu_alif_atoll",
+      "name": "Gaafu Alif Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-gaafu_dhaalu_atoll",
+      "name": "Gaafu Dhaalu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-gnaviyani_atoll",
+      "name": "Gnaviyani Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-haa_alif_atoll",
+      "name": "Haa Alif Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-haa_dhaalu_atoll",
+      "name": "Haa Dhaalu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-kaafu_atoll",
+      "name": "Kaafu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-laamu_atoll",
+      "name": "Laamu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-lhaviyani_atoll",
+      "name": "Lhaviyani Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-male",
+      "name": "Malé",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-meemu_atoll",
+      "name": "Meemu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-noonu_atoll",
+      "name": "Noonu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-north_central_province",
+      "name": "North Central Province",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-north_province",
+      "name": "North Province",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-raa_atoll",
+      "name": "Raa Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-shaviyani_atoll",
+      "name": "Shaviyani Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-south_central_province",
+      "name": "South Central Province",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-south_province",
+      "name": "South Province",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-thaa_atoll",
+      "name": "Thaa Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-upper_south_province",
+      "name": "Upper South Province",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MV-vaavu_atoll",
+      "name": "Vaavu Atoll",
+      "countryIso2": "MV"
+    },
+    {
+      "id": "MW-balaka_district",
+      "name": "Balaka District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-blantyre_district",
+      "name": "Blantyre District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-central_region",
+      "name": "Central Region",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-chikwawa_district",
+      "name": "Chikwawa District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-chiradzulu_district",
+      "name": "Chiradzulu District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-chitipa_district",
+      "name": "Chitipa district",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-dedza_district",
+      "name": "Dedza District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-dowa_district",
+      "name": "Dowa District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-karonga_district",
+      "name": "Karonga District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-kasungu_district",
+      "name": "Kasungu District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-likoma_district",
+      "name": "Likoma District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-lilongwe_district",
+      "name": "Lilongwe District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-machinga_district",
+      "name": "Machinga District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-mangochi_district",
+      "name": "Mangochi District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-mchinji_district",
+      "name": "Mchinji District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-mulanje_district",
+      "name": "Mulanje District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-mwanza_district",
+      "name": "Mwanza District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-mzimba_district",
+      "name": "Mzimba District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-nkhata_bay_district",
+      "name": "Nkhata Bay District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-nkhotakota_district",
+      "name": "Nkhotakota District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-northern_region",
+      "name": "Northern Region",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-nsanje_district",
+      "name": "Nsanje District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-ntcheu_district",
+      "name": "Ntcheu District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-ntchisi_district",
+      "name": "Ntchisi District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-phalombe_district",
+      "name": "Phalombe District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-rumphi_district",
+      "name": "Rumphi District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-salima_district",
+      "name": "Salima District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-southern_region",
+      "name": "Southern Region",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-thyolo_district",
+      "name": "Thyolo District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MW-zomba_district",
+      "name": "Zomba District",
+      "countryIso2": "MW"
+    },
+    {
+      "id": "MX-aguascalientes",
+      "name": "Aguascalientes",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-baja_california",
+      "name": "Baja California",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-baja_california_sur",
+      "name": "Baja California Sur",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-campeche",
+      "name": "Campeche",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-chiapas",
+      "name": "Chiapas",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-chihuahua",
+      "name": "Chihuahua",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-coahuila",
+      "name": "Coahuila",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-colima",
+      "name": "Colima",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-durango",
+      "name": "Durango",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-guanajuato",
+      "name": "Guanajuato",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-guerrero",
+      "name": "Guerrero",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-hidalgo",
+      "name": "Hidalgo",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-jalisco",
+      "name": "Jalisco",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-mexico_city",
+      "name": "Mexico City",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-michoacan",
+      "name": "Michoacán",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-morelos",
+      "name": "Morelos",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-mexico",
+      "name": "México",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-nayarit",
+      "name": "Nayarit",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-nuevo_leon",
+      "name": "Nuevo León",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-oaxaca",
+      "name": "Oaxaca",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-puebla",
+      "name": "Puebla",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-queretaro",
+      "name": "Querétaro",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-quintana_roo",
+      "name": "Quintana Roo",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-san_luis_potosi",
+      "name": "San Luis Potosí",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-sinaloa",
+      "name": "Sinaloa",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-sonora",
+      "name": "Sonora",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-tabasco",
+      "name": "Tabasco",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-tamaulipas",
+      "name": "Tamaulipas",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-tlaxcala",
+      "name": "Tlaxcala",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-veracruz",
+      "name": "Veracruz",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-yucatan",
+      "name": "Yucatán",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MX-zacatecas",
+      "name": "Zacatecas",
+      "countryIso2": "MX"
+    },
+    {
+      "id": "MY-johor",
+      "name": "Johor",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-kedah",
+      "name": "Kedah",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-kelantan",
+      "name": "Kelantan",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-kuala_lumpur",
+      "name": "Kuala Lumpur",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-labuan",
+      "name": "Labuan",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-melaka",
+      "name": "Melaka",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-negeri_sembilan",
+      "name": "Negeri Sembilan",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-pahang",
+      "name": "Pahang",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-penang",
+      "name": "Penang",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-perak",
+      "name": "Perak",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-perlis",
+      "name": "Perlis",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-putrajaya",
+      "name": "Putrajaya",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-sabah",
+      "name": "Sabah",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-sarawak",
+      "name": "Sarawak",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-selangor",
+      "name": "Selangor",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MY-terengganu",
+      "name": "Terengganu",
+      "countryIso2": "MY"
+    },
+    {
+      "id": "MZ-cabo_delgado_province",
+      "name": "Cabo Delgado Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-gaza_province",
+      "name": "Gaza Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-inhambane_province",
+      "name": "Inhambane Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-manica_province",
+      "name": "Manica Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-maputo",
+      "name": "Maputo",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-maputo_province",
+      "name": "Maputo Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-nampula_province",
+      "name": "Nampula Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-niassa_province",
+      "name": "Niassa Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-sofala_province",
+      "name": "Sofala Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-tete_province",
+      "name": "Tete Province",
+      "countryIso2": "MZ"
+    },
+    {
+      "id": "MZ-zambezia_province",
+      "name": "Zambezia Province",
+      "countryIso2": "MZ"
+    }
+  ]
+}

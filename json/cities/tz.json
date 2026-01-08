@@ -1,0 +1,1848 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TZ",
+  "cities": [
+    {
+      "id": "TZ-arusha_region-arusha",
+      "name": "Arusha",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-babati",
+      "name": "Babati",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-bagamoyo",
+      "name": "Bagamoyo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-bariadi",
+      "name": "Bariadi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-bashanet",
+      "name": "Bashanet",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-basotu",
+      "name": "Basotu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-biharamulo",
+      "name": "Biharamulo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-bugarama",
+      "name": "Bugarama",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-bugene",
+      "name": "Bugene",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-bukene",
+      "name": "Bukene",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-bukoba",
+      "name": "Bukoba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-bukonyo",
+      "name": "Bukonyo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-bungu",
+      "name": "Bungu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-buseresere",
+      "name": "Buseresere",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-butiama",
+      "name": "Butiama",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-south_pemba_region-chake_chake",
+      "name": "Chake Chake",
+      "countryIso2": "TZ",
+      "stateId": "TZ-south_pemba_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-chala",
+      "name": "Chala",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-chalinze",
+      "name": "Chalinze",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-chanika",
+      "name": "Chanika",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-chato",
+      "name": "Chato",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-chiungutwa",
+      "name": "Chiungutwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dar_es_salaam_region-dar_es_salaam",
+      "name": "Dar es Salaam",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dar_es_salaam_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-dareda",
+      "name": "Dareda",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-dodoma",
+      "name": "Dodoma",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-dongobesh",
+      "name": "Dongobesh",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-endasak",
+      "name": "Endasak",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-galappo",
+      "name": "Galappo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_north_region-gamba",
+      "name": "Gamba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_north_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-geiro",
+      "name": "Geiro",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-geita",
+      "name": "Geita",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-hedaru",
+      "name": "Hedaru",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-ifakara",
+      "name": "Ifakara",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-igugunu",
+      "name": "Igugunu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-igurubi",
+      "name": "Igurubi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-ikungi",
+      "name": "Ikungi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-ikwiriri",
+      "name": "Ikwiriri",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-ilembula",
+      "name": "Ilembula",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-ilemela_district",
+      "name": "Ilemela District",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-ilongero",
+      "name": "Ilongero",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-iringa_region-ilula",
+      "name": "Ilula",
+      "countryIso2": "TZ",
+      "stateId": "TZ-iringa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-katavi_region-inyonga",
+      "name": "Inyonga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-katavi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-iringa_region-iringa",
+      "name": "Iringa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-iringa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-isaka",
+      "name": "Isaka",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-issenye",
+      "name": "Issenye",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-itigi",
+      "name": "Itigi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-iringa_region-izazi",
+      "name": "Izazi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-iringa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-kabanga",
+      "name": "Kabanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-kahama",
+      "name": "Kahama",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-kakonko",
+      "name": "Kakonko",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-kaliua",
+      "name": "Kaliua",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-kamachumu",
+      "name": "Kamachumu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-katavi_region-karema",
+      "name": "Karema",
+      "countryIso2": "TZ",
+      "stateId": "TZ-katavi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-kasamwa",
+      "name": "Kasamwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-kasulu",
+      "name": "Kasulu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-katerero",
+      "name": "Katerero",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-katesh",
+      "name": "Katesh",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-katoro",
+      "name": "Katoro",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-katoro",
+      "name": "Katoro",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-kibaha",
+      "name": "Kibaha",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-kibakwe",
+      "name": "Kibakwe",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-kibara",
+      "name": "Kibara",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-kibaya",
+      "name": "Kibaya",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-kibiti",
+      "name": "Kibiti",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-kibondo",
+      "name": "Kibondo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-kidatu",
+      "name": "Kidatu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-kidodi",
+      "name": "Kidodi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-kigoma",
+      "name": "Kigoma",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-kigonsera",
+      "name": "Kigonsera",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-kihangara",
+      "name": "Kihangara",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-kihurio",
+      "name": "Kihurio",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_north_region-kijini",
+      "name": "Kijini",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_north_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-kilimatinde",
+      "name": "Kilimatinde",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-kilindoni",
+      "name": "Kilindoni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-kilosa",
+      "name": "Kilosa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-kimamba",
+      "name": "Kimamba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-kingori",
+      "name": "Kingori",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-kintinku",
+      "name": "Kintinku",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-kiomboi",
+      "name": "Kiomboi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-kirando",
+      "name": "Kirando",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-kiratu",
+      "name": "Kiratu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-kirya",
+      "name": "Kirya",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-kisanga",
+      "name": "Kisanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-kisarawe",
+      "name": "Kisarawe",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-kisasa",
+      "name": "Kisasa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-kisesa",
+      "name": "Kisesa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-kishapu",
+      "name": "Kishapu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-kisiwani",
+      "name": "Kisiwani",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-kitama",
+      "name": "Kitama",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-kitangari",
+      "name": "Kitangari",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_north_region-kiwengwa",
+      "name": "Kiwengwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_north_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_central_south_region-koani",
+      "name": "Koani",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_central_south_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_central_south_region-koani_ndogo",
+      "name": "Koani Ndogo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_central_south_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-north_pemba_region-konde",
+      "name": "Konde",
+      "countryIso2": "TZ",
+      "stateId": "TZ-north_pemba_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-kondoa",
+      "name": "Kondoa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-kongwa",
+      "name": "Kongwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-kwakoa",
+      "name": "Kwakoa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-kyaka",
+      "name": "Kyaka",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-laela",
+      "name": "Laela",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-lalago",
+      "name": "Lalago",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-lembeni",
+      "name": "Lembeni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-lindi",
+      "name": "Lindi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-liuli",
+      "name": "Liuli",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-longido",
+      "name": "Longido",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-luchingu",
+      "name": "Luchingu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-lugoba",
+      "name": "Lugoba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-lukuledi",
+      "name": "Lukuledi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-lulindi",
+      "name": "Lulindi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-lupiro",
+      "name": "Lupiro",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-lushoto",
+      "name": "Lushoto",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-mabama",
+      "name": "Mabama",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-mabamba",
+      "name": "Mabamba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-madimba",
+      "name": "Madimba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-iringa_region-mafinga",
+      "name": "Mafinga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-iringa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-magole",
+      "name": "Magole",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dar_es_salaam_region-magomeni",
+      "name": "Magomeni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dar_es_salaam_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-magomeni",
+      "name": "Magomeni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-magugu",
+      "name": "Magugu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-mahanje",
+      "name": "Mahanje",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-mahenge",
+      "name": "Mahenge",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_central_south_region-mahonda",
+      "name": "Mahonda",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_central_south_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-mahuta",
+      "name": "Mahuta",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-majengo",
+      "name": "Majengo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-makanya",
+      "name": "Makanya",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-makumbako",
+      "name": "Makumbako",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-iringa_region-makungu",
+      "name": "Makungu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-iringa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-makuyuni",
+      "name": "Makuyuni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-malampaka",
+      "name": "Malampaka",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-iringa_region-malangali",
+      "name": "Malangali",
+      "countryIso2": "TZ",
+      "stateId": "TZ-iringa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-malinyi",
+      "name": "Malinyi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-malya",
+      "name": "Malya",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-manda",
+      "name": "Manda",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-maneromango",
+      "name": "Maneromango",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-maposeni",
+      "name": "Maposeni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-maramba",
+      "name": "Maramba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-masasi",
+      "name": "Masasi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-masuguru",
+      "name": "Masuguru",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-masumbwe",
+      "name": "Masumbwe",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-maswa",
+      "name": "Maswa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-matai",
+      "name": "Matai",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-matamba",
+      "name": "Matamba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-matiri",
+      "name": "Matiri",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-matonga",
+      "name": "Matonga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-matui",
+      "name": "Matui",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-mazinde",
+      "name": "Mazinde",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-mbamba_bay",
+      "name": "Mbamba Bay",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-mbekenyera",
+      "name": "Mbekenyera",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-mbinga",
+      "name": "Mbinga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-mbuguni",
+      "name": "Mbuguni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-mbulu",
+      "name": "Mbulu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-mbumi",
+      "name": "Mbumi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-merelani",
+      "name": "Merelani",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-meru",
+      "name": "Meru",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-mgandu",
+      "name": "Mgandu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-mhango",
+      "name": "Mhango",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-north_pemba_region-micheweni",
+      "name": "Micheweni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-north_pemba_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-mikumi",
+      "name": "Mikumi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-mingoyo",
+      "name": "Mingoyo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-misasi",
+      "name": "Misasi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-misungwi",
+      "name": "Misungwi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_north_region-mkokotoni",
+      "name": "Mkokotoni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_north_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-mkuranga",
+      "name": "Mkuranga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-mlalo",
+      "name": "Mlalo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-mlandizi",
+      "name": "Mlandizi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-mlangali",
+      "name": "Mlangali",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-mlimba",
+      "name": "Mlimba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-monduli",
+      "name": "Monduli",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-morogoro",
+      "name": "Morogoro",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-moshi",
+      "name": "Moshi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-katavi_region-mpanda",
+      "name": "Mpanda",
+      "countryIso2": "TZ",
+      "stateId": "TZ-katavi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-mpwapwa",
+      "name": "Mpwapwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-dodoma_region-msanga",
+      "name": "Msanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-dodoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-msowero",
+      "name": "Msowero",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-mtama",
+      "name": "Mtama",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-south_pemba_region-mtambile",
+      "name": "Mtambile",
+      "countryIso2": "TZ",
+      "stateId": "TZ-south_pemba_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-mtimbira",
+      "name": "Mtimbira",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-mtinko",
+      "name": "Mtinko",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-mto_wa_mbu",
+      "name": "Mto wa Mbu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-mtwango",
+      "name": "Mtwango",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-mtwara",
+      "name": "Mtwara",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-mugango",
+      "name": "Mugango",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-mugumu",
+      "name": "Mugumu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-muheza",
+      "name": "Muheza",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-mungaa",
+      "name": "Mungaa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-muriti",
+      "name": "Muriti",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-musoma",
+      "name": "Musoma",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-mvomero",
+      "name": "Mvomero",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-mvomero_district",
+      "name": "Mvomero District",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-mwadui",
+      "name": "Mwadui",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-mwandiga",
+      "name": "Mwandiga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-mwanga",
+      "name": "Mwanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-mwanza",
+      "name": "Mwanza",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-mwembe",
+      "name": "Mwembe",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-naberera",
+      "name": "Naberera",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-nachingwea",
+      "name": "Nachingwea",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-nakatunguru",
+      "name": "Nakatunguru",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-namalenga",
+      "name": "Namalenga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-namanga",
+      "name": "Namanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-namanyere",
+      "name": "Namanyere",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-namikupa",
+      "name": "Namikupa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-nanganga",
+      "name": "Nanganga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-nangomba",
+      "name": "Nangomba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-manyara_region-nangwa",
+      "name": "Nangwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-manyara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-nanhyanga",
+      "name": "Nanhyanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-nansio",
+      "name": "Nansio",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-nanyamba",
+      "name": "Nanyamba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-ndago",
+      "name": "Ndago",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-ndungu",
+      "name": "Ndungu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-newala_kisimani",
+      "name": "Newala Kisimani",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_central_south_region-nganane",
+      "name": "Nganane",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_central_south_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-ngara",
+      "name": "Ngara",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-morogoro_region-ngerengere",
+      "name": "Ngerengere",
+      "countryIso2": "TZ",
+      "stateId": "TZ-morogoro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-ngorongoro",
+      "name": "Ngorongoro",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-ngudu",
+      "name": "Ngudu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-nguruka",
+      "name": "Nguruka",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-njombe_region-njombe",
+      "name": "Njombe",
+      "countryIso2": "TZ",
+      "stateId": "TZ-njombe_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-nkoaranga",
+      "name": "Nkoaranga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-nkove",
+      "name": "Nkove",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-nshamba",
+      "name": "Nshamba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-nsunga",
+      "name": "Nsunga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_north_region-nungwi",
+      "name": "Nungwi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_north_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-nyakabindi",
+      "name": "Nyakabindi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-nyakahanga",
+      "name": "Nyakahanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-nyalikungu",
+      "name": "Nyalikungu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-nyamuswa",
+      "name": "Nyamuswa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-nyangao",
+      "name": "Nyangao",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-nyanguge",
+      "name": "Nyanguge",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-old_shinyanga",
+      "name": "Old Shinyanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-pangani",
+      "name": "Pangani",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-poli",
+      "name": "Poli",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-puma",
+      "name": "Puma",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-lindi_region-ruangwa",
+      "name": "Ruangwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-lindi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kagera_region-rulenge",
+      "name": "Rulenge",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kagera_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kilimanjaro_region-same",
+      "name": "Same",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kilimanjaro_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-sepuka",
+      "name": "Sepuka",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-shelui",
+      "name": "Shelui",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-shinyanga",
+      "name": "Shinyanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-sikonge",
+      "name": "Sikonge",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-singida_region-singida",
+      "name": "Singida",
+      "countryIso2": "TZ",
+      "stateId": "TZ-singida_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mara_region-sirari",
+      "name": "Sirari",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_central_south_region-sokoni",
+      "name": "Sokoni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_central_south_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-simiyu_region-somanda",
+      "name": "Somanda",
+      "countryIso2": "TZ",
+      "stateId": "TZ-simiyu_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-songea",
+      "name": "Songea",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-songwa",
+      "name": "Songwa",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-soni",
+      "name": "Soni",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-rukwa_region-sumbawanga",
+      "name": "Sumbawanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-rukwa_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-tabora",
+      "name": "Tabora",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mtwara_region-tandahimba",
+      "name": "Tandahimba",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mtwara_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tanga_region-tanga",
+      "name": "Tanga",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-shinyanga_region-tinde",
+      "name": "Tinde",
+      "countryIso2": "TZ",
+      "stateId": "TZ-shinyanga_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-ruvuma_region-tingi",
+      "name": "Tingi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-ruvuma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-tumbi",
+      "name": "Tumbi",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-arusha_region-usa_river",
+      "name": "Usa River",
+      "countryIso2": "TZ",
+      "stateId": "TZ-arusha_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-mwanza_region-usagara",
+      "name": "Usagara",
+      "countryIso2": "TZ",
+      "stateId": "TZ-mwanza_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-katavi_region-usevia",
+      "name": "Usevia",
+      "countryIso2": "TZ",
+      "stateId": "TZ-katavi_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-ushirombo",
+      "name": "Ushirombo",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-tabora_region-usoke",
+      "name": "Usoke",
+      "countryIso2": "TZ",
+      "stateId": "TZ-tabora_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-utete",
+      "name": "Utete",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-kigoma_region-uvinza",
+      "name": "Uvinza",
+      "countryIso2": "TZ",
+      "stateId": "TZ-kigoma_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-south_pemba_region-uwelini",
+      "name": "Uwelini",
+      "countryIso2": "TZ",
+      "stateId": "TZ-south_pemba_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-geita_region-uyovu",
+      "name": "Uyovu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-geita_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-pwani_region-vikindu",
+      "name": "Vikindu",
+      "countryIso2": "TZ",
+      "stateId": "TZ-pwani_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-north_pemba_region-wete",
+      "name": "Wete",
+      "countryIso2": "TZ",
+      "stateId": "TZ-north_pemba_region",
+      "iata": null
+    },
+    {
+      "id": "TZ-zanzibar_urban_west_region-zanzibar",
+      "name": "Zanzibar",
+      "countryIso2": "TZ",
+      "stateId": "TZ-zanzibar_urban_west_region",
+      "iata": null
+    }
+  ]
+}

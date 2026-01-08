@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "PW",
+  "cities": [
+    {
+      "id": "PW-angaur-angaur_state",
+      "name": "Angaur State",
+      "countryIso2": "PW",
+      "stateId": "PW-angaur",
+      "iata": null
+    },
+    {
+      "id": "PW-ngeremlengui-imeong_hamlet",
+      "name": "Imeong Hamlet",
+      "countryIso2": "PW",
+      "stateId": "PW-ngeremlengui",
+      "iata": null
+    },
+    {
+      "id": "PW-kayangel-kayangel",
+      "name": "Kayangel",
+      "countryIso2": "PW",
+      "stateId": "PW-kayangel",
+      "iata": null
+    },
+    {
+      "id": "PW-peleliu-kloulklubed",
+      "name": "Kloulklubed",
+      "countryIso2": "PW",
+      "stateId": "PW-peleliu",
+      "iata": null
+    },
+    {
+      "id": "PW-koror-koror",
+      "name": "Koror",
+      "countryIso2": "PW",
+      "stateId": "PW-koror",
+      "iata": null
+    },
+    {
+      "id": "PW-koror-koror_town",
+      "name": "Koror Town",
+      "countryIso2": "PW",
+      "stateId": "PW-koror",
+      "iata": null
+    },
+    {
+      "id": "PW-melekeok-melekeok_village",
+      "name": "Melekeok Village",
+      "countryIso2": "PW",
+      "stateId": "PW-melekeok",
+      "iata": null
+    },
+    {
+      "id": "PW-ngarchelong-mengellang",
+      "name": "Mengellang",
+      "countryIso2": "PW",
+      "stateId": "PW-ngarchelong",
+      "iata": null
+    },
+    {
+      "id": "PW-ngardmau-ngardmau",
+      "name": "Ngardmau",
+      "countryIso2": "PW",
+      "stateId": "PW-ngardmau",
+      "iata": null
+    },
+    {
+      "id": "PW-aimeliik-ngchemiangel",
+      "name": "Ngchemiangel",
+      "countryIso2": "PW",
+      "stateId": "PW-aimeliik",
+      "iata": null
+    },
+    {
+      "id": "PW-ngchesar-ngchesar_hamlet",
+      "name": "Ngchesar Hamlet",
+      "countryIso2": "PW",
+      "stateId": "PW-ngchesar",
+      "iata": null
+    },
+    {
+      "id": "PW-ngiwal-ngerkeai",
+      "name": "Ngerkeai",
+      "countryIso2": "PW",
+      "stateId": "PW-ngiwal",
+      "iata": null
+    },
+    {
+      "id": "PW-airai-ngetkib",
+      "name": "Ngetkib",
+      "countryIso2": "PW",
+      "stateId": "PW-airai",
+      "iata": null
+    },
+    {
+      "id": "PW-sonsorol-sonsorol_village",
+      "name": "Sonsorol Village",
+      "countryIso2": "PW",
+      "stateId": "PW-sonsorol",
+      "iata": null
+    },
+    {
+      "id": "PW-hatohobei-tobi_village",
+      "name": "Tobi Village",
+      "countryIso2": "PW",
+      "stateId": "PW-hatohobei",
+      "iata": null
+    },
+    {
+      "id": "PW-ngaraard-ulimang",
+      "name": "Ulimang",
+      "countryIso2": "PW",
+      "stateId": "PW-ngaraard",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,1323 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CL",
+  "cities": [
+    {
+      "id": "CL-los_lagos_region-ancud",
+      "name": "Ancud",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-angol",
+      "name": "Angol",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-antofagasta",
+      "name": "Antofagasta",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-arauco",
+      "name": "Arauco",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-arica_y_parinacota_region-arica",
+      "name": "Arica",
+      "countryIso2": "CL",
+      "stateId": "CL-arica_y_parinacota_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-buin",
+      "name": "Buin",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-nuble_region-bulnes",
+      "name": "Bulnes",
+      "countryIso2": "CL",
+      "stateId": "CL-nuble_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-cabrero",
+      "name": "Cabrero",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-calama",
+      "name": "Calama",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-calbuco",
+      "name": "Calbuco",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-carahue",
+      "name": "Carahue",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-cartagena",
+      "name": "Cartagena",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-castro",
+      "name": "Castro",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-cauquenes",
+      "name": "Cauquenes",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-canete",
+      "name": "Cañete",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-chaiten",
+      "name": "Chaitén",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-chicureo_abajo",
+      "name": "Chicureo Abajo",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-chiguayante",
+      "name": "Chiguayante",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-chile_chico",
+      "name": "Chile Chico",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-nuble_region-chillan",
+      "name": "Chillán",
+      "countryIso2": "CL",
+      "stateId": "CL-nuble_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-chimbarongo",
+      "name": "Chimbarongo",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-chonchi",
+      "name": "Chonchi",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-cochrane",
+      "name": "Cochrane",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-nuble_region-coihueco",
+      "name": "Coihueco",
+      "countryIso2": "CL",
+      "stateId": "CL-nuble_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-colbun",
+      "name": "Colbún",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-collipulli",
+      "name": "Collipulli",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-concepcion",
+      "name": "Concepción",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-constitucion",
+      "name": "Constitución",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-atacama_region-copiapo",
+      "name": "Copiapó",
+      "countryIso2": "CL",
+      "stateId": "CL-atacama_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-coquimbo",
+      "name": "Coquimbo",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-coronel",
+      "name": "Coronel",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-corral",
+      "name": "Corral",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-coyhaique",
+      "name": "Coyhaique",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-curanilahue",
+      "name": "Curanilahue",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-curico",
+      "name": "Curicó",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-cameron",
+      "name": "Cámeron",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-dalcahue",
+      "name": "Dalcahue",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-atacama_region-diego_de_almagro",
+      "name": "Diego de Almagro",
+      "countryIso2": "CL",
+      "stateId": "CL-atacama_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-el_monte",
+      "name": "El Monte",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-freire",
+      "name": "Freire",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-futaleufu",
+      "name": "Futaleufú",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-graneros",
+      "name": "Graneros",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-hacienda_la_calera",
+      "name": "Hacienda La Calera",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-hanga_roa",
+      "name": "Hanga Roa",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-illapel",
+      "name": "Illapel",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-tarapaca_region-iquique",
+      "name": "Iquique",
+      "countryIso2": "CL",
+      "stateId": "CL-tarapaca_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-la_ensenada",
+      "name": "La Ensenada",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-la_junta",
+      "name": "La Junta",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-la_ligua",
+      "name": "La Ligua",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-la_pintana",
+      "name": "La Pintana",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-la_serena",
+      "name": "La Serena",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-la_union",
+      "name": "La Unión",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-laja",
+      "name": "Laja",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-lampa",
+      "name": "Lampa",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-las_animas",
+      "name": "Las Animas",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-las_gaviotas",
+      "name": "Las Gaviotas",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-lautaro",
+      "name": "Lautaro",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-lebu",
+      "name": "Lebu",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-limache",
+      "name": "Limache",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-linares",
+      "name": "Linares",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-llaillay",
+      "name": "Llaillay",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-lo_prado",
+      "name": "Lo Prado",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-loncoche",
+      "name": "Loncoche",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-longavi",
+      "name": "Longaví",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-los_andes",
+      "name": "Los Andes",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-los_angeles",
+      "name": "Los Ángeles",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-lota",
+      "name": "Lota",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-machali",
+      "name": "Machalí",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-melipilla",
+      "name": "Melipilla",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-molina",
+      "name": "Molina",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-monte_patria",
+      "name": "Monte Patria",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-mulchen",
+      "name": "Mulchén",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-nacimiento",
+      "name": "Nacimiento",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-nueva_imperial",
+      "name": "Nueva Imperial",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-osorno",
+      "name": "Osorno",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-ovalle",
+      "name": "Ovalle",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-paine",
+      "name": "Paine",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-palena",
+      "name": "Palena",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-panguipulli",
+      "name": "Panguipulli",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-parral",
+      "name": "Parral",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-penco",
+      "name": "Penco",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-petorca_province",
+      "name": "Petorca Province",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-penaflor",
+      "name": "Peñaflor",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-pitrufquen",
+      "name": "Pitrufquén",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-porvenir",
+      "name": "Porvenir",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-provincia_antartica_chilena",
+      "name": "Provincia Antártica Chilena",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-provincia_capitan_prat",
+      "name": "Provincia Capitán Prat",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-provincia_de_aisen",
+      "name": "Provincia de Aisén",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-provincia_de_antofagasta",
+      "name": "Provincia de Antofagasta",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-provincia_de_arauco",
+      "name": "Provincia de Arauco",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-arica_y_parinacota_region-provincia_de_arica",
+      "name": "Provincia de Arica",
+      "countryIso2": "CL",
+      "stateId": "CL-arica_y_parinacota_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-provincia_de_biobio",
+      "name": "Provincia de Biobío",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-provincia_de_cachapoal",
+      "name": "Provincia de Cachapoal",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-provincia_de_cardenal_caro",
+      "name": "Provincia de Cardenal Caro",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-provincia_de_cauquenes",
+      "name": "Provincia de Cauquenes",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-provincia_de_cautin",
+      "name": "Provincia de Cautín",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-provincia_de_chacabuco",
+      "name": "Provincia de Chacabuco",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-atacama_region-provincia_de_chanaral",
+      "name": "Provincia de Chañaral",
+      "countryIso2": "CL",
+      "stateId": "CL-atacama_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-provincia_de_chiloe",
+      "name": "Provincia de Chiloé",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-provincia_de_choapa",
+      "name": "Provincia de Choapa",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-provincia_de_colchagua",
+      "name": "Provincia de Colchagua",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-provincia_de_concepcion",
+      "name": "Provincia de Concepción",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-atacama_region-provincia_de_copiapo",
+      "name": "Provincia de Copiapó",
+      "countryIso2": "CL",
+      "stateId": "CL-atacama_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-provincia_de_cordillera",
+      "name": "Provincia de Cordillera",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-provincia_de_coyhaique",
+      "name": "Provincia de Coyhaique",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-provincia_de_curico",
+      "name": "Provincia de Curicó",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-provincia_de_el_loa",
+      "name": "Provincia de El Loa",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-provincia_de_elqui",
+      "name": "Provincia de Elqui",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-atacama_region-provincia_de_huasco",
+      "name": "Provincia de Huasco",
+      "countryIso2": "CL",
+      "stateId": "CL-atacama_region",
+      "iata": null
+    },
+    {
+      "id": "CL-tarapaca_region-provincia_de_iquique",
+      "name": "Provincia de Iquique",
+      "countryIso2": "CL",
+      "stateId": "CL-tarapaca_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-provincia_de_isla_de_pascua",
+      "name": "Provincia de Isla de Pascua",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-provincia_de_limari",
+      "name": "Provincia de Limarí",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-provincia_de_linares",
+      "name": "Provincia de Linares",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-provincia_de_llanquihue",
+      "name": "Provincia de Llanquihue",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-provincia_de_los_andes",
+      "name": "Provincia de Los Andes",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-provincia_de_magallanes",
+      "name": "Provincia de Magallanes",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-provincia_de_maipo",
+      "name": "Provincia de Maipo",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-provincia_de_malleco",
+      "name": "Provincia de Malleco",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-provincia_de_marga_marga",
+      "name": "Provincia de Marga Marga",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-provincia_de_melipilla",
+      "name": "Provincia de Melipilla",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-provincia_de_osorno",
+      "name": "Provincia de Osorno",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-provincia_de_palena",
+      "name": "Provincia de Palena",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-arica_y_parinacota_region-provincia_de_parinacota",
+      "name": "Provincia de Parinacota",
+      "countryIso2": "CL",
+      "stateId": "CL-arica_y_parinacota_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-provincia_de_quillota",
+      "name": "Provincia de Quillota",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-provincia_de_san_felipe_de_aconcagua",
+      "name": "Provincia de San Felipe de Aconcagua",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-provincia_de_santiago",
+      "name": "Provincia de Santiago",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-provincia_de_talagante",
+      "name": "Provincia de Talagante",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-provincia_de_talca",
+      "name": "Provincia de Talca",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-provincia_de_tierra_del_fuego",
+      "name": "Provincia de Tierra del Fuego",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-provincia_de_tocopilla",
+      "name": "Provincia de Tocopilla",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-provincia_de_valdivia",
+      "name": "Provincia de Valdivia",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-provincia_de_valparaiso",
+      "name": "Provincia de Valparaíso",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-provincia_de_ultima_esperanza",
+      "name": "Provincia de Última Esperanza",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-provincia_del_ranco",
+      "name": "Provincia del Ranco",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-tarapaca_region-provincia_del_tamarugal",
+      "name": "Provincia del Tamarugal",
+      "countryIso2": "CL",
+      "stateId": "CL-tarapaca_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-provincia_general_carrera",
+      "name": "Provincia General Carrera",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-pucon",
+      "name": "Pucón",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-puente_alto",
+      "name": "Puente Alto",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-puerto_aysen",
+      "name": "Puerto Aysén",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-puerto_chacabuco",
+      "name": "Puerto Chacabuco",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-aysen_region-puerto_cisnes",
+      "name": "Puerto Cisnes",
+      "countryIso2": "CL",
+      "stateId": "CL-aysen_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-puerto_montt",
+      "name": "Puerto Montt",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-puerto_natales",
+      "name": "Puerto Natales",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-puerto_varas",
+      "name": "Puerto Varas",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region-punta_arenas",
+      "name": "Punta Arenas",
+      "countryIso2": "CL",
+      "stateId": "CL-magellan_and_the_chilean_antarctic_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-purranque",
+      "name": "Purranque",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-puyehue",
+      "name": "Puyehue",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_lagos_region-quellon",
+      "name": "Quellón",
+      "countryIso2": "CL",
+      "stateId": "CL-los_lagos_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-quillota",
+      "name": "Quillota",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-quilpue",
+      "name": "Quilpué",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-nuble_region-quirihue",
+      "name": "Quirihue",
+      "countryIso2": "CL",
+      "stateId": "CL-nuble_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-rancagua",
+      "name": "Rancagua",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-rauco",
+      "name": "Rauco",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-rengo",
+      "name": "Rengo",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-rio_bueno",
+      "name": "Río Bueno",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-salamanca",
+      "name": "Salamanca",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-san_antonio_province",
+      "name": "San Antonio Province",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-san_bernardo",
+      "name": "San Bernardo",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-nuble_region-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "CL",
+      "stateId": "CL-nuble_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-san_clemente",
+      "name": "San Clemente",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-san_felipe",
+      "name": "San Felipe",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-san_javier",
+      "name": "San Javier",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-san_pedro_de_atacama",
+      "name": "San Pedro de Atacama",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-san_vicente",
+      "name": "San Vicente",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-san_vicente_de_tagua_tagua",
+      "name": "San Vicente de Tagua Tagua",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-o_higgins-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "CL",
+      "stateId": "CL-o_higgins",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-santiago",
+      "name": "Santiago",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-talagante",
+      "name": "Talagante",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-talca",
+      "name": "Talca",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-talcahuano",
+      "name": "Talcahuano",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-taltal",
+      "name": "Taltal",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-temuco",
+      "name": "Temuco",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-maule_region-teno",
+      "name": "Teno",
+      "countryIso2": "CL",
+      "stateId": "CL-maule_region",
+      "iata": null
+    },
+    {
+      "id": "CL-antofagasta_region-tocopilla",
+      "name": "Tocopilla",
+      "countryIso2": "CL",
+      "stateId": "CL-antofagasta_region",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-tome",
+      "name": "Tomé",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-traiguen",
+      "name": "Traiguén",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-los_rios_region-valdivia",
+      "name": "Valdivia",
+      "countryIso2": "CL",
+      "stateId": "CL-los_rios_region",
+      "iata": null
+    },
+    {
+      "id": "CL-atacama_region-vallenar",
+      "name": "Vallenar",
+      "countryIso2": "CL",
+      "stateId": "CL-atacama_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-valparaiso",
+      "name": "Valparaíso",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-victoria",
+      "name": "Victoria",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-coquimbo_region-vicuna",
+      "name": "Vicuña",
+      "countryIso2": "CL",
+      "stateId": "CL-coquimbo_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-vilcun",
+      "name": "Vilcún",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-villa_alemana",
+      "name": "Villa Alemana",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-santiago_metropolitan_region-villa_presidente_frei_nunoa_santiago_chile",
+      "name": "Villa Presidente Frei, Ñuñoa, Santiago, Chile",
+      "countryIso2": "CL",
+      "stateId": "CL-santiago_metropolitan_region",
+      "iata": null
+    },
+    {
+      "id": "CL-araucania_region-villarrica",
+      "name": "Villarrica",
+      "countryIso2": "CL",
+      "stateId": "CL-araucania_region",
+      "iata": null
+    },
+    {
+      "id": "CL-valparaiso-vina_del_mar",
+      "name": "Viña del Mar",
+      "countryIso2": "CL",
+      "stateId": "CL-valparaiso",
+      "iata": null
+    },
+    {
+      "id": "CL-bio_bio_region-yumbel",
+      "name": "Yumbel",
+      "countryIso2": "CL",
+      "stateId": "CL-bio_bio_region",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CY",
+  "cities": [
+    {
+      "id": "CY-famagusta_district-acheritou",
+      "name": "Acherítou",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-akaki",
+      "name": "Akáki",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-alampra",
+      "name": "Alámpra",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-ammochostos_municipality",
+      "name": "Ammochostos Municipality",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-aradippou",
+      "name": "Aradíppou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-arediou",
+      "name": "Aredioú",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-argaka",
+      "name": "Argáka",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-astromeritis",
+      "name": "Astromerítis",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-athienou",
+      "name": "Athíenou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-avgorou",
+      "name": "Avgórou",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-ayia_napa",
+      "name": "Ayia Napa",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-chlorakas",
+      "name": "Chlórakas",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-deryneia",
+      "name": "Derýneia",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-dhromolaxia",
+      "name": "Dhromolaxia",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-dali",
+      "name": "Dáli",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-emba",
+      "name": "Emba",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-ergates",
+      "name": "Ergátes",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-erimi",
+      "name": "Erími",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-famagusta",
+      "name": "Famagusta",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-frenaros",
+      "name": "Frénaros",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-germasogeia",
+      "name": "Germasógeia",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-geroskipou",
+      "name": "Geroskipou",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-geroskipou_quarter",
+      "name": "Geroskípou (quarter)",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-geroskipou_municipality",
+      "name": "Geroskípou Municipality",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-geri",
+      "name": "Géri",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-kakopetria",
+      "name": "Kakopetriá",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-kissonerga",
+      "name": "Kissonerga",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-klirou",
+      "name": "Klírou",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-kofinou",
+      "name": "Kofínou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-kokkinotrimithia",
+      "name": "Kokkinotrimithiá",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-koloni",
+      "name": "Koloni",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-kolossi",
+      "name": "Kolossi",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-konia",
+      "name": "Konia",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-kyperounta",
+      "name": "Kyperoúnta",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-kyrenia_district-kyrenia",
+      "name": "Kyrenia",
+      "countryIso2": "CY",
+      "stateId": "CY-kyrenia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-kyrenia_district-kyrenia_municipality",
+      "name": "Kyrenia Municipality",
+      "countryIso2": "CY",
+      "stateId": "CY-kyrenia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-kato_deftera",
+      "name": "Káto Defterá",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-kato_pyrgos",
+      "name": "Káto Pýrgos",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-kiti",
+      "name": "Kíti",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-kornos",
+      "name": "Kórnos",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-larnaca",
+      "name": "Larnaca",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-lefkonoiko",
+      "name": "Lefkónoiko",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-lemesos",
+      "name": "Lemesós",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-leonarisso",
+      "name": "Leonárisso",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-limassol",
+      "name": "Limassol",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-liopetri",
+      "name": "Liopétri",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-livadia",
+      "name": "Livádia",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-lythrodontas",
+      "name": "Lythrodóntas",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-kyrenia_district-lapithos",
+      "name": "Lápithos",
+      "countryIso2": "CY",
+      "stateId": "CY-kyrenia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-lefka",
+      "name": "Léfka",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-lympia",
+      "name": "Lýmpia",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-meneou",
+      "name": "Meneou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-mesogi",
+      "name": "Mesógi",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-mosfiloti",
+      "name": "Mosfilotí",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-mouttagiaka",
+      "name": "Mouttagiáka",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-mammari",
+      "name": "Mámmari",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-meniko",
+      "name": "Méniko",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-morfou",
+      "name": "Mórfou",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-nicosia",
+      "name": "Nicosia",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-nicosia_municipality",
+      "name": "Nicosia Municipality",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-paphos",
+      "name": "Paphos",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-paralimni",
+      "name": "Paralímni",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-parekklisha",
+      "name": "Parekklisha",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-pelendri",
+      "name": "Peléndri",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-peristerona",
+      "name": "Peristeróna",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-perivolia",
+      "name": "Perivólia",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-pissouri",
+      "name": "Pissoúri",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-protaras",
+      "name": "Protaras",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-psevdas",
+      "name": "Psevdás",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-psimolofou",
+      "name": "Psimolofou",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-pyrgos",
+      "name": "Pyrgos",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-pachna",
+      "name": "Páchna",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-pano_deftera",
+      "name": "Páno Defterá",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-pano_polemidia",
+      "name": "Páno Polemídia",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-pegeia",
+      "name": "Pégeia",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-pera",
+      "name": "Péra",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-pergamos",
+      "name": "Pérgamos",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-polis",
+      "name": "Pólis",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-pyla",
+      "name": "Pýla",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-rizokarpaso",
+      "name": "Rizokárpaso",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-sotira",
+      "name": "Sotíra",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-souni_zanakia",
+      "name": "Soúni-Zanakiá",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-tersefanou",
+      "name": "Tersefánou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-troulloi",
+      "name": "Troúlloi",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-trikomo",
+      "name": "Tríkomo",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-tsada",
+      "name": "Tsáda",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-nicosia_district-tseri",
+      "name": "Tséri",
+      "countryIso2": "CY",
+      "stateId": "CY-nicosia_district",
+      "iata": null
+    },
+    {
+      "id": "CY-paphos_district-tala",
+      "name": "Tála",
+      "countryIso2": "CY",
+      "stateId": "CY-paphos_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-voroklini",
+      "name": "Voróklini",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-xylofagou",
+      "name": "Xylofágou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-xylotymbou",
+      "name": "Xylotymbou",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-famagusta_district-achna",
+      "name": "Áchna",
+      "countryIso2": "CY",
+      "stateId": "CY-famagusta_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-agios_tomas",
+      "name": "Ágios Tomás",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    },
+    {
+      "id": "CY-larnaca_district-agios_tychon",
+      "name": "Ágios Týchon",
+      "countryIso2": "CY",
+      "stateId": "CY-larnaca_district",
+      "iata": null
+    },
+    {
+      "id": "CY-limassol_district-ypsonas",
+      "name": "Ýpsonas",
+      "countryIso2": "CY",
+      "stateId": "CY-limassol_district",
+      "iata": null
+    }
+  ]
+}

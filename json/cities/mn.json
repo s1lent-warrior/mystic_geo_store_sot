@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MN",
+  "cities": [
+    {
+      "id": "MN-govi_altai_province-altai",
+      "name": "Altai",
+      "countryIso2": "MN",
+      "stateId": "MN-govi_altai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-bayan_olgii_province-altay",
+      "name": "Altay",
+      "countryIso2": "MN",
+      "stateId": "MN-bayan_olgii_province",
+      "iata": null
+    },
+    {
+      "id": "MN-ovorkhangai_province-arvayheer",
+      "name": "Arvayheer",
+      "countryIso2": "MN",
+      "stateId": "MN-ovorkhangai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-sukhbaatar_province-baruun_urt",
+      "name": "Baruun-Urt",
+      "countryIso2": "MN",
+      "stateId": "MN-sukhbaatar_province",
+      "iata": null
+    },
+    {
+      "id": "MN-bayankhongor_province-bayanhongor",
+      "name": "Bayanhongor",
+      "countryIso2": "MN",
+      "stateId": "MN-bayankhongor_province",
+      "iata": null
+    },
+    {
+      "id": "MN-bulgan_province-bulgan",
+      "name": "Bulgan",
+      "countryIso2": "MN",
+      "stateId": "MN-bulgan_province",
+      "iata": null
+    },
+    {
+      "id": "MN-dornod_province-choibalsan",
+      "name": "Choibalsan",
+      "countryIso2": "MN",
+      "stateId": "MN-dornod_province",
+      "iata": null
+    },
+    {
+      "id": "MN-govisumber_province-choyr",
+      "name": "Choyr",
+      "countryIso2": "MN",
+      "stateId": "MN-govisumber_province",
+      "iata": null
+    },
+    {
+      "id": "MN-omnogovi_province-dalandzadgad",
+      "name": "Dalandzadgad",
+      "countryIso2": "MN",
+      "stateId": "MN-omnogovi_province",
+      "iata": null
+    },
+    {
+      "id": "MN-darkhan_uul_province-darhan",
+      "name": "Darhan",
+      "countryIso2": "MN",
+      "stateId": "MN-darkhan_uul_province",
+      "iata": null
+    },
+    {
+      "id": "MN-tov_province-dzuunmod",
+      "name": "Dzuunmod",
+      "countryIso2": "MN",
+      "stateId": "MN-tov_province",
+      "iata": null
+    },
+    {
+      "id": "MN-selenge_province-dzuunharaa",
+      "name": "Dzüünharaa",
+      "countryIso2": "MN",
+      "stateId": "MN-selenge_province",
+      "iata": null
+    },
+    {
+      "id": "MN-orkhon_province-erdenet",
+      "name": "Erdenet",
+      "countryIso2": "MN",
+      "stateId": "MN-orkhon_province",
+      "iata": null
+    },
+    {
+      "id": "MN-dornod_province-ereencav",
+      "name": "Ereencav",
+      "countryIso2": "MN",
+      "stateId": "MN-dornod_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovsgol_province-hanh",
+      "name": "Hanh",
+      "countryIso2": "MN",
+      "stateId": "MN-khovsgol_province",
+      "iata": null
+    },
+    {
+      "id": "MN-omnogovi_province-hanhongor",
+      "name": "Hanhongor",
+      "countryIso2": "MN",
+      "stateId": "MN-omnogovi_province",
+      "iata": null
+    },
+    {
+      "id": "MN-ovorkhangai_province-harhorin",
+      "name": "Harhorin",
+      "countryIso2": "MN",
+      "stateId": "MN-ovorkhangai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-ovorkhangai_province-hovd",
+      "name": "Hovd",
+      "countryIso2": "MN",
+      "stateId": "MN-ovorkhangai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-ovorkhangai_province-kharkhorin",
+      "name": "Kharkhorin",
+      "countryIso2": "MN",
+      "stateId": "MN-ovorkhangai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovd_province-khovd",
+      "name": "Khovd",
+      "countryIso2": "MN",
+      "stateId": "MN-khovd_province",
+      "iata": null
+    },
+    {
+      "id": "MN-dundgovi_province-mandalgovi",
+      "name": "Mandalgovi",
+      "countryIso2": "MN",
+      "stateId": "MN-dundgovi_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovsgol_province-murun_kuren",
+      "name": "Murun-kuren",
+      "countryIso2": "MN",
+      "stateId": "MN-khovsgol_province",
+      "iata": null
+    },
+    {
+      "id": "MN-tov_province-mongonmorit",
+      "name": "Möngönmorĭt",
+      "countryIso2": "MN",
+      "stateId": "MN-tov_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovd_province-most",
+      "name": "Möst",
+      "countryIso2": "MN",
+      "stateId": "MN-khovd_province",
+      "iata": null
+    },
+    {
+      "id": "MN-ovorkhangai_province-nariynteel",
+      "name": "Nariynteel",
+      "countryIso2": "MN",
+      "stateId": "MN-ovorkhangai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-omnogovi_province-nomgon_sum",
+      "name": "Nomgon Sum",
+      "countryIso2": "MN",
+      "stateId": "MN-omnogovi_province",
+      "iata": null
+    },
+    {
+      "id": "MN-selenge_province-suhbaatar",
+      "name": "Sühbaatar",
+      "countryIso2": "MN",
+      "stateId": "MN-selenge_province",
+      "iata": null
+    },
+    {
+      "id": "MN-bayan_olgii_province-tsengel",
+      "name": "Tsengel",
+      "countryIso2": "MN",
+      "stateId": "MN-bayan_olgii_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovsgol_province-tsengel",
+      "name": "Tsengel",
+      "countryIso2": "MN",
+      "stateId": "MN-khovsgol_province",
+      "iata": null
+    },
+    {
+      "id": "MN-arkhangai_province-tsetserleg",
+      "name": "Tsetserleg",
+      "countryIso2": "MN",
+      "stateId": "MN-arkhangai_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovsgol_province-turt",
+      "name": "Turt",
+      "countryIso2": "MN",
+      "stateId": "MN-khovsgol_province",
+      "iata": null
+    },
+    {
+      "id": "MN-uvs_province-ulaangom",
+      "name": "Ulaangom",
+      "countryIso2": "MN",
+      "stateId": "MN-uvs_province",
+      "iata": null
+    },
+    {
+      "id": "MN-tov_province-ulaanhudag",
+      "name": "Ulaanhudag",
+      "countryIso2": "MN",
+      "stateId": "MN-tov_province",
+      "iata": null
+    },
+    {
+      "id": "MN-zavkhan_province-uliastay",
+      "name": "Uliastay",
+      "countryIso2": "MN",
+      "stateId": "MN-zavkhan_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khentii_province-undurkhaan",
+      "name": "Undurkhaan",
+      "countryIso2": "MN",
+      "stateId": "MN-khentii_province",
+      "iata": null
+    },
+    {
+      "id": "MN-bayan_olgii_province-olgii",
+      "name": "Ölgii",
+      "countryIso2": "MN",
+      "stateId": "MN-bayan_olgii_province",
+      "iata": null
+    },
+    {
+      "id": "MN-khovd_province-uyonch",
+      "name": "Üyönch",
+      "countryIso2": "MN",
+      "stateId": "MN-khovd_province",
+      "iata": null
+    },
+    {
+      "id": "MN-tov_province-x",
+      "name": "Зуунмод",
+      "countryIso2": "MN",
+      "stateId": "MN-tov_province",
+      "iata": null
+    }
+  ]
+}

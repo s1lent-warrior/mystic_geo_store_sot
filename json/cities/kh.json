@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KH",
+  "cities": [
+    {
+      "id": "KH-kampot_province-angkor_chey",
+      "name": "Angkor Chey",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pursat_province-bakan",
+      "name": "Bakan",
+      "countryIso2": "KH",
+      "stateId": "KH-pursat_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-banlung",
+      "name": "Banlung",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-banteay_meas",
+      "name": "Banteay Meas",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_chhnang_province-baribour",
+      "name": "Baribour",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_chhnang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-battambang_province-battambang",
+      "name": "Battambang",
+      "countryIso2": "KH",
+      "stateId": "KH-battambang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_cham_province-cheung_prey",
+      "name": "Cheung Prey",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_cham_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-chhouk_district",
+      "name": "Chhouk District",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-kampong_bay",
+      "name": "Kampong Bay",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_cham_province-kampong_cham",
+      "name": "Kampong Cham",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_cham_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_chhnang_province-kampong_chhnang",
+      "name": "Kampong Chhnang",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_chhnang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_speu_province-kampong_speu",
+      "name": "Kampong Speu",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_speu_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-kampong_tranch",
+      "name": "Kampong Tranch",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-kampot",
+      "name": "Kampot",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_7_makara",
+      "name": "Khan 7 Makara",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_chamkar_mon",
+      "name": "Khan Châmkar Mon",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_duon_penh",
+      "name": "Khan Duŏn Pénh",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_dangkao",
+      "name": "Khan Dângkaô",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_mean_chey",
+      "name": "Khan Méan Chey",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_russey_keo",
+      "name": "Khan Russey Keo",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-khan_saen_sokh",
+      "name": "Khan Saen Sokh",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-pailin_province-khan_sala_krau",
+      "name": "Khan Sala Krau",
+      "countryIso2": "KH",
+      "stateId": "KH-pailin_province",
+      "iata": null
+    },
+    {
+      "id": "KH-koh_kong_province-koh_kong",
+      "name": "Koh Kong",
+      "countryIso2": "KH",
+      "stateId": "KH-koh_kong_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kratie_province-kracheh",
+      "name": "Kracheh",
+      "countryIso2": "KH",
+      "stateId": "KH-kratie_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pursat_province-krakor",
+      "name": "Krakor",
+      "countryIso2": "KH",
+      "stateId": "KH-pursat_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kratie_province-kratie",
+      "name": "Kratié",
+      "countryIso2": "KH",
+      "stateId": "KH-kratie_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kep_province-krong_kep",
+      "name": "Krong Kep",
+      "countryIso2": "KH",
+      "stateId": "KH-kep_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_speu_province-krong_chbar_mon",
+      "name": "Krŏng Chbar Mon",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_speu_province",
+      "iata": null
+    },
+    {
+      "id": "KH-takeo_province-krong_doun_kaev",
+      "name": "Krŏng Doun Kaev",
+      "countryIso2": "KH",
+      "stateId": "KH-takeo_province",
+      "iata": null
+    },
+    {
+      "id": "KH-mondulkiri_province-krong_senmonourom",
+      "name": "Krŏng Sênmônoŭrôm",
+      "countryIso2": "KH",
+      "stateId": "KH-mondulkiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kandal_province-krong_ta_khmau",
+      "name": "Krŏng Ta Khmau",
+      "countryIso2": "KH",
+      "stateId": "KH-kandal_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-lumphat",
+      "name": "Lumphat",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-banteay_meanchey_province-mongkol_borei",
+      "name": "Mongkol Borei",
+      "countryIso2": "KH",
+      "stateId": "KH-banteay_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pailin_province-pailin",
+      "name": "Pailin",
+      "countryIso2": "KH",
+      "stateId": "KH-pailin_province",
+      "iata": null
+    },
+    {
+      "id": "KH-banteay_meanchey_province-paoy_paet",
+      "name": "Paoy Paet",
+      "countryIso2": "KH",
+      "stateId": "KH-banteay_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-phnom_penh-phnom_penh",
+      "name": "Phnom Penh",
+      "countryIso2": "KH",
+      "stateId": "KH-phnom_penh",
+      "iata": null
+    },
+    {
+      "id": "KH-takeo_province-phumi_veal_sre",
+      "name": "Phumĭ Véal Srê",
+      "countryIso2": "KH",
+      "stateId": "KH-takeo_province",
+      "iata": null
+    },
+    {
+      "id": "KH-prey_veng_province-prey_veng",
+      "name": "Prey Veng",
+      "countryIso2": "KH",
+      "stateId": "KH-prey_veng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pursat_province-pursat",
+      "name": "Pursat",
+      "countryIso2": "KH",
+      "stateId": "KH-pursat_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_chhnang_province-rolea_b_ier",
+      "name": "Rolea B'ier",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_chhnang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pursat_province-sampov_meas",
+      "name": "Sampov Meas",
+      "countryIso2": "KH",
+      "stateId": "KH-pursat_province",
+      "iata": null
+    },
+    {
+      "id": "KH-oddar_meanchey_province-samraong",
+      "name": "Samraong",
+      "countryIso2": "KH",
+      "stateId": "KH-oddar_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-sangkom_thmei",
+      "name": "Sangkom Thmei",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-mondulkiri_province-sen_monorom",
+      "name": "Sen Monorom",
+      "countryIso2": "KH",
+      "stateId": "KH-mondulkiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-siem_reap_province-siem_reap",
+      "name": "Siem Reap",
+      "countryIso2": "KH",
+      "stateId": "KH-siem_reap_province",
+      "iata": null
+    },
+    {
+      "id": "KH-sihanoukville_province-sihanoukville",
+      "name": "Sihanoukville",
+      "countryIso2": "KH",
+      "stateId": "KH-sihanoukville_province",
+      "iata": null
+    },
+    {
+      "id": "KH-banteay_meanchey_province-sisophon",
+      "name": "Sisophon",
+      "countryIso2": "KH",
+      "stateId": "KH-banteay_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-koh_kong_province-smach_mean_chey",
+      "name": "Smach Mean Chey",
+      "countryIso2": "KH",
+      "stateId": "KH-koh_kong_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kratie_province-snuol",
+      "name": "Snuol",
+      "countryIso2": "KH",
+      "stateId": "KH-kratie_province",
+      "iata": null
+    },
+    {
+      "id": "KH-koh_kong_province-srae_ambel",
+      "name": "Srae Ambel",
+      "countryIso2": "KH",
+      "stateId": "KH-koh_kong_province",
+      "iata": null
+    },
+    {
+      "id": "KH-sihanoukville_province-srok_stueng_hav",
+      "name": "Srok Stueng Hav",
+      "countryIso2": "KH",
+      "stateId": "KH-sihanoukville_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-srok_tuek_chhou",
+      "name": "Srok Tuek Chhou",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_ban_lung",
+      "name": "Srŏk Ban Lŭng",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-battambang_province-srok_banan",
+      "name": "Srŏk Banăn",
+      "countryIso2": "KH",
+      "stateId": "KH-battambang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_speu_province-srok_basedth",
+      "name": "Srŏk Basedth",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_speu_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_cham_province-srok_batheay",
+      "name": "Srŏk Bathéay",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_cham_province",
+      "iata": null
+    },
+    {
+      "id": "KH-koh_kong_province-srok_batum_sakor",
+      "name": "Srŏk Batum Sakôr",
+      "countryIso2": "KH",
+      "stateId": "KH-koh_kong_province",
+      "iata": null
+    },
+    {
+      "id": "KH-takeo_province-srok_borei_cholsar",
+      "name": "Srŏk Borei Cholsar",
+      "countryIso2": "KH",
+      "stateId": "KH-takeo_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_ba_kev",
+      "name": "Srŏk Bâ Kêv",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-oddar_meanchey_province-srok_banteay_ampil",
+      "name": "Srŏk Bântéay Âmpĭl",
+      "countryIso2": "KH",
+      "stateId": "KH-oddar_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-battambang_province-srok_bavil",
+      "name": "Srŏk Bâvĭl",
+      "countryIso2": "KH",
+      "stateId": "KH-battambang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-srok_chheb",
+      "name": "Srŏk Chhêb",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_chhnang_province-srok_chol_kiri",
+      "name": "Srŏk Chol Kiri",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_chhnang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-srok_chum_kiri",
+      "name": "Srŏk Chŭm Kiri",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-srok_ch_eh_sen",
+      "name": "Srŏk Ch’êh Sên",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kep_province-srok_damnak_chang_aeur",
+      "name": "Srŏk Dâmnăk Châng’aeur",
+      "countryIso2": "KH",
+      "stateId": "KH-kep_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampot_province-srok_dangtong",
+      "name": "Srŏk Dângtóng",
+      "countryIso2": "KH",
+      "stateId": "KH-kampot_province",
+      "iata": null
+    },
+    {
+      "id": "KH-mondulkiri_province-srok_kaev_seima",
+      "name": "Srŏk Kaev Seima",
+      "countryIso2": "KH",
+      "stateId": "KH-mondulkiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kandal_province-srok_khsach_kandal",
+      "name": "Srŏk Khsăch Kândal",
+      "countryIso2": "KH",
+      "stateId": "KH-kandal_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_koun_mom",
+      "name": "Srŏk Koun Mom",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-srok_kulen",
+      "name": "Srŏk Kulén",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-prey_veng_province-srok_kampong_leav",
+      "name": "Srŏk Kâmpóng Léav",
+      "countryIso2": "KH",
+      "stateId": "KH-prey_veng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pursat_province-srok_kandieng",
+      "name": "Srŏk Kândiĕng",
+      "countryIso2": "KH",
+      "stateId": "KH-pursat_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_speu_province-srok_kong_pisei",
+      "name": "Srŏk Kông Pĭsei",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_speu_province",
+      "iata": null
+    },
+    {
+      "id": "KH-banteay_meanchey_province-srok_malai",
+      "name": "Srŏk Malai",
+      "countryIso2": "KH",
+      "stateId": "KH-banteay_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-prey_veng_province-srok_mesang",
+      "name": "Srŏk Mésang",
+      "countryIso2": "KH",
+      "stateId": "KH-prey_veng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-koh_kong_province-srok_mondol_seima",
+      "name": "Srŏk Môndôl Seima",
+      "countryIso2": "KH",
+      "stateId": "KH-koh_kong_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_ou_chum",
+      "name": "Srŏk Ou Chum",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_ou_ya_dav",
+      "name": "Srŏk Ou Ya Dav",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-mondulkiri_province-srok_pech_chreada",
+      "name": "Srŏk Pech Chreada",
+      "countryIso2": "KH",
+      "stateId": "KH-mondulkiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-siem_reap_province-srok_prasat_bakong",
+      "name": "Srŏk Prasat Bakong",
+      "countryIso2": "KH",
+      "stateId": "KH-siem_reap_province",
+      "iata": null
+    },
+    {
+      "id": "KH-prey_veng_province-srok_preah_sdech",
+      "name": "Srŏk Preăh Sdéch",
+      "countryIso2": "KH",
+      "stateId": "KH-prey_veng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-battambang_province-srok_rotanak_mondol",
+      "name": "Srŏk Rotanak Mondol",
+      "countryIso2": "KH",
+      "stateId": "KH-battambang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-srok_rovieng",
+      "name": "Srŏk Rôviĕng",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_chhnang_province-srok_sameakki_mean_chey",
+      "name": "Srŏk Sameakki Mean Chey",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_chhnang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-stung_treng_province-srok_sresen",
+      "name": "Srŏk Srêsén",
+      "countryIso2": "KH",
+      "stateId": "KH-stung_treng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-svay_rieng_province-srok_svay_chrum",
+      "name": "Srŏk Svay Chrŭm",
+      "countryIso2": "KH",
+      "stateId": "KH-svay_rieng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-banteay_meanchey_province-srok_svay_chek",
+      "name": "Srŏk Svay Chék",
+      "countryIso2": "KH",
+      "stateId": "KH-banteay_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-oddar_meanchey_province-srok_samraong",
+      "name": "Srŏk Sâmraông",
+      "countryIso2": "KH",
+      "stateId": "KH-oddar_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_ta_veng",
+      "name": "Srŏk Ta Vêng",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-srok_tbeng_meanchey",
+      "name": "Srŏk Tbêng Méanchey",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-oddar_meanchey_province-srok_trapeang_prasat",
+      "name": "Srŏk Trâpeăng Prasat",
+      "countryIso2": "KH",
+      "stateId": "KH-oddar_meanchey_province",
+      "iata": null
+    },
+    {
+      "id": "KH-pursat_province-srok_veal_veng",
+      "name": "Srŏk Véal Vêng",
+      "countryIso2": "KH",
+      "stateId": "KH-pursat_province",
+      "iata": null
+    },
+    {
+      "id": "KH-battambang_province-srok_ak_phnum",
+      "name": "Srŏk Âk Phnŭm",
+      "countryIso2": "KH",
+      "stateId": "KH-battambang_province",
+      "iata": null
+    },
+    {
+      "id": "KH-ratanakiri_province-srok_andong_meas",
+      "name": "Srŏk Ândong Méas",
+      "countryIso2": "KH",
+      "stateId": "KH-ratanakiri_province",
+      "iata": null
+    },
+    {
+      "id": "KH-takeo_province-srok_angkor_borei",
+      "name": "Srŏk Ângkôr Borei",
+      "countryIso2": "KH",
+      "stateId": "KH-takeo_province",
+      "iata": null
+    },
+    {
+      "id": "KH-siem_reap_province-srok_angkor_thum",
+      "name": "Srŏk Ângkôr Thum",
+      "countryIso2": "KH",
+      "stateId": "KH-siem_reap_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kampong_speu_province-srok_odongk",
+      "name": "Srŏk Ŏdŏngk",
+      "countryIso2": "KH",
+      "stateId": "KH-kampong_speu_province",
+      "iata": null
+    },
+    {
+      "id": "KH-stung_treng_province-stueng_traeng",
+      "name": "Stueng Traeng",
+      "countryIso2": "KH",
+      "stateId": "KH-stung_treng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-stung_treng_province-stung_treng",
+      "name": "Stung Treng",
+      "countryIso2": "KH",
+      "stateId": "KH-stung_treng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-siem_reap_province-svay_leu",
+      "name": "Svay Leu",
+      "countryIso2": "KH",
+      "stateId": "KH-siem_reap_province",
+      "iata": null
+    },
+    {
+      "id": "KH-svay_rieng_province-svay_rieng",
+      "name": "Svay Rieng",
+      "countryIso2": "KH",
+      "stateId": "KH-svay_rieng_province",
+      "iata": null
+    },
+    {
+      "id": "KH-kandal_province-ta_khmau",
+      "name": "Ta Khmau",
+      "countryIso2": "KH",
+      "stateId": "KH-kandal_province",
+      "iata": null
+    },
+    {
+      "id": "KH-takeo_province-takeo",
+      "name": "Takeo",
+      "countryIso2": "KH",
+      "stateId": "KH-takeo_province",
+      "iata": null
+    },
+    {
+      "id": "KH-preah_vihear_province-tbeng_meanchey",
+      "name": "Tbeng Meanchey",
+      "countryIso2": "KH",
+      "stateId": "KH-preah_vihear_province",
+      "iata": null
+    },
+    {
+      "id": "KH-siem_reap_province-varin",
+      "name": "Varin",
+      "countryIso2": "KH",
+      "stateId": "KH-siem_reap_province",
+      "iata": null
+    }
+  ]
+}

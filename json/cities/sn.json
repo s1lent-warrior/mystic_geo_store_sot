@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SN",
+  "cities": [
+    {
+      "id": "SN-ziguinchor-adeane",
+      "name": "Adéane",
+      "countryIso2": "SN",
+      "stateId": "SN-ziguinchor",
+      "iata": null
+    },
+    {
+      "id": "SN-ziguinchor-bignona",
+      "name": "Bignona",
+      "countryIso2": "SN",
+      "stateId": "SN-ziguinchor",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-dakar",
+      "name": "Dakar",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-dakar_department",
+      "name": "Dakar Department",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-louga-dara",
+      "name": "Dara",
+      "countryIso2": "SN",
+      "stateId": "SN-louga",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-diawara",
+      "name": "Diawara",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-diofior",
+      "name": "Diofior",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-kedougou-departement_de_salemata",
+      "name": "Département de Salémata",
+      "countryIso2": "SN",
+      "stateId": "SN-kedougou",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-fatick_department",
+      "name": "Fatick Department",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-foundiougne",
+      "name": "Foundiougne",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-kaolack-gandiaye",
+      "name": "Gandiaye",
+      "countryIso2": "SN",
+      "stateId": "SN-kaolack",
+      "iata": null
+    },
+    {
+      "id": "SN-saint_louis-golere",
+      "name": "Goléré",
+      "countryIso2": "SN",
+      "stateId": "SN-saint_louis",
+      "iata": null
+    },
+    {
+      "id": "SN-sedhiou-goudomp_department",
+      "name": "Goudomp Department",
+      "countryIso2": "SN",
+      "stateId": "SN-sedhiou",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-guinguineo",
+      "name": "Guinguinéo",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-guediawaye_department",
+      "name": "Guédiawaye Department",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-louga-gueoul",
+      "name": "Guéoul",
+      "countryIso2": "SN",
+      "stateId": "SN-louga",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-joal_fadiout",
+      "name": "Joal-Fadiout",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-kaffrine-kaffrine",
+      "name": "Kaffrine",
+      "countryIso2": "SN",
+      "stateId": "SN-kaffrine",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-kanel",
+      "name": "Kanel",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-kaolack-kaolack",
+      "name": "Kaolack",
+      "countryIso2": "SN",
+      "stateId": "SN-kaolack",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-kayar",
+      "name": "Kayar",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-khombole",
+      "name": "Khombole",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-kolda-kolda",
+      "name": "Kolda",
+      "countryIso2": "SN",
+      "stateId": "SN-kolda",
+      "iata": null
+    },
+    {
+      "id": "SN-kolda-kolda_department",
+      "name": "Kolda Department",
+      "countryIso2": "SN",
+      "stateId": "SN-kolda",
+      "iata": null
+    },
+    {
+      "id": "SN-kaffrine-koungheul",
+      "name": "Koungheul",
+      "countryIso2": "SN",
+      "stateId": "SN-kaffrine",
+      "iata": null
+    },
+    {
+      "id": "SN-kedougou-kedougou",
+      "name": "Kédougou",
+      "countryIso2": "SN",
+      "stateId": "SN-kedougou",
+      "iata": null
+    },
+    {
+      "id": "SN-kedougou-kedougou_department",
+      "name": "Kédougou Department",
+      "countryIso2": "SN",
+      "stateId": "SN-kedougou",
+      "iata": null
+    },
+    {
+      "id": "SN-louga-linguere_department",
+      "name": "Linguere Department",
+      "countryIso2": "SN",
+      "stateId": "SN-louga",
+      "iata": null
+    },
+    {
+      "id": "SN-louga-louga",
+      "name": "Louga",
+      "countryIso2": "SN",
+      "stateId": "SN-louga",
+      "iata": null
+    },
+    {
+      "id": "SN-kolda-marsassoum",
+      "name": "Marsassoum",
+      "countryIso2": "SN",
+      "stateId": "SN-kolda",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-matam",
+      "name": "Matam",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-matam_department",
+      "name": "Matam Department",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-diourbel_region-mbacke",
+      "name": "Mbacké",
+      "countryIso2": "SN",
+      "stateId": "SN-diourbel_region",
+      "iata": null
+    },
+    {
+      "id": "SN-diourbel_region-mbake",
+      "name": "Mbaké",
+      "countryIso2": "SN",
+      "stateId": "SN-diourbel_region",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-mbour",
+      "name": "Mbour",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-mermoz_boabab",
+      "name": "Mermoz Boabab",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-mekhe",
+      "name": "Mékhé",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-louga-ndibene_dahra",
+      "name": "Ndibène Dahra",
+      "countryIso2": "SN",
+      "stateId": "SN-louga",
+      "iata": null
+    },
+    {
+      "id": "SN-saint_louis-ndioum",
+      "name": "Ndioum",
+      "countryIso2": "SN",
+      "stateId": "SN-saint_louis",
+      "iata": null
+    },
+    {
+      "id": "SN-kaolack-ndofane",
+      "name": "Ndofane",
+      "countryIso2": "SN",
+      "stateId": "SN-kaolack",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-nguekhokh",
+      "name": "Nguékhokh",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-kaolack-nioro_du_rip",
+      "name": "Nioro du Rip",
+      "countryIso2": "SN",
+      "stateId": "SN-kaolack",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-n_diareme_limamoulaye",
+      "name": "N’diareme limamoulaye",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-ouro_sogui",
+      "name": "Ouro Sogui",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-ziguinchor-oussouye",
+      "name": "Oussouye",
+      "countryIso2": "SN",
+      "stateId": "SN-ziguinchor",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-passi",
+      "name": "Passi",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-pikine",
+      "name": "Pikine",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-pikine_department",
+      "name": "Pikine Department",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-saint_louis-polel_diaoube",
+      "name": "Polel Diaoubé",
+      "countryIso2": "SN",
+      "stateId": "SN-saint_louis",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-pourham",
+      "name": "Pourham",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-pout",
+      "name": "Pout",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-ranerou",
+      "name": "Ranérou",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-saint_louis-richard_toll",
+      "name": "Richard-Toll",
+      "countryIso2": "SN",
+      "stateId": "SN-saint_louis",
+      "iata": null
+    },
+    {
+      "id": "SN-saint_louis-rosso",
+      "name": "Rosso",
+      "countryIso2": "SN",
+      "stateId": "SN-saint_louis",
+      "iata": null
+    },
+    {
+      "id": "SN-dakar-rufisque_department",
+      "name": "Rufisque Department",
+      "countryIso2": "SN",
+      "stateId": "SN-dakar",
+      "iata": null
+    },
+    {
+      "id": "SN-saint_louis-saint_louis",
+      "name": "Saint-Louis",
+      "countryIso2": "SN",
+      "stateId": "SN-saint_louis",
+      "iata": null
+    },
+    {
+      "id": "SN-kedougou-saraya",
+      "name": "Saraya",
+      "countryIso2": "SN",
+      "stateId": "SN-kedougou",
+      "iata": null
+    },
+    {
+      "id": "SN-fatick-sokone",
+      "name": "Sokone",
+      "countryIso2": "SN",
+      "stateId": "SN-fatick",
+      "iata": null
+    },
+    {
+      "id": "SN-sedhiou-sedhiou",
+      "name": "Sédhiou",
+      "countryIso2": "SN",
+      "stateId": "SN-sedhiou",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-seme",
+      "name": "Sémé",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-tambacounda_region-tambacounda",
+      "name": "Tambacounda",
+      "countryIso2": "SN",
+      "stateId": "SN-tambacounda_region",
+      "iata": null
+    },
+    {
+      "id": "SN-tambacounda_region-tambacounda_department",
+      "name": "Tambacounda Department",
+      "countryIso2": "SN",
+      "stateId": "SN-tambacounda_region",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-thies",
+      "name": "Thiès",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-thies_nones",
+      "name": "Thiès Nones",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-tiadiaye",
+      "name": "Tiadiaye",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-ziguinchor-tionk_essil",
+      "name": "Tionk Essil",
+      "countryIso2": "SN",
+      "stateId": "SN-ziguinchor",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-tivaouane",
+      "name": "Tivaouane",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-diourbel_region-tiebo",
+      "name": "Tiébo",
+      "countryIso2": "SN",
+      "stateId": "SN-diourbel_region",
+      "iata": null
+    },
+    {
+      "id": "SN-diourbel_region-touba",
+      "name": "Touba",
+      "countryIso2": "SN",
+      "stateId": "SN-diourbel_region",
+      "iata": null
+    },
+    {
+      "id": "SN-kolda-velingara",
+      "name": "Vélingara",
+      "countryIso2": "SN",
+      "stateId": "SN-kolda",
+      "iata": null
+    },
+    {
+      "id": "SN-matam-waounde",
+      "name": "Waoundé",
+      "countryIso2": "SN",
+      "stateId": "SN-matam",
+      "iata": null
+    },
+    {
+      "id": "SN-thies_region-warang",
+      "name": "Warang",
+      "countryIso2": "SN",
+      "stateId": "SN-thies_region",
+      "iata": null
+    },
+    {
+      "id": "SN-ziguinchor-ziguinchor",
+      "name": "Ziguinchor",
+      "countryIso2": "SN",
+      "stateId": "SN-ziguinchor",
+      "iata": null
+    }
+  ]
+}

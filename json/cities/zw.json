@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ZW",
+  "cities": [
+    {
+      "id": "ZW-mashonaland_west_province-banket",
+      "name": "Banket",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-beatrice",
+      "name": "Beatrice",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-beitbridge",
+      "name": "Beitbridge",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-beitbridge_district",
+      "name": "Beitbridge District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-bikita_district",
+      "name": "Bikita District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-bindura",
+      "name": "Bindura",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-bindura_district",
+      "name": "Bindura District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-binga",
+      "name": "Binga",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-binga_district",
+      "name": "Binga District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-bubi_district",
+      "name": "Bubi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-buhera_district",
+      "name": "Buhera District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-bulawayo_province-bulawayo",
+      "name": "Bulawayo",
+      "countryIso2": "ZW",
+      "stateId": "ZW-bulawayo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-centenary",
+      "name": "Centenary",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-centenary_district",
+      "name": "Centenary District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-chakari",
+      "name": "Chakari",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-chegutu",
+      "name": "Chegutu",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-chegutu_district",
+      "name": "Chegutu District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-chimanimani",
+      "name": "Chimanimani",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-chimanimani_district",
+      "name": "Chimanimani District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-chinhoyi",
+      "name": "Chinhoyi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-chipinge",
+      "name": "Chipinge",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-chipinge_district",
+      "name": "Chipinge District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-chiredzi",
+      "name": "Chiredzi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-chiredzi_district",
+      "name": "Chiredzi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-chirundu",
+      "name": "Chirundu",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-harare_province-chitungwiza",
+      "name": "Chitungwiza",
+      "countryIso2": "ZW",
+      "stateId": "ZW-harare_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-chivhu",
+      "name": "Chivhu",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-chivi_district",
+      "name": "Chivi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-concession",
+      "name": "Concession",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-dete",
+      "name": "Dete",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-dorowa_mining_lease",
+      "name": "Dorowa Mining Lease",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-harare_province-epworth",
+      "name": "Epworth",
+      "countryIso2": "ZW",
+      "stateId": "ZW-harare_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-esigodini",
+      "name": "Esigodini",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-filabusi",
+      "name": "Filabusi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-glendale",
+      "name": "Glendale",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-gokwe",
+      "name": "Gokwe",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-goromonzi_district",
+      "name": "Goromonzi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-guruve_district",
+      "name": "Guruve District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-gutu_district",
+      "name": "Gutu District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-gwanda",
+      "name": "Gwanda",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-gwanda_district",
+      "name": "Gwanda District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-gweru",
+      "name": "Gweru",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-gweru_district",
+      "name": "Gweru District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-harare_province-harare",
+      "name": "Harare",
+      "countryIso2": "ZW",
+      "stateId": "ZW-harare_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-headlands",
+      "name": "Headlands",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-hurungwe_district",
+      "name": "Hurungwe District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-hwange",
+      "name": "Hwange",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-hwange_district",
+      "name": "Hwange District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-insiza",
+      "name": "Insiza",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-insiza_district",
+      "name": "Insiza District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-inyati",
+      "name": "Inyati",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-kadoma",
+      "name": "Kadoma",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-kadoma_district",
+      "name": "Kadoma District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-kamativi_mine",
+      "name": "Kamativi Mine",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-kariba",
+      "name": "Kariba",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-kariba_district",
+      "name": "Kariba District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-karoi",
+      "name": "Karoi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-kwekwe",
+      "name": "Kwekwe",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-kwekwe_district",
+      "name": "Kwekwe District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-lalapanzi",
+      "name": "Lalapanzi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-lupane",
+      "name": "Lupane",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-lupane_district",
+      "name": "Lupane District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-macheke",
+      "name": "Macheke",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-makonde_district",
+      "name": "Makonde District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-makoni_district",
+      "name": "Makoni District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-mangwe_district",
+      "name": "Mangwe District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-marondera",
+      "name": "Marondera",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-marondera_district",
+      "name": "Marondera District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-mashava",
+      "name": "Mashava",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-masvingo",
+      "name": "Masvingo",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-masvingo_district",
+      "name": "Masvingo District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-matobo",
+      "name": "Matobo",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-mazowe",
+      "name": "Mazowe",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-mazowe_district",
+      "name": "Mazowe District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-mberengwa_district",
+      "name": "Mberengwa District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-mhangura",
+      "name": "Mhangura",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-mount_darwin",
+      "name": "Mount Darwin",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-mudzi_district",
+      "name": "Mudzi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-murehwa",
+      "name": "Murehwa",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-murehwa_district",
+      "name": "Murehwa District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-mutare",
+      "name": "Mutare",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-mutare_district",
+      "name": "Mutare District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-mutasa_district",
+      "name": "Mutasa District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-mutoko",
+      "name": "Mutoko",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-mvuma",
+      "name": "Mvuma",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-mvurwi",
+      "name": "Mvurwi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-mwenezi_district",
+      "name": "Mwenezi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-nkayi_district",
+      "name": "Nkayi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-norton",
+      "name": "Norton",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-nyanga",
+      "name": "Nyanga",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-nyanga_district",
+      "name": "Nyanga District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-nyazura",
+      "name": "Nyazura",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-odzi",
+      "name": "Odzi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-penhalonga",
+      "name": "Penhalonga",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-plumtree",
+      "name": "Plumtree",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_west_province-raffingora",
+      "name": "Raffingora",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_west_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-redcliff",
+      "name": "Redcliff",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-manicaland-rusape",
+      "name": "Rusape",
+      "countryIso2": "ZW",
+      "stateId": "ZW-manicaland",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-rushinga_district",
+      "name": "Rushinga District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_east_province-ruwa",
+      "name": "Ruwa",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_east_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-shamva",
+      "name": "Shamva",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-mashonaland_central_province-shamva_district",
+      "name": "Shamva District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-mashonaland_central_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-shangani",
+      "name": "Shangani",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-shurugwi",
+      "name": "Shurugwi",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-shurugwi_district",
+      "name": "Shurugwi District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_south_province-umzingwane_district",
+      "name": "Umzingwane District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_south_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-matabeleland_north_province-victoria_falls",
+      "name": "Victoria Falls",
+      "countryIso2": "ZW",
+      "stateId": "ZW-matabeleland_north_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-masvingo_province-zvishavane",
+      "name": "Zvishavane",
+      "countryIso2": "ZW",
+      "stateId": "ZW-masvingo_province",
+      "iata": null
+    },
+    {
+      "id": "ZW-midlands_province-zvishavane_district",
+      "name": "Zvishavane District",
+      "countryIso2": "ZW",
+      "stateId": "ZW-midlands_province",
+      "iata": null
+    }
+  ]
+}

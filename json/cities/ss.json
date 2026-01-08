@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SS",
+  "cities": [
+    {
+      "id": "SS-lakes-yirol",
+      "name": "Yirol",
+      "countryIso2": "SS",
+      "stateId": "SS-lakes",
+      "iata": null
+    }
+  ]
+}

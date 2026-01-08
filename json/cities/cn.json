@@ -1,0 +1,8505 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CN",
+  "cities": [
+    {
+      "id": "CN-sichuan-aba_zangzu_qiangzu_zizhizhou",
+      "name": "Aba Zangzu Qiangzu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-acheng",
+      "name": "Acheng",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-ailan_mubage",
+      "name": "Ailan Mubage",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-aksu",
+      "name": "Aksu",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-aksu_diqu",
+      "name": "Aksu Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-altay",
+      "name": "Altay",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-altay_diqu",
+      "name": "Altay Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-anbu",
+      "name": "Anbu",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-anda",
+      "name": "Anda",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-anjiang",
+      "name": "Anjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-ankang",
+      "name": "Ankang",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-anlu",
+      "name": "Anlu",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-anping",
+      "name": "Anping",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-anqing",
+      "name": "Anqing",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-anqing_shi",
+      "name": "Anqing Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-anqiu",
+      "name": "Anqiu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-anshan",
+      "name": "Anshan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-anshun",
+      "name": "Anshun",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-anxiang",
+      "name": "Anxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-anyang",
+      "name": "Anyang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-anyang_shi",
+      "name": "Anyang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-aoshi",
+      "name": "Aoshi",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-aral",
+      "name": "Aral",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-aykol",
+      "name": "Aykol",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-babu",
+      "name": "Babu",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-badu",
+      "name": "Badu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-bahuang",
+      "name": "Bahuang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-baicheng",
+      "name": "Baicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-baihe",
+      "name": "Baihe",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-baijiantan",
+      "name": "Baijiantan",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-baiqi",
+      "name": "Baiqi",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-baiquan",
+      "name": "Baiquan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-baise_city",
+      "name": "Baise City",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-baise_shi",
+      "name": "Baise Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-baisha",
+      "name": "Baisha",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-baishan",
+      "name": "Baishan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-baishi",
+      "name": "Baishi",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-baishishan",
+      "name": "Baishishan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-baiyin",
+      "name": "Baiyin",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-baiyun",
+      "name": "Baiyun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-baluntaicun",
+      "name": "Baluntaicun",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-bamiantong",
+      "name": "Bamiantong",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-bangdong",
+      "name": "Bangdong",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-baoding",
+      "name": "Baoding",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-baoji_shi",
+      "name": "Baoji Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-baoqing",
+      "name": "Baoqing",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-baoshan",
+      "name": "Baoshan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-baotou",
+      "name": "Baotou",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-baoying",
+      "name": "Baoying",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-barkam",
+      "name": "Barkam",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-basuo",
+      "name": "Basuo",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-bayan",
+      "name": "Bayan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-bayan_nur",
+      "name": "Bayan Nur",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-bayannur_shi",
+      "name": "Bayannur Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-bayingolin_mongol_zizhizhou",
+      "name": "Bayingolin Mongol Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-bazhong_shi",
+      "name": "Bazhong Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-beibei",
+      "name": "Beibei",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-beichengqu",
+      "name": "Beichengqu",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-beidaihehaibin",
+      "name": "Beidaihehaibin",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-beidao",
+      "name": "Beidao",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-beihai",
+      "name": "Beihai",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-beijing",
+      "name": "Beijing",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-beipiao",
+      "name": "Beipiao",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-beishancun",
+      "name": "Beishancun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-beizhai",
+      "name": "Beizhai",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-bei_an",
+      "name": "Bei’an",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-benchu",
+      "name": "Benchu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-bengbu",
+      "name": "Bengbu",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-benxi",
+      "name": "Benxi",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-bianzhuang",
+      "name": "Bianzhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-bijie",
+      "name": "Bijie",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-binhe",
+      "name": "Binhe",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-binzhou",
+      "name": "Binzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-binzhou",
+      "name": "Binzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-biyong",
+      "name": "Biyong",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-bojia",
+      "name": "Bojia",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-boli",
+      "name": "Boli",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-boshan",
+      "name": "Boshan",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-botou",
+      "name": "Botou",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-boyang",
+      "name": "Boyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-bozhou",
+      "name": "Bozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-bozhou",
+      "name": "Bozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-buhe",
+      "name": "Buhe",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-burang",
+      "name": "Burang",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-caidian",
+      "name": "Caidian",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-caijia",
+      "name": "Caijia",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-cangzhou",
+      "name": "Cangzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-cangzhou_shi",
+      "name": "Cangzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-caohe",
+      "name": "Caohe",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-chadian",
+      "name": "Chadian",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-chaihe",
+      "name": "Chaihe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-changchi",
+      "name": "Changchi",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-changchun",
+      "name": "Changchun",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-changde",
+      "name": "Changde",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-changji",
+      "name": "Changji",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-changji_huizu_zizhizhou",
+      "name": "Changji Huizu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-changleng",
+      "name": "Changleng",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-changli",
+      "name": "Changli",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-changling",
+      "name": "Changling",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-changping",
+      "name": "Changping",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-changqiao",
+      "name": "Changqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-changqing",
+      "name": "Changqing",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-changsha",
+      "name": "Changsha",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-changsha",
+      "name": "Changsha",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-changsha_shi",
+      "name": "Changsha Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-changshu_city",
+      "name": "Changshu City",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-changtu",
+      "name": "Changtu",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-changzhi",
+      "name": "Changzhi",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-changzhou",
+      "name": "Changzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-chaohu",
+      "name": "Chaohu",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-chaoyang",
+      "name": "Chaoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-chaoyang",
+      "name": "Chaoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-chaozhou",
+      "name": "Chaozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-chatian",
+      "name": "Chatian",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-chengde",
+      "name": "Chengde",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-chengde_prefecture",
+      "name": "Chengde Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-chengdu",
+      "name": "Chengdu",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-chengguan",
+      "name": "Chengguan",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-chenghua",
+      "name": "Chenghua",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-chengjiao",
+      "name": "Chengjiao",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-chengmen",
+      "name": "Chengmen",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-chengqu",
+      "name": "Chengqu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-chengtangcun",
+      "name": "Chengtangcun",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-chengxiang",
+      "name": "Chengxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-chengyang",
+      "name": "Chengyang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-chengzhong",
+      "name": "Chengzhong",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-chengzihe",
+      "name": "Chengzihe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-chenzhou",
+      "name": "Chenzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-chifeng",
+      "name": "Chifeng",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-chixi",
+      "name": "Chixi",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-chizhou",
+      "name": "Chizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-chizhou_shi",
+      "name": "Chizhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-chonglong",
+      "name": "Chonglong",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-chongqing",
+      "name": "Chongqing",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-chongru",
+      "name": "Chongru",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-chongshan",
+      "name": "Chongshan",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-chongzuo_shi",
+      "name": "Chongzuo Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-chumi",
+      "name": "Chumi",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-chuxiong_yizu_zizhizhou",
+      "name": "Chuxiong Yizu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-chuzhou",
+      "name": "Chuzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-chuzhou_shi",
+      "name": "Chuzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-dabachang",
+      "name": "Dabachang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-dabaozi",
+      "name": "Dabaozi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dadeng",
+      "name": "Dadeng",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-dadonghai",
+      "name": "Dadonghai",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-dadukou",
+      "name": "Dadukou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-daixi",
+      "name": "Daixi",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-dalai",
+      "name": "Dalai",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-dali",
+      "name": "Dali",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-dali_baizu_zizhizhou",
+      "name": "Dali Baizu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-dalian",
+      "name": "Dalian",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-daliang",
+      "name": "Daliang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-dalianwan",
+      "name": "Dalianwan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-dandong",
+      "name": "Dandong",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-danjiangkou",
+      "name": "Danjiangkou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-danshui",
+      "name": "Danshui",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-danyang",
+      "name": "Danyang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-daokou",
+      "name": "Daokou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-daqiao",
+      "name": "Daqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-daqing",
+      "name": "Daqing",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-darong",
+      "name": "Darong",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-dasha",
+      "name": "Dasha",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-dashiqiao",
+      "name": "Dashiqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-dashitou",
+      "name": "Dashitou",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-datong",
+      "name": "Datong",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-datong",
+      "name": "Datong",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-datong_shi",
+      "name": "Datong Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-dawukou",
+      "name": "Dawukou",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-daxing",
+      "name": "Daxing",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-daye",
+      "name": "Daye",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-dazhai",
+      "name": "Dazhai",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-dazhong",
+      "name": "Dazhong",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-dazhou",
+      "name": "Dazhou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dazuo",
+      "name": "Dazuo",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-dehang",
+      "name": "Dehang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-dehong_daizu_jingpozu_zizhizhou",
+      "name": "Dehong Daizu Jingpozu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-dehui",
+      "name": "Dehui",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-delingha",
+      "name": "Delingha",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-dengjiapu",
+      "name": "Dengjiapu",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-dengying",
+      "name": "Dengying",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-dengyuantai",
+      "name": "Dengyuantai",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-dengzhou",
+      "name": "Dengzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-deqing",
+      "name": "Deqing",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-deyang",
+      "name": "Deyang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-dezhou",
+      "name": "Dezhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-dingcheng",
+      "name": "Dingcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dinghaicun",
+      "name": "Dinghaicun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-dingtao",
+      "name": "Dingtao",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dingtoucun",
+      "name": "Dingtoucun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-dingxi_shi",
+      "name": "Dingxi Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-dingzhou",
+      "name": "Dingzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dongchongcun",
+      "name": "Dongchongcun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-dongcun",
+      "name": "Dongcun",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dongdai",
+      "name": "Dongdai",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-dongdu",
+      "name": "Dongdu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-dongfeng",
+      "name": "Dongfeng",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-dongguan",
+      "name": "Dongguan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-donghai",
+      "name": "Donghai",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-donghu",
+      "name": "Donghu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-dongkan",
+      "name": "Dongkan",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dongling",
+      "name": "Dongling",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-dongling",
+      "name": "Dongling",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-dongning",
+      "name": "Dongning",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-dongshan_dongzuxiang",
+      "name": "Dongshan Dongzuxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-dongsheng",
+      "name": "Dongsheng",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-dongta",
+      "name": "Dongta",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-dongtai",
+      "name": "Dongtai",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-dongxi",
+      "name": "Dongxi",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-dongxi",
+      "name": "Dongxi",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-dongxing",
+      "name": "Dongxing",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-dongyang",
+      "name": "Dongyang",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-dongyuan",
+      "name": "Dongyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-ducheng",
+      "name": "Ducheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-dundong",
+      "name": "Dundong",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-dunhua",
+      "name": "Dunhua",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-duobao",
+      "name": "Duobao",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-duyun",
+      "name": "Duyun",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-deqen",
+      "name": "Dêqên",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-deqen_tibetan_autonomous_prefecture",
+      "name": "Dêqên Tibetan Autonomous Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-encheng",
+      "name": "Encheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-enshi",
+      "name": "Enshi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-enshi_tujiazu_miaozu_zizhizhou",
+      "name": "Enshi Tujiazu Miaozu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-erdaojiang",
+      "name": "Erdaojiang",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-erenhot",
+      "name": "Erenhot",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-ezhou",
+      "name": "Ezhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-ezhou_shi",
+      "name": "Ezhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-e_erguna",
+      "name": "E’erguna",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-fangchenggang_shi",
+      "name": "Fangchenggang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-fangshan",
+      "name": "Fangshan",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-fangting",
+      "name": "Fangting",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-feicheng",
+      "name": "Feicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-feiluan",
+      "name": "Feiluan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-fendou",
+      "name": "Fendou",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-fengcheng",
+      "name": "Fengcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-fenghua",
+      "name": "Fenghua",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-fenghuang",
+      "name": "Fenghuang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-fengkou",
+      "name": "Fengkou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-fengpu",
+      "name": "Fengpu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-fengrun",
+      "name": "Fengrun",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-fengxian",
+      "name": "Fengxian",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-fengxiang",
+      "name": "Fengxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-fengzhou",
+      "name": "Fengzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-fenyi",
+      "name": "Fenyi",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-foshan",
+      "name": "Foshan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-foshan_shi",
+      "name": "Foshan Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-fubao",
+      "name": "Fubao",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-fuding",
+      "name": "Fuding",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-fujin",
+      "name": "Fujin",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-fukang",
+      "name": "Fukang",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-fuli",
+      "name": "Fuli",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-fuling",
+      "name": "Fuling",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-fuqing",
+      "name": "Fuqing",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-fushun",
+      "name": "Fushun",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-fuxin",
+      "name": "Fuxin",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-fuyang",
+      "name": "Fuyang",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-fuyang",
+      "name": "Fuyang",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-fuyang_shi",
+      "name": "Fuyang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-fuyu",
+      "name": "Fuyu",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-fuyu",
+      "name": "Fuyu",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-fuyuan",
+      "name": "Fuyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-fuzhou",
+      "name": "Fuzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-fu_an",
+      "name": "Fu’an",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-gaizhou",
+      "name": "Gaizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-gangdong",
+      "name": "Gangdong",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-gannan",
+      "name": "Gannan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-ganshui",
+      "name": "Ganshui",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-gantang",
+      "name": "Gantang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-ganzhou",
+      "name": "Ganzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-ganzhou_shi",
+      "name": "Ganzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-gaogou",
+      "name": "Gaogou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-gaomi",
+      "name": "Gaomi",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-gaoniang",
+      "name": "Gaoniang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-gaoping",
+      "name": "Gaoping",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-gaoqiao",
+      "name": "Gaoqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-gaowu",
+      "name": "Gaowu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-gaoyao",
+      "name": "Gaoyao",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-gaoyi",
+      "name": "Gaoyi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-gaoyou",
+      "name": "Gaoyou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-gaozeng",
+      "name": "Gaozeng",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-gaozhou",
+      "name": "Gaozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-garze_zangzu_zizhizhou",
+      "name": "Garzê Zangzu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-gejiu",
+      "name": "Gejiu",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-genhe",
+      "name": "Genhe",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-golmud",
+      "name": "Golmud",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-golog_tibetan_autonomous_prefecture",
+      "name": "Golog Tibetan Autonomous Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-gongchangling",
+      "name": "Gongchangling",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-gongzhuling",
+      "name": "Gongzhuling",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-guandu",
+      "name": "Guandu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-guangming",
+      "name": "Guangming",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-guangshui",
+      "name": "Guangshui",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-guangyuan",
+      "name": "Guangyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-guangzhou",
+      "name": "Guangzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-guangzhou_shi",
+      "name": "Guangzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-guang_an",
+      "name": "Guang’an",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-guankou",
+      "name": "Guankou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-guantou",
+      "name": "Guantou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-gucheng_chengguanzhen",
+      "name": "Gucheng Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-gufeng",
+      "name": "Gufeng",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-guigang",
+      "name": "Guigang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-guilin",
+      "name": "Guilin",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-guilin_shi",
+      "name": "Guilin Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-guiping",
+      "name": "Guiping",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-guiren",
+      "name": "Guiren",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-guixi",
+      "name": "Guixi",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-guiyang",
+      "name": "Guiyang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-guli",
+      "name": "Guli",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-guofuchang",
+      "name": "Guofuchang",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-guozhen",
+      "name": "Guozhen",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-gushu",
+      "name": "Gushu",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-gutao",
+      "name": "Gutao",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-guye",
+      "name": "Guye",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-haibei_tibetan_autonomous_prefecture",
+      "name": "Haibei Tibetan Autonomous Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-haicheng",
+      "name": "Haicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-haikou",
+      "name": "Haikou",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-haikou",
+      "name": "Haikou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-haikuotiankong",
+      "name": "Haikuotiankong",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-hailar",
+      "name": "Hailar",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-hailin",
+      "name": "Hailin",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-hailun",
+      "name": "Hailun",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-haimen",
+      "name": "Haimen",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-haining",
+      "name": "Haining",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-haizhou",
+      "name": "Haizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-hami",
+      "name": "Hami",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-hancheng",
+      "name": "Hancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-hancheng",
+      "name": "Hancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-hanchuan",
+      "name": "Hanchuan",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-handan",
+      "name": "Handan",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-hangzhou",
+      "name": "Hangzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-hanting",
+      "name": "Hanting",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-hanzhong",
+      "name": "Hanzhong",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-harbin",
+      "name": "Harbin",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-hebi",
+      "name": "Hebi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-hechi_shi",
+      "name": "Hechi Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-hechuan",
+      "name": "Hechuan",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-hecun",
+      "name": "Hecun",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-hede",
+      "name": "Hede",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-hefei",
+      "name": "Hefei",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-hefei_shi",
+      "name": "Hefei Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-hegang",
+      "name": "Hegang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-heihe",
+      "name": "Heihe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-heishan",
+      "name": "Heishan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-helong",
+      "name": "Helong",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-hengbanqiao",
+      "name": "Hengbanqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-hengshui",
+      "name": "Hengshui",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-hengyang",
+      "name": "Hengyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-hepingjie",
+      "name": "Hepingjie",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-hepo",
+      "name": "Hepo",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-hetang",
+      "name": "Hetang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-hexiangqiao",
+      "name": "Hexiangqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-heyuan",
+      "name": "Heyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-heze",
+      "name": "Heze",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-hezuo",
+      "name": "Hezuo",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-hohhot",
+      "name": "Hohhot",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-honggang",
+      "name": "Honggang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-honghe_hanizu_yizu_zizhizhou",
+      "name": "Honghe Hanizu Yizu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-hongjiang",
+      "name": "Hongjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-hongqiao",
+      "name": "Hongqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-hongtang",
+      "name": "Hongtang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-hongyang",
+      "name": "Hongyang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-hongzhou",
+      "name": "Hongzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-hotan",
+      "name": "Hotan",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-houyu",
+      "name": "Houyu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-hoxtolgay",
+      "name": "Hoxtolgay",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-huadian",
+      "name": "Huadian",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-huai_an",
+      "name": "Huai'an",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huaibei",
+      "name": "Huaibei",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-huaicheng",
+      "name": "Huaicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-huaidian",
+      "name": "Huaidian",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huaihua",
+      "name": "Huaihua",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huainan",
+      "name": "Huainan",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huainan_shi",
+      "name": "Huainan Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huaiyuan_chengguanzhen",
+      "name": "Huaiyuan Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-huai_an",
+      "name": "Huai’an",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-huai_an_shi",
+      "name": "Huai’an Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-huanan",
+      "name": "Huanan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-huanggang",
+      "name": "Huanggang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-huanggang",
+      "name": "Huanggang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huangjinjing",
+      "name": "Huangjinjing",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huanglong",
+      "name": "Huanglong",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huangmaoyuan",
+      "name": "Huangmaoyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-huangmei",
+      "name": "Huangmei",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-huangnan_zangzu_zizhizhou",
+      "name": "Huangnan Zangzu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-huangnihe",
+      "name": "Huangnihe",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-huangpi",
+      "name": "Huangpi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huangqiao",
+      "name": "Huangqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huangshan",
+      "name": "Huangshan",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huangshan_shi",
+      "name": "Huangshan Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-huangshi",
+      "name": "Huangshi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-huangtian",
+      "name": "Huangtian",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huangtukuang",
+      "name": "Huangtukuang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huangxikou",
+      "name": "Huangxikou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-huangyan",
+      "name": "Huangyan",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-huangzhou",
+      "name": "Huangzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-huanren",
+      "name": "Huanren",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huaqiao",
+      "name": "Huaqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-huaqiu",
+      "name": "Huaqiu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-huayin",
+      "name": "Huayin",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huayuan",
+      "name": "Huayuan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-huazhou",
+      "name": "Huazhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-huazhou",
+      "name": "Huazhou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-huichang",
+      "name": "Huichang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-huicheng",
+      "name": "Huicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-huilong",
+      "name": "Huilong",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-huinan",
+      "name": "Huinan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-huizhou",
+      "name": "Huizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-hulan",
+      "name": "Hulan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-hulan_ergi",
+      "name": "Hulan Ergi",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-huludao",
+      "name": "Huludao",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-huludao_shi",
+      "name": "Huludao Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-hulunbuir_region",
+      "name": "Hulunbuir Region",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-humen",
+      "name": "Humen",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-hunchun",
+      "name": "Hunchun",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-huocheng",
+      "name": "Huocheng",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-huomachong",
+      "name": "Huomachong",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-huoqiu_chengguanzhen",
+      "name": "Huoqiu Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-huotong",
+      "name": "Huotong",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-hushitai",
+      "name": "Hushitai",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-hutang",
+      "name": "Hutang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-huzhou",
+      "name": "Huzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-ili_kazak_zizhizhou",
+      "name": "Ili Kazak Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-jalai_nur",
+      "name": "Jalai Nur",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-jiagedaqi",
+      "name": "Jiagedaqi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-jiamaying",
+      "name": "Jiamaying",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-jiamusi",
+      "name": "Jiamusi",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-jiancheng",
+      "name": "Jiancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-jiangfang",
+      "name": "Jiangfang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jiangkou",
+      "name": "Jiangkou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-jiangkouxu",
+      "name": "Jiangkouxu",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-jiangmen",
+      "name": "Jiangmen",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-jiangshi",
+      "name": "Jiangshi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-jianguang",
+      "name": "Jianguang",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-jiangyan",
+      "name": "Jiangyan",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-jiangyin",
+      "name": "Jiangyin",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-jiangyou",
+      "name": "Jiangyou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-jiangzi",
+      "name": "Jiangzi",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jianjiang",
+      "name": "Jianjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-jiannan",
+      "name": "Jiannan",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-jianshe",
+      "name": "Jianshe",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jian_ou",
+      "name": "Jian’ou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-jiaojiang",
+      "name": "Jiaojiang",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-jiaozhou",
+      "name": "Jiaozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-jiaozuo",
+      "name": "Jiaozuo",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-jiashan",
+      "name": "Jiashan",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-jiaxing",
+      "name": "Jiaxing",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-jiaxing_shi",
+      "name": "Jiaxing Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-jiayuguan",
+      "name": "Jiayuguan",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-jiazi",
+      "name": "Jiazi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-jidong",
+      "name": "Jidong",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-jiehu",
+      "name": "Jiehu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-jieshi",
+      "name": "Jieshi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-jieshou",
+      "name": "Jieshou",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-jiexiu",
+      "name": "Jiexiu",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-jieyang",
+      "name": "Jieyang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-jijiang",
+      "name": "Jijiang",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-jilin",
+      "name": "Jilin",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-jimo",
+      "name": "Jimo",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-jinan",
+      "name": "Jinan",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-jinchang",
+      "name": "Jinchang",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-jincheng",
+      "name": "Jincheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-jingdezhen",
+      "name": "Jingdezhen",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-jingdezhen_shi",
+      "name": "Jingdezhen Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jingfeng",
+      "name": "Jingfeng",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-jinghong",
+      "name": "Jinghong",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-jingjiang",
+      "name": "Jingjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-jingling",
+      "name": "Jingling",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-jingmen",
+      "name": "Jingmen",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-jingmen_shi",
+      "name": "Jingmen Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-jingzhou",
+      "name": "Jingzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-jinhe",
+      "name": "Jinhe",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-jinhua",
+      "name": "Jinhua",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-jining",
+      "name": "Jining",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-jining",
+      "name": "Jining",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-jinji",
+      "name": "Jinji",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jinjiang",
+      "name": "Jinjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-jinjiang",
+      "name": "Jinjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jinjing",
+      "name": "Jinjing",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-jinsha",
+      "name": "Jinsha",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-jinshi",
+      "name": "Jinshi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-jinshiqiao",
+      "name": "Jinshiqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-jinxiang",
+      "name": "Jinxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-jinzhong_shi",
+      "name": "Jinzhong Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-jinzhou",
+      "name": "Jinzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-jishu",
+      "name": "Jishu",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-jishui",
+      "name": "Jishui",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-jitoucun",
+      "name": "Jitoucun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-jiujiang",
+      "name": "Jiujiang",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-jiupu",
+      "name": "Jiupu",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-jiuquan",
+      "name": "Jiuquan",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-jiutai",
+      "name": "Jiutai",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-jixi",
+      "name": "Jixi",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-jiyuan",
+      "name": "Jiyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-ji_an",
+      "name": "Ji’an",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-ji_an",
+      "name": "Ji’an",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-juegang",
+      "name": "Juegang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-juye",
+      "name": "Juye",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-kaifeng",
+      "name": "Kaifeng",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-kaihua",
+      "name": "Kaihua",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-kaitong",
+      "name": "Kaitong",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-kaiyuan",
+      "name": "Kaiyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-kaiyuan",
+      "name": "Kaiyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-kaiyuan",
+      "name": "Kaiyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-kangding",
+      "name": "Kangding",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-karamay",
+      "name": "Karamay",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-karamay_shi",
+      "name": "Karamay Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-kashgar",
+      "name": "Kashgar",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-kaxgar_diqu",
+      "name": "Kaxgar Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-kengyuan",
+      "name": "Kengyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-kerencun",
+      "name": "Kerencun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-korla",
+      "name": "Korla",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-kuai_an",
+      "name": "Kuai’an",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-kuandian",
+      "name": "Kuandian",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-kuiju",
+      "name": "Kuiju",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-kunming",
+      "name": "Kunming",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-kunshan",
+      "name": "Kunshan",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-kunyang",
+      "name": "Kunyang",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-kuqa",
+      "name": "Kuqa",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-kutao",
+      "name": "Kutao",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-kuytun",
+      "name": "Kuytun",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-laibin",
+      "name": "Laibin",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-laiwu",
+      "name": "Laiwu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-laixi",
+      "name": "Laixi",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-laiyang",
+      "name": "Laiyang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-laizhou",
+      "name": "Laizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-langfang",
+      "name": "Langfang",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-langfang_shi",
+      "name": "Langfang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-langtoucun",
+      "name": "Langtoucun",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-langxiang",
+      "name": "Langxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-langzhong",
+      "name": "Langzhong",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-lanli",
+      "name": "Lanli",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-lantian",
+      "name": "Lantian",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-lanxi",
+      "name": "Lanxi",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-lanxi",
+      "name": "Lanxi",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-lanzhou",
+      "name": "Lanzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-laocheng",
+      "name": "Laocheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-laohekou",
+      "name": "Laohekou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-laojunmiao",
+      "name": "Laojunmiao",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-lecheng",
+      "name": "Lecheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-leiyang",
+      "name": "Leiyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-lengshuijiang",
+      "name": "Lengshuijiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-lengshuitan",
+      "name": "Lengshuitan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-leshan",
+      "name": "Leshan",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-lhasa",
+      "name": "Lhasa",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-liangcunchang",
+      "name": "Liangcunchang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-lianghu",
+      "name": "Lianghu",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-liangping_district",
+      "name": "Liangping District",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-liangshan_yizu_zizhizhou",
+      "name": "Liangshan Yizu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-liangxiang",
+      "name": "Liangxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-liangyaping",
+      "name": "Liangyaping",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-lianhe",
+      "name": "Lianhe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-lianhecun",
+      "name": "Lianhecun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-lianjiang",
+      "name": "Lianjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-lianran",
+      "name": "Lianran",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-lianshan",
+      "name": "Lianshan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-lianyuan",
+      "name": "Lianyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-lianyungang_shi",
+      "name": "Lianyungang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-lianzhou",
+      "name": "Lianzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-lianzhou",
+      "name": "Lianzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-liaocheng",
+      "name": "Liaocheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-liaoyang",
+      "name": "Liaoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-liaoyuan",
+      "name": "Liaoyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-liaozhong",
+      "name": "Liaozhong",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-licheng",
+      "name": "Licheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-licheng",
+      "name": "Licheng",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-lichuan",
+      "name": "Lichuan",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-lijiang",
+      "name": "Lijiang",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-lincang_shi",
+      "name": "Lincang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-lincheng",
+      "name": "Lincheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-linfen",
+      "name": "Linfen",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-lingbao_chengguanzhen",
+      "name": "Lingbao Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-lingcheng",
+      "name": "Lingcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-lingdong",
+      "name": "Lingdong",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-linghai",
+      "name": "Linghai",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-lingyuan",
+      "name": "Lingyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-linhai",
+      "name": "Linhai",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-linjiang",
+      "name": "Linjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-linkou",
+      "name": "Linkou",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-linkou",
+      "name": "Linkou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-linping",
+      "name": "Linping",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-linqiong",
+      "name": "Linqiong",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-linqu",
+      "name": "Linqu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-linshui",
+      "name": "Linshui",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-lintong",
+      "name": "Lintong",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-linxi",
+      "name": "Linxi",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-linxia_chengguanzhen",
+      "name": "Linxia Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-linxia_huizu_zizhizhou",
+      "name": "Linxia Huizu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-linyi",
+      "name": "Linyi",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-lishu",
+      "name": "Lishu",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-lishui",
+      "name": "Lishui",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-liuduzhai",
+      "name": "Liuduzhai",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-liuhe",
+      "name": "Liuhe",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-liupanshui",
+      "name": "Liupanshui",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-liuwudiancun",
+      "name": "Liuwudiancun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-liuzhou_shi",
+      "name": "Liuzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-lixiqiao",
+      "name": "Lixiqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-longfeng",
+      "name": "Longfeng",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-longgang",
+      "name": "Longgang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-longjiang",
+      "name": "Longjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-longjing",
+      "name": "Longjing",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-longlisuo",
+      "name": "Longlisuo",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-longmen",
+      "name": "Longmen",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-longnan_shi",
+      "name": "Longnan Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-longquan",
+      "name": "Longquan",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-longtan",
+      "name": "Longtan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-longtou_an",
+      "name": "Longtou’an",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-longyan",
+      "name": "Longyan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-loudi",
+      "name": "Loudi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-loushanguan",
+      "name": "Loushanguan",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-luancheng",
+      "name": "Luancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-lubu",
+      "name": "Lubu",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-lucheng",
+      "name": "Lucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-luocheng",
+      "name": "Luocheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-luocheng",
+      "name": "Luocheng",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-luohe",
+      "name": "Luohe",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-luohe_shi",
+      "name": "Luohe Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-luojiu",
+      "name": "Luojiu",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-luoqiao",
+      "name": "Luoqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-luorong",
+      "name": "Luorong",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-luoyang",
+      "name": "Luoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-luoyang",
+      "name": "Luoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-luoyang",
+      "name": "Luoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-luqiao",
+      "name": "Luqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-luxia",
+      "name": "Luxia",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-luyang",
+      "name": "Luyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-luzhou",
+      "name": "Luzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-lu_an",
+      "name": "Lu’an",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-luliang",
+      "name": "Lüliang",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-lushun",
+      "name": "Lüshun",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-maba",
+      "name": "Maba",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-mabai",
+      "name": "Mabai",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-macheng",
+      "name": "Macheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-majie",
+      "name": "Majie",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-malin",
+      "name": "Malin",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-manzhouli",
+      "name": "Manzhouli",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-maoming",
+      "name": "Maoming",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-maoping",
+      "name": "Maoping",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-maoping",
+      "name": "Maoping",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-maping",
+      "name": "Maping",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-mawu",
+      "name": "Mawu",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-ma_an",
+      "name": "Ma’an",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-meihekou",
+      "name": "Meihekou",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-meipu",
+      "name": "Meipu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-meishan_shi",
+      "name": "Meishan Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-meizhou",
+      "name": "Meizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-mengcheng_chengguanzhen",
+      "name": "Mengcheng Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-mengyin",
+      "name": "Mengyin",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-mentougou",
+      "name": "Mentougou",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-mianyang",
+      "name": "Mianyang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-minggang",
+      "name": "Minggang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-mingguang",
+      "name": "Mingguang",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-mingshui",
+      "name": "Mingshui",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-mingshui",
+      "name": "Mingshui",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-mingyue",
+      "name": "Mingyue",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-minzhu",
+      "name": "Minzhu",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-min_an",
+      "name": "Min’an",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-mishan",
+      "name": "Mishan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-miyang",
+      "name": "Miyang",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-mizhou",
+      "name": "Mizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-mositai",
+      "name": "Mositai",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-mudanjiang",
+      "name": "Mudanjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-mudu",
+      "name": "Mudu",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-mujiayingzi",
+      "name": "Mujiayingzi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-nada",
+      "name": "Nada",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-nagqu",
+      "name": "Nagqu",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-nagqu_diqu",
+      "name": "Nagqu Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-nanchang",
+      "name": "Nanchang",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-nanchong",
+      "name": "Nanchong",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-nanding",
+      "name": "Nanding",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-nandu",
+      "name": "Nandu",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-nanfeng",
+      "name": "Nanfeng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-nangong",
+      "name": "Nangong",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-nanjing",
+      "name": "Nanjing",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-nanlong",
+      "name": "Nanlong",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-nanma",
+      "name": "Nanma",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-nanmuping",
+      "name": "Nanmuping",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-nanning",
+      "name": "Nanning",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-nanpiao",
+      "name": "Nanpiao",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-nanping",
+      "name": "Nanping",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-nantai",
+      "name": "Nantai",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-nantong",
+      "name": "Nantong",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-nanyang",
+      "name": "Nanyang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-nanzhang_chengguanzhen",
+      "name": "Nanzhang Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-nanzhou",
+      "name": "Nanzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-nehe",
+      "name": "Nehe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-neijiang",
+      "name": "Neijiang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-neikeng",
+      "name": "Neikeng",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-nenjiang",
+      "name": "Nenjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-ngari_diqu",
+      "name": "Ngari Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-nianzishan",
+      "name": "Nianzishan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-ningbo",
+      "name": "Ningbo",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-ningde",
+      "name": "Ningde",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-ninghai",
+      "name": "Ninghai",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-ninghai",
+      "name": "Ninghai",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-ningyang",
+      "name": "Ningyang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-ning_an",
+      "name": "Ning’an",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-nujiang_lisuzu_zizhizhou",
+      "name": "Nujiang Lisuzu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-nyingchi_prefecture",
+      "name": "Nyingchi Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-ordos",
+      "name": "Ordos",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-ordos_shi",
+      "name": "Ordos Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-oroqen_zizhiqi",
+      "name": "Oroqen Zizhiqi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-ouyang",
+      "name": "Ouyang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-pandu",
+      "name": "Pandu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-panjin_shi",
+      "name": "Panjin Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-panshan",
+      "name": "Panshan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-panshi",
+      "name": "Panshi",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-panzhihua",
+      "name": "Panzhihua",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-pengcheng",
+      "name": "Pengcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-pingdingshan",
+      "name": "Pingdingshan",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-pingdu",
+      "name": "Pingdu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-pingjiang",
+      "name": "Pingjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-pingliang",
+      "name": "Pingliang",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-pingnan",
+      "name": "Pingnan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-pingshan",
+      "name": "Pingshan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-pingxiang",
+      "name": "Pingxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-pingyi",
+      "name": "Pingyi",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-pingyin",
+      "name": "Pingyin",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-pingzhuang",
+      "name": "Pingzhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-pizhou",
+      "name": "Pizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-poyang",
+      "name": "Poyang",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-prefecture_of_chenzhou",
+      "name": "Prefecture of Chenzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-pucheng",
+      "name": "Pucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-puhechang",
+      "name": "Puhechang",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-puji",
+      "name": "Puji",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-pukou",
+      "name": "Pukou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-pulandian",
+      "name": "Pulandian",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-pumiao",
+      "name": "Pumiao",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-puning",
+      "name": "Puning",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-puqi",
+      "name": "Puqi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-putian",
+      "name": "Putian",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-puyang",
+      "name": "Puyang",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-puyang_chengguanzhen",
+      "name": "Puyang Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-puyang_shi",
+      "name": "Puyang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-puzi",
+      "name": "Puzi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-qamdo",
+      "name": "Qamdo",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-qamdo_shi",
+      "name": "Qamdo Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-qapqal",
+      "name": "Qapqal",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-qiancheng",
+      "name": "Qiancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-qiandongnan_miao_and_dong_autonomous_prefecture",
+      "name": "Qiandongnan Miao and Dong Autonomous Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-qianjiang",
+      "name": "Qianjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-qianxinan_bouyeizu_miaozu_zizhizhou",
+      "name": "Qianxinan Bouyeizu Miaozu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-qianzhou",
+      "name": "Qianzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-qiaojiang",
+      "name": "Qiaojiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-qibu",
+      "name": "Qibu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-qidu",
+      "name": "Qidu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-qimeng",
+      "name": "Qimeng",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-qincheng",
+      "name": "Qincheng",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-qingdao",
+      "name": "Qingdao",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-qinggang",
+      "name": "Qinggang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-qingjiangqiao",
+      "name": "Qingjiangqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-qinglang",
+      "name": "Qinglang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-qingnian",
+      "name": "Qingnian",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-qingping",
+      "name": "Qingping",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-qingquan",
+      "name": "Qingquan",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-qingshancun",
+      "name": "Qingshancun",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-qingxi",
+      "name": "Qingxi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-qingyang",
+      "name": "Qingyang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-qingyang_shi",
+      "name": "Qingyang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-qingyuan",
+      "name": "Qingyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-qingzhou",
+      "name": "Qingzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-qinhuangdao",
+      "name": "Qinhuangdao",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-qinnan",
+      "name": "Qinnan",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-qinzhou",
+      "name": "Qinzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-qionghai",
+      "name": "Qionghai",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-qionghu",
+      "name": "Qionghu",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-qiongshan",
+      "name": "Qiongshan",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-qiqihar",
+      "name": "Qiqihar",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-quanzhou",
+      "name": "Quanzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-qufu",
+      "name": "Qufu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-qujing",
+      "name": "Qujing",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-quzhou",
+      "name": "Quzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-renqiu",
+      "name": "Renqiu",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-rikaze",
+      "name": "Rikaze",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-rizhao",
+      "name": "Rizhao",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-rong_an",
+      "name": "Rong’an",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-rucheng",
+      "name": "Rucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-runing",
+      "name": "Runing",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-runsong",
+      "name": "Runsong",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-ruoshui",
+      "name": "Ruoshui",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-ruzhou",
+      "name": "Ruzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-saga",
+      "name": "Saga",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-salaqi",
+      "name": "Salaqi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-sanchahe",
+      "name": "Sanchahe",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-sanchazi",
+      "name": "Sanchazi",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-sangmu",
+      "name": "Sangmu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-sanmao",
+      "name": "Sanmao",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-sanming",
+      "name": "Sanming",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-sansha",
+      "name": "Sansha",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-sanshui",
+      "name": "Sanshui",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-sanya",
+      "name": "Sanya",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-shache",
+      "name": "Shache",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-shahecheng",
+      "name": "Shahecheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shajiang",
+      "name": "Shajiang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shancheng",
+      "name": "Shancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shanghai-shanghai",
+      "name": "Shanghai",
+      "countryIso2": "CN",
+      "stateId": "CN-shanghai",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shangjie",
+      "name": "Shangjie",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shangmei",
+      "name": "Shangmei",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-shangqiu",
+      "name": "Shangqiu",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-shangrao",
+      "name": "Shangrao",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-shangri_la",
+      "name": "Shangri-La",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-shangyu",
+      "name": "Shangyu",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-shangzhi",
+      "name": "Shangzhi",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-shanhaiguan",
+      "name": "Shanhaiguan",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-shanhecun",
+      "name": "Shanhecun",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shanmen",
+      "name": "Shanmen",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-tibet_autonomous_region-shannan_diqu",
+      "name": "Shannan Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-tibet_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shanting",
+      "name": "Shanting",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shantou",
+      "name": "Shantou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shanwei",
+      "name": "Shanwei",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shanxia",
+      "name": "Shanxia",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shanyang",
+      "name": "Shanyang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shaoguan",
+      "name": "Shaoguan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shaowu",
+      "name": "Shaowu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-shaoxing",
+      "name": "Shaoxing",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shaping",
+      "name": "Shaping",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-shapingba_district",
+      "name": "Shapingba District",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-shashi",
+      "name": "Shashi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shazikou",
+      "name": "Shazikou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shengli",
+      "name": "Shengli",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-shenjiamen",
+      "name": "Shenjiamen",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-shennongjia",
+      "name": "Shennongjia",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-shenyang",
+      "name": "Shenyang",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shenzhen",
+      "name": "Shenzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-shiguai",
+      "name": "Shiguai",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-shihezi",
+      "name": "Shihezi",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shijiang",
+      "name": "Shijiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-shijiaochang",
+      "name": "Shijiaochang",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-shijiazhuang",
+      "name": "Shijiazhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-shijiazhuang_shi",
+      "name": "Shijiazhuang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shijing",
+      "name": "Shijing",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shilaorencun",
+      "name": "Shilaorencun",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-shilin",
+      "name": "Shilin",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shilong",
+      "name": "Shilong",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shima",
+      "name": "Shima",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shiqi",
+      "name": "Shiqi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-shiqian",
+      "name": "Shiqian",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shiqiao",
+      "name": "Shiqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-shitanjing",
+      "name": "Shitanjing",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shiwan",
+      "name": "Shiwan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-shixing",
+      "name": "Shixing",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-shiyan",
+      "name": "Shiyan",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shizilu",
+      "name": "Shizilu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-shizuishan",
+      "name": "Shizuishan",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-shouguang",
+      "name": "Shouguang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shoushan",
+      "name": "Shoushan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-shuangcheng",
+      "name": "Shuangcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-shuanghejiedao",
+      "name": "Shuanghejiedao",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shuangjiang",
+      "name": "Shuangjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shuangxi",
+      "name": "Shuangxi",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shuangxi",
+      "name": "Shuangxi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-shuangyang",
+      "name": "Shuangyang",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-shuangyashan",
+      "name": "Shuangyashan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shuangzhu",
+      "name": "Shuangzhu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shuiche",
+      "name": "Shuiche",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-shuidatian",
+      "name": "Shuidatian",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-shuikou",
+      "name": "Shuikou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-shulan",
+      "name": "Shulan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-shunyi",
+      "name": "Shunyi",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-shuozhou",
+      "name": "Shuozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-simenqian",
+      "name": "Simenqian",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-siping",
+      "name": "Siping",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-sishilichengzi",
+      "name": "Sishilichengzi",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-sishui",
+      "name": "Sishui",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shanghai-songjiang",
+      "name": "Songjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-shanghai",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-songjianghe",
+      "name": "Songjianghe",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-songkan",
+      "name": "Songkan",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-songling",
+      "name": "Songling",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-songling",
+      "name": "Songling",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-songyang",
+      "name": "Songyang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-songyuan",
+      "name": "Songyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-suicheng",
+      "name": "Suicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-suifenhe",
+      "name": "Suifenhe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-suihua",
+      "name": "Suihua",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-suileng",
+      "name": "Suileng",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-suining",
+      "name": "Suining",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-suixi",
+      "name": "Suixi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-suizhou",
+      "name": "Suizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-sujiatun",
+      "name": "Sujiatun",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-suohe",
+      "name": "Suohe",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-suozhen",
+      "name": "Suozhen",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-suzhou",
+      "name": "Suzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-suzhou",
+      "name": "Suzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-suzhou_shi",
+      "name": "Suzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-tacheng",
+      "name": "Tacheng",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-tacheng_diqu",
+      "name": "Tacheng Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-tahe",
+      "name": "Tahe",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-taihe",
+      "name": "Taihe",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-taihecun",
+      "name": "Taihecun",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-taikang",
+      "name": "Taikang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-tailai",
+      "name": "Tailai",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-taiping",
+      "name": "Taiping",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-taishan",
+      "name": "Taishan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-taixing",
+      "name": "Taixing",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-taiyuan",
+      "name": "Taiyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-taizhou",
+      "name": "Taizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-taizhou",
+      "name": "Taizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-tai_an",
+      "name": "Tai’an",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-tanbei",
+      "name": "Tanbei",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-tangjiafang",
+      "name": "Tangjiafang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-tangjiazhuang",
+      "name": "Tangjiazhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-tangkou",
+      "name": "Tangkou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-tangping",
+      "name": "Tangping",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-tangshan",
+      "name": "Tangshan",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-tangshan_shi",
+      "name": "Tangshan Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-tangzhai",
+      "name": "Tangzhai",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-tantou",
+      "name": "Tantou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-tanwan",
+      "name": "Tanwan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-taozhuang",
+      "name": "Taozhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-tatou",
+      "name": "Tatou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-tianchang",
+      "name": "Tianchang",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-tianfu",
+      "name": "Tianfu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-tianpeng",
+      "name": "Tianpeng",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-tianshui",
+      "name": "Tianshui",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-tieli",
+      "name": "Tieli",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-tieling",
+      "name": "Tieling",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-tieling_shi",
+      "name": "Tieling Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-tingdong",
+      "name": "Tingdong",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-tingjiang",
+      "name": "Tingjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-tongchuan",
+      "name": "Tongchuan",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-tongchuanshi",
+      "name": "Tongchuanshi",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-tonggu",
+      "name": "Tonggu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-tonghua",
+      "name": "Tonghua",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-tonghua_shi",
+      "name": "Tonghua Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-tongliao",
+      "name": "Tongliao",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-tongren",
+      "name": "Tongren",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-tongren_diqu",
+      "name": "Tongren Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-tongshan",
+      "name": "Tongshan",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-tongwan",
+      "name": "Tongwan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-beijing-tongzhou",
+      "name": "Tongzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-beijing",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-tumen",
+      "name": "Tumen",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-tuokou",
+      "name": "Tuokou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-turpan",
+      "name": "Turpan",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-turpan_diqu",
+      "name": "Turpan Diqu",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-tuzhai",
+      "name": "Tuzhai",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-ulanhot",
+      "name": "Ulanhot",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-urumqi_shi",
+      "name": "Urumqi Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-wacheng",
+      "name": "Wacheng",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-wafangdian",
+      "name": "Wafangdian",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-wangkui",
+      "name": "Wangkui",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-wangqing",
+      "name": "Wangqing",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-wanning",
+      "name": "Wanning",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-wantouqiao",
+      "name": "Wantouqiao",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-wanxian",
+      "name": "Wanxian",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-wanzhou_district",
+      "name": "Wanzhou District",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-weifang",
+      "name": "Weifang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-weihai",
+      "name": "Weihai",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-weinan",
+      "name": "Weinan",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-weining",
+      "name": "Weining",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-wenchang",
+      "name": "Wenchang",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-wenlan",
+      "name": "Wenlan",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-wenling",
+      "name": "Wenling",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-wenquan",
+      "name": "Wenquan",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-wenshan_city",
+      "name": "Wenshan City",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-wenshan_zhuangzu_miaozu_zizhizhou",
+      "name": "Wenshan Zhuangzu Miaozu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-wenshang",
+      "name": "Wenshang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-wenshui",
+      "name": "Wenshui",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-wenxing",
+      "name": "Wenxing",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-wenzhou",
+      "name": "Wenzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-wubao",
+      "name": "Wubao",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-wuchang",
+      "name": "Wuchang",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-wucheng",
+      "name": "Wucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-wuchuan",
+      "name": "Wuchuan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-wuda",
+      "name": "Wuda",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-wuhai",
+      "name": "Wuhai",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-wuhan",
+      "name": "Wuhan",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-wuhu",
+      "name": "Wuhu",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-wulingyuan",
+      "name": "Wulingyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-wusong",
+      "name": "Wusong",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-wuwei",
+      "name": "Wuwei",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-wuxi",
+      "name": "Wuxi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-wuxi",
+      "name": "Wuxi",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-wuxue",
+      "name": "Wuxue",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-wuyang",
+      "name": "Wuyang",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-wuyang",
+      "name": "Wuyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-wuyishan",
+      "name": "Wuyishan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-wuyucun",
+      "name": "Wuyucun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-wuzhen",
+      "name": "Wuzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-wuzhong",
+      "name": "Wuzhong",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-wuzhou",
+      "name": "Wuzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xiabaishi",
+      "name": "Xiabaishi",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xiahu",
+      "name": "Xiahu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-xiajiang",
+      "name": "Xiajiang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-xialiang",
+      "name": "Xialiang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xiamen",
+      "name": "Xiamen",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xiancun",
+      "name": "Xiancun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xiangcheng_chengguanzhen",
+      "name": "Xiangcheng Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiangtan",
+      "name": "Xiangtan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiangxi_tujiazu_miaozu_zizhizhou",
+      "name": "Xiangxi Tujiazu Miaozu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiangxiang",
+      "name": "Xiangxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xiangyang",
+      "name": "Xiangyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xiangyun",
+      "name": "Xiangyun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-xianju",
+      "name": "Xianju",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xianning",
+      "name": "Xianning",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xianning_prefecture",
+      "name": "Xianning Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-xiannu",
+      "name": "Xiannü",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xianrenwan",
+      "name": "Xianrenwan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-xiantan",
+      "name": "Xiantan",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xiantao",
+      "name": "Xiantao",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xianxi",
+      "name": "Xianxi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-xianyang",
+      "name": "Xianyang",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xiaogan",
+      "name": "Xiaogan",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiaohenglong",
+      "name": "Xiaohenglong",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-xiaolingwei",
+      "name": "Xiaolingwei",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiaolongmen",
+      "name": "Xiaolongmen",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiaoshajiang",
+      "name": "Xiaoshajiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-xiaoshan",
+      "name": "Xiaoshan",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-xiaoshi",
+      "name": "Xiaoshi",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-xiaoweizhai",
+      "name": "Xiaoweizhai",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-xiazhen",
+      "name": "Xiazhen",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-xiazhuang",
+      "name": "Xiazhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xibing",
+      "name": "Xibing",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-xichang",
+      "name": "Xichang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-xifeng",
+      "name": "Xifeng",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xihe",
+      "name": "Xihe",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-xiliguantun",
+      "name": "Xiliguantun",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-xilin_gol_meng",
+      "name": "Xilin Gol Meng",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-xilin_hot",
+      "name": "Xilin Hot",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xiling",
+      "name": "Xiling",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-ximei",
+      "name": "Ximei",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xinan",
+      "name": "Xinan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xincheng",
+      "name": "Xincheng",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xindi",
+      "name": "Xindi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-xindian",
+      "name": "Xindian",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-xindian",
+      "name": "Xindian",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-xingcheng",
+      "name": "Xingcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-xinghua",
+      "name": "Xinghua",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-xinglongshan",
+      "name": "Xinglongshan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-xingning",
+      "name": "Xingning",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-xingtai",
+      "name": "Xingtai",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xinhualu",
+      "name": "Xinhualu",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-xinhui",
+      "name": "Xinhui",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-xining",
+      "name": "Xining",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-xinji",
+      "name": "Xinji",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-xinmin",
+      "name": "Xinmin",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-xinpu",
+      "name": "Xinpu",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-xinqing",
+      "name": "Xinqing",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xinshi",
+      "name": "Xinshi",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-xintai",
+      "name": "Xintai",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-xintian",
+      "name": "Xintian",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xinxiang",
+      "name": "Xinxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xinxiang_shi",
+      "name": "Xinxiang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-xinxing",
+      "name": "Xinxing",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xinyang",
+      "name": "Xinyang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-xinyi",
+      "name": "Xinyi",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-xinyu",
+      "name": "Xinyu",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-xinyuan",
+      "name": "Xinyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-xinzhan",
+      "name": "Xinzhan",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-xinzhi",
+      "name": "Xinzhi",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xinzhou",
+      "name": "Xinzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-xinzhou",
+      "name": "Xinzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-xiongzhou",
+      "name": "Xiongzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-xireg",
+      "name": "Xireg",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-xishan",
+      "name": "Xishan",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xishan",
+      "name": "Xishan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-xiulin",
+      "name": "Xiulin",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-xiuyan",
+      "name": "Xiuyan",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-hainan-xiuying",
+      "name": "Xiuying",
+      "countryIso2": "CN",
+      "stateId": "CN-hainan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xixi",
+      "name": "Xixi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xixiang",
+      "name": "Xixiang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-xiyan",
+      "name": "Xiyan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-xi_an",
+      "name": "Xi’an",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-xuanzhou",
+      "name": "Xuanzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xuchang",
+      "name": "Xuchang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-xuchang_shi",
+      "name": "Xuchang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-xucheng",
+      "name": "Xucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-xujiaba",
+      "name": "Xujiaba",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-xunchang",
+      "name": "Xunchang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-yakeshi",
+      "name": "Yakeshi",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yakou",
+      "name": "Yakou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-yakou",
+      "name": "Yakou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-yanbian_chaoxianzu_zizhizhou",
+      "name": "Yanbian Chaoxianzu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-yancheng",
+      "name": "Yancheng",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-yangchun",
+      "name": "Yangchun",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yanggu",
+      "name": "Yanggu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yanghou",
+      "name": "Yanghou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-yangjiang",
+      "name": "Yangjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-yangquan",
+      "name": "Yangquan",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-yangshuo",
+      "name": "Yangshuo",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-yangtou",
+      "name": "Yangtou",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yangzhong",
+      "name": "Yangzhong",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-yangzhou",
+      "name": "Yangzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-yanji",
+      "name": "Yanji",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-yanjiang",
+      "name": "Yanjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-yanliang",
+      "name": "Yanliang",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yanmen",
+      "name": "Yanmen",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-yanshi_chengguanzhen",
+      "name": "Yanshi Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yanta",
+      "name": "Yanta",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yantai",
+      "name": "Yantai",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yantian",
+      "name": "Yantian",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-yantongshan",
+      "name": "Yantongshan",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yanzhou",
+      "name": "Yanzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yaoshi",
+      "name": "Yaoshi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-yashan",
+      "name": "Yashan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yatou",
+      "name": "Yatou",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yatunpu",
+      "name": "Yatunpu",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-yebaishou",
+      "name": "Yebaishou",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-yibin",
+      "name": "Yibin",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-yichang",
+      "name": "Yichang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-yicheng",
+      "name": "Yicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-yicheng",
+      "name": "Yicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-yichun",
+      "name": "Yichun",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jiangxi-yichun",
+      "name": "Yichun",
+      "countryIso2": "CN",
+      "stateId": "CN-jiangxi",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-yigou",
+      "name": "Yigou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-yilan",
+      "name": "Yilan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-yima",
+      "name": "Yima",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-yinchuan",
+      "name": "Yinchuan",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-yingcheng",
+      "name": "Yingcheng",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-yingchuan",
+      "name": "Yingchuan",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yingdu",
+      "name": "Yingdu",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-yingkou",
+      "name": "Yingkou",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yinglin",
+      "name": "Yinglin",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-anhui-yingshang_chengguanzhen",
+      "name": "Yingshang Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-anhui",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yinzhu",
+      "name": "Yinzhu",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yishui",
+      "name": "Yishui",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-yiwu",
+      "name": "Yiwu",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yiyang",
+      "name": "Yiyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-yongchuan",
+      "name": "Yongchuan",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yongfeng",
+      "name": "Yongfeng",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yongning",
+      "name": "Yongning",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yongzhou",
+      "name": "Yongzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-youhao",
+      "name": "Youhao",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-youyupu",
+      "name": "Youyupu",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-yuanping",
+      "name": "Yuanping",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-yucheng",
+      "name": "Yucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-yucheng",
+      "name": "Yucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-yuci",
+      "name": "Yuci",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-yudong",
+      "name": "Yudong",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yueyang",
+      "name": "Yueyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yueyang_shi",
+      "name": "Yueyang Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region-yulin",
+      "name": "Yulin",
+      "countryIso2": "CN",
+      "stateId": "CN-guangxi_zhuang_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-yulinshi",
+      "name": "Yulinshi",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-shanxi-yuncheng",
+      "name": "Yuncheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-yunfu",
+      "name": "Yunfu",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-yunmeng_chengguanzhen",
+      "name": "Yunmeng Chengguanzhen",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-yunyang",
+      "name": "Yunyang",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-yushan",
+      "name": "Yushan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-yushan",
+      "name": "Yushan",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-yushu",
+      "name": "Yushu",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-qinghai-yushu_zangzu_zizhizhou",
+      "name": "Yushu Zangzu Zizhizhou",
+      "countryIso2": "CN",
+      "stateId": "CN-qinghai",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-yutan",
+      "name": "Yutan",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-yuxi",
+      "name": "Yuxi",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-shaanxi-yuxia",
+      "name": "Yuxia",
+      "countryIso2": "CN",
+      "stateId": "CN-shaanxi",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-yuyao",
+      "name": "Yuyao",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-chongqing-yuzhong_district",
+      "name": "Yuzhong District",
+      "countryIso2": "CN",
+      "stateId": "CN-chongqing",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-zangguy",
+      "name": "Zangguy",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-zaoyang",
+      "name": "Zaoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zaozhuang",
+      "name": "Zaozhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-zengjia",
+      "name": "Zengjia",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-shanghai-zhabei",
+      "name": "Zhabei",
+      "countryIso2": "CN",
+      "stateId": "CN-shanghai",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhaishi_miaozu_dongzuxiang",
+      "name": "Zhaishi Miaozu Dongzuxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-inner_mongolia-zhalantun",
+      "name": "Zhalantun",
+      "countryIso2": "CN",
+      "stateId": "CN-inner_mongolia",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-zhangjiagang",
+      "name": "Zhangjiagang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhangjiajie",
+      "name": "Zhangjiajie",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-zhangjiakou",
+      "name": "Zhangjiakou",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-zhangjiakou_shi",
+      "name": "Zhangjiakou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-zhangjiakou_shi_xuanhua_qu",
+      "name": "Zhangjiakou Shi Xuanhua Qu",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-zhangwan",
+      "name": "Zhangwan",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-zhangye",
+      "name": "Zhangye",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-gansu-zhangye_shi",
+      "name": "Zhangye Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-gansu",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-zhangzhou",
+      "name": "Zhangzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-zhanjiang",
+      "name": "Zhanjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-zhaobaoshan",
+      "name": "Zhaobaoshan",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-zhaodong",
+      "name": "Zhaodong",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-zhaogezhuang",
+      "name": "Zhaogezhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-zhaoqing",
+      "name": "Zhaoqing",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-zhaotong",
+      "name": "Zhaotong",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-zhaoyuan",
+      "name": "Zhaoyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zhaoyuan",
+      "name": "Zhaoyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-heilongjiang-zhaozhou",
+      "name": "Zhaozhou",
+      "countryIso2": "CN",
+      "stateId": "CN-heilongjiang",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-zhengjiatun",
+      "name": "Zhengjiatun",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-zhengzhou",
+      "name": "Zhengzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-zhenhaicun",
+      "name": "Zhenhaicun",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-zhenjiang",
+      "name": "Zhenjiang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-jilin-zhenlai",
+      "name": "Zhenlai",
+      "countryIso2": "CN",
+      "stateId": "CN-jilin",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-zhenzhou",
+      "name": "Zhenzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-zhicheng",
+      "name": "Zhicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-zhicheng",
+      "name": "Zhicheng",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-zhijiang",
+      "name": "Zhijiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-zhongba",
+      "name": "Zhongba",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-zhongchao",
+      "name": "Zhongchao",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-zhongfang",
+      "name": "Zhongfang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhongfang",
+      "name": "Zhongfang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-zhongshan",
+      "name": "Zhongshan",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-zhongshan_prefecture",
+      "name": "Zhongshan Prefecture",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-yunnan-zhongshu",
+      "name": "Zhongshu",
+      "countryIso2": "CN",
+      "stateId": "CN-yunnan",
+      "iata": null
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region-zhongwei",
+      "name": "Zhongwei",
+      "countryIso2": "CN",
+      "stateId": "CN-ningxia_hui_autonomous_region",
+      "iata": null
+    },
+    {
+      "id": "CN-hubei-zhongxiang",
+      "name": "Zhongxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hubei",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-zhongxing",
+      "name": "Zhongxing",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhongzhai",
+      "name": "Zhongzhai",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zhoucheng",
+      "name": "Zhoucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zhoucun",
+      "name": "Zhoucun",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-zhoukou",
+      "name": "Zhoukou",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-zhoushan",
+      "name": "Zhoushan",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china-zhouzhuang",
+      "name": "Zhouzhuang",
+      "countryIso2": "CN",
+      "stateId": "CN-taiwan_province_people_s_republic_of_china",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zhu_cheng_city",
+      "name": "Zhu Cheng City",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-liaoning-zhuanghe",
+      "name": "Zhuanghe",
+      "countryIso2": "CN",
+      "stateId": "CN-liaoning",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zhuangyuan",
+      "name": "Zhuangyuan",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-guangdong-zhuhai",
+      "name": "Zhuhai",
+      "countryIso2": "CN",
+      "stateId": "CN-guangdong",
+      "iata": null
+    },
+    {
+      "id": "CN-zhejiang-zhuji",
+      "name": "Zhuji",
+      "countryIso2": "CN",
+      "stateId": "CN-zhejiang",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-zhujiachang",
+      "name": "Zhujiachang",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-shanghai-zhujiajiao",
+      "name": "Zhujiajiao",
+      "countryIso2": "CN",
+      "stateId": "CN-shanghai",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-zhumadian",
+      "name": "Zhumadian",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-zhumadian_shi",
+      "name": "Zhumadian Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-zhuoyang",
+      "name": "Zhuoyang",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-fujian-zhuqi",
+      "name": "Zhuqi",
+      "countryIso2": "CN",
+      "stateId": "CN-fujian",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhushi",
+      "name": "Zhushi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhuzhou",
+      "name": "Zhuzhou",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhuzhou_shi",
+      "name": "Zhuzhou Shi",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-hunan-zhuzhoujiang_miaozuxiang",
+      "name": "Zhuzhoujiang Miaozuxiang",
+      "countryIso2": "CN",
+      "stateId": "CN-hunan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zibo",
+      "name": "Zibo",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-sichuan-zigong",
+      "name": "Zigong",
+      "countryIso2": "CN",
+      "stateId": "CN-sichuan",
+      "iata": null
+    },
+    {
+      "id": "CN-henan-zijinglu",
+      "name": "Zijinglu",
+      "countryIso2": "CN",
+      "stateId": "CN-henan",
+      "iata": null
+    },
+    {
+      "id": "CN-shandong-zoucheng",
+      "name": "Zoucheng",
+      "countryIso2": "CN",
+      "stateId": "CN-shandong",
+      "iata": null
+    },
+    {
+      "id": "CN-hebei-zunhua",
+      "name": "Zunhua",
+      "countryIso2": "CN",
+      "stateId": "CN-hebei",
+      "iata": null
+    },
+    {
+      "id": "CN-guizhou-zunyi",
+      "name": "Zunyi",
+      "countryIso2": "CN",
+      "stateId": "CN-guizhou",
+      "iata": null
+    },
+    {
+      "id": "CN-xinjiang-urumqi",
+      "name": "Ürümqi",
+      "countryIso2": "CN",
+      "stateId": "CN-xinjiang",
+      "iata": null
+    }
+  ]
+}

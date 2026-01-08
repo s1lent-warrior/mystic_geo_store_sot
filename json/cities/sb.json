@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SB",
+  "cities": [
+    {
+      "id": "SB-malaita_province-auki",
+      "name": "Auki",
+      "countryIso2": "SB",
+      "stateId": "SB-malaita_province",
+      "iata": null
+    },
+    {
+      "id": "SB-isabel_province-buala",
+      "name": "Buala",
+      "countryIso2": "SB",
+      "stateId": "SB-isabel_province",
+      "iata": null
+    },
+    {
+      "id": "SB-western_province-gizo",
+      "name": "Gizo",
+      "countryIso2": "SB",
+      "stateId": "SB-western_province",
+      "iata": null
+    },
+    {
+      "id": "SB-guadalcanal_province-honiara",
+      "name": "Honiara",
+      "countryIso2": "SB",
+      "stateId": "SB-guadalcanal_province",
+      "iata": null
+    },
+    {
+      "id": "SB-makira_ulawa_province-kirakira",
+      "name": "Kirakira",
+      "countryIso2": "SB",
+      "stateId": "SB-makira_ulawa_province",
+      "iata": null
+    },
+    {
+      "id": "SB-temotu_province-lata",
+      "name": "Lata",
+      "countryIso2": "SB",
+      "stateId": "SB-temotu_province",
+      "iata": null
+    },
+    {
+      "id": "SB-central_province-tulagi",
+      "name": "Tulagi",
+      "countryIso2": "SB",
+      "stateId": "SB-central_province",
+      "iata": null
+    }
+  ]
+}

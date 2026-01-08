@@ -1,0 +1,1596 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MA",
+  "cities": [
+    {
+      "id": "MA-safi_province-abadou",
+      "name": "Abadou",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-adassil",
+      "name": "Adassil",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-agadir",
+      "name": "Agadir",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-agadir_melloul",
+      "name": "Agadir Melloul",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-agadir_ida_ou_tnan",
+      "name": "Agadir-Ida-ou-Tnan",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-agdz",
+      "name": "Agdz",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-aguelmous",
+      "name": "Aguelmous",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-ahfir",
+      "name": "Ahfir",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-akhfennir",
+      "name": "Akhfennir",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-aknoul",
+      "name": "Aknoul",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-al_aaroui",
+      "name": "Al Aaroui",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-al_fqih_ben_calah",
+      "name": "Al Fqih Ben Çalah",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-al_hoceima",
+      "name": "Al Hoceïma",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-al_haouz",
+      "name": "Al-Haouz",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-al_hoceima",
+      "name": "Al-Hoceima",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-almis_marmoucha",
+      "name": "Almis Marmoucha",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-alnif",
+      "name": "Alnif",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-aoufous",
+      "name": "Aoufous",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-aoulouz",
+      "name": "Aoulouz",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-aourir",
+      "name": "Aourir",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oued_ed_dahab_province-aousserd",
+      "name": "Aousserd",
+      "countryIso2": "MA",
+      "stateId": "MA-oued_ed_dahab_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-arazane",
+      "name": "Arazane",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-arbaoua",
+      "name": "Arbaoua",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-arfoud",
+      "name": "Arfoud",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-argana",
+      "name": "Argana",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-asilah",
+      "name": "Asilah",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-guelmim_oued_noun-assa_zag",
+      "name": "Assa-Zag",
+      "countryIso2": "MA",
+      "stateId": "MA-guelmim_oued_noun",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-azemmour",
+      "name": "Azemmour",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-azilal",
+      "name": "Azilal",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-azilal_province",
+      "name": "Azilal Province",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-azrou",
+      "name": "Azrou",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-ain_beni_mathar",
+      "name": "Aïn Beni Mathar",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-ain_leuh",
+      "name": "Aïn Leuh",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-beni_mellal",
+      "name": "Beni Mellal",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-beni_mellal",
+      "name": "Beni-Mellal",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-benslimane",
+      "name": "Benslimane",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-berkane",
+      "name": "Berkane",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-berrechid",
+      "name": "Berrechid",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-berrechid_province",
+      "name": "Berrechid Province",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-bhalil",
+      "name": "Bhalil",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-bigoudine",
+      "name": "Bigoudine",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-bni_bouayach",
+      "name": "Bni Bouayach",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-bouabout",
+      "name": "Bouabout",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-bouarfa",
+      "name": "Bouarfa",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-bouarouss",
+      "name": "Bouarouss",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-boujdour",
+      "name": "Boujdour",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-boujniba",
+      "name": "Boujniba",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-boulaouane",
+      "name": "Boulaouane",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-boulemane",
+      "name": "Boulemane",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-bouskoura",
+      "name": "Bouskoura",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-bouznika",
+      "name": "Bouznika",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-brikcha",
+      "name": "Brikcha",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-bzou",
+      "name": "Bzou",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-cap_negro_ii",
+      "name": "Cap Negro II",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-casablanca",
+      "name": "Casablanca",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-chefchaouen_province",
+      "name": "Chefchaouen Province",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-chefchaouene",
+      "name": "Chefchaouene",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-chichaoua",
+      "name": "Chichaoua",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-chtouka_ait_baha",
+      "name": "Chtouka-Ait-Baha",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-dar_ould_zidouh",
+      "name": "Dar Ould Zidouh",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-debdou",
+      "name": "Debdou",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-demnate",
+      "name": "Demnate",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-derdara",
+      "name": "Derdara",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-driouch_province",
+      "name": "Driouch Province",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-el_aioun",
+      "name": "El Aïoun",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-el_hajeb",
+      "name": "El Hajeb",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-el_jadid",
+      "name": "El Jadid",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-el_ksiba",
+      "name": "El Ksiba",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-el_hajeb",
+      "name": "El-Hajeb",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-el_jadida",
+      "name": "El-Jadida",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-errachidia",
+      "name": "Errachidia",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-es_semara",
+      "name": "Es-Semara",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-essaouira",
+      "name": "Essaouira",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-fahs_anjra",
+      "name": "Fahs-Anjra",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-fes",
+      "name": "Fes",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-figuig",
+      "name": "Figuig",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-fnidek",
+      "name": "Fnidek",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-fquih_ben_salah_province",
+      "name": "Fquih Ben Salah Province",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-fes",
+      "name": "Fès",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-fes_al_bali",
+      "name": "Fès al Bali",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-galaz",
+      "name": "Galaz",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-ghouazi",
+      "name": "Ghouazi",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-guelmim_oued_noun-guelmim",
+      "name": "Guelmim",
+      "countryIso2": "MA",
+      "stateId": "MA-guelmim_oued_noun",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-gueltat_zemmour",
+      "name": "Gueltat Zemmour",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-guercif",
+      "name": "Guercif",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-guercif_province",
+      "name": "Guercif Province",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-had_kourt",
+      "name": "Had Kourt",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-ifrane",
+      "name": "Ifrane",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-ifrane",
+      "name": "Ifrane",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-imilchil",
+      "name": "Imilchil",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-oued_ed_dahab_province-imlili",
+      "name": "Imlili",
+      "countryIso2": "MA",
+      "stateId": "MA-oued_ed_dahab_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-imzouren",
+      "name": "Imzouren",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-inezgane",
+      "name": "Inezgane",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-inezgane_ait_melloul",
+      "name": "Inezgane-Ait Melloul",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-isseksi",
+      "name": "Isseksi",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-itzer",
+      "name": "Itzer",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-jebel_tiskaouine",
+      "name": "Jebel Tiskaouine",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-jerada",
+      "name": "Jerada",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-jorf",
+      "name": "Jorf",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-kasba_tadla",
+      "name": "Kasba Tadla",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-kelaa_des_sraghna",
+      "name": "Kelaa-Des-Sraghna",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-kelaat_mgouna",
+      "name": "Kelaat Mgouna",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-kenitra",
+      "name": "Kenitra",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-kenitra_province",
+      "name": "Kenitra Province",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-kerrouchen",
+      "name": "Kerrouchen",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-khemisset",
+      "name": "Khemisset",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-khenifra",
+      "name": "Khenifra",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-khouribga",
+      "name": "Khouribga",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-khouribga_province",
+      "name": "Khouribga Province",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-ksar_el_kebir",
+      "name": "Ksar El Kebir",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-laayoune",
+      "name": "Laayoune",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-larache",
+      "name": "Larache",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-m_diq_fnideq",
+      "name": "M'Diq-Fnideq",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-madagh",
+      "name": "Madagh",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-marrakech",
+      "name": "Marrakech",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-marrakesh",
+      "name": "Marrakesh",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-martil",
+      "name": "Martil",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-mechraa_bel_ksiri",
+      "name": "Mechraa Bel Ksiri",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-mediouna",
+      "name": "Mediouna",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-meknes",
+      "name": "Meknes",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-meknes",
+      "name": "Meknès",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-mhamid",
+      "name": "Mhamid",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-midar",
+      "name": "Midar",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-midelt",
+      "name": "Midelt",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-midelt",
+      "name": "Midelt",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-missour",
+      "name": "Missour",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-mohammedia",
+      "name": "Mohammedia",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-moulay_bouchta",
+      "name": "Moulay Bouchta",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-moulay_yacoub",
+      "name": "Moulay-Yacoub",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-nador",
+      "name": "Nador",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-nouaceur",
+      "name": "Nouaceur",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-oualidia",
+      "name": "Oualidia",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-ouaoula",
+      "name": "Ouaoula",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-ouarzazat",
+      "name": "Ouarzazat",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-ouarzazate",
+      "name": "Ouarzazate",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-oued_amlil",
+      "name": "Oued Amlil",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-oued_laou",
+      "name": "Oued Laou",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-oued_zem",
+      "name": "Oued Zem",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oued_ed_dahab_province-oued_ed_dahab",
+      "name": "Oued-Ed-Dahab",
+      "countryIso2": "MA",
+      "stateId": "MA-oued_ed_dahab_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-ouezzane",
+      "name": "Ouezzane",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-ouezzane_province",
+      "name": "Ouezzane Province",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-ouijjane",
+      "name": "Ouijjane",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-oujda_angad",
+      "name": "Oujda-Angad",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-oukaimedene",
+      "name": "Oukaïmedene",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-oulad_frej",
+      "name": "Oulad Frej",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-oulad_tayeb",
+      "name": "Oulad Tayeb",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-oulad_teima",
+      "name": "Oulad Teïma",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-oulmes",
+      "name": "Oulmes",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-ourtzagh",
+      "name": "Ourtzagh",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-rabat",
+      "name": "Rabat",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-reggada",
+      "name": "Reggada",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-rehamna",
+      "name": "Rehamna",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-recani",
+      "name": "Reçani",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-safi",
+      "name": "Safi",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-saidia",
+      "name": "Saidia",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sale",
+      "name": "Sale",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-sefrou",
+      "name": "Sefrou",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-selouane",
+      "name": "Selouane",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-senada",
+      "name": "Senada",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-settat",
+      "name": "Settat",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-settat_province",
+      "name": "Settat Province",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-setti_fatma",
+      "name": "Setti Fatma",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-sidi_bennour",
+      "name": "Sidi Bennour",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sidi_bousber",
+      "name": "Sidi Bousber",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-sidi_ifni",
+      "name": "Sidi Ifni",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-guelmim_oued_noun-sidi_ifni",
+      "name": "Sidi Ifni",
+      "countryIso2": "MA",
+      "stateId": "MA-guelmim_oued_noun",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-sidi_jaber",
+      "name": "Sidi Jaber",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sidi_qacem",
+      "name": "Sidi Qacem",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-sidi_rahhal",
+      "name": "Sidi Rahhal",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sidi_redouane",
+      "name": "Sidi Redouane",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sidi_slimane",
+      "name": "Sidi Slimane",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-sidi_smai_il",
+      "name": "Sidi Smai’il",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sidi_yahia_el_gharb",
+      "name": "Sidi Yahia El Gharb",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-sidi_kacem",
+      "name": "Sidi-Kacem",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-skhirate",
+      "name": "Skhirate",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-skhirate_temara",
+      "name": "Skhirate-Temara",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-smara",
+      "name": "Smara",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-smimou",
+      "name": "Smimou",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-souq_larb_a_al_gharb",
+      "name": "Souq Larb’a al Gharb",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tadrart",
+      "name": "Tadrart",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tafraout",
+      "name": "Tafraout",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-taghazout",
+      "name": "Taghazout",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-tahla",
+      "name": "Tahla",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-taliouine",
+      "name": "Taliouine",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-talzemt",
+      "name": "Talzemt",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-tamanar",
+      "name": "Tamanar",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-tamorot",
+      "name": "Tamorot",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tamri",
+      "name": "Tamri",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-guelmim_oued_noun-tan_tan",
+      "name": "Tan-Tan",
+      "countryIso2": "MA",
+      "stateId": "MA-guelmim_oued_noun",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tanalt",
+      "name": "Tanalt",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-tanger_assilah",
+      "name": "Tanger-Assilah",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-tangier",
+      "name": "Tangier",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-taouloukoult",
+      "name": "Taouloukoult",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-taounate",
+      "name": "Taounate",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-taourirt",
+      "name": "Taourirt",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-laayoune_sakia_el_hamra-tarfaya",
+      "name": "Tarfaya",
+      "countryIso2": "MA",
+      "stateId": "MA-laayoune_sakia_el_hamra",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-targuist",
+      "name": "Targuist",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-taroudannt",
+      "name": "Taroudannt",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-taroudant",
+      "name": "Taroudant",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tarsouat",
+      "name": "Tarsouat",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tata",
+      "name": "Tata",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-taza",
+      "name": "Taza",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-taznakht",
+      "name": "Taznakht",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-telouet",
+      "name": "Telouet",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-temara",
+      "name": "Temara",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-teroual",
+      "name": "Teroual",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-tetouan",
+      "name": "Tetouan",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-tidili_mesfioua",
+      "name": "Tidili Mesfioua",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-kenitra_province-tiflet",
+      "name": "Tiflet",
+      "countryIso2": "MA",
+      "stateId": "MA-kenitra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-timezgadiouine",
+      "name": "Timezgadiouine",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-timoulilt",
+      "name": "Timoulilt",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-tinghir",
+      "name": "Tinghir",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-tinghir_province",
+      "name": "Tinghir Province",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-tirhanimine",
+      "name": "Tirhanimîne",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-tit_mellil",
+      "name": "Tit Mellil",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-assa_zag_province-tiznit",
+      "name": "Tiznit",
+      "countryIso2": "MA",
+      "stateId": "MA-assa_zag_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-tiztoutine",
+      "name": "Tiztoutine",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-fes_meknes-tmourghout",
+      "name": "Tmourghout",
+      "countryIso2": "MA",
+      "stateId": "MA-fes_meknes",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-tetouan",
+      "name": "Tétouan",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-youssoufia",
+      "name": "Youssoufia",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-draa_tafilalet-zagora",
+      "name": "Zagora",
+      "countryIso2": "MA",
+      "stateId": "MA-draa_tafilalet",
+      "iata": null
+    },
+    {
+      "id": "MA-casablanca_settat-zawyat_an_nwacer",
+      "name": "Zawyat an Nwaçer",
+      "countryIso2": "MA",
+      "stateId": "MA-casablanca_settat",
+      "iata": null
+    },
+    {
+      "id": "MA-khenifra_province-zawyat_ech_cheikh",
+      "name": "Zawyat ech Cheïkh",
+      "countryIso2": "MA",
+      "stateId": "MA-khenifra_province",
+      "iata": null
+    },
+    {
+      "id": "MA-oriental-zaio",
+      "name": "Zaïo",
+      "countryIso2": "MA",
+      "stateId": "MA-oriental",
+      "iata": null
+    },
+    {
+      "id": "MA-safi_province-zerkten",
+      "name": "Zerkten",
+      "countryIso2": "MA",
+      "stateId": "MA-safi_province",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-zinat",
+      "name": "Zinat",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    },
+    {
+      "id": "MA-tanger_tetouan_al_hoceima-zoumi",
+      "name": "Zoumi",
+      "countryIso2": "MA",
+      "stateId": "MA-tanger_tetouan_al_hoceima",
+      "iata": null
+    }
+  ]
+}

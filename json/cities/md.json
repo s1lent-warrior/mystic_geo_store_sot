@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MD",
+  "cities": [
+    {
+      "id": "MD-anenii_noi_district-anenii_noi",
+      "name": "Anenii Noi",
+      "countryIso2": "MD",
+      "stateId": "MD-anenii_noi_district",
+      "iata": null
+    },
+    {
+      "id": "MD-basarabeasca_district-basarabeasca",
+      "name": "Basarabeasca",
+      "countryIso2": "MD",
+      "stateId": "MD-basarabeasca_district",
+      "iata": null
+    },
+    {
+      "id": "MD-bender_municipality-bender",
+      "name": "Bender",
+      "countryIso2": "MD",
+      "stateId": "MD-bender_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-singerei_district-bilicenii_vechi",
+      "name": "Bilicenii Vechi",
+      "countryIso2": "MD",
+      "stateId": "MD-singerei_district",
+      "iata": null
+    },
+    {
+      "id": "MD-singerei_district-biruinta",
+      "name": "Biruinţa",
+      "countryIso2": "MD",
+      "stateId": "MD-singerei_district",
+      "iata": null
+    },
+    {
+      "id": "MD-briceni_district-briceni",
+      "name": "Briceni",
+      "countryIso2": "MD",
+      "stateId": "MD-briceni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-donduseni_district-briceni",
+      "name": "Briceni",
+      "countryIso2": "MD",
+      "stateId": "MD-donduseni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-straseni_district-bucovat",
+      "name": "Bucovăţ",
+      "countryIso2": "MD",
+      "stateId": "MD-straseni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-gagauzia-bugeac",
+      "name": "Bugeac",
+      "countryIso2": "MD",
+      "stateId": "MD-gagauzia",
+      "iata": null
+    },
+    {
+      "id": "MD-balti_municipality-balti",
+      "name": "Bălţi",
+      "countryIso2": "MD",
+      "stateId": "MD-balti_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-cahul_district-cahul",
+      "name": "Cahul",
+      "countryIso2": "MD",
+      "stateId": "MD-cahul_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-camenca",
+      "name": "Camenca",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-cantemir_district-cantemir",
+      "name": "Cantemir",
+      "countryIso2": "MD",
+      "stateId": "MD-cantemir_district",
+      "iata": null
+    },
+    {
+      "id": "MD-gagauzia-ceadir_lunga",
+      "name": "Ceadîr-Lunga",
+      "countryIso2": "MD",
+      "stateId": "MD-gagauzia",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-chisinau",
+      "name": "Chisinau",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-causeni_district-chitcani",
+      "name": "Chiţcani",
+      "countryIso2": "MD",
+      "stateId": "MD-causeni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-cimislia_district-cimislia",
+      "name": "Cimişlia",
+      "countryIso2": "MD",
+      "stateId": "MD-cimislia_district",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-ciorescu",
+      "name": "Ciorescu",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-dubasari_district-cocieri",
+      "name": "Cocieri",
+      "countryIso2": "MD",
+      "stateId": "MD-dubasari_district",
+      "iata": null
+    },
+    {
+      "id": "MD-gagauzia-comrat",
+      "name": "Comrat",
+      "countryIso2": "MD",
+      "stateId": "MD-gagauzia",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-crasnoe",
+      "name": "Crasnoe",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-cricova",
+      "name": "Cricova",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-criuleni_district-criuleni",
+      "name": "Criuleni",
+      "countryIso2": "MD",
+      "stateId": "MD-criuleni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-calarasi_district-calarasi",
+      "name": "Călăraşi",
+      "countryIso2": "MD",
+      "stateId": "MD-calarasi_district",
+      "iata": null
+    },
+    {
+      "id": "MD-causeni_district-causeni",
+      "name": "Căuşeni",
+      "countryIso2": "MD",
+      "stateId": "MD-causeni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-hincesti_district-dancu",
+      "name": "Dancu",
+      "countryIso2": "MD",
+      "stateId": "MD-hincesti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-dnestrovsc",
+      "name": "Dnestrovsc",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-donduseni_district-donduseni",
+      "name": "Donduşeni",
+      "countryIso2": "MD",
+      "stateId": "MD-donduseni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-drochia_district-drochia",
+      "name": "Drochia",
+      "countryIso2": "MD",
+      "stateId": "MD-drochia_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-dubasari",
+      "name": "Dubăsari",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-edinet_district-edinet",
+      "name": "Edineţ",
+      "countryIso2": "MD",
+      "stateId": "MD-edinet_district",
+      "iata": null
+    },
+    {
+      "id": "MD-floresti_district-floresti",
+      "name": "Floreşti",
+      "countryIso2": "MD",
+      "stateId": "MD-floresti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-falesti_district-falesti",
+      "name": "Fălești",
+      "countryIso2": "MD",
+      "stateId": "MD-falesti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-floresti_district-ghindesti",
+      "name": "Ghindești",
+      "countryIso2": "MD",
+      "stateId": "MD-floresti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-cahul_district-giurgiulesti",
+      "name": "Giurgiuleşti",
+      "countryIso2": "MD",
+      "stateId": "MD-cahul_district",
+      "iata": null
+    },
+    {
+      "id": "MD-glodeni_district-glodeni",
+      "name": "Glodeni",
+      "countryIso2": "MD",
+      "stateId": "MD-glodeni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-hryhoriopol",
+      "name": "Hryhoriopol",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-hincesti_district-hincesti",
+      "name": "Hînceşti",
+      "countryIso2": "MD",
+      "stateId": "MD-hincesti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-ialoveni_district-ialoveni",
+      "name": "Ialoveni",
+      "countryIso2": "MD",
+      "stateId": "MD-ialoveni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-cantemir_district-iargara",
+      "name": "Iargara",
+      "countryIso2": "MD",
+      "stateId": "MD-cantemir_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-maiac",
+      "name": "Maiac",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-telenesti_district-mindresti",
+      "name": "Mîndreşti",
+      "countryIso2": "MD",
+      "stateId": "MD-telenesti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-floresti_district-marculesti",
+      "name": "Mărculeşti",
+      "countryIso2": "MD",
+      "stateId": "MD-floresti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-nisporeni_district-nisporeni",
+      "name": "Nisporeni",
+      "countryIso2": "MD",
+      "stateId": "MD-nisporeni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-ocnita_district-ocnita",
+      "name": "Ocniţa",
+      "countryIso2": "MD",
+      "stateId": "MD-ocnita_district",
+      "iata": null
+    },
+    {
+      "id": "MD-orhei_district-orhei",
+      "name": "Orhei",
+      "countryIso2": "MD",
+      "stateId": "MD-orhei_district",
+      "iata": null
+    },
+    {
+      "id": "MD-ocnita_district-otaci",
+      "name": "Otaci",
+      "countryIso2": "MD",
+      "stateId": "MD-ocnita_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-pervomaisc",
+      "name": "Pervomaisc",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-rezina_district-rezina",
+      "name": "Rezina",
+      "countryIso2": "MD",
+      "stateId": "MD-rezina_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-ribnita",
+      "name": "Rîbniţa",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-riscani_district-riscani",
+      "name": "Rîşcani",
+      "countryIso2": "MD",
+      "stateId": "MD-riscani_district",
+      "iata": null
+    },
+    {
+      "id": "MD-rezina_district-saharna",
+      "name": "Saharna",
+      "countryIso2": "MD",
+      "stateId": "MD-rezina_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-slobozia",
+      "name": "Slobozia",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-soroca_district-soroca",
+      "name": "Soroca",
+      "countryIso2": "MD",
+      "stateId": "MD-soroca_district",
+      "iata": null
+    },
+    {
+      "id": "MD-straseni_district-straseni",
+      "name": "Strășeni",
+      "countryIso2": "MD",
+      "stateId": "MD-straseni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-stauceni",
+      "name": "Stăuceni",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-singera",
+      "name": "Sîngera",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-singerei_district-singerei",
+      "name": "Sîngerei",
+      "countryIso2": "MD",
+      "stateId": "MD-singerei_district",
+      "iata": null
+    },
+    {
+      "id": "MD-taraclia_district-taraclia",
+      "name": "Taraclia",
+      "countryIso2": "MD",
+      "stateId": "MD-taraclia_district",
+      "iata": null
+    },
+    {
+      "id": "MD-telenesti_district-telenesti",
+      "name": "Teleneşti",
+      "countryIso2": "MD",
+      "stateId": "MD-telenesti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-tiraspol",
+      "name": "Tiraspol",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-transnistria_autonomous_territorial_unit-tiraspolul_nou",
+      "name": "Tiraspolul Nou",
+      "countryIso2": "MD",
+      "stateId": "MD-transnistria_autonomous_territorial_unit",
+      "iata": null
+    },
+    {
+      "id": "MD-taraclia_district-tvardita",
+      "name": "Tvardița",
+      "countryIso2": "MD",
+      "stateId": "MD-taraclia_district",
+      "iata": null
+    },
+    {
+      "id": "MD-ungheni_district-ungheni",
+      "name": "Ungheni",
+      "countryIso2": "MD",
+      "stateId": "MD-ungheni_district",
+      "iata": null
+    },
+    {
+      "id": "MD-dubasari_district-ustia",
+      "name": "Ustia",
+      "countryIso2": "MD",
+      "stateId": "MD-dubasari_district",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-vadul_lui_voda",
+      "name": "Vadul lui Vodă",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-anenii_noi_district-varnita",
+      "name": "Varniţa",
+      "countryIso2": "MD",
+      "stateId": "MD-anenii_noi_district",
+      "iata": null
+    },
+    {
+      "id": "MD-chisinau_municipality-vatra",
+      "name": "Vatra",
+      "countryIso2": "MD",
+      "stateId": "MD-chisinau_municipality",
+      "iata": null
+    },
+    {
+      "id": "MD-cantemir_district-visniovca",
+      "name": "Vişniovca",
+      "countryIso2": "MD",
+      "stateId": "MD-cantemir_district",
+      "iata": null
+    },
+    {
+      "id": "MD-gagauzia-vulcanesti",
+      "name": "Vulcăneşti",
+      "countryIso2": "MD",
+      "stateId": "MD-gagauzia",
+      "iata": null
+    },
+    {
+      "id": "MD-soldanesti_district-soldanesti",
+      "name": "Şoldăneşti",
+      "countryIso2": "MD",
+      "stateId": "MD-soldanesti_district",
+      "iata": null
+    },
+    {
+      "id": "MD-stefan_voda_district-stefan_voda",
+      "name": "Ştefan Vodă",
+      "countryIso2": "MD",
+      "stateId": "MD-stefan_voda_district",
+      "iata": null
+    }
+  ]
+}

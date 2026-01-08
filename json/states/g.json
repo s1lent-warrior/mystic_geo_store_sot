@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "bucket": "G",
+  "states": [
+    {
+      "id": "DE-baden_wurttemberg",
+      "name": "Baden-Württemberg",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-bavaria",
+      "name": "Bavaria",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-berlin",
+      "name": "Berlin",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-brandenburg",
+      "name": "Brandenburg",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-bremen",
+      "name": "Bremen",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-hamburg",
+      "name": "Hamburg",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-hesse",
+      "name": "Hesse",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-lower_saxony",
+      "name": "Lower Saxony",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-mecklenburg_vorpommern",
+      "name": "Mecklenburg-Vorpommern",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-north_rhine_westphalia",
+      "name": "North Rhine-Westphalia",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-rhineland_palatinate",
+      "name": "Rhineland-Palatinate",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-saarland",
+      "name": "Saarland",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-saxony",
+      "name": "Saxony",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-saxony_anhalt",
+      "name": "Saxony-Anhalt",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-schleswig_holstein",
+      "name": "Schleswig-Holstein",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "DE-thuringia",
+      "name": "Thuringia",
+      "countryIso2": "DE"
+    },
+    {
+      "id": "GA-estuaire_province",
+      "name": "Estuaire Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-haut_ogooue_province",
+      "name": "Haut-Ogooué Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-moyen_ogooue_province",
+      "name": "Moyen-Ogooué Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-ngounie_province",
+      "name": "Ngounié Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-nyanga_province",
+      "name": "Nyanga Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-ogooue_ivindo_province",
+      "name": "Ogooué-Ivindo Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-ogooue_lolo_province",
+      "name": "Ogooué-Lolo Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-ogooue_maritime_province",
+      "name": "Ogooué-Maritime Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GA-woleu_ntem_province",
+      "name": "Woleu-Ntem Province",
+      "countryIso2": "GA"
+    },
+    {
+      "id": "GD-carriacou_and_petite_martinique",
+      "name": "Carriacou and Petite Martinique",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GD-saint_andrew_parish",
+      "name": "Saint Andrew Parish",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GD-saint_david_parish",
+      "name": "Saint David Parish",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GD-saint_george_parish",
+      "name": "Saint George Parish",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GD-saint_john_parish",
+      "name": "Saint John Parish",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GD-saint_mark_parish",
+      "name": "Saint Mark Parish",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GD-saint_patrick_parish",
+      "name": "Saint Patrick Parish",
+      "countryIso2": "GD"
+    },
+    {
+      "id": "GE-adjara",
+      "name": "Adjara",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia",
+      "name": "Autonomous Republic of Abkhazia",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-guria",
+      "name": "Guria",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-imereti",
+      "name": "Imereti",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-kakheti",
+      "name": "Kakheti",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-khelvachauri_municipality",
+      "name": "Khelvachauri Municipality",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-kvemo_kartli",
+      "name": "Kvemo Kartli",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-mtskheta_mtianeti",
+      "name": "Mtskheta-Mtianeti",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-racha_lechkhumi_and_kvemo_svaneti",
+      "name": "Racha-Lechkhumi and Kvemo Svaneti",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti",
+      "name": "Samegrelo-Zemo Svaneti",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-samtskhe_javakheti",
+      "name": "Samtskhe-Javakheti",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-senaki_municipality",
+      "name": "Senaki Municipality",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-shida_kartli",
+      "name": "Shida Kartli",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GE-tbilisi",
+      "name": "Tbilisi",
+      "countryIso2": "GE"
+    },
+    {
+      "id": "GH-ashanti_region",
+      "name": "Ashanti Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-brong_ahafo_region",
+      "name": "Brong-Ahafo Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-central_region",
+      "name": "Central Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-eastern_region",
+      "name": "Eastern Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-greater_accra_region",
+      "name": "Greater Accra Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-northern_region",
+      "name": "Northern Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-upper_east_region",
+      "name": "Upper East Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-upper_west_region",
+      "name": "Upper West Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-volta_region",
+      "name": "Volta Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GH-western_region",
+      "name": "Western Region",
+      "countryIso2": "GH"
+    },
+    {
+      "id": "GM-banjul",
+      "name": "Banjul",
+      "countryIso2": "GM"
+    },
+    {
+      "id": "GM-central_river_division",
+      "name": "Central River Division",
+      "countryIso2": "GM"
+    },
+    {
+      "id": "GM-lower_river_division",
+      "name": "Lower River Division",
+      "countryIso2": "GM"
+    },
+    {
+      "id": "GM-north_bank_division",
+      "name": "North Bank Division",
+      "countryIso2": "GM"
+    },
+    {
+      "id": "GM-upper_river_division",
+      "name": "Upper River Division",
+      "countryIso2": "GM"
+    },
+    {
+      "id": "GM-west_coast_division",
+      "name": "West Coast Division",
+      "countryIso2": "GM"
+    },
+    {
+      "id": "GN-beyla_prefecture",
+      "name": "Beyla Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-boffa_prefecture",
+      "name": "Boffa Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-boke_prefecture",
+      "name": "Boké Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-boke_region",
+      "name": "Boké Region",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-conakry",
+      "name": "Conakry",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-coyah_prefecture",
+      "name": "Coyah Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-dabola_prefecture",
+      "name": "Dabola Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-dalaba_prefecture",
+      "name": "Dalaba Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-dinguiraye_prefecture",
+      "name": "Dinguiraye Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-dubreka_prefecture",
+      "name": "Dubréka Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-faranah_prefecture",
+      "name": "Faranah Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-forecariah_prefecture",
+      "name": "Forécariah Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-fria_prefecture",
+      "name": "Fria Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-gaoual_prefecture",
+      "name": "Gaoual Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-gueckedou_prefecture",
+      "name": "Guéckédou Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kankan_prefecture",
+      "name": "Kankan Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kankan_region",
+      "name": "Kankan Region",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kindia_prefecture",
+      "name": "Kindia Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kindia_region",
+      "name": "Kindia Region",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kissidougou_prefecture",
+      "name": "Kissidougou Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-koubia_prefecture",
+      "name": "Koubia Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-koundara_prefecture",
+      "name": "Koundara Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kouroussa_prefecture",
+      "name": "Kouroussa Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-kerouane_prefecture",
+      "name": "Kérouané Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-labe_prefecture",
+      "name": "Labé Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-labe_region",
+      "name": "Labé Region",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-lola_prefecture",
+      "name": "Lola Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-lelouma_prefecture",
+      "name": "Lélouma Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-macenta_prefecture",
+      "name": "Macenta Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-mali_prefecture",
+      "name": "Mali Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-mamou_prefecture",
+      "name": "Mamou Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-mamou_region",
+      "name": "Mamou Region",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-mandiana_prefecture",
+      "name": "Mandiana Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-nzerekore_prefecture",
+      "name": "Nzérékoré Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-nzerekore_region",
+      "name": "Nzérékoré Region",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-pita_prefecture",
+      "name": "Pita Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-siguiri_prefecture",
+      "name": "Siguiri Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-tougue_prefecture",
+      "name": "Tougué Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-telimele_prefecture",
+      "name": "Télimélé Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GN-yomou_prefecture",
+      "name": "Yomou Prefecture",
+      "countryIso2": "GN"
+    },
+    {
+      "id": "GR-achaea_regional_unit",
+      "name": "Achaea Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-aetolia_acarnania_regional_unit",
+      "name": "Aetolia-Acarnania Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-arcadia_prefecture",
+      "name": "Arcadia Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-argolis_regional_unit",
+      "name": "Argolis Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-attica_region",
+      "name": "Attica Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-boeotia_regional_unit",
+      "name": "Boeotia Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-central_greece_region",
+      "name": "Central Greece Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-central_macedonia",
+      "name": "Central Macedonia",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-chania_regional_unit",
+      "name": "Chania Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-corfu_prefecture",
+      "name": "Corfu Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-corinthia_regional_unit",
+      "name": "Corinthia Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-crete_region",
+      "name": "Crete Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-drama_regional_unit",
+      "name": "Drama Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-east_attica_regional_unit",
+      "name": "East Attica Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-east_macedonia_and_thrace",
+      "name": "East Macedonia and Thrace",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-epirus_region",
+      "name": "Epirus Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-euboea",
+      "name": "Euboea",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-grevena_prefecture",
+      "name": "Grevena Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-imathia_regional_unit",
+      "name": "Imathia Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-ioannina_regional_unit",
+      "name": "Ioannina Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-ionian_islands_region",
+      "name": "Ionian Islands Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-karditsa_regional_unit",
+      "name": "Karditsa Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-kastoria_regional_unit",
+      "name": "Kastoria Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-kefalonia_prefecture",
+      "name": "Kefalonia Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-kilkis_regional_unit",
+      "name": "Kilkis Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-kozani_prefecture",
+      "name": "Kozani Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-laconia",
+      "name": "Laconia",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-larissa_prefecture",
+      "name": "Larissa Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-lefkada_regional_unit",
+      "name": "Lefkada Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-pella_regional_unit",
+      "name": "Pella Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-peloponnese_region",
+      "name": "Peloponnese Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-phthiotis_prefecture",
+      "name": "Phthiotis Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-preveza_prefecture",
+      "name": "Preveza Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-serres_prefecture",
+      "name": "Serres Prefecture",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-south_aegean",
+      "name": "South Aegean",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-thessaloniki_regional_unit",
+      "name": "Thessaloniki Regional Unit",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-west_greece_region",
+      "name": "West Greece Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GR-west_macedonia_region",
+      "name": "West Macedonia Region",
+      "countryIso2": "GR"
+    },
+    {
+      "id": "GT-alta_verapaz_department",
+      "name": "Alta Verapaz Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-baja_verapaz_department",
+      "name": "Baja Verapaz Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-chimaltenango_department",
+      "name": "Chimaltenango Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-chiquimula_department",
+      "name": "Chiquimula Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-el_progreso_department",
+      "name": "El Progreso Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-escuintla_department",
+      "name": "Escuintla Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-guatemala_department",
+      "name": "Guatemala Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-huehuetenango_department",
+      "name": "Huehuetenango Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-izabal_department",
+      "name": "Izabal Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-jalapa_department",
+      "name": "Jalapa Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-jutiapa_department",
+      "name": "Jutiapa Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-peten_department",
+      "name": "Petén Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-quetzaltenango_department",
+      "name": "Quetzaltenango Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-quiche_department",
+      "name": "Quiché Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-retalhuleu_department",
+      "name": "Retalhuleu Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-sacatepequez_department",
+      "name": "Sacatepéquez Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-san_marcos_department",
+      "name": "San Marcos Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-santa_rosa_department",
+      "name": "Santa Rosa Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-solola_department",
+      "name": "Sololá Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-suchitepequez_department",
+      "name": "Suchitepéquez Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GT-totonicapan_department",
+      "name": "Totonicapán Department",
+      "countryIso2": "GT"
+    },
+    {
+      "id": "GW-bafata",
+      "name": "Bafatá",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-biombo_region",
+      "name": "Biombo Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-bolama_region",
+      "name": "Bolama Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-cacheu_region",
+      "name": "Cacheu Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-gabu_region",
+      "name": "Gabú Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-leste_province",
+      "name": "Leste Province",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-norte_province",
+      "name": "Norte Province",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-oio_region",
+      "name": "Oio Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-quinara_region",
+      "name": "Quinara Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-sul_province",
+      "name": "Sul Province",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GW-tombali_region",
+      "name": "Tombali Region",
+      "countryIso2": "GW"
+    },
+    {
+      "id": "GY-barima_waini",
+      "name": "Barima-Waini",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-cuyuni_mazaruni",
+      "name": "Cuyuni-Mazaruni",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-demerara_mahaica",
+      "name": "Demerara-Mahaica",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-east_berbice_corentyne",
+      "name": "East Berbice-Corentyne",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-essequibo_islands_west_demerara",
+      "name": "Essequibo Islands-West Demerara",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-mahaica_berbice",
+      "name": "Mahaica-Berbice",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-pomeroon_supenaam",
+      "name": "Pomeroon-Supenaam",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-potaro_siparuni",
+      "name": "Potaro-Siparuni",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-upper_demerara_berbice",
+      "name": "Upper Demerara-Berbice",
+      "countryIso2": "GY"
+    },
+    {
+      "id": "GY-upper_takutu_upper_essequibo",
+      "name": "Upper Takutu-Upper Essequibo",
+      "countryIso2": "GY"
+    }
+  ]
+}

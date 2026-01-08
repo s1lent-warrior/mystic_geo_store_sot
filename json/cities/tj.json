@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TJ",
+  "cities": [
+    {
+      "id": "TJ-khatlon_province-abdurahmoni_jomi",
+      "name": "Abdurahmoni Jomí",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-adrasmon",
+      "name": "Adrasmon",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-ayni",
+      "name": "Ayní",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-boshchorbogh",
+      "name": "Boshchorbogh",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-buston",
+      "name": "Bŭston",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-bustonqal_a",
+      "name": "Bŭstonqal’a",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-chkalov",
+      "name": "Chkalov",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-chubek",
+      "name": "Chubek",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-danghara",
+      "name": "Danghara",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-darband",
+      "name": "Darband",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-dusti",
+      "name": "Dŭstí",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-farkhor",
+      "name": "Farkhor",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-ghafurov",
+      "name": "Ghafurov",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-gharavuti",
+      "name": "Gharavŭtí",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-hisor",
+      "name": "Hisor",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-isfara",
+      "name": "Isfara",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-gorno_badakhshan_autonomous_province-ishqoshim",
+      "name": "Ishqoshim",
+      "countryIso2": "TJ",
+      "stateId": "TJ-gorno_badakhshan_autonomous_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-istaravshan",
+      "name": "Istaravshan",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-jilikul",
+      "name": "Jilikŭl",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-karakenja",
+      "name": "Karakenja",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-khodzha_maston",
+      "name": "Khodzha-Maston",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-gorno_badakhshan_autonomous_province-khorugh",
+      "name": "Khorugh",
+      "countryIso2": "TJ",
+      "stateId": "TJ-gorno_badakhshan_autonomous_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-khujand",
+      "name": "Khŭjand",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-kim",
+      "name": "Kim",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-kirov",
+      "name": "Kirov",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-kolkhozobod",
+      "name": "Kolkhozobod",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-konibodom",
+      "name": "Konibodom",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-konsoy",
+      "name": "Konsoy",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-kulob",
+      "name": "Kŭlob",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-moskovskiy",
+      "name": "Moskovskiy",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-gorno_badakhshan_autonomous_province-murghob",
+      "name": "Murghob",
+      "countryIso2": "TJ",
+      "stateId": "TJ-gorno_badakhshan_autonomous_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-mu_minobod",
+      "name": "Mŭ’minobod",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-neftobod",
+      "name": "Neftobod",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-nohiyai_kolkhozobod",
+      "name": "Nohiyai Kolkhozobod",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-nohiyai_konibodom",
+      "name": "Nohiyai Konibodom",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-nohiyai_panj",
+      "name": "Nohiyai Panj",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-gorno_badakhshan_autonomous_province-nohiyai_shughnon",
+      "name": "Nohiyai Shughnon",
+      "countryIso2": "TJ",
+      "stateId": "TJ-gorno_badakhshan_autonomous_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-nohiyai_vakhsh",
+      "name": "Nohiyai Vakhsh",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-norak",
+      "name": "Norak",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-nov",
+      "name": "Nov",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-novobod",
+      "name": "Novobod",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-obigarm",
+      "name": "Obigarm",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-oltintopkan",
+      "name": "Oltintopkan",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-orzu",
+      "name": "Orzu",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-pakhtakoron",
+      "name": "Pakhtakoron",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-palos",
+      "name": "Palos",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-panj",
+      "name": "Panj",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-panjakent",
+      "name": "Panjakent",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-proletar",
+      "name": "Proletar",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-quruqsoy",
+      "name": "Quruqsoy",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-qurghonteppa",
+      "name": "Qŭrghonteppa",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-rasht",
+      "name": "Rasht",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-roghun",
+      "name": "Roghun",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-shahrinav",
+      "name": "Shahrinav",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-shahritus",
+      "name": "Shahritus",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-shaydon",
+      "name": "Shaydon",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-shurob",
+      "name": "Shŭrob",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-sovet",
+      "name": "Sovet",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-taboshar",
+      "name": "Taboshar",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-tagob",
+      "name": "Tagob",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-tartiki",
+      "name": "Tartiki",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-tursunzoda",
+      "name": "Tursunzoda",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-vahdat",
+      "name": "Vahdat",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-vahdat_district",
+      "name": "Vahdat District",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-vakhsh",
+      "name": "Vakhsh",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-varzob",
+      "name": "Varzob",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-districts_of_republican_subordination-varzob_district",
+      "name": "Varzob District",
+      "countryIso2": "TJ",
+      "stateId": "TJ-districts_of_republican_subordination",
+      "iata": null
+    },
+    {
+      "id": "TJ-sughd_province-vorukh",
+      "name": "Vorukh",
+      "countryIso2": "TJ",
+      "stateId": "TJ-sughd_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-vose",
+      "name": "Vose’",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    },
+    {
+      "id": "TJ-khatlon_province-yovon",
+      "name": "Yovon",
+      "countryIso2": "TJ",
+      "stateId": "TJ-khatlon_province",
+      "iata": null
+    }
+  ]
+}

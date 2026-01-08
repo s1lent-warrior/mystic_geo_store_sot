@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ZM",
+  "cities": [
+    {
+      "id": "ZM-eastern_province-chadiza",
+      "name": "Chadiza",
+      "countryIso2": "ZM",
+      "stateId": "ZM-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-muchinga_province-chama",
+      "name": "Chama",
+      "countryIso2": "ZM",
+      "stateId": "ZM-muchinga_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-chambishi",
+      "name": "Chambishi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-chibombo",
+      "name": "Chibombo",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-chibombo_district",
+      "name": "Chibombo District",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-chililabombwe",
+      "name": "Chililabombwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-chingola",
+      "name": "Chingola",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-chingola_district",
+      "name": "Chingola District",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-muchinga_province-chinsali",
+      "name": "Chinsali",
+      "countryIso2": "ZM",
+      "stateId": "ZM-muchinga_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-eastern_province-chipata",
+      "name": "Chipata",
+      "countryIso2": "ZM",
+      "stateId": "ZM-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-choma",
+      "name": "Choma",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-lusaka_province-chongwe",
+      "name": "Chongwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-lusaka_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-gwembe",
+      "name": "Gwembe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-muchinga_province-isoka",
+      "name": "Isoka",
+      "countryIso2": "ZM",
+      "stateId": "ZM-muchinga_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-itezhi_tezhi_district",
+      "name": "Itezhi-Tezhi District",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-kabompo",
+      "name": "Kabompo",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-kabwe",
+      "name": "Kabwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-lusaka_province-kafue",
+      "name": "Kafue",
+      "countryIso2": "ZM",
+      "stateId": "ZM-lusaka_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-kalabo",
+      "name": "Kalabo",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-kalengwa",
+      "name": "Kalengwa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-kalulushi",
+      "name": "Kalulushi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-kansanshi",
+      "name": "Kansanshi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-kaoma",
+      "name": "Kaoma",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-kapiri_mposhi",
+      "name": "Kapiri Mposhi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-kaputa",
+      "name": "Kaputa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-kasama",
+      "name": "Kasama",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-kasempa",
+      "name": "Kasempa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-kataba",
+      "name": "Kataba",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-luapula_province-kawambwa",
+      "name": "Kawambwa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-luapula_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-kitwe",
+      "name": "Kitwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-limulunga",
+      "name": "Limulunga",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-livingstone",
+      "name": "Livingstone",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-lusaka_province-luangwa",
+      "name": "Luangwa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-lusaka_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-luanshya",
+      "name": "Luanshya",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-lukulu",
+      "name": "Lukulu",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-eastern_province-lundazi",
+      "name": "Lundazi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-lusaka_province-lusaka",
+      "name": "Lusaka",
+      "countryIso2": "ZM",
+      "stateId": "ZM-lusaka_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-luwingu",
+      "name": "Luwingu",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-maamba",
+      "name": "Maamba",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-luapula_province-mansa",
+      "name": "Mansa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-luapula_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-mazabuka",
+      "name": "Mazabuka",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-mbala",
+      "name": "Mbala",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-mkushi",
+      "name": "Mkushi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-mongu",
+      "name": "Mongu",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-monze",
+      "name": "Monze",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-muchinga_province-mpika",
+      "name": "Mpika",
+      "countryIso2": "ZM",
+      "stateId": "ZM-muchinga_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-mpongwe",
+      "name": "Mpongwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-mporokoso",
+      "name": "Mporokoso",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-mpulungu",
+      "name": "Mpulungu",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-mufulira",
+      "name": "Mufulira",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-mufumbwe",
+      "name": "Mufumbwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-mumbwa",
+      "name": "Mumbwa",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northern_province-mungwi",
+      "name": "Mungwi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-luapula_province-mwense",
+      "name": "Mwense",
+      "countryIso2": "ZM",
+      "stateId": "ZM-luapula_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-mwinilunga",
+      "name": "Mwinilunga",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-nakambala",
+      "name": "Nakambala",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-muchinga_province-nakonde",
+      "name": "Nakonde",
+      "countryIso2": "ZM",
+      "stateId": "ZM-muchinga_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-namwala",
+      "name": "Namwala",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-luapula_province-nchelenge",
+      "name": "Nchelenge",
+      "countryIso2": "ZM",
+      "stateId": "ZM-luapula_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-copperbelt_province-ndola",
+      "name": "Ndola",
+      "countryIso2": "ZM",
+      "stateId": "ZM-copperbelt_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-eastern_province-nyimba",
+      "name": "Nyimba",
+      "countryIso2": "ZM",
+      "stateId": "ZM-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-eastern_province-petauke",
+      "name": "Petauke",
+      "countryIso2": "ZM",
+      "stateId": "ZM-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-luapula_province-samfya",
+      "name": "Samfya",
+      "countryIso2": "ZM",
+      "stateId": "ZM-luapula_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-senanga",
+      "name": "Senanga",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-central_province-serenje",
+      "name": "Serenje",
+      "countryIso2": "ZM",
+      "stateId": "ZM-central_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-western_province-sesheke",
+      "name": "Sesheke",
+      "countryIso2": "ZM",
+      "stateId": "ZM-western_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-siavonga",
+      "name": "Siavonga",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-siavonga_district",
+      "name": "Siavonga District",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-southern_province-sinazongwe",
+      "name": "Sinazongwe",
+      "countryIso2": "ZM",
+      "stateId": "ZM-southern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-solwezi",
+      "name": "Solwezi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    },
+    {
+      "id": "ZM-northwestern_province-zambezi",
+      "name": "Zambezi",
+      "countryIso2": "ZM",
+      "stateId": "ZM-northwestern_province",
+      "iata": null
+    }
+  ]
+}

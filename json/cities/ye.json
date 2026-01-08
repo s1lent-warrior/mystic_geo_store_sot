@@ -1,0 +1,2471 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "YE",
+  "cities": [
+    {
+      "id": "YE-hajjah_governorate-abs",
+      "name": "Abs",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-ad_dahi",
+      "name": "Ad Dahi",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ad_dis",
+      "name": "Ad Dis",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-ad_durayhimi",
+      "name": "Ad Durayhimi",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ad_dis_ash_sharqiyah",
+      "name": "Ad Dīs ash Sharqīyah",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-aden",
+      "name": "Aden",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-adh_dhlia_ah",
+      "name": "Adh Dhlia'ah",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-aflah_al_yaman",
+      "name": "Aflah Al Yaman",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-aflah_ash_shawm",
+      "name": "Aflah Ash Shawm",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-ahwar",
+      "name": "Ahwar",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-ain",
+      "name": "Ain",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_hawtah",
+      "name": "Al  Hawtah",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-al_a_rsh",
+      "name": "Al A'rsh",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-al_abdiyah",
+      "name": "Al Abdiyah",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-al_abr",
+      "name": "Al Abr",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-al_ashah",
+      "name": "Al Ashah",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-al_bayda",
+      "name": "Al Bayda",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-al_bayda_city",
+      "name": "Al Bayda City",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-al_bayda",
+      "name": "Al Bayḑā’",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-al_buraiqeh",
+      "name": "Al Buraiqeh",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-al_dhaher",
+      "name": "Al Dhaher",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-al_dhihar",
+      "name": "Al Dhihar",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_garrahi",
+      "name": "Al Garrahi",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-al_ghaydah",
+      "name": "Al Ghaydah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_ghayl",
+      "name": "Al Ghayl",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-al_ghayzah",
+      "name": "Al Ghayz̧ah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_had",
+      "name": "Al Had",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-al_hada",
+      "name": "Al Hada",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_hajjaylah",
+      "name": "Al Hajjaylah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_hali",
+      "name": "Al Hali",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-al_hashwah",
+      "name": "Al Hashwah",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_hawak",
+      "name": "Al Hawak",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-al_haymah_ad_dakhiliyah",
+      "name": "Al Haymah Ad Dakhiliyah",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-al_haymah_al_kharijiyah",
+      "name": "Al Haymah Al Kharijiyah",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_hazm",
+      "name": "Al Hazm",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_humaydat",
+      "name": "Al Humaydat",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-al_husn",
+      "name": "Al Husn",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-raymah_governorate-al_jabin",
+      "name": "Al Jabin",
+      "countryIso2": "YE",
+      "stateId": "YE-raymah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-raymah_governorate-al_jafariyah",
+      "name": "Al Jafariyah",
+      "countryIso2": "YE",
+      "stateId": "YE-raymah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-al_jamimah",
+      "name": "Al Jamimah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-al_jubah",
+      "name": "Al Jubah",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-al_khabt",
+      "name": "Al Khabt",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_khalq",
+      "name": "Al Khalq",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-al_khaniq",
+      "name": "Al Khāniq",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_ma_afer",
+      "name": "Al Ma'afer",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-al_madan",
+      "name": "Al Madan",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_madaribah_wa_al_arah",
+      "name": "Al Madaribah Wa Al Arah",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_maflahy",
+      "name": "Al Maflahy",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-al_maghrabah",
+      "name": "Al Maghrabah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-al_mahabishah",
+      "name": "Al Mahabishah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-al_mahfad",
+      "name": "Al Mahfad",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-al_mahwait",
+      "name": "Al Mahwait",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-al_makhadir",
+      "name": "Al Makhādir",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-al_malagim",
+      "name": "Al Malagim",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-al_manar",
+      "name": "Al Manar",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-al_mansura",
+      "name": "Al Mansura",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_mansuriyah",
+      "name": "Al Mansuriyah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_maqatirah",
+      "name": "Al Maqatirah",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_marawi_ah",
+      "name": "Al Marawi'ah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-al_mashannah",
+      "name": "Al Mashannah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-al_masilah",
+      "name": "Al Masilah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_maslub",
+      "name": "Al Maslub",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_matammah",
+      "name": "Al Matammah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_maton",
+      "name": "Al Maton",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_mawasit",
+      "name": "Al Mawasit",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-al_mahwit",
+      "name": "Al Maḩwīt",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-al_miftah",
+      "name": "Al Miftah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_mighlaf",
+      "name": "Al Mighlaf",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_milah",
+      "name": "Al Milah",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_mina",
+      "name": "Al Mina",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_misrakh",
+      "name": "Al Misrakh",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-al_mualla",
+      "name": "Al Mualla",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_mudhaffar",
+      "name": "Al Mudhaffar",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-al_mukalla",
+      "name": "Al Mukalla",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-al_mukalla_city",
+      "name": "Al Mukalla City",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_mukha",
+      "name": "Al Mukhā’",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_munirah",
+      "name": "Al Munirah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_musaymir",
+      "name": "Al Musaymir",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_musaymir",
+      "name": "Al Musaymīr",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_qabbaytah",
+      "name": "Al Qabbaytah",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-al_qaf",
+      "name": "Al Qaf",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-al_qaflah",
+      "name": "Al Qaflah",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-al_qafr",
+      "name": "Al Qafr",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_qahirah",
+      "name": "Al Qahirah",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_qanawis",
+      "name": "Al Qanawis",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-al_qatn",
+      "name": "Al Qatn",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-al_quraishyah",
+      "name": "Al Quraishyah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-al_talh",
+      "name": "Al Talh",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-al_wade_a",
+      "name": "Al Wade'a",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-al_wazi_iyah",
+      "name": "Al Wazi'iyah",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-al_habilayn",
+      "name": "Al Ḩabīlayn",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-al_hamdi",
+      "name": "Al Ḩamdī",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_hazm",
+      "name": "Al Ḩazm",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-al_hudaydah",
+      "name": "Al Ḩudaydah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-al_inan",
+      "name": "Al ‘Inān",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-al_udayn",
+      "name": "Al ‘Udayn",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-al_aqir",
+      "name": "Al ‘Āqir",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-al_khasha_upper",
+      "name": "AL-khashā upper",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-al_medy_village",
+      "name": "Al-Medy Village, قرية المدي",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-alluheyah",
+      "name": "Alluheyah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-amd",
+      "name": "Amd",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-an_nadirah",
+      "name": "An Nādirah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-ar_radmah",
+      "name": "Ar Radmah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-ar_rawdah",
+      "name": "Ar Rawdah",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ar_raydah_wa_qusayar",
+      "name": "Ar Raydah Wa Qusayar",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-ar_rujum",
+      "name": "Ar Rujum",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-ar_ryashyyah",
+      "name": "Ar Ryashyyah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-arhab",
+      "name": "Arhab",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-arma",
+      "name": "Arma",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-as_sabrah",
+      "name": "As Sabrah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-as_saddah",
+      "name": "As Saddah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-as_safra",
+      "name": "As Safra",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-as_said",
+      "name": "As Said",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-raymah_governorate-as_salafiyah",
+      "name": "As Salafiyah",
+      "countryIso2": "YE",
+      "stateId": "YE-raymah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-as_salif",
+      "name": "As Salif",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-as_sawadiyah",
+      "name": "As Sawadiyah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-as_sawd",
+      "name": "As Sawd",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-as_sawm",
+      "name": "As Sawm",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-as_sawma_ah",
+      "name": "As Sawma'ah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-as_sayyani",
+      "name": "As Sayyani",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-as_silw",
+      "name": "As Silw",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-as_sudah",
+      "name": "As Sudah",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-as_sukhnah",
+      "name": "As Sukhnah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-ash_sha_ir",
+      "name": "Ash Sha'ir",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-ash_shaghadirah",
+      "name": "Ash Shaghadirah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-ash_shahil",
+      "name": "Ash Shahil",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-ash_shaikh_outhman",
+      "name": "Ash Shaikh Outhman",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-ash_shamayatayn",
+      "name": "Ash Shamayatayn",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-ash_sharafayn",
+      "name": "Ash Sharafayn",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-ash_shawati",
+      "name": "Ash Shawātī",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ash_shihr",
+      "name": "Ash Shihr",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ash_shihr",
+      "name": "Ash Shiḩr",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-aslem",
+      "name": "Aslem",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-at_taffah",
+      "name": "At Taffah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-at_tahaluf",
+      "name": "At Taḩāluf",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-at_ta_izziyah",
+      "name": "At Ta‘izzīyah",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-at_tuhayat",
+      "name": "At Tuhayat",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-ataq",
+      "name": "Ataq",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-attawahi",
+      "name": "Attawahi",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-attyal",
+      "name": "Attyal",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-az_zahir",
+      "name": "Az Zahir",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-az_zahir",
+      "name": "Az Zahir",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-az_zaydiyah",
+      "name": "Az Zaydīyah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-az_zuhrah",
+      "name": "Az Zuhrah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-as_salif",
+      "name": "Aş Şalīf",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-at_tawilah",
+      "name": "Aţ Ţawīlah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-ahwar",
+      "name": "Aḩwar",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-ba_dan",
+      "name": "Ba'dan",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-bakil_al_mir",
+      "name": "Bakil Al Mir",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-bani_al_awam",
+      "name": "Bani Al Awam",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-bani_dhabyan",
+      "name": "Bani Dhabyan",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-bani_hushaysh",
+      "name": "Bani Hushaysh",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-bani_matar",
+      "name": "Bani Matar",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-bani_qa_is",
+      "name": "Bani Qa'is",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-bani_sa_d",
+      "name": "Bani Sa'd",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-bani_suraim",
+      "name": "Bani Suraim",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-bani_al_awwam",
+      "name": "Banī al ‘Awwām",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-baqim",
+      "name": "Baqim",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-bart_al_anan",
+      "name": "Barţ al ‘Anān",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-bayhan",
+      "name": "Bayhan",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-bayt_al_faqih",
+      "name": "Bayt al Faqīh",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-bidbadah",
+      "name": "Bidbadah",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-bilad_ar_rus",
+      "name": "Bilad Ar Rus",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-raymah_governorate-bilad_at_ta_am",
+      "name": "Bilad At Ta'am",
+      "countryIso2": "YE",
+      "stateId": "YE-raymah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-brom_mayfa",
+      "name": "Brom Mayfa",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-bura",
+      "name": "Bura",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-bajil",
+      "name": "Bājil",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-craiter",
+      "name": "Craiter",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-adan_governorate-dar_sad",
+      "name": "Dar Sad",
+      "countryIso2": "YE",
+      "stateId": "YE-adan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-daw_an",
+      "name": "Daw'an",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-dawran_aness",
+      "name": "Dawran Aness",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-dhamar",
+      "name": "Dhamār",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-dhar",
+      "name": "Dhar",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-dhi_bin",
+      "name": "Dhi Bin",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-dhi_na_im",
+      "name": "Dhi Na'im",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-dhubab",
+      "name": "Dhubab",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-dhi_as_sufal",
+      "name": "Dhī as Sufāl",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-dimnat_khadir",
+      "name": "Dimnat Khadir",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-far_al_udayn",
+      "name": "Far Al Udayn",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-ghamr",
+      "name": "Ghamr",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ghayl_ba_wazir",
+      "name": "Ghayl Ba Wazir",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-ghayl_bin_yamin",
+      "name": "Ghayl Bin Yamin",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-habban",
+      "name": "Habban",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-habil_jabr",
+      "name": "Habil Jabr",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-habur_zulaymah",
+      "name": "Habur Zulaymah",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-socotra_governorate-hadibu",
+      "name": "Hadibu",
+      "countryIso2": "YE",
+      "stateId": "YE-socotra_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-hagr_as_sai_ar",
+      "name": "Hagr As Sai'ar",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-hajjah",
+      "name": "Hajjah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-hajr",
+      "name": "Hajr",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-halimayn",
+      "name": "Halimayn",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-hamdan",
+      "name": "Hamdān",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-harad_district",
+      "name": "Harad District",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-harf_sufyan",
+      "name": "Harf Sufyan",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-harib_al_qaramish",
+      "name": "Harib Al Qaramish",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-hat",
+      "name": "Hat",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-hatib",
+      "name": "Hatib",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-hawf",
+      "name": "Hawf",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-haydan",
+      "name": "Haydan",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-hayfan",
+      "name": "Hayfan",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-hayran",
+      "name": "Hayran",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-hays",
+      "name": "Hays",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-hazm_al_udayn",
+      "name": "Hazm Al Udayn",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-socotra_governorate-hidaybu",
+      "name": "Hidaybu",
+      "countryIso2": "YE",
+      "stateId": "YE-socotra_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-hooth",
+      "name": "Hooth",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-hubaysh",
+      "name": "Hubaysh",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-hufash",
+      "name": "Hufash",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-huraidhah",
+      "name": "Huraidhah",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-huswain",
+      "name": "Huswain",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-ibb",
+      "name": "Ibb",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-iyal_surayh",
+      "name": "Iyal Surayh",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-jabal_ash_sharq",
+      "name": "Jabal Ash sharq",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-jabal_habashy",
+      "name": "Jabal Habashy",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-jabal_iyal_yazid",
+      "name": "Jabal Iyal Yazid",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-jabal_murad",
+      "name": "Jabal Murad",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-jabal_ra_s",
+      "name": "Jabal Ra's",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-jahran",
+      "name": "Jahran",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-jardan",
+      "name": "Jardan",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-jawf_al_maqbabah",
+      "name": "Jawf al Maqbābah",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-jayshan",
+      "name": "Jayshan",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-jiblah",
+      "name": "Jiblah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-jihanah",
+      "name": "Jihanah",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-kamaran",
+      "name": "Kamaran",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-khabb_wa_ash_sha_af",
+      "name": "Khabb wa ash Sha'af",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-khamir",
+      "name": "Khamir",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-khanfir",
+      "name": "Khanfir",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-kharab_al_marashi",
+      "name": "Kharab Al Marashi",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-kharif",
+      "name": "Kharif",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-khayran_al_muharraq",
+      "name": "Khayran Al Muharraq",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-khimar",
+      "name": "Khimār",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-khwlan",
+      "name": "Khwlan",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-kilmia",
+      "name": "Kilmia",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-kitaf_wa_al_boqe_e",
+      "name": "Kitaf wa Al Boqe'e",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-ku_aydinah",
+      "name": "Ku'aydinah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-kuhlan_affar",
+      "name": "Kuhlan Affar",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-kuhlan_ash_sharaf",
+      "name": "Kuhlan Ash Sharaf",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-kushar",
+      "name": "Kushar",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-raymah_governorate-kusmah",
+      "name": "Kusmah",
+      "countryIso2": "YE",
+      "stateId": "YE-raymah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-lawdar",
+      "name": "Lawdar",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-lahij",
+      "name": "Laḩij",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-ma_rib",
+      "name": "Ma'rib",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-mabyan",
+      "name": "Mabyan",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-maghirib_ans",
+      "name": "Maghirib Ans",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-mahliyah",
+      "name": "Mahliyah",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-majz",
+      "name": "Majz",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-majzar",
+      "name": "Majzar",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-man_ar",
+      "name": "Man'ar",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-manakhah",
+      "name": "Manakhah",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-manakhah",
+      "name": "Manākhah",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-maqbanah",
+      "name": "Maqbanah",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-marib",
+      "name": "Marib",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-marib_city",
+      "name": "Marib City",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-mashra_a_wa_hadnan",
+      "name": "Mashra'a Wa Hadnan",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-maswar",
+      "name": "Maswar",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-maswarah",
+      "name": "Maswarah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-mawza",
+      "name": "Mawza",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-mayfa_a",
+      "name": "Mayfa'a",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-mayfa_at_anss",
+      "name": "Mayfa'at Anss",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-raymah_governorate-mazhar",
+      "name": "Mazhar",
+      "countryIso2": "YE",
+      "stateId": "YE-raymah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-medghal",
+      "name": "Medghal",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-merkhah_al_ulya",
+      "name": "Merkhah Al Ulya",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-merkhah_as_sufla",
+      "name": "Merkhah As Sufla",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-midi",
+      "name": "Midi",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-milhan",
+      "name": "Milhan",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-monabbih",
+      "name": "Monabbih",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-mudhaykhirah",
+      "name": "Mudhaykhirah",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-mudiyah",
+      "name": "Mudiyah",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-mukalla",
+      "name": "Mukalla",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-mukayras",
+      "name": "Mukayras",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-mustaba",
+      "name": "Mustaba",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-mawiyah",
+      "name": "Māwīyah",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-mudiyah",
+      "name": "Mūdīyah",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-na_man",
+      "name": "Na'man",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-najrah",
+      "name": "Najrah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-nati",
+      "name": "Nati'",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-nihm",
+      "name": "Nihm",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-nisab",
+      "name": "Nisab",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-qafl_shamer",
+      "name": "Qafl Shamer",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-socotra_governorate-qalansiyah",
+      "name": "Qalansīyah",
+      "countryIso2": "YE",
+      "stateId": "YE-socotra_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-qarah",
+      "name": "Qarah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-qatabir",
+      "name": "Qatabir",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-qishn",
+      "name": "Qishn",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-socotra_governorate-qulensya_wa_abd_al_kuri",
+      "name": "Qulensya Wa Abd Al Kuri",
+      "countryIso2": "YE",
+      "stateId": "YE-socotra_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-radfan",
+      "name": "Radfan",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-radman_al_awad",
+      "name": "Radman Al Awad",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-rada",
+      "name": "Radā‘",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-raghwan",
+      "name": "Raghwan",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-rahabah",
+      "name": "Rahabah",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_jawf_governorate-rajuzah",
+      "name": "Rajuzah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_jawf_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-rakhyah",
+      "name": "Rakhyah",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-rasad",
+      "name": "Rasad",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-raydah",
+      "name": "Raydah",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-rudum",
+      "name": "Rudum",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-rumah",
+      "name": "Rumah",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-razih",
+      "name": "Rāziḩ",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-sa_dah",
+      "name": "Sa'dah",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-sa_fan",
+      "name": "Sa'fan",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-sabah",
+      "name": "Sabah",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-sabir_al_mawadim",
+      "name": "Sabir Al Mawadim",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-sah",
+      "name": "Sah",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-salh",
+      "name": "Salh",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-sama",
+      "name": "Sama",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-sanaa",
+      "name": "Sanaa",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-sanhan",
+      "name": "Sanhan",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-saqayn",
+      "name": "Saqayn",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-sarar",
+      "name": "Sarar",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-sayhut",
+      "name": "Sayhut",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-sayun",
+      "name": "Sayun",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-sayyan",
+      "name": "Sayyān",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-sana_a_governorate-sahar",
+      "name": "Saḩar",
+      "countryIso2": "YE",
+      "stateId": "YE-sana_a_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-sahar",
+      "name": "Saḩār",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-shada_a",
+      "name": "Shada'a",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahrah_governorate-shahan",
+      "name": "Shahan",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahrah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-shaharah",
+      "name": "Shahārah",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-shara_b_ar_rawnah",
+      "name": "Shara'b Ar Rawnah",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-shara_b_as_salam",
+      "name": "Shara'b As Salam",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-sharas",
+      "name": "Sharas",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-shibam",
+      "name": "Shibam",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_mahwit_governorate-shibam_kawkaban",
+      "name": "Shibām Kawkabān",
+      "countryIso2": "YE",
+      "stateId": "YE-al_mahwit_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-sibah",
+      "name": "Sibah",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-sirwah",
+      "name": "Sirwah",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-suwayr",
+      "name": "Suwayr",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-suhayl_shibam",
+      "name": "Suḩayl Shibām",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-saqayn",
+      "name": "Sāqayn",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-tarim",
+      "name": "Tarim",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-tarim",
+      "name": "Tarīm",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-ta_izz",
+      "name": "Ta‘izz",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-thamud",
+      "name": "Thamud",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-thula",
+      "name": "Thula",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-tuban",
+      "name": "Tuban",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-tur_al_bahah",
+      "name": "Tur Al Bahah",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-shabwah_governorate-usaylan",
+      "name": "Usaylan",
+      "countryIso2": "YE",
+      "stateId": "YE-shabwah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-utmah",
+      "name": "Utmah",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ta_izz_governorate-village_of_alamrah",
+      "name": "Village of ALAMRAH",
+      "countryIso2": "YE",
+      "stateId": "YE-ta_izz_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-wadhrah",
+      "name": "Wadhrah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-wadi_al_ayn",
+      "name": "Wadi Al Ayn",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_bayda_governorate-wald_rabi",
+      "name": "Wald Rabi'",
+      "countryIso2": "YE",
+      "stateId": "YE-al_bayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-washhah",
+      "name": "Washḩah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-wusab_al_ali",
+      "name": "Wusab Al Ali",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-wusab_as_safil",
+      "name": "Wusab As Safil",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-yabuth",
+      "name": "Yabuth",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-yafa_a",
+      "name": "Yafa'a",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-lahij_governorate-yahr",
+      "name": "Yahr",
+      "countryIso2": "YE",
+      "stateId": "YE-lahij_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ibb_governorate-yarim",
+      "name": "Yarīm",
+      "countryIso2": "YE",
+      "stateId": "YE-ibb_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-al_hudaydah_governorate-zabid",
+      "name": "Zabīd",
+      "countryIso2": "YE",
+      "stateId": "YE-al_hudaydah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hadhramaut_governorate-zamakh_wa_manwakh",
+      "name": "Zamakh wa Manwakh",
+      "countryIso2": "YE",
+      "stateId": "YE-hadhramaut_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-zingibar",
+      "name": "Zingibar",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-abyan_governorate-zinjibar",
+      "name": "Zinjibār",
+      "countryIso2": "YE",
+      "stateId": "YE-abyan_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-saada_governorate-sa_dah",
+      "name": "Şa‘dah",
+      "countryIso2": "YE",
+      "stateId": "YE-saada_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-hajjah_governorate-hajjah",
+      "name": "Ḩajjah",
+      "countryIso2": "YE",
+      "stateId": "YE-hajjah_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-ma_rib_governorate-harib",
+      "name": "Ḩarīb",
+      "countryIso2": "YE",
+      "stateId": "YE-ma_rib_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-amran_governorate-amran",
+      "name": "‘Amrān",
+      "countryIso2": "YE",
+      "stateId": "YE-amran_governorate",
+      "iata": null
+    },
+    {
+      "id": "YE-dhamar_governorate-ans",
+      "name": "‘Ans",
+      "countryIso2": "YE",
+      "stateId": "YE-dhamar_governorate",
+      "iata": null
+    }
+  ]
+}

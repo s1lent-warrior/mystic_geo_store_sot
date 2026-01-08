@@ -1,0 +1,875 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "HT",
+  "cities": [
+    {
+      "id": "HT-nord-acul_du_nord",
+      "name": "Acul du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nippes-ansavo",
+      "name": "Ansavo",
+      "countryIso2": "HT",
+      "stateId": "HT-nippes",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-anse_rouge",
+      "name": "Anse Rouge",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-anse_a_galets",
+      "name": "Anse à Galets",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-anse_a_pitre",
+      "name": "Anse-à-Pitre",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-anse_a_veau",
+      "name": "Anse-à-Veau",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-aquin",
+      "name": "Aquin",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-arcahaie",
+      "name": "Arcahaie",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-arcahaie",
+      "name": "Arcahaie",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-arrondissement_de_bainet",
+      "name": "Arrondissement de Bainet",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-arrondissement_de_cerca_la_source",
+      "name": "Arrondissement de Cerca La Source",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-arrondissement_de_croix_des_bouquets",
+      "name": "Arrondissement de Croix des Bouquets",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-arrondissement_de_fort_liberte",
+      "name": "Arrondissement de Fort Liberté",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-arrondissement_de_jacmel",
+      "name": "Arrondissement de Jacmel",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-arrondissement_de_la_grande_riviere_du_nord",
+      "name": "Arrondissement de la Grande Rivière du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-arrondissement_de_leogane",
+      "name": "Arrondissement de Léogâne",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-arrondissement_de_plaisance",
+      "name": "Arrondissement de Plaisance",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-arrondissement_de_port_au_prince",
+      "name": "Arrondissement de Port-au-Prince",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-arrondissement_de_port_de_paix",
+      "name": "Arrondissement de Port-de-Paix",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-arrondissement_de_port_salut",
+      "name": "Arrondissement de Port-Salut",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-arrondissement_de_saint_louis_du_nord",
+      "name": "Arrondissement de Saint-Louis du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-arrondissement_de_saint_marc",
+      "name": "Arrondissement de Saint-Marc",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-arrondissement_des_cayes",
+      "name": "Arrondissement des Cayes",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-arrondissement_du_borgne",
+      "name": "Arrondissement du Borgne",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-arrondissement_du_mole_saint_nicolas",
+      "name": "Arrondissement du Môle Saint-Nicolas",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-arrondissement_du_trou_du_nord",
+      "name": "Arrondissement du Trou du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-bahon",
+      "name": "Bahon",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-baie_de_henne",
+      "name": "Baie de Henne",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nippes-baraderes",
+      "name": "Baradères",
+      "countryIso2": "HT",
+      "stateId": "HT-nippes",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-belle_anse",
+      "name": "Belle-Anse",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-bombardopolis",
+      "name": "Bombardopolis",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-borgne",
+      "name": "Borgne",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-cabaret",
+      "name": "Cabaret",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-caracol",
+      "name": "Caracol",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-carice",
+      "name": "Carice",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-carrefour",
+      "name": "Carrefour",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-cavaillon",
+      "name": "Cavaillon",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-cayes_jacmel",
+      "name": "Cayes-Jacmel",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-cerca_la_source",
+      "name": "Cerca la Source",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-chambellan",
+      "name": "Chambellan",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-chantal",
+      "name": "Chantal",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-chardonniere",
+      "name": "Chardonnière",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-corail",
+      "name": "Corail",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-cornillon",
+      "name": "Cornillon",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-croix_des_bouquets",
+      "name": "Croix-des-Bouquets",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-dame_marie",
+      "name": "Dame-Marie",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-delmas_73",
+      "name": "Delmas 73",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-dessalines",
+      "name": "Dessalines",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-dondon",
+      "name": "Dondon",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-derac",
+      "name": "Dérac",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-desarmes",
+      "name": "Désarmes",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-ennery",
+      "name": "Ennery",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-ferrier",
+      "name": "Ferrier",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-fond_bassin_bleu",
+      "name": "Fond Bassin Bleu",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-fond_des_blancs",
+      "name": "Fond des Blancs",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-fond_parisien",
+      "name": "Fond Parisien",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-fonds_verrettes",
+      "name": "Fonds Verrettes",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-fort_liberte",
+      "name": "Fort Liberté",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-gonaives",
+      "name": "Gonaïves",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-grande_riviere_du_nord",
+      "name": "Grande Rivière du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-grande_saline",
+      "name": "Grande Saline",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-grangwav",
+      "name": "Grangwav",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-gressier",
+      "name": "Gressier",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-gros_morne",
+      "name": "Gros Morne",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-hinche",
+      "name": "Hinche",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-jacmel",
+      "name": "Jacmel",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-jean_rabel",
+      "name": "Jean-Rabel",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-jeremi",
+      "name": "Jeremi",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-jeremie",
+      "name": "Jérémie",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-kenscoff",
+      "name": "Kenscoff",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-kotdefe",
+      "name": "Kotdefè",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-koto",
+      "name": "Koto",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-lagonav",
+      "name": "Lagonav",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-lascahobas",
+      "name": "Lascahobas",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-lenbe",
+      "name": "Lenbe",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-les_abricots",
+      "name": "Les Abricots",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-les_anglais",
+      "name": "Les Anglais",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-les_cayes",
+      "name": "Les Cayes",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-les_irois",
+      "name": "Les Irois",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-limonade",
+      "name": "Limonade",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-leogane",
+      "name": "Léogâne",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-marigot",
+      "name": "Marigot",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-marmelade",
+      "name": "Marmelade",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-mayisad",
+      "name": "Mayisad",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-milot",
+      "name": "Milot",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nippes-miragoane",
+      "name": "Miragoâne",
+      "countryIso2": "HT",
+      "stateId": "HT-nippes",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-mirebalais",
+      "name": "Mirebalais",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-montorganize",
+      "name": "Montòrganize",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-moron",
+      "name": "Moron",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-mole_saint_nicolas",
+      "name": "Môle Saint-Nicolas",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-okap",
+      "name": "Okap",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-ouanaminthe",
+      "name": "Ouanaminthe",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-perches",
+      "name": "Perches",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nippes-petit_trou_de_nippes",
+      "name": "Petit Trou de Nippes",
+      "countryIso2": "HT",
+      "stateId": "HT-nippes",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-petite_anse",
+      "name": "Petite Anse",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-grand_anse-petite_riviere_de_nippes",
+      "name": "Petite Rivière de Nippes",
+      "countryIso2": "HT",
+      "stateId": "HT-grand_anse",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-phaeton",
+      "name": "Phaëton",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-pignon",
+      "name": "Pignon",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-pilate",
+      "name": "Pilate",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-plaine_du_nord",
+      "name": "Plaine du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-plaisance",
+      "name": "Plaisance",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-port_au_prince",
+      "name": "Port-au-Prince",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-port_de_paix",
+      "name": "Port-de-Paix",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-port_margot",
+      "name": "Port-Margot",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-port_a_piment",
+      "name": "Port-à-Piment",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-petionville",
+      "name": "Pétionville",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-quartier_morin",
+      "name": "Quartier Morin",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-ranquitte",
+      "name": "Ranquitte",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-roche_a_bateau",
+      "name": "Roche-à-Bateau",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-saint_louis_du_nord",
+      "name": "Saint-Louis du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-saint_louis_du_sud",
+      "name": "Saint-Louis du Sud",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-saint_marc",
+      "name": "Saint-Marc",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-nord-saint_raphael",
+      "name": "Saint-Raphaël",
+      "countryIso2": "HT",
+      "stateId": "HT-nord",
+      "iata": null
+    },
+    {
+      "id": "HT-sud_est-thiotte",
+      "name": "Thiotte",
+      "countryIso2": "HT",
+      "stateId": "HT-sud_est",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-thomassique",
+      "name": "Thomassique",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-thomazeau",
+      "name": "Thomazeau",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-centre-thomonde",
+      "name": "Thomonde",
+      "countryIso2": "HT",
+      "stateId": "HT-centre",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_ouest-ti_port_de_paix",
+      "name": "Ti Port-de-Paix",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-tiburon",
+      "name": "Tiburon",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-ouest-tigwav",
+      "name": "Tigwav",
+      "countryIso2": "HT",
+      "stateId": "HT-ouest",
+      "iata": null
+    },
+    {
+      "id": "HT-sud-torbeck",
+      "name": "Torbeck",
+      "countryIso2": "HT",
+      "stateId": "HT-sud",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-trou_du_nord",
+      "name": "Trou du Nord",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    },
+    {
+      "id": "HT-artibonite-verrettes",
+      "name": "Verrettes",
+      "countryIso2": "HT",
+      "stateId": "HT-artibonite",
+      "iata": null
+    },
+    {
+      "id": "HT-nord_est-wanament",
+      "name": "Wanament",
+      "countryIso2": "HT",
+      "stateId": "HT-nord_est",
+      "iata": null
+    }
+  ]
+}

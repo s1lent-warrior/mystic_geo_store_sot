@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MT",
+  "cities": [
+    {
+      "id": "MT-attard-attard",
+      "name": "Attard",
+      "countryIso2": "MT",
+      "stateId": "MT-attard",
+      "iata": null
+    },
+    {
+      "id": "MT-balzan-balzan",
+      "name": "Balzan",
+      "countryIso2": "MT",
+      "stateId": "MT-balzan",
+      "iata": null
+    },
+    {
+      "id": "MT-birkirkara-birkirkara",
+      "name": "Birkirkara",
+      "countryIso2": "MT",
+      "stateId": "MT-birkirkara",
+      "iata": null
+    },
+    {
+      "id": "MT-birzebbuga-birzebbuga",
+      "name": "Birżebbuġa",
+      "countryIso2": "MT",
+      "stateId": "MT-birzebbuga",
+      "iata": null
+    },
+    {
+      "id": "MT-cospicua-cospicua",
+      "name": "Cospicua",
+      "countryIso2": "MT",
+      "stateId": "MT-cospicua",
+      "iata": null
+    },
+    {
+      "id": "MT-dingli-dingli",
+      "name": "Dingli",
+      "countryIso2": "MT",
+      "stateId": "MT-dingli",
+      "iata": null
+    },
+    {
+      "id": "MT-fgura-fgura",
+      "name": "Fgura",
+      "countryIso2": "MT",
+      "stateId": "MT-fgura",
+      "iata": null
+    },
+    {
+      "id": "MT-floriana-floriana",
+      "name": "Floriana",
+      "countryIso2": "MT",
+      "stateId": "MT-floriana",
+      "iata": null
+    },
+    {
+      "id": "MT-fontana-fontana",
+      "name": "Fontana",
+      "countryIso2": "MT",
+      "stateId": "MT-fontana",
+      "iata": null
+    },
+    {
+      "id": "MT-g_asri-gudja",
+      "name": "Gudja",
+      "countryIso2": "MT",
+      "stateId": "MT-g_asri",
+      "iata": null
+    },
+    {
+      "id": "MT-g_ajnsielem-g_ajnsielem",
+      "name": "Għajnsielem",
+      "countryIso2": "MT",
+      "stateId": "MT-g_ajnsielem",
+      "iata": null
+    },
+    {
+      "id": "MT-gzira-g_arb",
+      "name": "Għarb",
+      "countryIso2": "MT",
+      "stateId": "MT-gzira",
+      "iata": null
+    },
+    {
+      "id": "MT-g_arg_ur-g_axaq",
+      "name": "Għaxaq",
+      "countryIso2": "MT",
+      "stateId": "MT-g_arg_ur",
+      "iata": null
+    },
+    {
+      "id": "MT-g_axaq-gzira",
+      "name": "Gżira",
+      "countryIso2": "MT",
+      "stateId": "MT-g_axaq",
+      "iata": null
+    },
+    {
+      "id": "MT-g_ajnsielem-hal_gharghur",
+      "name": "Hal Gharghur",
+      "countryIso2": "MT",
+      "stateId": "MT-g_ajnsielem",
+      "iata": null
+    },
+    {
+      "id": "MT-zebbug_gozo-haz_zebbug",
+      "name": "Haz-Zebbug",
+      "countryIso2": "MT",
+      "stateId": "MT-zebbug_gozo",
+      "iata": null
+    },
+    {
+      "id": "MT-senglea-imdina",
+      "name": "Imdina",
+      "countryIso2": "MT",
+      "stateId": "MT-senglea",
+      "iata": null
+    },
+    {
+      "id": "MT-kirkop-imsida",
+      "name": "Imsida",
+      "countryIso2": "MT",
+      "stateId": "MT-kirkop",
+      "iata": null
+    },
+    {
+      "id": "MT-lija-imtarfa",
+      "name": "Imtarfa",
+      "countryIso2": "MT",
+      "stateId": "MT-lija",
+      "iata": null
+    },
+    {
+      "id": "MT-kalkara-imgarr",
+      "name": "Imġarr",
+      "countryIso2": "MT",
+      "stateId": "MT-kalkara",
+      "iata": null
+    },
+    {
+      "id": "MT-marsa-kalkara",
+      "name": "Kalkara",
+      "countryIso2": "MT",
+      "stateId": "MT-marsa",
+      "iata": null
+    },
+    {
+      "id": "MT-marsaskala-kercem",
+      "name": "Kerċem",
+      "countryIso2": "MT",
+      "stateId": "MT-marsaskala",
+      "iata": null
+    },
+    {
+      "id": "MT-kirkop-kirkop",
+      "name": "Kirkop",
+      "countryIso2": "MT",
+      "stateId": "MT-kirkop",
+      "iata": null
+    },
+    {
+      "id": "MT-iklin-l_iklin",
+      "name": "L-Iklin",
+      "countryIso2": "MT",
+      "stateId": "MT-iklin",
+      "iata": null
+    },
+    {
+      "id": "MT-lija-lija",
+      "name": "Lija",
+      "countryIso2": "MT",
+      "stateId": "MT-lija",
+      "iata": null
+    },
+    {
+      "id": "MT-luqa-luqa",
+      "name": "Luqa",
+      "countryIso2": "MT",
+      "stateId": "MT-luqa",
+      "iata": null
+    },
+    {
+      "id": "MT-mgarr-marsa",
+      "name": "Marsa",
+      "countryIso2": "MT",
+      "stateId": "MT-mgarr",
+      "iata": null
+    },
+    {
+      "id": "MT-marsaskala-marsaskala",
+      "name": "Marsaskala",
+      "countryIso2": "MT",
+      "stateId": "MT-marsaskala",
+      "iata": null
+    },
+    {
+      "id": "MT-marsaxlokk-marsaxlokk",
+      "name": "Marsaxlokk",
+      "countryIso2": "MT",
+      "stateId": "MT-marsaxlokk",
+      "iata": null
+    },
+    {
+      "id": "MT-msida-mellie_a",
+      "name": "Mellieħa",
+      "countryIso2": "MT",
+      "stateId": "MT-msida",
+      "iata": null
+    },
+    {
+      "id": "MT-st_paul_s_bay-mosta",
+      "name": "Mosta",
+      "countryIso2": "MT",
+      "stateId": "MT-st_paul_s_bay",
+      "iata": null
+    },
+    {
+      "id": "MT-kercem-mqabba",
+      "name": "Mqabba",
+      "countryIso2": "MT",
+      "stateId": "MT-kercem",
+      "iata": null
+    },
+    {
+      "id": "MT-munxar-munxar",
+      "name": "Munxar",
+      "countryIso2": "MT",
+      "stateId": "MT-munxar",
+      "iata": null
+    },
+    {
+      "id": "MT-kalkara-mgarr",
+      "name": "Mġarr",
+      "countryIso2": "MT",
+      "stateId": "MT-kalkara",
+      "iata": null
+    },
+    {
+      "id": "MT-nadur-nadur",
+      "name": "Nadur",
+      "countryIso2": "MT",
+      "stateId": "MT-nadur",
+      "iata": null
+    },
+    {
+      "id": "MT-naxxar-naxxar",
+      "name": "Naxxar",
+      "countryIso2": "MT",
+      "stateId": "MT-naxxar",
+      "iata": null
+    },
+    {
+      "id": "MT-paola-paola",
+      "name": "Paola",
+      "countryIso2": "MT",
+      "stateId": "MT-paola",
+      "iata": null
+    },
+    {
+      "id": "MT-pembroke-pembroke",
+      "name": "Pembroke",
+      "countryIso2": "MT",
+      "stateId": "MT-pembroke",
+      "iata": null
+    },
+    {
+      "id": "MT-pieta-pieta",
+      "name": "Pietà",
+      "countryIso2": "MT",
+      "stateId": "MT-pieta",
+      "iata": null
+    },
+    {
+      "id": "MT-qala-qala",
+      "name": "Qala",
+      "countryIso2": "MT",
+      "stateId": "MT-qala",
+      "iata": null
+    },
+    {
+      "id": "MT-qormi-qormi",
+      "name": "Qormi",
+      "countryIso2": "MT",
+      "stateId": "MT-qormi",
+      "iata": null
+    },
+    {
+      "id": "MT-qrendi-qrendi",
+      "name": "Qrendi",
+      "countryIso2": "MT",
+      "stateId": "MT-qrendi",
+      "iata": null
+    },
+    {
+      "id": "MT-victoria-rabat",
+      "name": "Rabat",
+      "countryIso2": "MT",
+      "stateId": "MT-victoria",
+      "iata": null
+    },
+    {
+      "id": "MT-st_julian_s-saint_john",
+      "name": "Saint John",
+      "countryIso2": "MT",
+      "stateId": "MT-st_julian_s",
+      "iata": null
+    },
+    {
+      "id": "MT-st_paul_s_bay-saint_lucia",
+      "name": "Saint Lucia",
+      "countryIso2": "MT",
+      "stateId": "MT-st_paul_s_bay",
+      "iata": null
+    },
+    {
+      "id": "MT-saint_lawrence-san_lawrenz",
+      "name": "San Lawrenz",
+      "countryIso2": "MT",
+      "stateId": "MT-saint_lawrence",
+      "iata": null
+    },
+    {
+      "id": "MT-sannat-san_pawl_il_ba_ar",
+      "name": "San Pawl il-Baħar",
+      "countryIso2": "MT",
+      "stateId": "MT-sannat",
+      "iata": null
+    },
+    {
+      "id": "MT-san_gwann-san_giljan",
+      "name": "San Ġiljan",
+      "countryIso2": "MT",
+      "stateId": "MT-san_gwann",
+      "iata": null
+    },
+    {
+      "id": "MT-sannat-sannat",
+      "name": "Sannat",
+      "countryIso2": "MT",
+      "stateId": "MT-sannat",
+      "iata": null
+    },
+    {
+      "id": "MT-st_paul_s_bay-santa_lucija",
+      "name": "Santa Luċija",
+      "countryIso2": "MT",
+      "stateId": "MT-st_paul_s_bay",
+      "iata": null
+    },
+    {
+      "id": "MT-santa_lucija-santa_venera",
+      "name": "Santa Venera",
+      "countryIso2": "MT",
+      "stateId": "MT-santa_lucija",
+      "iata": null
+    },
+    {
+      "id": "MT-luqa-senglea",
+      "name": "Senglea",
+      "countryIso2": "MT",
+      "stateId": "MT-luqa",
+      "iata": null
+    },
+    {
+      "id": "MT-siggiewi-siggiewi",
+      "name": "Siġġiewi",
+      "countryIso2": "MT",
+      "stateId": "MT-siggiewi",
+      "iata": null
+    },
+    {
+      "id": "MT-sliema-sliema",
+      "name": "Sliema",
+      "countryIso2": "MT",
+      "stateId": "MT-sliema",
+      "iata": null
+    },
+    {
+      "id": "MT-swieqi-swieqi",
+      "name": "Swieqi",
+      "countryIso2": "MT",
+      "stateId": "MT-swieqi",
+      "iata": null
+    },
+    {
+      "id": "MT-tarxien-tarxien",
+      "name": "Tarxien",
+      "countryIso2": "MT",
+      "stateId": "MT-tarxien",
+      "iata": null
+    },
+    {
+      "id": "MT-ta_xbiex-ta_xbiex",
+      "name": "Ta’ Xbiex",
+      "countryIso2": "MT",
+      "stateId": "MT-ta_xbiex",
+      "iata": null
+    },
+    {
+      "id": "MT-valletta-valletta",
+      "name": "Valletta",
+      "countryIso2": "MT",
+      "stateId": "MT-valletta",
+      "iata": null
+    },
+    {
+      "id": "MT-victoria-victoria",
+      "name": "Victoria",
+      "countryIso2": "MT",
+      "stateId": "MT-victoria",
+      "iata": null
+    },
+    {
+      "id": "MT-birgu-vittoriosa",
+      "name": "Vittoriosa",
+      "countryIso2": "MT",
+      "stateId": "MT-birgu",
+      "iata": null
+    },
+    {
+      "id": "MT-xag_ra-xag_ra",
+      "name": "Xagħra",
+      "countryIso2": "MT",
+      "stateId": "MT-xag_ra",
+      "iata": null
+    },
+    {
+      "id": "MT-xewkija-xewkija",
+      "name": "Xewkija",
+      "countryIso2": "MT",
+      "stateId": "MT-xewkija",
+      "iata": null
+    },
+    {
+      "id": "MT-xg_ajra-xg_ajra",
+      "name": "Xgħajra",
+      "countryIso2": "MT",
+      "stateId": "MT-xg_ajra",
+      "iata": null
+    },
+    {
+      "id": "MT-amrun-amrun",
+      "name": "Ħamrun",
+      "countryIso2": "MT",
+      "stateId": "MT-amrun",
+      "iata": null
+    },
+    {
+      "id": "MT-zabbar-zabbar",
+      "name": "Żabbar",
+      "countryIso2": "MT",
+      "stateId": "MT-zabbar",
+      "iata": null
+    },
+    {
+      "id": "MT-zebbug_malta-zebbug",
+      "name": "Żebbuġ",
+      "countryIso2": "MT",
+      "stateId": "MT-zebbug_malta",
+      "iata": null
+    },
+    {
+      "id": "MT-zejtun-zejtun",
+      "name": "Żejtun",
+      "countryIso2": "MT",
+      "stateId": "MT-zejtun",
+      "iata": null
+    },
+    {
+      "id": "MT-zurrieq-zurrieq",
+      "name": "Żurrieq",
+      "countryIso2": "MT",
+      "stateId": "MT-zurrieq",
+      "iata": null
+    }
+  ]
+}

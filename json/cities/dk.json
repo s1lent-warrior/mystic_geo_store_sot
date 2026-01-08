@@ -1,0 +1,3010 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "DK",
+  "cities": [
+    {
+      "id": "DK-region_of_southern_denmark-aabenraa",
+      "name": "Aabenraa",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-aabenraa_kommune",
+      "name": "Aabenraa Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-aalborg",
+      "name": "Aalborg",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-aars",
+      "name": "Aars",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-albertslund",
+      "name": "Albertslund",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-albertslund_kommune",
+      "name": "Albertslund Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-aller_d_kommune",
+      "name": "Allerød Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-allingabro",
+      "name": "Allingåbro",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-arden",
+      "name": "Arden",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-asn_s",
+      "name": "Asnæs",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-assens",
+      "name": "Assens",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-assens_kommune",
+      "name": "Assens Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-assentoft",
+      "name": "Assentoft",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-augustenborg",
+      "name": "Augustenborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-auning",
+      "name": "Auning",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-avlum",
+      "name": "Avlum",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-ballerup",
+      "name": "Ballerup",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-ballerup_kommune",
+      "name": "Ballerup Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-beder",
+      "name": "Beder",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-bellinge",
+      "name": "Bellinge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-billund",
+      "name": "Billund",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-billund_kommune",
+      "name": "Billund Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-birker_d",
+      "name": "Birkerød",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-bjerringbro",
+      "name": "Bjerringbro",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-bj_verskov",
+      "name": "Bjæverskov",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-blovstr_d",
+      "name": "Blovstrød",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-bogense",
+      "name": "Bogense",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-bording_kirkeby",
+      "name": "Bording Kirkeby",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-bornholm_kommune",
+      "name": "Bornholm Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-borup",
+      "name": "Borup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-bramming",
+      "name": "Bramming",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-brande",
+      "name": "Brande",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-brejning",
+      "name": "Brejning",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-brenderup",
+      "name": "Brenderup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-broager",
+      "name": "Broager",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-brovst",
+      "name": "Brovst",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-br_dstrup",
+      "name": "Brædstrup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-br_ndby_kommune",
+      "name": "Brøndby Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-br_nderslev",
+      "name": "Brønderslev",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-br_nderslev_kommune",
+      "name": "Brønderslev Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-br_rup",
+      "name": "Brørup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-bullerup",
+      "name": "Bullerup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-b_rkop",
+      "name": "Børkop",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-charlottenlund",
+      "name": "Charlottenlund",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-christiansfeld",
+      "name": "Christiansfeld",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-christianshavn",
+      "name": "Christianshavn",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-christians",
+      "name": "Christiansø",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-copenhagen",
+      "name": "Copenhagen",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-dianalund",
+      "name": "Dianalund",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-drag_r",
+      "name": "Dragør",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-drag_r_kommune",
+      "name": "Dragør Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-dronninglund",
+      "name": "Dronninglund",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-dybb_l",
+      "name": "Dybbøl",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ebeltoft",
+      "name": "Ebeltoft",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-egedal_kommune",
+      "name": "Egedal Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-egtved",
+      "name": "Egtved",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-ejby",
+      "name": "Ejby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-ejby",
+      "name": "Ejby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-esbjerg",
+      "name": "Esbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-esbjerg_kommune",
+      "name": "Esbjerg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-esperg_rde",
+      "name": "Espergærde",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-faaborg",
+      "name": "Faaborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-faaborg_midtfyn_kommune",
+      "name": "Faaborg-Midtfyn Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-fan_kommune",
+      "name": "Fanø Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-fars",
+      "name": "Farsø",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-farum",
+      "name": "Farum",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-favrskov_kommune",
+      "name": "Favrskov Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-faxe",
+      "name": "Faxe",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-faxe_kommune",
+      "name": "Faxe Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-faxe_ladeplads",
+      "name": "Faxe Ladeplads",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-fensmark",
+      "name": "Fensmark",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-fjerritslev",
+      "name": "Fjerritslev",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-fl_ng",
+      "name": "Fløng",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-forlev",
+      "name": "Forlev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-framlev",
+      "name": "Framlev",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-fredensborg",
+      "name": "Fredensborg",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-fredensborg_kommune",
+      "name": "Fredensborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-fredericia",
+      "name": "Fredericia",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-fredericia_kommune",
+      "name": "Fredericia Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-frederiksberg",
+      "name": "Frederiksberg",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-frederiksberg",
+      "name": "Frederiksberg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-frederiksberg_kommune",
+      "name": "Frederiksberg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-frederikshavn",
+      "name": "Frederikshavn",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-frederikshavn_kommune",
+      "name": "Frederikshavn Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-frederikssund",
+      "name": "Frederikssund",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-frederikssund_kommune",
+      "name": "Frederikssund Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-frederiksv_rk",
+      "name": "Frederiksværk",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-frejlev",
+      "name": "Frejlev",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-fuglebjerg",
+      "name": "Fuglebjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-fures_kommune",
+      "name": "Furesø Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-galten",
+      "name": "Galten",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-ganl_se",
+      "name": "Ganløse",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-gentofte_kommune",
+      "name": "Gentofte Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-gilleleje",
+      "name": "Gilleleje",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-gistrup",
+      "name": "Gistrup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-give",
+      "name": "Give",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-gjellerup",
+      "name": "Gjellerup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-gladsaxe_municipality",
+      "name": "Gladsaxe Municipality",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-glamsbjerg",
+      "name": "Glamsbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-glostrup",
+      "name": "Glostrup",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-glostrup_kommune",
+      "name": "Glostrup Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-gram",
+      "name": "Gram",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-grenaa",
+      "name": "Grenaa",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-greve",
+      "name": "Greve",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-greve_kommune",
+      "name": "Greve Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-gribskov_kommune",
+      "name": "Gribskov Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-grindsted",
+      "name": "Grindsted",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-grasten",
+      "name": "Gråsten",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-gr_sted",
+      "name": "Græsted",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-guderup",
+      "name": "Guderup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-guldborgsund_kommune",
+      "name": "Guldborgsund Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-gunds_magle",
+      "name": "Gundsømagle",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-g_rlev",
+      "name": "Gørlev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-haderslev",
+      "name": "Haderslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-haderslev_kommune",
+      "name": "Haderslev Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hadsten",
+      "name": "Hadsten",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hadsund",
+      "name": "Hadsund",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hals",
+      "name": "Hals",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-halsn_s_kommune",
+      "name": "Halsnæs Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hammel",
+      "name": "Hammel",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hammerum",
+      "name": "Hammerum",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hanstholm",
+      "name": "Hanstholm",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-harbo_re",
+      "name": "Harboøre",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-haslev",
+      "name": "Haslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-havdrup",
+      "name": "Havdrup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hedensted",
+      "name": "Hedensted",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hedensted_kommune",
+      "name": "Hedensted Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-helleb_k",
+      "name": "Hellebæk",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-helsinge",
+      "name": "Helsinge",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-helsing_r",
+      "name": "Helsingør",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-helsing_r_kommune",
+      "name": "Helsingør Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-herlev_kommune",
+      "name": "Herlev Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-herning",
+      "name": "Herning",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-herning_kommune",
+      "name": "Herning Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-hiller_d",
+      "name": "Hillerød",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-hiller_d_kommune",
+      "name": "Hillerød Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hinnerup",
+      "name": "Hinnerup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hirtshals",
+      "name": "Hirtshals",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hjallerup",
+      "name": "Hjallerup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hjortsh_j",
+      "name": "Hjortshøj",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hj_rring",
+      "name": "Hjørring",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hj_rring_kommune",
+      "name": "Hjørring Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hobro",
+      "name": "Hobro",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-holb_k",
+      "name": "Holbæk",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-holb_k_kommune",
+      "name": "Holbæk Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-holeby",
+      "name": "Holeby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-holstebro",
+      "name": "Holstebro",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-holstebro_kommune",
+      "name": "Holstebro Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-holsted",
+      "name": "Holsted",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-hornb_k",
+      "name": "Hornbæk",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hornslet",
+      "name": "Hornslet",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hornsyld",
+      "name": "Hornsyld",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-horsens",
+      "name": "Horsens",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-horsens_kommune",
+      "name": "Horsens Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-humleb_k",
+      "name": "Humlebæk",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-hundested",
+      "name": "Hundested",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-hurup",
+      "name": "Hurup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-hvide_sande",
+      "name": "Hvide Sande",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-hvidovre",
+      "name": "Hvidovre",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-hvidovre_kommune",
+      "name": "Hvidovre Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-harby",
+      "name": "Hårby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-harlev",
+      "name": "Hårlev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-h_jby",
+      "name": "Højby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-h_je_taastrup_kommune",
+      "name": "Høje-Taastrup Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-h_ng",
+      "name": "Høng",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-h_rning",
+      "name": "Hørning",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-h_rsholm",
+      "name": "Hørsholm",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-h_rsholm_kommune",
+      "name": "Hørsholm Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-h_ruphav",
+      "name": "Høruphav",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-h_rve",
+      "name": "Hørve",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ikast",
+      "name": "Ikast",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ikast_brande_kommune",
+      "name": "Ikast-Brande Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-ish_j",
+      "name": "Ishøj",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-ish_j_kommune",
+      "name": "Ishøj Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-jammerbugt_kommune",
+      "name": "Jammerbugt Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-jelling",
+      "name": "Jelling",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-juelsminde",
+      "name": "Juelsminde",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-jyderup",
+      "name": "Jyderup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-jyllinge",
+      "name": "Jyllinge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-j_gerspris",
+      "name": "Jægerspris",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-kalundborg",
+      "name": "Kalundborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-kalundborg_kommune",
+      "name": "Kalundborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-karup",
+      "name": "Karup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-kerteminde",
+      "name": "Kerteminde",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-kerteminde_kommune",
+      "name": "Kerteminde Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-kib_k",
+      "name": "Kibæk",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-kirke_hvals",
+      "name": "Kirke Hvalsø",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-kjellerup",
+      "name": "Kjellerup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-klarup",
+      "name": "Klarup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-kokkedal",
+      "name": "Kokkedal",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-kolding",
+      "name": "Kolding",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-kolding_kommune",
+      "name": "Kolding Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-kolt",
+      "name": "Kolt",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-kongens_lyngby",
+      "name": "Kongens Lyngby",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-kors_r",
+      "name": "Korsør",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-krusa",
+      "name": "Kruså",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-kas",
+      "name": "Kås",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-k_benhavn",
+      "name": "København",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-k_ge",
+      "name": "Køge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-k_ge_kommune",
+      "name": "Køge Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-langeland_kommune",
+      "name": "Langeland Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-langeskov",
+      "name": "Langeskov",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-langa",
+      "name": "Langå",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-lejre",
+      "name": "Lejre",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-lejre_kommune",
+      "name": "Lejre Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-lemvig",
+      "name": "Lemvig",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-lemvig_kommune",
+      "name": "Lemvig Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-liller_d",
+      "name": "Lillerød",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-lind",
+      "name": "Lind",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-liseleje",
+      "name": "Liseleje",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-lolland_kommune",
+      "name": "Lolland Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-lunderskov",
+      "name": "Lunderskov",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-lyngby_tarb_k_kommune",
+      "name": "Lyngby-Tårbæk Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-lynge",
+      "name": "Lynge",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-lystrup",
+      "name": "Lystrup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-l_so_kommune",
+      "name": "Læso Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-l_gst_r",
+      "name": "Løgstør",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-l_gten",
+      "name": "Løgten",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-l_gumkloster",
+      "name": "Løgumkloster",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-l_jt_kirkeby",
+      "name": "Løjt Kirkeby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-l_kken",
+      "name": "Løkken",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-malling",
+      "name": "Malling",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-mariager",
+      "name": "Mariager",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-mariagerfjord_kommune",
+      "name": "Mariagerfjord Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-maribo",
+      "name": "Maribo",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-marstal",
+      "name": "Marstal",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-middelfart",
+      "name": "Middelfart",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-middelfart_kommune",
+      "name": "Middelfart Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-mors_kommune",
+      "name": "Morsø Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-munkebo",
+      "name": "Munkebo",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-mal_v",
+      "name": "Måløv",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-marslet",
+      "name": "Mårslet",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-nakskov",
+      "name": "Nakskov",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-neder_holluf",
+      "name": "Neder Holluf",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-neder_vindinge",
+      "name": "Neder Vindinge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-nex",
+      "name": "Nexø",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-nibe",
+      "name": "Nibe",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-niva",
+      "name": "Nivå",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-nordborg",
+      "name": "Nordborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-nordby",
+      "name": "Nordby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-norddjurs_kommune",
+      "name": "Norddjurs Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-nordfyns_kommune",
+      "name": "Nordfyns Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-nyborg",
+      "name": "Nyborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-nyborg_kommune",
+      "name": "Nyborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-nyk_bing_falster",
+      "name": "Nykøbing Falster",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-nyk_bing_mors",
+      "name": "Nykøbing Mors",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-nyk_bing_sj_lland",
+      "name": "Nykøbing Sjælland",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-nyrad",
+      "name": "Nyråd",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-n_stved",
+      "name": "Næstved",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-n_stved_kommune",
+      "name": "Næstved Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-n_debo",
+      "name": "Nødebo",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-n_rre_alslev",
+      "name": "Nørre Alslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-n_rre_aby",
+      "name": "Nørre Åby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-n_rresundby",
+      "name": "Nørresundby",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-odder",
+      "name": "Odder",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-odder_kommune",
+      "name": "Odder Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-odense",
+      "name": "Odense",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-odense_kommune",
+      "name": "Odense Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-odsherred_kommune",
+      "name": "Odsherred Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-oksb_l",
+      "name": "Oksbøl",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-osted",
+      "name": "Osted",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-otterup",
+      "name": "Otterup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-padborg",
+      "name": "Padborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-pandrup",
+      "name": "Pandrup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-pr_st",
+      "name": "Præstø",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-randers",
+      "name": "Randers",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-randers_kommune",
+      "name": "Randers Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-rebild_kommune",
+      "name": "Rebild Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-ribe",
+      "name": "Ribe",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-ringe",
+      "name": "Ringe",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ringk_bing",
+      "name": "Ringkøbing",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ringk_bing_skjern_kommune",
+      "name": "Ringkøbing-Skjern Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-ringsted",
+      "name": "Ringsted",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-ringsted_kommune",
+      "name": "Ringsted Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-roskilde",
+      "name": "Roskilde",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-roskilde_kommune",
+      "name": "Roskilde Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-rudersdal_kommune",
+      "name": "Rudersdal Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-rudk_bing",
+      "name": "Rudkøbing",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ry",
+      "name": "Ry",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ryomgard",
+      "name": "Ryomgård",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-r_dby",
+      "name": "Rødby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-r_dbyhavn",
+      "name": "Rødbyhavn",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-r_dding",
+      "name": "Rødding",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-r_dekro",
+      "name": "Rødekro",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-r_dovre",
+      "name": "Rødovre",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-r_dovre_kommune",
+      "name": "Rødovre Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-r_dvig",
+      "name": "Rødvig",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-r_nde",
+      "name": "Rønde",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-r_nne",
+      "name": "Rønne",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-r_nnede",
+      "name": "Rønnede",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-sabro",
+      "name": "Sabro",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-saksk_bing",
+      "name": "Sakskøbing",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-sams_kommune",
+      "name": "Samsø Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-seden",
+      "name": "Seden",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-silkeborg",
+      "name": "Silkeborg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-silkeborg_kommune",
+      "name": "Silkeborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-sindal",
+      "name": "Sindal",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-skaerbaek",
+      "name": "Skaerbaek",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-skagen",
+      "name": "Skagen",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-skanderborg",
+      "name": "Skanderborg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-skanderborg_kommune",
+      "name": "Skanderborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-skibby",
+      "name": "Skibby",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-skive",
+      "name": "Skive",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-skive_kommune",
+      "name": "Skive Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-skjern",
+      "name": "Skjern",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-skovby",
+      "name": "Skovby",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-sk_lsk_r",
+      "name": "Skælskør",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-sk_vinge",
+      "name": "Skævinge",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-sk_rping",
+      "name": "Skørping",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-slagelse",
+      "name": "Slagelse",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-slagelse_kommune",
+      "name": "Slagelse Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-slangerup",
+      "name": "Slangerup",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-sm_rumnedre",
+      "name": "Smørumnedre",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-snejbjerg",
+      "name": "Snejbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-snogh_j",
+      "name": "Snoghøj",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-solbjerg",
+      "name": "Solbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-solr_d",
+      "name": "Solrød",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-solr_d_kommune",
+      "name": "Solrød Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-solr_d_strand",
+      "name": "Solrød Strand",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-sor",
+      "name": "Sorø",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-sor_kommune",
+      "name": "Sorø Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-spentrup",
+      "name": "Spentrup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-starup",
+      "name": "Starup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-stavnsholt",
+      "name": "Stavnsholt",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-stavtrup",
+      "name": "Stavtrup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-stege",
+      "name": "Stege",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-stenlille",
+      "name": "Stenlille",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-stenl_se",
+      "name": "Stenløse",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-stevns_kommune",
+      "name": "Stevns Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-stige",
+      "name": "Stige",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-stilling",
+      "name": "Stilling",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-stoholm",
+      "name": "Stoholm",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-store_heddinge",
+      "name": "Store Heddinge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-storvorde",
+      "name": "Storvorde",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-strandby",
+      "name": "Strandby",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-strib",
+      "name": "Strib",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-struer",
+      "name": "Struer",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-struer_kommune",
+      "name": "Struer Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-str_by_egede",
+      "name": "Strøby Egede",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-stubbek_bing",
+      "name": "Stubbekøbing",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-st_vring",
+      "name": "Støvring",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-sundby",
+      "name": "Sundby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-sunds",
+      "name": "Sunds",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-sveb_lle",
+      "name": "Svebølle",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-svejb_k",
+      "name": "Svejbæk",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-svendborg",
+      "name": "Svendborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-svendborg_kommune",
+      "name": "Svendborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-svenstrup",
+      "name": "Svenstrup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-svinninge",
+      "name": "Svinninge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-svogerslev",
+      "name": "Svogerslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-syddjurs_kommune",
+      "name": "Syddjurs Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-s_by",
+      "name": "Sæby",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-s_ften",
+      "name": "Søften",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-s_nder_bjert",
+      "name": "Sønder Bjert",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-s_nderborg",
+      "name": "Sønderborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-s_nderborg_kommune",
+      "name": "Sønderborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-s_nders",
+      "name": "Søndersø",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-taastrup",
+      "name": "Taastrup",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-tarm",
+      "name": "Tarm",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-taulov",
+      "name": "Taulov",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-thisted",
+      "name": "Thisted",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-thisted_kommune",
+      "name": "Thisted Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-thur_by",
+      "name": "Thurø By",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-thybor_n",
+      "name": "Thyborøn",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-tinglev",
+      "name": "Tinglev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-tj_reborg",
+      "name": "Tjæreborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-toftlund",
+      "name": "Toftlund",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-tommerup",
+      "name": "Tommerup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-tommerup_stationsby",
+      "name": "Tommerup Stationsby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-tranbjerg",
+      "name": "Tranbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-trige",
+      "name": "Trige",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-tr_r_d",
+      "name": "Trørød",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-tune",
+      "name": "Tune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-tarnby",
+      "name": "Tårnby",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-tarnby_kommune",
+      "name": "Tårnby Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-tars",
+      "name": "Tårs",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-t_ll_se",
+      "name": "Tølløse",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-t_nder",
+      "name": "Tønder",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-t_nder_kommune",
+      "name": "Tønder Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-t_rring",
+      "name": "Tørring",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ulfborg",
+      "name": "Ulfborg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-ullerslev",
+      "name": "Ullerslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-ulstrup",
+      "name": "Ulstrup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-vadum",
+      "name": "Vadum",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-vallensb_k",
+      "name": "Vallensbæk",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-vallensb_k_kommune",
+      "name": "Vallensbæk Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vamdrup",
+      "name": "Vamdrup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-vanl_se",
+      "name": "Vanløse",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-varde",
+      "name": "Varde",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-varde_kommune",
+      "name": "Varde Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vejen",
+      "name": "Vejen",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vejen_kommune",
+      "name": "Vejen Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vejle",
+      "name": "Vejle",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vejle_kommune",
+      "name": "Vejle Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-veks",
+      "name": "Veksø",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-vestbjerg",
+      "name": "Vestbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-vester_hassing",
+      "name": "Vester Hassing",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vester_skerninge",
+      "name": "Vester-Skerninge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-vesthimmerland_kommune",
+      "name": "Vesthimmerland Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-viborg",
+      "name": "Viborg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-viborg_kommune",
+      "name": "Viborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-viby",
+      "name": "Viby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-videb_k",
+      "name": "Videbæk",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-vildbjerg",
+      "name": "Vildbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vindeby",
+      "name": "Vindeby",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-vinderup",
+      "name": "Vinderup",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-vindinge",
+      "name": "Vindinge",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-vipper_d",
+      "name": "Vipperød",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-virklund",
+      "name": "Virklund",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vissenbjerg",
+      "name": "Vissenbjerg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-vodskov",
+      "name": "Vodskov",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-vojens",
+      "name": "Vojens",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-vordingborg",
+      "name": "Vordingborg",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-vordingborg_kommune",
+      "name": "Vordingborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-vra",
+      "name": "Vrå",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-v_rl_se",
+      "name": "Værløse",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-abybro",
+      "name": "Åbybro",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-akirkeby",
+      "name": "Åkirkeby",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-alborg_kommune",
+      "name": "Ålborg Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-north_denmark_region-alestrup",
+      "name": "Ålestrup",
+      "countryIso2": "DK",
+      "stateId": "DK-north_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-arhus",
+      "name": "Århus",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-central_denmark_region-arhus_kommune",
+      "name": "Århus Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-central_denmark_region",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-arslev",
+      "name": "Årslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-arup",
+      "name": "Årup",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-r_kommune",
+      "name": "Ærø Kommune",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-r_sk_bing",
+      "name": "Ærøskøbing",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_of_southern_denmark-lgod",
+      "name": "Ølgod",
+      "countryIso2": "DK",
+      "stateId": "DK-region_of_southern_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-capital_region_of_denmark-lstykke",
+      "name": "Ølstykke",
+      "countryIso2": "DK",
+      "stateId": "DK-capital_region_of_denmark",
+      "iata": null
+    },
+    {
+      "id": "DK-region_zealand-rslev",
+      "name": "Ørslev",
+      "countryIso2": "DK",
+      "stateId": "DK-region_zealand",
+      "iata": null
+    }
+  ]
+}

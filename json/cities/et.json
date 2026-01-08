@@ -1,0 +1,1022 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ET",
+  "cities": [
+    {
+      "id": "ET-amhara_region-abomsa",
+      "name": "Abomsa",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-addiet_canna",
+      "name": "Addiet Canna",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-addis_ababa-addis_ababa",
+      "name": "Addis Ababa",
+      "countryIso2": "ET",
+      "stateId": "ET-addis_ababa",
+      "iata": null
+    },
+    {
+      "id": "ET-gambela_region-administrative_zone_1",
+      "name": "Administrative Zone 1",
+      "countryIso2": "ET",
+      "stateId": "ET-gambela_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-administrative_zone_2",
+      "name": "Administrative Zone 2",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-administrative_zone_3",
+      "name": "Administrative Zone 3",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    },
+    {
+      "id": "ET-somali_region-afder_zone",
+      "name": "Afder Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-somali_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-alaba_special_wereda",
+      "name": "Alaba Special Wereda",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-arba_minch",
+      "name": "Arba Minch",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-arsi_zone",
+      "name": "Arsi Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-asaita",
+      "name": "Asaita",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    },
+    {
+      "id": "ET-benishangul_gumuz_region-asosa",
+      "name": "Asosa",
+      "countryIso2": "ET",
+      "stateId": "ET-benishangul_gumuz_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-axum",
+      "name": "Axum",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-bahir_dar",
+      "name": "Bahir Dar",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-bako",
+      "name": "Bako",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-bati",
+      "name": "Batī",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-bedele",
+      "name": "Bedelē",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-bedesa",
+      "name": "Bedēsa",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-bench_maji_zone",
+      "name": "Bench Maji Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-bichena",
+      "name": "Bichena",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-bishoftu",
+      "name": "Bishoftu",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-boditi",
+      "name": "Bodītī",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-bonga",
+      "name": "Bonga",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-bure",
+      "name": "Burē",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-butajira",
+      "name": "Butajīra",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-dabat",
+      "name": "Dabat",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-debark",
+      "name": "Debark’",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-debre_birhan",
+      "name": "Debre Birhan",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-debre_mark_os",
+      "name": "Debre Mark’os",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-debre_sina",
+      "name": "Debre Sīna",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-debre_tabor",
+      "name": "Debre Tabor",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-debre_werk",
+      "name": "Debre Werk’",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-deder",
+      "name": "Deder",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-somali_region-degehabur_zone",
+      "name": "Degehabur Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-somali_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-dejen",
+      "name": "Dejen",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-dembi_dolo",
+      "name": "Dembī Dolo",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-dese",
+      "name": "Desē",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-dire_dawa-dire_dawa",
+      "name": "Dire Dawa",
+      "countryIso2": "ET",
+      "stateId": "ET-dire_dawa",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-dodola",
+      "name": "Dodola",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-dubti",
+      "name": "Dubti",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-dila",
+      "name": "Dīla",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-east_harerghe_zone",
+      "name": "East Harerghe Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-east_shewa_zone",
+      "name": "East Shewa Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-east_wellega_zone",
+      "name": "East Wellega Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-felege_neway",
+      "name": "Felege Neway",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-fiche",
+      "name": "Fichē",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-finote_selam",
+      "name": "Finote Selam",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-gambela_region-gambela",
+      "name": "Gambēla",
+      "countryIso2": "ET",
+      "stateId": "ET-gambela_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-gebre_guracha",
+      "name": "Gebre Guracha",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-gedeo_zone",
+      "name": "Gedeo Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-gelemso",
+      "name": "Gelemso",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-genet",
+      "name": "Genet",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-gewane",
+      "name": "Gewanē",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-gimbi",
+      "name": "Gimbi",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-ginir",
+      "name": "Ginir",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-goba",
+      "name": "Goba",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-somali_region-gode_zone",
+      "name": "Gode Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-somali_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-gondar",
+      "name": "Gondar",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-gore",
+      "name": "Gorē",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-guji_zone",
+      "name": "Guji Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-guraghe_zone",
+      "name": "Guraghe Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-gedo",
+      "name": "Gēdo",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-gidole",
+      "name": "Gīdolē",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-hadiya_zone",
+      "name": "Hadiya Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-hagere_maryam",
+      "name": "Hagere Maryam",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-harari_region-harar",
+      "name": "Harar",
+      "countryIso2": "ET",
+      "stateId": "ET-harari_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-hawassa",
+      "name": "Hawassa",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-hosa_ina",
+      "name": "Hosa’ina",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-huruta",
+      "name": "Huruta",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-hagere_hiywet",
+      "name": "Hāgere Hiywet",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-hagere_selam",
+      "name": "Hāgere Selam",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-hirna",
+      "name": "Hīrna",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-illubabor_zone",
+      "name": "Illubabor Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-inda_silase",
+      "name": "Inda Silasē",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-somali_region-jijiga",
+      "name": "Jijiga",
+      "countryIso2": "ET",
+      "stateId": "ET-somali_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-jimma",
+      "name": "Jimma",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-jimma_zone",
+      "name": "Jimma Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-jinka",
+      "name": "Jinka",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-kembata_alaba_tembaro_zone",
+      "name": "Kembata Alaba Tembaro Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-kemise",
+      "name": "Kemisē",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-kibre_mengist",
+      "name": "Kibre Mengist",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-kofele",
+      "name": "Kofelē",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-kombolcha",
+      "name": "Kombolcha",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-konso",
+      "name": "Konso",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-korem",
+      "name": "Korem",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-k_olito",
+      "name": "K’olīto",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-lalibela",
+      "name": "Lalībela",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-leku",
+      "name": "Leku",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-somali_region-liben_zone",
+      "name": "Liben zone",
+      "countryIso2": "ET",
+      "stateId": "ET-somali_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-lobuni",
+      "name": "Lobuni",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-maych_ew",
+      "name": "Maych’ew",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-mek_ele",
+      "name": "Mek'ele",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-mendi",
+      "name": "Mendī",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-metahara",
+      "name": "Metahāra",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-benishangul_gumuz_region-metekel",
+      "name": "Metekel",
+      "countryIso2": "ET",
+      "stateId": "ET-benishangul_gumuz_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-metu",
+      "name": "Metu",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-mojo",
+      "name": "Mojo",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-mega",
+      "name": "Mēga",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-mizan_teferi",
+      "name": "Mīzan Teferī",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-nazret",
+      "name": "Nazrēt",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-nejo",
+      "name": "Nejo",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-north_shewa_zone",
+      "name": "North Shewa Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-north_shewa_zone",
+      "name": "North Shewa Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-north_wollo_zone",
+      "name": "North Wollo Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-robit",
+      "name": "Robīt",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-sebeta",
+      "name": "Sebeta",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-semera",
+      "name": "Semera",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-sendafa",
+      "name": "Sendafa",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-shakiso",
+      "name": "Shakiso",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-shambu",
+      "name": "Shambu",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-shashemene",
+      "name": "Shashemenē",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-sheka_zone",
+      "name": "Sheka Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-somali_region-shinile_zone",
+      "name": "Shinile Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-somali_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-sidama_zone",
+      "name": "Sidama Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-sirre",
+      "name": "Sirre",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-sodo",
+      "name": "Sodo",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-south_gondar_zone",
+      "name": "South Gondar Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-south_wollo_zone",
+      "name": "South Wollo Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-southeastern_tigray_zone",
+      "name": "Southeastern Tigray Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-southern_tigray_zone",
+      "name": "Southern Tigray Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-tippi",
+      "name": "Tippi",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-tulu_bolo",
+      "name": "Tulu Bolo",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-turmi",
+      "name": "Turmi",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-wag_hemra_zone",
+      "name": "Wag Hemra Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-waliso",
+      "name": "Waliso",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-wendo",
+      "name": "Wendo",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-wenji",
+      "name": "Wenjī",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-were_ilu",
+      "name": "Were Īlu",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-werota",
+      "name": "Werota",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-west_harerghe_zone",
+      "name": "West Harerghe Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-west_wellega_zone",
+      "name": "West Wellega Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-wolayita_zone",
+      "name": "Wolayita Zone",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-yabelo",
+      "name": "Yabēlo",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-yem",
+      "name": "Yem",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-yirga_alem",
+      "name": "Yirga ‘Alem",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-ziway",
+      "name": "Ziway",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-tigray_region-adigrat",
+      "name": "Ādīgrat",
+      "countryIso2": "ET",
+      "stateId": "ET-tigray_region",
+      "iata": null
+    },
+    {
+      "id": "ET-amhara_region-adis_zemen",
+      "name": "Ādīs Zemen",
+      "countryIso2": "ET",
+      "stateId": "ET-amhara_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-adis_alem",
+      "name": "Ādīs ‘Alem",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-agaro",
+      "name": "Āgaro",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-southern_nations_nationalities_and_peoples_region-areka",
+      "name": "Āreka",
+      "countryIso2": "ET",
+      "stateId": "ET-southern_nations_nationalities_and_peoples_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-asasa",
+      "name": "Āsasa",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-oromia_region-asbe_teferi",
+      "name": "Āsbe Teferī",
+      "countryIso2": "ET",
+      "stateId": "ET-oromia_region",
+      "iata": null
+    },
+    {
+      "id": "ET-benishangul_gumuz_region-asosa",
+      "name": "Āsosa",
+      "countryIso2": "ET",
+      "stateId": "ET-benishangul_gumuz_region",
+      "iata": null
+    },
+    {
+      "id": "ET-afar_region-awash",
+      "name": "Āwash",
+      "countryIso2": "ET",
+      "stateId": "ET-afar_region",
+      "iata": null
+    }
+  ]
+}

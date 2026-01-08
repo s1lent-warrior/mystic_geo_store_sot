@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "bucket": "D",
+  "states": [
+    {
+      "id": "DJ-ali_sabieh_region",
+      "name": "Ali Sabieh Region",
+      "countryIso2": "DJ"
+    },
+    {
+      "id": "DJ-arta_region",
+      "name": "Arta Region",
+      "countryIso2": "DJ"
+    },
+    {
+      "id": "DJ-dikhil_region",
+      "name": "Dikhil Region",
+      "countryIso2": "DJ"
+    },
+    {
+      "id": "DJ-djibouti",
+      "name": "Djibouti",
+      "countryIso2": "DJ"
+    },
+    {
+      "id": "DJ-obock_region",
+      "name": "Obock Region",
+      "countryIso2": "DJ"
+    },
+    {
+      "id": "DJ-tadjourah_region",
+      "name": "Tadjourah Region",
+      "countryIso2": "DJ"
+    },
+    {
+      "id": "DK-capital_region_of_denmark",
+      "name": "Capital Region of Denmark",
+      "countryIso2": "DK"
+    },
+    {
+      "id": "DK-central_denmark_region",
+      "name": "Central Denmark Region",
+      "countryIso2": "DK"
+    },
+    {
+      "id": "DK-north_denmark_region",
+      "name": "North Denmark Region",
+      "countryIso2": "DK"
+    },
+    {
+      "id": "DK-region_zealand",
+      "name": "Region Zealand",
+      "countryIso2": "DK"
+    },
+    {
+      "id": "DK-region_of_southern_denmark",
+      "name": "Region of Southern Denmark",
+      "countryIso2": "DK"
+    },
+    {
+      "id": "DM-saint_andrew_parish",
+      "name": "Saint Andrew Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_david_parish",
+      "name": "Saint David Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_george_parish",
+      "name": "Saint George Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_john_parish",
+      "name": "Saint John Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_joseph_parish",
+      "name": "Saint Joseph Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_luke_parish",
+      "name": "Saint Luke Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_mark_parish",
+      "name": "Saint Mark Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_patrick_parish",
+      "name": "Saint Patrick Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_paul_parish",
+      "name": "Saint Paul Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DM-saint_peter_parish",
+      "name": "Saint Peter Parish",
+      "countryIso2": "DM"
+    },
+    {
+      "id": "DO-azua_province",
+      "name": "Azua Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-baoruco_province",
+      "name": "Baoruco Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-barahona_province",
+      "name": "Barahona Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-dajabon_province",
+      "name": "Dajabón Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-distrito_nacional",
+      "name": "Distrito Nacional",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-duarte_province",
+      "name": "Duarte Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-el_seibo_province",
+      "name": "El Seibo Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-espaillat_province",
+      "name": "Espaillat Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-hato_mayor_province",
+      "name": "Hato Mayor Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-hermanas_mirabal_province",
+      "name": "Hermanas Mirabal Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-independencia",
+      "name": "Independencia",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-la_altagracia_province",
+      "name": "La Altagracia Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-la_romana_province",
+      "name": "La Romana Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-la_vega_province",
+      "name": "La Vega Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province",
+      "name": "María Trinidad Sánchez Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-monsenor_nouel_province",
+      "name": "Monseñor Nouel Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-monte_cristi_province",
+      "name": "Monte Cristi Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-monte_plata_province",
+      "name": "Monte Plata Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-pedernales_province",
+      "name": "Pedernales Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-peravia_province",
+      "name": "Peravia Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-puerto_plata_province",
+      "name": "Puerto Plata Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-samana_province",
+      "name": "Samaná Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-san_cristobal_province",
+      "name": "San Cristóbal Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-san_jose_de_ocoa_province",
+      "name": "San José de Ocoa Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-san_juan_province",
+      "name": "San Juan Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-san_pedro_de_macoris",
+      "name": "San Pedro de Macorís",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-santiago_province",
+      "name": "Santiago Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-santiago_rodriguez_province",
+      "name": "Santiago Rodríguez Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-santo_domingo_province",
+      "name": "Santo Domingo Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-sanchez_ramirez_province",
+      "name": "Sánchez Ramírez Province",
+      "countryIso2": "DO"
+    },
+    {
+      "id": "DO-valverde_province",
+      "name": "Valverde Province",
+      "countryIso2": "DO"
+    }
+  ]
+}

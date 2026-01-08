@@ -1,0 +1,868 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "UY",
+  "cities": [
+    {
+      "id": "UY-florida_department-25_de_agosto",
+      "name": "25 de Agosto",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-florida_department-25_de_mayo",
+      "name": "25 de Mayo",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-cerro_largo_department-acegua",
+      "name": "Aceguá",
+      "countryIso2": "UY",
+      "stateId": "UY-cerro_largo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-aguas_corrientes",
+      "name": "Aguas Corrientes",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-maldonado_department-aigua",
+      "name": "Aiguá",
+      "countryIso2": "UY",
+      "stateId": "UY-maldonado_department",
+      "iata": null
+    },
+    {
+      "id": "UY-florida_department-alejandro_gallinal",
+      "name": "Alejandro Gallinal",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-artigas_department-artigas",
+      "name": "Artigas",
+      "countryIso2": "UY",
+      "stateId": "UY-artigas_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-atlantida",
+      "name": "Atlántida",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-artigas_department-baltasar_brum",
+      "name": "Baltasar Brum",
+      "countryIso2": "UY",
+      "stateId": "UY-artigas_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-barra_de_carrasco",
+      "name": "Barra de Carrasco",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-barros_blancos",
+      "name": "Barros Blancos",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-artigas_department-bella_union",
+      "name": "Bella Unión",
+      "countryIso2": "UY",
+      "stateId": "UY-artigas_department",
+      "iata": null
+    },
+    {
+      "id": "UY-salto_department-belen",
+      "name": "Belén",
+      "countryIso2": "UY",
+      "stateId": "UY-salto_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-blanquillo",
+      "name": "Blanquillo",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-canelones",
+      "name": "Canelones",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-florida_department-cardal",
+      "name": "Cardal",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-cardona",
+      "name": "Cardona",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-carlos_reyles",
+      "name": "Carlos Reyles",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-carmelo",
+      "name": "Carmelo",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-castillos",
+      "name": "Castillos",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-florida_department-casupa",
+      "name": "Casupá",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-cebollati",
+      "name": "Cebollatí",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-chui",
+      "name": "Chui",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-colonia_del_sacramento",
+      "name": "Colonia del Sacramento",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-colonia_nicolich",
+      "name": "Colonia Nicolich",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-tacuarembo_department-curtina",
+      "name": "Curtina",
+      "countryIso2": "UY",
+      "stateId": "UY-tacuarembo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-delta_del_tigre",
+      "name": "Delta del Tigre",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-dieciocho_de_julio",
+      "name": "Dieciocho de Julio",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-dolores",
+      "name": "Dolores",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-durazno",
+      "name": "Durazno",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-ecilda_paullier",
+      "name": "Ecilda Paullier",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-empalme_olmos",
+      "name": "Empalme Olmos",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-paysandu_department-estacion_porvenir",
+      "name": "Estación Porvenir",
+      "countryIso2": "UY",
+      "stateId": "UY-paysandu_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-florencio_sanchez",
+      "name": "Florencio Sánchez",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-florida_department-florida",
+      "name": "Florida",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rio_negro_department-fray_bentos",
+      "name": "Fray Bentos",
+      "countryIso2": "UY",
+      "stateId": "UY-rio_negro_department",
+      "iata": null
+    },
+    {
+      "id": "UY-paysandu_department-guichon",
+      "name": "Guichón",
+      "countryIso2": "UY",
+      "stateId": "UY-paysandu_department",
+      "iata": null
+    },
+    {
+      "id": "UY-cerro_largo_department-isidoro_noblia",
+      "name": "Isidoro Noblía",
+      "countryIso2": "UY",
+      "stateId": "UY-cerro_largo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-joaquin_suarez",
+      "name": "Joaquín Suárez",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-lavalleja_department-jose_batlle_y_ordonez",
+      "name": "José Batlle y Ordóñez",
+      "countryIso2": "UY",
+      "stateId": "UY-lavalleja_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-jose_enrique_rodo",
+      "name": "José Enrique Rodó",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-lavalleja_department-jose_pedro_varela",
+      "name": "José Pedro Varela",
+      "countryIso2": "UY",
+      "stateId": "UY-lavalleja_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-juan_l_lacaze",
+      "name": "Juan L. Lacaze",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-juanico",
+      "name": "Juanicó",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-la_floresta",
+      "name": "La Floresta",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-la_paloma",
+      "name": "La Paloma",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-la_paloma",
+      "name": "La Paloma",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-la_paz",
+      "name": "La Paz",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-artigas_department-las_piedras",
+      "name": "Las Piedras",
+      "countryIso2": "UY",
+      "stateId": "UY-artigas_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-las_piedras",
+      "name": "Las Piedras",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-las_toscas",
+      "name": "Las Toscas",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-lascano",
+      "name": "Lascano",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-libertad",
+      "name": "Libertad",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-los_cerrillos",
+      "name": "Los Cerrillos",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-maldonado_department-maldonado",
+      "name": "Maldonado",
+      "countryIso2": "UY",
+      "stateId": "UY-maldonado_department",
+      "iata": null
+    },
+    {
+      "id": "UY-lavalleja_department-mariscala",
+      "name": "Mariscala",
+      "countryIso2": "UY",
+      "stateId": "UY-lavalleja_department",
+      "iata": null
+    },
+    {
+      "id": "UY-cerro_largo_department-melo",
+      "name": "Melo",
+      "countryIso2": "UY",
+      "stateId": "UY-cerro_largo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-mercedes",
+      "name": "Mercedes",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-migues",
+      "name": "Migues",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-lavalleja_department-minas",
+      "name": "Minas",
+      "countryIso2": "UY",
+      "stateId": "UY-lavalleja_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rivera_department-minas_de_corrales",
+      "name": "Minas de Corrales",
+      "countryIso2": "UY",
+      "stateId": "UY-rivera_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-montes",
+      "name": "Montes",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-montevideo_department-montevideo",
+      "name": "Montevideo",
+      "countryIso2": "UY",
+      "stateId": "UY-montevideo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-nueva_helvecia",
+      "name": "Nueva Helvecia",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-nueva_palmira",
+      "name": "Nueva Palmira",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rio_negro_department-nuevo_berlin",
+      "name": "Nuevo Berlín",
+      "countryIso2": "UY",
+      "stateId": "UY-rio_negro_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-ombues_de_lavalle",
+      "name": "Ombúes de Lavalle",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-montevideo_department-pajas_blancas",
+      "name": "Pajas Blancas",
+      "countryIso2": "UY",
+      "stateId": "UY-montevideo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-palmitas",
+      "name": "Palmitas",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-maldonado_department-pan_de_azucar",
+      "name": "Pan de Azúcar",
+      "countryIso2": "UY",
+      "stateId": "UY-maldonado_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-pando",
+      "name": "Pando",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-paso_de_carrasco",
+      "name": "Paso de Carrasco",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-tacuarembo_department-paso_de_los_toros",
+      "name": "Paso de los Toros",
+      "countryIso2": "UY",
+      "stateId": "UY-tacuarembo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-paysandu_department-paysandu",
+      "name": "Paysandú",
+      "countryIso2": "UY",
+      "stateId": "UY-paysandu_department",
+      "iata": null
+    },
+    {
+      "id": "UY-paysandu_department-piedras_coloradas",
+      "name": "Piedras Coloradas",
+      "countryIso2": "UY",
+      "stateId": "UY-paysandu_department",
+      "iata": null
+    },
+    {
+      "id": "UY-maldonado_department-piriapolis",
+      "name": "Piriápolis",
+      "countryIso2": "UY",
+      "stateId": "UY-maldonado_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-progreso",
+      "name": "Progreso",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-maldonado_department-punta_del_este",
+      "name": "Punta del Este",
+      "countryIso2": "UY",
+      "stateId": "UY-maldonado_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-puntas_de_valdez",
+      "name": "Puntas de Valdéz",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-paysandu_department-quebracho",
+      "name": "Quebracho",
+      "countryIso2": "UY",
+      "stateId": "UY-paysandu_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-rafael_perazza",
+      "name": "Rafael Perazza",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rivera_department-rivera",
+      "name": "Rivera",
+      "countryIso2": "UY",
+      "stateId": "UY-rivera_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-rocha",
+      "name": "Rocha",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-rodriguez",
+      "name": "Rodríguez",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-rosario",
+      "name": "Rosario",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-cerro_largo_department-rio_branco",
+      "name": "Río Branco",
+      "countryIso2": "UY",
+      "stateId": "UY-cerro_largo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-salto_department-salto",
+      "name": "Salto",
+      "countryIso2": "UY",
+      "stateId": "UY-salto_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-san_bautista",
+      "name": "San Bautista",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-maldonado_department-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "UY",
+      "stateId": "UY-maldonado_department",
+      "iata": null
+    },
+    {
+      "id": "UY-paysandu_department-san_felix",
+      "name": "San Félix",
+      "countryIso2": "UY",
+      "stateId": "UY-paysandu_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-san_jacinto",
+      "name": "San Jacinto",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rio_negro_department-san_javier",
+      "name": "San Javier",
+      "countryIso2": "UY",
+      "stateId": "UY-rio_negro_department",
+      "iata": null
+    },
+    {
+      "id": "UY-san_jose_department-san_jose_de_mayo",
+      "name": "San José de Mayo",
+      "countryIso2": "UY",
+      "stateId": "UY-san_jose_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-san_ramon",
+      "name": "San Ramón",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-santa_bernardina",
+      "name": "Santa Bernardina",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-santa_catalina",
+      "name": "Santa Catalina",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-treinta_y_tres_department-santa_clara_de_olimar",
+      "name": "Santa Clara de Olimar",
+      "countryIso2": "UY",
+      "stateId": "UY-treinta_y_tres_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-montevideo_department-santiago_vazquez",
+      "name": "Santiago Vázquez",
+      "countryIso2": "UY",
+      "stateId": "UY-montevideo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-sarandi_del_yi",
+      "name": "Sarandí del Yi",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-florida_department-sarandi_grande",
+      "name": "Sarandí Grande",
+      "countryIso2": "UY",
+      "stateId": "UY-florida_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-sauce",
+      "name": "Sauce",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-soca",
+      "name": "Soca",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-lavalleja_department-solis_de_mataojo",
+      "name": "Solís de Mataojo",
+      "countryIso2": "UY",
+      "stateId": "UY-lavalleja_department",
+      "iata": null
+    },
+    {
+      "id": "UY-tacuarembo_department-tacuarembo",
+      "name": "Tacuarembó",
+      "countryIso2": "UY",
+      "stateId": "UY-tacuarembo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-tala",
+      "name": "Tala",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-colonia_department-tarariras",
+      "name": "Tarariras",
+      "countryIso2": "UY",
+      "stateId": "UY-colonia_department",
+      "iata": null
+    },
+    {
+      "id": "UY-canelones_department-toledo",
+      "name": "Toledo",
+      "countryIso2": "UY",
+      "stateId": "UY-canelones_department",
+      "iata": null
+    },
+    {
+      "id": "UY-artigas_department-tomas_gomensoro",
+      "name": "Tomás Gomensoro",
+      "countryIso2": "UY",
+      "stateId": "UY-artigas_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rivera_department-tranqueras",
+      "name": "Tranqueras",
+      "countryIso2": "UY",
+      "stateId": "UY-rivera_department",
+      "iata": null
+    },
+    {
+      "id": "UY-treinta_y_tres_department-treinta_y_tres",
+      "name": "Treinta y Tres",
+      "countryIso2": "UY",
+      "stateId": "UY-treinta_y_tres_department",
+      "iata": null
+    },
+    {
+      "id": "UY-flores_department-trinidad",
+      "name": "Trinidad",
+      "countryIso2": "UY",
+      "stateId": "UY-flores_department",
+      "iata": null
+    },
+    {
+      "id": "UY-cerro_largo_department-tupambae",
+      "name": "Tupambaé",
+      "countryIso2": "UY",
+      "stateId": "UY-cerro_largo_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rocha_department-velazquez",
+      "name": "Velázquez",
+      "countryIso2": "UY",
+      "stateId": "UY-rocha_department",
+      "iata": null
+    },
+    {
+      "id": "UY-treinta_y_tres_department-vergara",
+      "name": "Vergara",
+      "countryIso2": "UY",
+      "stateId": "UY-treinta_y_tres_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rivera_department-vichadero",
+      "name": "Vichadero",
+      "countryIso2": "UY",
+      "stateId": "UY-rivera_department",
+      "iata": null
+    },
+    {
+      "id": "UY-salto_department-villa_constitucion",
+      "name": "Villa Constitución",
+      "countryIso2": "UY",
+      "stateId": "UY-salto_department",
+      "iata": null
+    },
+    {
+      "id": "UY-durazno_department-villa_del_carmen",
+      "name": "Villa del Carmen",
+      "countryIso2": "UY",
+      "stateId": "UY-durazno_department",
+      "iata": null
+    },
+    {
+      "id": "UY-treinta_y_tres_department-villa_sara",
+      "name": "Villa Sara",
+      "countryIso2": "UY",
+      "stateId": "UY-treinta_y_tres_department",
+      "iata": null
+    },
+    {
+      "id": "UY-soriano_department-villa_soriano",
+      "name": "Villa Soriano",
+      "countryIso2": "UY",
+      "stateId": "UY-soriano_department",
+      "iata": null
+    },
+    {
+      "id": "UY-rio_negro_department-young",
+      "name": "Young",
+      "countryIso2": "UY",
+      "stateId": "UY-rio_negro_department",
+      "iata": null
+    }
+  ]
+}

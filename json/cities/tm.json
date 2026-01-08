@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TM",
+  "cities": [
+    {
+      "id": "TM-ahal_region-abadan",
+      "name": "Abadan",
+      "countryIso2": "TM",
+      "stateId": "TM-ahal_region",
+      "iata": null
+    },
+    {
+      "id": "TM-dasoguz_region-akdepe",
+      "name": "Akdepe",
+      "countryIso2": "TM",
+      "stateId": "TM-dasoguz_region",
+      "iata": null
+    },
+    {
+      "id": "TM-ahal_region-annau",
+      "name": "Annau",
+      "countryIso2": "TM",
+      "stateId": "TM-ahal_region",
+      "iata": null
+    },
+    {
+      "id": "TM-ahal_region-arcabil",
+      "name": "Arçabil",
+      "countryIso2": "TM",
+      "stateId": "TM-ahal_region",
+      "iata": null
+    },
+    {
+      "id": "TM-ashgabat-ashgabat",
+      "name": "Ashgabat",
+      "countryIso2": "TM",
+      "stateId": "TM-ashgabat",
+      "iata": null
+    },
+    {
+      "id": "TM-lebap_region-atamyrat",
+      "name": "Atamyrat",
+      "countryIso2": "TM",
+      "stateId": "TM-lebap_region",
+      "iata": null
+    },
+    {
+      "id": "TM-ahal_region-baharly",
+      "name": "Baharly",
+      "countryIso2": "TM",
+      "stateId": "TM-ahal_region",
+      "iata": null
+    },
+    {
+      "id": "TM-balkan_region-balkanabat",
+      "name": "Balkanabat",
+      "countryIso2": "TM",
+      "stateId": "TM-balkan_region",
+      "iata": null
+    },
+    {
+      "id": "TM-mary_region-bayramaly",
+      "name": "Bayramaly",
+      "countryIso2": "TM",
+      "stateId": "TM-mary_region",
+      "iata": null
+    },
+    {
+      "id": "TM-balkan_region-bereket",
+      "name": "Bereket",
+      "countryIso2": "TM",
+      "stateId": "TM-balkan_region",
+      "iata": null
+    },
+    {
+      "id": "TM-dasoguz_region-boldumsaz",
+      "name": "Boldumsaz",
+      "countryIso2": "TM",
+      "stateId": "TM-dasoguz_region",
+      "iata": null
+    },
+    {
+      "id": "TM-dasoguz_region-dasoguz",
+      "name": "Daşoguz",
+      "countryIso2": "TM",
+      "stateId": "TM-dasoguz_region",
+      "iata": null
+    },
+    {
+      "id": "TM-lebap_region-farap",
+      "name": "Farap",
+      "countryIso2": "TM",
+      "stateId": "TM-lebap_region",
+      "iata": null
+    },
+    {
+      "id": "TM-lebap_region-gazojak",
+      "name": "Gazojak",
+      "countryIso2": "TM",
+      "stateId": "TM-lebap_region",
+      "iata": null
+    },
+    {
+      "id": "TM-lebap_region-gowurdak",
+      "name": "Gowurdak",
+      "countryIso2": "TM",
+      "stateId": "TM-lebap_region",
+      "iata": null
+    },
+    {
+      "id": "TM-balkan_region-gumdag",
+      "name": "Gumdag",
+      "countryIso2": "TM",
+      "stateId": "TM-balkan_region",
+      "iata": null
+    },
+    {
+      "id": "TM-ahal_region-kaka",
+      "name": "Kaka",
+      "countryIso2": "TM",
+      "stateId": "TM-ahal_region",
+      "iata": null
+    },
+    {
+      "id": "TM-dasoguz_region-koneurgench",
+      "name": "Köneürgench",
+      "countryIso2": "TM",
+      "stateId": "TM-dasoguz_region",
+      "iata": null
+    },
+    {
+      "id": "TM-balkan_region-magtymguly",
+      "name": "Magtymguly",
+      "countryIso2": "TM",
+      "stateId": "TM-balkan_region",
+      "iata": null
+    },
+    {
+      "id": "TM-mary_region-mary",
+      "name": "Mary",
+      "countryIso2": "TM",
+      "stateId": "TM-mary_region",
+      "iata": null
+    },
+    {
+      "id": "TM-lebap_region-sayat",
+      "name": "Saýat",
+      "countryIso2": "TM",
+      "stateId": "TM-lebap_region",
+      "iata": null
+    },
+    {
+      "id": "TM-balkan_region-serdar",
+      "name": "Serdar",
+      "countryIso2": "TM",
+      "stateId": "TM-balkan_region",
+      "iata": null
+    },
+    {
+      "id": "TM-mary_region-serhetabat",
+      "name": "Serhetabat",
+      "countryIso2": "TM",
+      "stateId": "TM-mary_region",
+      "iata": null
+    },
+    {
+      "id": "TM-mary_region-seydi",
+      "name": "Seydi",
+      "countryIso2": "TM",
+      "stateId": "TM-mary_region",
+      "iata": null
+    },
+    {
+      "id": "TM-dasoguz_region-tagta",
+      "name": "Tagta",
+      "countryIso2": "TM",
+      "stateId": "TM-dasoguz_region",
+      "iata": null
+    },
+    {
+      "id": "TM-ahal_region-tejen",
+      "name": "Tejen",
+      "countryIso2": "TM",
+      "stateId": "TM-ahal_region",
+      "iata": null
+    },
+    {
+      "id": "TM-lebap_region-turkmenabat",
+      "name": "Türkmenabat",
+      "countryIso2": "TM",
+      "stateId": "TM-lebap_region",
+      "iata": null
+    },
+    {
+      "id": "TM-balkan_region-turkmenbasy",
+      "name": "Türkmenbaşy",
+      "countryIso2": "TM",
+      "stateId": "TM-balkan_region",
+      "iata": null
+    },
+    {
+      "id": "TM-mary_region-yoloten",
+      "name": "Yolöten",
+      "countryIso2": "TM",
+      "stateId": "TM-mary_region",
+      "iata": null
+    },
+    {
+      "id": "TM-dasoguz_region-yylanly",
+      "name": "Yylanly",
+      "countryIso2": "TM",
+      "stateId": "TM-dasoguz_region",
+      "iata": null
+    }
+  ]
+}

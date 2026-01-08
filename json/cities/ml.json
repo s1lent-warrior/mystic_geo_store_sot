@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ML",
+  "cities": [
+    {
+      "id": "ML-kidal_region-abeibara",
+      "name": "Abeïbara",
+      "countryIso2": "ML",
+      "stateId": "ML-kidal_region",
+      "iata": null
+    },
+    {
+      "id": "ML-gao_region-ansongo",
+      "name": "Ansongo",
+      "countryIso2": "ML",
+      "stateId": "ML-gao_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-araouane",
+      "name": "Araouane",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kayes_region-bafoulabe",
+      "name": "Bafoulabé",
+      "countryIso2": "ML",
+      "stateId": "ML-kayes_region",
+      "iata": null
+    },
+    {
+      "id": "ML-bamako-bamako",
+      "name": "Bamako",
+      "countryIso2": "ML",
+      "stateId": "ML-bamako",
+      "iata": null
+    },
+    {
+      "id": "ML-koulikoro_region-banamba",
+      "name": "Banamba",
+      "countryIso2": "ML",
+      "stateId": "ML-koulikoro_region",
+      "iata": null
+    },
+    {
+      "id": "ML-mopti_region-bandiagara",
+      "name": "Bandiagara",
+      "countryIso2": "ML",
+      "stateId": "ML-mopti_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-baroueli",
+      "name": "Baroueli",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-bougouni",
+      "name": "Bougouni",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    },
+    {
+      "id": "ML-gao_region-cercle_de_bourem",
+      "name": "Cercle de Bourem",
+      "countryIso2": "ML",
+      "stateId": "ML-gao_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-cercle_de_goundam",
+      "name": "Cercle de Goundam",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-cercle_de_san",
+      "name": "Cercle de San",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kidal_region-cercle_d_abeibara",
+      "name": "Cercle d’Abeïbara",
+      "countryIso2": "ML",
+      "stateId": "ML-kidal_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-dire",
+      "name": "Dire",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-dire",
+      "name": "Diré",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-mopti_region-djenne",
+      "name": "Djénné",
+      "countryIso2": "ML",
+      "stateId": "ML-mopti_region",
+      "iata": null
+    },
+    {
+      "id": "ML-mopti_region-douentza",
+      "name": "Douentza",
+      "countryIso2": "ML",
+      "stateId": "ML-mopti_region",
+      "iata": null
+    },
+    {
+      "id": "ML-mopti_region-douentza_cercle",
+      "name": "Douentza Cercle",
+      "countryIso2": "ML",
+      "stateId": "ML-mopti_region",
+      "iata": null
+    },
+    {
+      "id": "ML-gao_region-gao",
+      "name": "Gao",
+      "countryIso2": "ML",
+      "stateId": "ML-gao_region",
+      "iata": null
+    },
+    {
+      "id": "ML-gao_region-gao_cercle",
+      "name": "Gao Cercle",
+      "countryIso2": "ML",
+      "stateId": "ML-gao_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-goundam",
+      "name": "Goundam",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-gourma_rharous_cercle",
+      "name": "Gourma-Rharous Cercle",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-gao_region-inekar",
+      "name": "Inékar",
+      "countryIso2": "ML",
+      "stateId": "ML-gao_region",
+      "iata": null
+    },
+    {
+      "id": "ML-koulikoro_region-kangaba",
+      "name": "Kangaba",
+      "countryIso2": "ML",
+      "stateId": "ML-koulikoro_region",
+      "iata": null
+    },
+    {
+      "id": "ML-koulikoro_region-kati",
+      "name": "Kati",
+      "countryIso2": "ML",
+      "stateId": "ML-koulikoro_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kayes_region-kayes",
+      "name": "Kayes",
+      "countryIso2": "ML",
+      "stateId": "ML-kayes_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kidal_region-kidal",
+      "name": "Kidal",
+      "countryIso2": "ML",
+      "stateId": "ML-kidal_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-kinmparana",
+      "name": "Kinmparana",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kayes_region-kita",
+      "name": "Kita",
+      "countryIso2": "ML",
+      "stateId": "ML-kayes_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kayes_region-kokofata",
+      "name": "Kokofata",
+      "countryIso2": "ML",
+      "stateId": "ML-kayes_region",
+      "iata": null
+    },
+    {
+      "id": "ML-koulikoro_region-kolokani",
+      "name": "Kolokani",
+      "countryIso2": "ML",
+      "stateId": "ML-koulikoro_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-kolondieba",
+      "name": "Kolondiéba",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    },
+    {
+      "id": "ML-koulikoro_region-koulikoro",
+      "name": "Koulikoro",
+      "countryIso2": "ML",
+      "stateId": "ML-koulikoro_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-koutiala",
+      "name": "Koutiala",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-koutiala_cercle",
+      "name": "Koutiala Cercle",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-ke_macina",
+      "name": "Ké-Macina",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-markala",
+      "name": "Markala",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-mopti_region-mopti",
+      "name": "Mopti",
+      "countryIso2": "ML",
+      "stateId": "ML-mopti_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-niafunke",
+      "name": "Niafunké",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-ntossoni",
+      "name": "Ntossoni",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    },
+    {
+      "id": "ML-kayes_region-sagalo",
+      "name": "Sagalo",
+      "countryIso2": "ML",
+      "stateId": "ML-kayes_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-san",
+      "name": "San",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-sikasso",
+      "name": "Sikasso",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-sokolo",
+      "name": "Sokolo",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-segou_region-segou",
+      "name": "Ségou",
+      "countryIso2": "ML",
+      "stateId": "ML-segou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-tombouctou_region-timbuktu",
+      "name": "Timbuktu",
+      "countryIso2": "ML",
+      "stateId": "ML-tombouctou_region",
+      "iata": null
+    },
+    {
+      "id": "ML-mopti_region-tenenkou",
+      "name": "Ténenkou",
+      "countryIso2": "ML",
+      "stateId": "ML-mopti_region",
+      "iata": null
+    },
+    {
+      "id": "ML-sikasso_region-yorosso",
+      "name": "Yorosso",
+      "countryIso2": "ML",
+      "stateId": "ML-sikasso_region",
+      "iata": null
+    }
+  ]
+}

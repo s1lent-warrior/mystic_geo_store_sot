@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SC",
+  "cities": [
+    {
+      "id": "SC-anse_boileau-anse_boileau",
+      "name": "Anse Boileau",
+      "countryIso2": "SC",
+      "stateId": "SC-anse_boileau",
+      "iata": null
+    },
+    {
+      "id": "SC-anse_royale-anse_royale",
+      "name": "Anse Royale",
+      "countryIso2": "SC",
+      "stateId": "SC-anse_royale",
+      "iata": null
+    },
+    {
+      "id": "SC-beau_vallon-beau_vallon",
+      "name": "Beau Vallon",
+      "countryIso2": "SC",
+      "stateId": "SC-beau_vallon",
+      "iata": null
+    },
+    {
+      "id": "SC-bel_ombre-bel_ombre",
+      "name": "Bel Ombre",
+      "countryIso2": "SC",
+      "stateId": "SC-bel_ombre",
+      "iata": null
+    },
+    {
+      "id": "SC-cascade-cascade",
+      "name": "Cascade",
+      "countryIso2": "SC",
+      "stateId": "SC-cascade",
+      "iata": null
+    },
+    {
+      "id": "SC-port_glaud-port_glaud",
+      "name": "Port Glaud",
+      "countryIso2": "SC",
+      "stateId": "SC-port_glaud",
+      "iata": null
+    },
+    {
+      "id": "SC-takamaka-takamaka",
+      "name": "Takamaka",
+      "countryIso2": "SC",
+      "stateId": "SC-takamaka",
+      "iata": null
+    },
+    {
+      "id": "SC-la_riviere_anglaise-victoria",
+      "name": "Victoria",
+      "countryIso2": "SC",
+      "stateId": "SC-la_riviere_anglaise",
+      "iata": null
+    }
+  ]
+}

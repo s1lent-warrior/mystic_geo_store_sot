@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MW",
+  "cities": [
+    {
+      "id": "MW-southern_region-balaka",
+      "name": "Balaka",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-balaka_district",
+      "name": "Balaka District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-blantyre",
+      "name": "Blantyre",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-blantyre_district",
+      "name": "Blantyre District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-chikwawa",
+      "name": "Chikwawa",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-chikwawa_district",
+      "name": "Chikwawa District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-chipoka",
+      "name": "Chipoka",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-chiradzulu",
+      "name": "Chiradzulu",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-chiradzulu_district",
+      "name": "Chiradzulu District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-chitipa",
+      "name": "Chitipa",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-chitipa_district",
+      "name": "Chitipa District",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-dedza",
+      "name": "Dedza",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-dedza_district",
+      "name": "Dedza District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-dowa",
+      "name": "Dowa",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-dowa_district",
+      "name": "Dowa District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-karonga",
+      "name": "Karonga",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-karonga_district",
+      "name": "Karonga District",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-kasungu",
+      "name": "Kasungu",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-kasungu_district",
+      "name": "Kasungu District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-likoma_district",
+      "name": "Likoma District",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-lilongwe",
+      "name": "Lilongwe",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-lilongwe_district",
+      "name": "Lilongwe District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-livingstonia",
+      "name": "Livingstonia",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-liwonde",
+      "name": "Liwonde",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-luchenza",
+      "name": "Luchenza",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-machinga",
+      "name": "Machinga",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-machinga_district",
+      "name": "Machinga District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-mangochi",
+      "name": "Mangochi",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-mangochi_district",
+      "name": "Mangochi District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-mchinji",
+      "name": "Mchinji",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-mchinji_district",
+      "name": "Mchinji District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-monkey_bay",
+      "name": "Monkey Bay",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-mponela",
+      "name": "Mponela",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-mulanje",
+      "name": "Mulanje",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-mulanje_district",
+      "name": "Mulanje District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-mwanza",
+      "name": "Mwanza",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-mwanza_district",
+      "name": "Mwanza District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-mzimba",
+      "name": "Mzimba",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-mzimba_district",
+      "name": "Mzimba District",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-mzuzu",
+      "name": "Mzuzu",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-neno_district",
+      "name": "Neno District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-nkhata_bay",
+      "name": "Nkhata Bay",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-nkhata_bay_district",
+      "name": "Nkhata Bay District",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-nkhotakota",
+      "name": "Nkhotakota",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-nkhotakota_district",
+      "name": "Nkhotakota District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-nsanje",
+      "name": "Nsanje",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-nsanje_district",
+      "name": "Nsanje District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-ntcheu",
+      "name": "Ntcheu",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-ntcheu_district",
+      "name": "Ntcheu District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-ntchisi",
+      "name": "Ntchisi",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-ntchisi_district",
+      "name": "Ntchisi District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-phalombe",
+      "name": "Phalombe",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-phalombe_district",
+      "name": "Phalombe District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-rumphi",
+      "name": "Rumphi",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-northern_region-rumphi_district",
+      "name": "Rumphi District",
+      "countryIso2": "MW",
+      "stateId": "MW-northern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-salima",
+      "name": "Salima",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-central_region-salima_district",
+      "name": "Salima District",
+      "countryIso2": "MW",
+      "stateId": "MW-central_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-thyolo",
+      "name": "Thyolo",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-thyolo_district",
+      "name": "Thyolo District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-zomba",
+      "name": "Zomba",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    },
+    {
+      "id": "MW-southern_region-zomba_district",
+      "name": "Zomba District",
+      "countryIso2": "MW",
+      "stateId": "MW-southern_region",
+      "iata": null
+    }
+  ]
+}

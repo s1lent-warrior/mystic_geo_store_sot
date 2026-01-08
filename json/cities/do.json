@@ -1,0 +1,1456 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "DO",
+  "cities": [
+    {
+      "id": "DO-duarte_province-agua_santa_del_yuna",
+      "name": "Agua Santa del Yuna",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-altamira",
+      "name": "Altamira",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-amina",
+      "name": "Amina",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-arenoso",
+      "name": "Arenoso",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province-arroyo_salado",
+      "name": "Arroyo Salado",
+      "countryIso2": "DO",
+      "stateId": "DO-maria_trinidad_sanchez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-azua",
+      "name": "Azua",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-baitoa",
+      "name": "Baitoa",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-bajos_de_haina",
+      "name": "Bajos de Haina",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-peravia_province-bani",
+      "name": "Baní",
+      "countryIso2": "DO",
+      "stateId": "DO-peravia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-bayaguana",
+      "name": "Bayaguana",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-bella_vista",
+      "name": "Bella Vista",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-bisono",
+      "name": "Bisonó",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santo_domingo_province-boca_chica",
+      "name": "Boca Chica",
+      "countryIso2": "DO",
+      "stateId": "DO-santo_domingo_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_altagracia_province-boca_de_yuma",
+      "name": "Boca de Yuma",
+      "countryIso2": "DO",
+      "stateId": "DO-la_altagracia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-bohechio",
+      "name": "Bohechío",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monsenor_nouel_province-bonao",
+      "name": "Bonao",
+      "countryIso2": "DO",
+      "stateId": "DO-monsenor_nouel_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-cabarete",
+      "name": "Cabarete",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-cabral",
+      "name": "Cabral",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province-cabrera",
+      "name": "Cabrera",
+      "countryIso2": "DO",
+      "stateId": "DO-maria_trinidad_sanchez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-cachon",
+      "name": "Cachón",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-cambita_garabitos",
+      "name": "Cambita Garabitos",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-cana_chapeton",
+      "name": "Cana Chapetón",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-canoa",
+      "name": "Canoa",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-castanuelas",
+      "name": "Castañuelas",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-castillo",
+      "name": "Castillo",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-cayetano_germosen",
+      "name": "Cayetano Germosén",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-cercado_abajo",
+      "name": "Cercado Abajo",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-sanchez_ramirez_province-cevicos",
+      "name": "Cevicos",
+      "countryIso2": "DO",
+      "stateId": "DO-sanchez_ramirez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-ciudad_nueva",
+      "name": "Ciudad Nueva",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-concepcion_de_la_vega",
+      "name": "Concepción de La Vega",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-constanza",
+      "name": "Constanza",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-sanchez_ramirez_province-cotui",
+      "name": "Cotuí",
+      "countryIso2": "DO",
+      "stateId": "DO-sanchez_ramirez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-cristo_rey",
+      "name": "Cristo Rey",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-cristobal",
+      "name": "Cristóbal",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-dajabon_province-dajabon",
+      "name": "Dajabón",
+      "countryIso2": "DO",
+      "stateId": "DO-dajabon_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-don_juan",
+      "name": "Don Juan",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-duverge",
+      "name": "Duvergé",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-el_cacao",
+      "name": "El Cacao",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-el_carril",
+      "name": "El Carril",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-el_cercado",
+      "name": "El Cercado",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province-el_factor",
+      "name": "El Factor",
+      "countryIso2": "DO",
+      "stateId": "DO-maria_trinidad_sanchez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-el_guayabal",
+      "name": "El Guayabal",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-el_palmar",
+      "name": "El Palmar",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-el_penon",
+      "name": "El Peñón",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-dajabon_province-el_pino",
+      "name": "El Pino",
+      "countryIso2": "DO",
+      "stateId": "DO-dajabon_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_pedro_de_macoris-el_puerto",
+      "name": "El Puerto",
+      "countryIso2": "DO",
+      "stateId": "DO-san_pedro_de_macoris",
+      "iata": null
+    },
+    {
+      "id": "DO-hato_mayor_province-el_valle",
+      "name": "El Valle",
+      "countryIso2": "DO",
+      "stateId": "DO-hato_mayor_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-enriquillo",
+      "name": "Enriquillo",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-ensanche_luperon",
+      "name": "Ensanche Luperón",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-esperalvillo",
+      "name": "Esperalvillo",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-esperanza",
+      "name": "Esperanza",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-estebania",
+      "name": "Estebanía",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-estero_hondo",
+      "name": "Estero Hondo",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-sanchez_ramirez_province-fantino",
+      "name": "Fantino",
+      "countryIso2": "DO",
+      "stateId": "DO-sanchez_ramirez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-fundacion",
+      "name": "Fundación",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-galvan",
+      "name": "Galván",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-gaspar_hernandez",
+      "name": "Gaspar Hernández",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-gonzalo",
+      "name": "Gonzalo",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-guananico",
+      "name": "Guananico",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-guatapanal",
+      "name": "Guatapanal",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-guayabal",
+      "name": "Guayabal",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-hato_mayor_province-guayabo_dulce",
+      "name": "Guayabo Dulce",
+      "countryIso2": "DO",
+      "stateId": "DO-hato_mayor_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_romana_province-guaymate",
+      "name": "Guaymate",
+      "countryIso2": "DO",
+      "stateId": "DO-la_romana_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-guayubin",
+      "name": "Guayubín",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-hatillo_palma",
+      "name": "Hatillo Palma",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-hato_mayor_province-hato_mayor_del_rey",
+      "name": "Hato Mayor del Rey",
+      "countryIso2": "DO",
+      "stateId": "DO-hato_mayor_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_altagracia_province-higuey",
+      "name": "Higüey",
+      "countryIso2": "DO",
+      "stateId": "DO-la_altagracia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-hostos",
+      "name": "Hostos",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-imbert",
+      "name": "Imbert",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-jaibon",
+      "name": "Jaibón",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-jamao_al_norte",
+      "name": "Jamao al Norte",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-jaquimeyes",
+      "name": "Jaquimeyes",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-jarabacoa",
+      "name": "Jarabacoa",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-jicome",
+      "name": "Jicomé",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-jima_abajo",
+      "name": "Jima Abajo",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-jimani",
+      "name": "Jimaní",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-joba_arriba",
+      "name": "Joba Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monsenor_nouel_province-juan_adrian",
+      "name": "Juan Adrián",
+      "countryIso2": "DO",
+      "stateId": "DO-monsenor_nouel_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-juan_de_herrera",
+      "name": "Juan de Herrera",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-juan_lopez_abajo",
+      "name": "Juan López Abajo",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-pedernales_province-juancho",
+      "name": "Juancho",
+      "countryIso2": "DO",
+      "stateId": "DO-pedernales_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-juncalito_abajo",
+      "name": "Juncalito Abajo",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-la_agustina",
+      "name": "La Agustina",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-la_canela",
+      "name": "La Canela",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-la_caya",
+      "name": "La Caya",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-la_cienaga",
+      "name": "La Ciénaga",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-la_descubierta",
+      "name": "La Descubierta",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province-la_entrada",
+      "name": "La Entrada",
+      "countryIso2": "DO",
+      "stateId": "DO-maria_trinidad_sanchez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-la_julia",
+      "name": "La Julia",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-la_romana_province-la_romana",
+      "name": "La Romana",
+      "countryIso2": "DO",
+      "stateId": "DO-la_romana_province",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-la_uvilla",
+      "name": "La Uvilla",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-laguna_salada",
+      "name": "Laguna Salada",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-las_charcas",
+      "name": "Las Charcas",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-las_guaranas",
+      "name": "Las Guáranas",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-las_matas_de_farfan",
+      "name": "Las Matas de Farfán",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-las_matas_de_santa_cruz",
+      "name": "Las Matas de Santa Cruz",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-las_salinas",
+      "name": "Las Salinas",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-samana_province-las_terrenas",
+      "name": "Las Terrenas",
+      "countryIso2": "DO",
+      "stateId": "DO-samana_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-licey_al_medio",
+      "name": "Licey al Medio",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-dajabon_province-loma_de_cabrera",
+      "name": "Loma de Cabrera",
+      "countryIso2": "DO",
+      "stateId": "DO-dajabon_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-los_botados",
+      "name": "Los Botados",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-los_hidalgos",
+      "name": "Los Hidalgos",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_pedro_de_macoris-los_llanos",
+      "name": "Los Llanos",
+      "countryIso2": "DO",
+      "stateId": "DO-san_pedro_de_macoris",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-los_rios",
+      "name": "Los Ríos",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-luperon",
+      "name": "Luperón",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monsenor_nouel_province-maimon",
+      "name": "Maimón",
+      "countryIso2": "DO",
+      "stateId": "DO-monsenor_nouel_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-maizal",
+      "name": "Maizal",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-majagual",
+      "name": "Majagual",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-valverde_province-mao",
+      "name": "Mao",
+      "countryIso2": "DO",
+      "stateId": "DO-valverde_province",
+      "iata": null
+    },
+    {
+      "id": "DO-peravia_province-matanzas",
+      "name": "Matanzas",
+      "countryIso2": "DO",
+      "stateId": "DO-peravia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-matayaya",
+      "name": "Matayaya",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-mella",
+      "name": "Mella",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-el_seibo_province-miches",
+      "name": "Miches",
+      "countryIso2": "DO",
+      "stateId": "DO-el_seibo_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-moca",
+      "name": "Moca",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_rodriguez_province-moncion",
+      "name": "Monción",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_rodriguez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-monte_cristi",
+      "name": "Monte Cristi",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-monte_llano",
+      "name": "Monte Llano",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-monte_plata",
+      "name": "Monte Plata",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province-nagua",
+      "name": "Nagua",
+      "countryIso2": "DO",
+      "stateId": "DO-maria_trinidad_sanchez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-neiba",
+      "name": "Neiba",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-peravia_province-nizao",
+      "name": "Nizao",
+      "countryIso2": "DO",
+      "stateId": "DO-peravia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_altagracia_province-otra_banda",
+      "name": "Otra Banda",
+      "countryIso2": "DO",
+      "stateId": "DO-la_altagracia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-pedernales_province-oviedo",
+      "name": "Oviedo",
+      "countryIso2": "DO",
+      "stateId": "DO-pedernales_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-padre_las_casas",
+      "name": "Padre Las Casas",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-palmar_arriba",
+      "name": "Palmar Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-palmar_de_ocoa",
+      "name": "Palmar de Ocoa",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-paraiso",
+      "name": "Paraíso",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-dajabon_province-partido",
+      "name": "Partido",
+      "countryIso2": "DO",
+      "stateId": "DO-dajabon_province",
+      "iata": null
+    },
+    {
+      "id": "DO-peravia_province-paya",
+      "name": "Paya",
+      "countryIso2": "DO",
+      "stateId": "DO-peravia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-pedernales_province-pedernales",
+      "name": "Pedernales",
+      "countryIso2": "DO",
+      "stateId": "DO-pedernales_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-pedro_corto",
+      "name": "Pedro Corto",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-pedro_garcia",
+      "name": "Pedro García",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-el_seibo_province-pedro_sanchez",
+      "name": "Pedro Sánchez",
+      "countryIso2": "DO",
+      "stateId": "DO-el_seibo_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-pepillo_salcedo",
+      "name": "Pepillo Salcedo",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-peralta",
+      "name": "Peralta",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-pescaderia",
+      "name": "Pescadería",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monsenor_nouel_province-piedra_blanca",
+      "name": "Piedra Blanca",
+      "countryIso2": "DO",
+      "stateId": "DO-monsenor_nouel_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-pimentel",
+      "name": "Pimentel",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-peravia_province-pizarrete",
+      "name": "Pizarrete",
+      "countryIso2": "DO",
+      "stateId": "DO-peravia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-polo",
+      "name": "Polo",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-independencia-postrer_rio",
+      "name": "Postrer Río",
+      "countryIso2": "DO",
+      "stateId": "DO-independencia",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-pueblo_viejo",
+      "name": "Pueblo Viejo",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-puerto_plata",
+      "name": "Puerto Plata",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_altagracia_province-punta_cana",
+      "name": "Punta Cana",
+      "countryIso2": "DO",
+      "stateId": "DO-la_altagracia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_pedro_de_macoris-quisqueya",
+      "name": "Quisqueya",
+      "countryIso2": "DO",
+      "stateId": "DO-san_pedro_de_macoris",
+      "iata": null
+    },
+    {
+      "id": "DO-san_pedro_de_macoris-ramon_santana",
+      "name": "Ramón Santana",
+      "countryIso2": "DO",
+      "stateId": "DO-san_pedro_de_macoris",
+      "iata": null
+    },
+    {
+      "id": "DO-dajabon_province-restauracion",
+      "name": "Restauración",
+      "countryIso2": "DO",
+      "stateId": "DO-dajabon_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-rincon",
+      "name": "Rincón",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-rio_grande",
+      "name": "Río Grande",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-maria_trinidad_sanchez_province-rio_san_juan",
+      "name": "Río San Juan",
+      "countryIso2": "DO",
+      "stateId": "DO-maria_trinidad_sanchez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-rio_verde_arriba",
+      "name": "Río Verde Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-peravia_province-sabana_buey",
+      "name": "Sabana Buey",
+      "countryIso2": "DO",
+      "stateId": "DO-peravia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-hato_mayor_province-sabana_de_la_mar",
+      "name": "Sabana de la Mar",
+      "countryIso2": "DO",
+      "stateId": "DO-hato_mayor_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monsenor_nouel_province-sabana_del_puerto",
+      "name": "Sabana del Puerto",
+      "countryIso2": "DO",
+      "stateId": "DO-monsenor_nouel_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-sabana_grande_de_boya",
+      "name": "Sabana Grande de Boyá",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-sabana_grande_de_palenque",
+      "name": "Sabana Grande de Palenque",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-sabana_iglesia",
+      "name": "Sabana Iglesia",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-sabana_yegua",
+      "name": "Sabana Yegua",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_rodriguez_province-sabaneta",
+      "name": "Sabaneta",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_rodriguez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-hermanas_mirabal_province-salcedo",
+      "name": "Salcedo",
+      "countryIso2": "DO",
+      "stateId": "DO-hermanas_mirabal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-hermanas_mirabal_province-salsipuedes",
+      "name": "Salsipuedes",
+      "countryIso2": "DO",
+      "stateId": "DO-hermanas_mirabal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_altagracia_province-salvaleon_de_higuey",
+      "name": "Salvaleón de Higüey",
+      "countryIso2": "DO",
+      "stateId": "DO-la_altagracia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-samana_province-samana",
+      "name": "Samaná",
+      "countryIso2": "DO",
+      "stateId": "DO-samana_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-san_cristobal",
+      "name": "San Cristóbal",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-san_fernando_de_monte_cristi",
+      "name": "San Fernando de Monte Cristi",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-san_francisco_de_macoris",
+      "name": "San Francisco de Macorís",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-san_gregorio_de_nigua",
+      "name": "San Gregorio de Nigua",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_rodriguez_province-san_ignacio_de_sabaneta",
+      "name": "San Ignacio de Sabaneta",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_rodriguez_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-san_jose_de_las_matas",
+      "name": "San José de Las Matas",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_jose_de_ocoa_province-san_jose_de_ocoa",
+      "name": "San José de Ocoa",
+      "countryIso2": "DO",
+      "stateId": "DO-san_jose_de_ocoa_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-san_juan_de_la_maguana",
+      "name": "San Juan de la Maguana",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_pedro_de_macoris-san_pedro_de_macoris",
+      "name": "San Pedro de Macorís",
+      "countryIso2": "DO",
+      "stateId": "DO-san_pedro_de_macoris",
+      "iata": null
+    },
+    {
+      "id": "DO-la_altagracia_province-san_rafael_del_yuma",
+      "name": "San Rafael del Yuma",
+      "countryIso2": "DO",
+      "stateId": "DO-la_altagracia_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-san_victor_arriba",
+      "name": "San Víctor Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-santa_cruz_de_barahona",
+      "name": "Santa Cruz de Barahona",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-el_seibo_province-santa_cruz_de_el_seibo",
+      "name": "Santa Cruz de El Seibo",
+      "countryIso2": "DO",
+      "stateId": "DO-el_seibo_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-santiago_de_los_caballeros",
+      "name": "Santiago de los Caballeros",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-santo_domingo",
+      "name": "Santo Domingo",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-santo_domingo_province-santo_domingo_este",
+      "name": "Santo Domingo Este",
+      "countryIso2": "DO",
+      "stateId": "DO-santo_domingo_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santo_domingo_province-santo_domingo_oeste",
+      "name": "Santo Domingo Oeste",
+      "countryIso2": "DO",
+      "stateId": "DO-santo_domingo_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-santo_tomas_de_janico",
+      "name": "Santo Tomás de Jánico",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-sosua",
+      "name": "Sosúa",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-samana_province-sanchez",
+      "name": "Sánchez",
+      "countryIso2": "DO",
+      "stateId": "DO-samana_province",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-tamayo",
+      "name": "Tamayo",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-tamboril",
+      "name": "Tamboril",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-hermanas_mirabal_province-tenares",
+      "name": "Tenares",
+      "countryIso2": "DO",
+      "stateId": "DO-hermanas_mirabal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-la_vega_province-tireo_arriba",
+      "name": "Tireo Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-la_vega_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-tabara_arriba",
+      "name": "Tábara Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_juan_province-vallejuelo",
+      "name": "Vallejuelo",
+      "countryIso2": "DO",
+      "stateId": "DO-san_juan_province",
+      "iata": null
+    },
+    {
+      "id": "DO-espaillat_province-veragua_arriba",
+      "name": "Veragua Arriba",
+      "countryIso2": "DO",
+      "stateId": "DO-espaillat_province",
+      "iata": null
+    },
+    {
+      "id": "DO-barahona_province-vicente_noble",
+      "name": "Vicente Noble",
+      "countryIso2": "DO",
+      "stateId": "DO-barahona_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-villa_altagracia",
+      "name": "Villa Altagracia",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-villa_bisono",
+      "name": "Villa Bisonó",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-villa_consuelo",
+      "name": "Villa Consuelo",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-villa_elisa",
+      "name": "Villa Elisa",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-distrito_nacional-villa_francisca",
+      "name": "Villa Francisca",
+      "countryIso2": "DO",
+      "stateId": "DO-distrito_nacional",
+      "iata": null
+    },
+    {
+      "id": "DO-santiago_province-villa_gonzalez",
+      "name": "Villa González",
+      "countryIso2": "DO",
+      "stateId": "DO-santiago_province",
+      "iata": null
+    },
+    {
+      "id": "DO-puerto_plata_province-villa_isabela",
+      "name": "Villa Isabela",
+      "countryIso2": "DO",
+      "stateId": "DO-puerto_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-baoruco_province-villa_jaragua",
+      "name": "Villa Jaragua",
+      "countryIso2": "DO",
+      "stateId": "DO-baoruco_province",
+      "iata": null
+    },
+    {
+      "id": "DO-duarte_province-villa_riva",
+      "name": "Villa Riva",
+      "countryIso2": "DO",
+      "stateId": "DO-duarte_province",
+      "iata": null
+    },
+    {
+      "id": "DO-hermanas_mirabal_province-villa_tapia",
+      "name": "Villa Tapia",
+      "countryIso2": "DO",
+      "stateId": "DO-hermanas_mirabal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_cristi_province-villa_vasquez",
+      "name": "Villa Vásquez",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_cristi_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-villarpando",
+      "name": "Villarpando",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    },
+    {
+      "id": "DO-san_cristobal_province-yaguate",
+      "name": "Yaguate",
+      "countryIso2": "DO",
+      "stateId": "DO-san_cristobal_province",
+      "iata": null
+    },
+    {
+      "id": "DO-monte_plata_province-yamasa",
+      "name": "Yamasá",
+      "countryIso2": "DO",
+      "stateId": "DO-monte_plata_province",
+      "iata": null
+    },
+    {
+      "id": "DO-azua_province-yayas_de_viajama",
+      "name": "Yayas de Viajama",
+      "countryIso2": "DO",
+      "stateId": "DO-azua_province",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LA",
+  "cities": [
+    {
+      "id": "LA-xaisomboun_province-anouvong_district",
+      "name": "Anouvong district",
+      "countryIso2": "LA",
+      "stateId": "LA-xaisomboun_province",
+      "iata": null
+    },
+    {
+      "id": "LA-attapeu_province-attapeu",
+      "name": "Attapeu",
+      "countryIso2": "LA",
+      "stateId": "LA-attapeu_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-ban_houakhoua",
+      "name": "Ban Houakhoua",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-ban_houayxay",
+      "name": "Ban Houayxay",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bolikhamsai_province-ban_nahin",
+      "name": "Ban Nahin",
+      "countryIso2": "LA",
+      "stateId": "LA-bolikhamsai_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sekong_province-ban_thateng",
+      "name": "Ban Thatèng",
+      "countryIso2": "LA",
+      "stateId": "LA-sekong_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-champasak",
+      "name": "Champasak",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-kaysone_phomvihane",
+      "name": "Kaysone Phomvihane",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sekong_province-lamam",
+      "name": "Lamam",
+      "countryIso2": "LA",
+      "stateId": "LA-sekong_province",
+      "iata": null
+    },
+    {
+      "id": "LA-xaisomboun_province-longchaeng",
+      "name": "Longchaeng",
+      "countryIso2": "LA",
+      "stateId": "LA-xaisomboun_province",
+      "iata": null
+    },
+    {
+      "id": "LA-luang_namtha_province-luang_namtha",
+      "name": "Luang Namtha",
+      "countryIso2": "LA",
+      "stateId": "LA-luang_namtha_province",
+      "iata": null
+    },
+    {
+      "id": "LA-luang_prabang_province-luang_prabang",
+      "name": "Luang Prabang",
+      "countryIso2": "LA",
+      "stateId": "LA-luang_prabang_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_alsaphangthong",
+      "name": "Muang Alsaphangthong",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_atsaphan",
+      "name": "Muang Atsaphan",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_bachiangchaleunsook",
+      "name": "Muang Bachiangchaleunsook",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_champasak",
+      "name": "Muang Champasak",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_champhon",
+      "name": "Muang Champhon",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sekong_province-muang_dakchung",
+      "name": "Muang Dakchung",
+      "countryIso2": "LA",
+      "stateId": "LA-sekong_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-muang_houayxay",
+      "name": "Muang Houayxay",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sekong_province-muang_khaleum",
+      "name": "Muang Khaleum",
+      "countryIso2": "LA",
+      "stateId": "LA-sekong_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_khong",
+      "name": "Muang Không",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_khongxedon",
+      "name": "Muang Khôngxédôn",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_lakhonpheng",
+      "name": "Muang Lakhonphéng",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sekong_province-muang_laman",
+      "name": "Muang Laman",
+      "countryIso2": "LA",
+      "stateId": "LA-sekong_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_laongam",
+      "name": "Muang Laongam",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-xaisomboun_province-muang_longxan",
+      "name": "Muang Longxan",
+      "countryIso2": "LA",
+      "stateId": "LA-xaisomboun_province",
+      "iata": null
+    },
+    {
+      "id": "LA-luang_namtha_province-muang_louang_namtha",
+      "name": "Muang Louang Namtha",
+      "countryIso2": "LA",
+      "stateId": "LA-luang_namtha_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-muang_meung",
+      "name": "Muang Meung",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_mounlapamok",
+      "name": "Muang Mounlapamôk",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_nong",
+      "name": "Muang Nong",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_outhoumphon",
+      "name": "Muang Outhoumphon",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-muang_paktha",
+      "name": "Muang Paktha",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_pakxong",
+      "name": "Muang Pakxong",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_pakxe",
+      "name": "Muang Pakxé",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_pathoumphon",
+      "name": "Muang Pathoumphon",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-muang_pha_oudom",
+      "name": "Muang Pha Oudôm",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_phin",
+      "name": "Muang Phin",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-attapeu_province-muang_phouvong",
+      "name": "Muang Phouvong",
+      "countryIso2": "LA",
+      "stateId": "LA-attapeu_province",
+      "iata": null
+    },
+    {
+      "id": "LA-vientiane_province-muang_phon_hong",
+      "name": "Muang Phôn-Hông",
+      "countryIso2": "LA",
+      "stateId": "LA-vientiane_province",
+      "iata": null
+    },
+    {
+      "id": "LA-xiangkhouang_province-muang_phonsavan",
+      "name": "Muang Phônsavan",
+      "countryIso2": "LA",
+      "stateId": "LA-xiangkhouang_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_phonthong",
+      "name": "Muang Phônthong",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-attapeu_province-muang_samakhixai",
+      "name": "Muang Samakhixai",
+      "countryIso2": "LA",
+      "stateId": "LA-attapeu_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_samouay",
+      "name": "Muang Samouay",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-attapeu_province-muang_sanamxai",
+      "name": "Muang Sanamxai",
+      "countryIso2": "LA",
+      "stateId": "LA-attapeu_province",
+      "iata": null
+    },
+    {
+      "id": "LA-attapeu_province-muang_sanxai",
+      "name": "Muang Sanxai",
+      "countryIso2": "LA",
+      "stateId": "LA-attapeu_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_saravan",
+      "name": "Muang Saravan",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_songkhon",
+      "name": "Muang Songkhon",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_soukhouma",
+      "name": "Muang Soukhouma",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_ta_oy",
+      "name": "Muang Ta-Ôy",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-khammouane_province-muang_thakhek",
+      "name": "Muang Thakhèk",
+      "countryIso2": "LA",
+      "stateId": "LA-khammouane_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_thapangthong",
+      "name": "Muang Thapangthong",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-xaisomboun_province-muang_thathom",
+      "name": "Muang Thathôm",
+      "countryIso2": "LA",
+      "stateId": "LA-xaisomboun_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sekong_province-muang_thateng",
+      "name": "Muang Thatèng",
+      "countryIso2": "LA",
+      "stateId": "LA-sekong_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_toumlan",
+      "name": "Muang Toumlan",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bokeo_province-muang_tonpheung",
+      "name": "Muang Tônpheung",
+      "countryIso2": "LA",
+      "stateId": "LA-bokeo_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-muang_vapi",
+      "name": "Muang Vapi",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_vilabouli",
+      "name": "Muang Vilabouli",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_xaibouli",
+      "name": "Muang Xaibouli",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-attapeu_province-muang_xaisettha",
+      "name": "Muang Xaiséttha",
+      "countryIso2": "LA",
+      "stateId": "LA-attapeu_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-muang_xanasomboun",
+      "name": "Muang Xanasômboun",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-oudomxay_province-muang_xay",
+      "name": "Muang Xay",
+      "countryIso2": "LA",
+      "stateId": "LA-oudomxay_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_xayphoothong",
+      "name": "Muang Xayphoothong",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-muang_xonbouli",
+      "name": "Muang Xônbouli",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-pakse",
+      "name": "Pakse",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-bolikhamsai_province-pakxan",
+      "name": "Pakxan",
+      "countryIso2": "LA",
+      "stateId": "LA-bolikhamsai_province",
+      "iata": null
+    },
+    {
+      "id": "LA-champasak_province-pakxong",
+      "name": "Pakxong",
+      "countryIso2": "LA",
+      "stateId": "LA-champasak_province",
+      "iata": null
+    },
+    {
+      "id": "LA-phongsaly_province-phongsali",
+      "name": "Phôngsali",
+      "countryIso2": "LA",
+      "stateId": "LA-phongsaly_province",
+      "iata": null
+    },
+    {
+      "id": "LA-sainyabuli_province-sainyabuli",
+      "name": "Sainyabuli",
+      "countryIso2": "LA",
+      "stateId": "LA-sainyabuli_province",
+      "iata": null
+    },
+    {
+      "id": "LA-salavan_province-salavan",
+      "name": "Salavan",
+      "countryIso2": "LA",
+      "stateId": "LA-salavan_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-savannakhet",
+      "name": "Savannakhet",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-khammouane_province-thakhek",
+      "name": "Thakhèk",
+      "countryIso2": "LA",
+      "stateId": "LA-khammouane_province",
+      "iata": null
+    },
+    {
+      "id": "LA-savannakhet_province-thaphalanxay",
+      "name": "Thaphalanxay",
+      "countryIso2": "LA",
+      "stateId": "LA-savannakhet_province",
+      "iata": null
+    },
+    {
+      "id": "LA-vientiane_province-vangviang",
+      "name": "Vangviang",
+      "countryIso2": "LA",
+      "stateId": "LA-vientiane_province",
+      "iata": null
+    },
+    {
+      "id": "LA-vientiane_prefecture-vientiane",
+      "name": "Vientiane",
+      "countryIso2": "LA",
+      "stateId": "LA-vientiane_prefecture",
+      "iata": null
+    },
+    {
+      "id": "LA-houaphanh_province-xam_neua",
+      "name": "Xam Neua",
+      "countryIso2": "LA",
+      "stateId": "LA-houaphanh_province",
+      "iata": null
+    },
+    {
+      "id": "LA-houaphanh_province-xam_nua",
+      "name": "Xam Nua",
+      "countryIso2": "LA",
+      "stateId": "LA-houaphanh_province",
+      "iata": null
+    }
+  ]
+}

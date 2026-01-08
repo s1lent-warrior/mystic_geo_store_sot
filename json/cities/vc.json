@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "VC",
+  "cities": [
+    {
+      "id": "VC-saint_patrick_parish-barrouallie",
+      "name": "Barrouallie",
+      "countryIso2": "VC",
+      "stateId": "VC-saint_patrick_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-charlotte_parish-biabou",
+      "name": "Biabou",
+      "countryIso2": "VC",
+      "stateId": "VC-charlotte_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-charlotte_parish-byera_village",
+      "name": "Byera Village",
+      "countryIso2": "VC",
+      "stateId": "VC-charlotte_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-saint_david_parish-chateaubelair",
+      "name": "Chateaubelair",
+      "countryIso2": "VC",
+      "stateId": "VC-saint_david_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-charlotte_parish-georgetown",
+      "name": "Georgetown",
+      "countryIso2": "VC",
+      "stateId": "VC-charlotte_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-saint_george_parish-kingstown",
+      "name": "Kingstown",
+      "countryIso2": "VC",
+      "stateId": "VC-saint_george_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-saint_george_parish-kingstown_park",
+      "name": "Kingstown Park",
+      "countryIso2": "VC",
+      "stateId": "VC-saint_george_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-saint_andrew_parish-layou",
+      "name": "Layou",
+      "countryIso2": "VC",
+      "stateId": "VC-saint_andrew_parish",
+      "iata": null
+    },
+    {
+      "id": "VC-grenadines_parish-port_elizabeth",
+      "name": "Port Elizabeth",
+      "countryIso2": "VC",
+      "stateId": "VC-grenadines_parish",
+      "iata": null
+    }
+  ]
+}

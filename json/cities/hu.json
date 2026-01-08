@@ -1,0 +1,7042 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "HU",
+  "cities": [
+    {
+      "id": "HU-fejer_county-aba",
+      "name": "Aba",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-abasar",
+      "name": "Abasár",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-abaujszanto",
+      "name": "Abaújszántó",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-abda",
+      "name": "Abda",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-abony",
+      "name": "Abony",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-abadszalok",
+      "name": "Abádszalók",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-acsa",
+      "name": "Acsa",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-adony",
+      "name": "Adony",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-adacs",
+      "name": "Adács",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-ajak",
+      "name": "Ajak",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-ajka",
+      "name": "Ajka",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-ajkai_jaras",
+      "name": "Ajkai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-akaszto",
+      "name": "Akasztó",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-alap",
+      "name": "Alap",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-alattyan",
+      "name": "Alattyán",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-albertirsa",
+      "name": "Albertirsa",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-algyo",
+      "name": "Algyő",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-alsonemedi",
+      "name": "Alsónémedi",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-alsozsolca",
+      "name": "Alsózsolca",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-anarcs",
+      "name": "Anarcs",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-andornaktalya",
+      "name": "Andornaktálya",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-apagy",
+      "name": "Apagy",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-apc",
+      "name": "Apc",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-apostag",
+      "name": "Apostag",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-apatfalva",
+      "name": "Apátfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-aranyosapati",
+      "name": "Aranyosapáti",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-arlo",
+      "name": "Arló",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-arnot",
+      "name": "Arnót",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-aszalo",
+      "name": "Aszaló",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-aszod",
+      "name": "Aszód",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-aszodi_jaras",
+      "name": "Aszódi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-babocsa",
+      "name": "Babócsa",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-badacsonytomaj",
+      "name": "Badacsonytomaj",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-bag",
+      "name": "Bag",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-bagamer",
+      "name": "Bagamér",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-baja",
+      "name": "Baja",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-bajai_jaras",
+      "name": "Bajai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-bakonycsernye",
+      "name": "Bakonycsernye",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-bakonyszentlaszlo",
+      "name": "Bakonyszentlászló",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-baks",
+      "name": "Baks",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-baktaloranthaza",
+      "name": "Baktalórántháza",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-baktaloranthazai_jaras",
+      "name": "Baktalórántházai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-balassagyarmat",
+      "name": "Balassagyarmat",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-balassagyarmati_jaras",
+      "name": "Balassagyarmati Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-balatonalmadi",
+      "name": "Balatonalmádi",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-balatonalmadi_jaras",
+      "name": "Balatonalmádi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonbereny",
+      "name": "Balatonberény",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonboglar",
+      "name": "Balatonboglár",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonfenyves",
+      "name": "Balatonfenyves",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonfoldvar",
+      "name": "Balatonföldvár",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-balatonfured",
+      "name": "Balatonfüred",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-balatonfuredi_jaras",
+      "name": "Balatonfüredi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-balatonkenese",
+      "name": "Balatonkenese",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonlelle",
+      "name": "Balatonlelle",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonszabadi",
+      "name": "Balatonszabadi",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-balatonszarszo",
+      "name": "Balatonszárszó",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-balkany",
+      "name": "Balkány",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-balloszog",
+      "name": "Ballószög",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-balmazujvaros",
+      "name": "Balmazújváros",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-balmazujvarosi_jaras",
+      "name": "Balmazújvárosi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-balastya",
+      "name": "Balástya",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-baracs",
+      "name": "Baracs",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-baracska",
+      "name": "Baracska",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-barcs",
+      "name": "Barcs",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-barcsi_jaras",
+      "name": "Barcsi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-battonya",
+      "name": "Battonya",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-becsehely",
+      "name": "Becsehely",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-bekecs",
+      "name": "Bekecs",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-beled",
+      "name": "Beled",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-bercel",
+      "name": "Bercel",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-beremend",
+      "name": "Beremend",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-berettyoujfalu",
+      "name": "Berettyóújfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-berettyoujfalui_jaras",
+      "name": "Berettyóújfalui Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-berhida",
+      "name": "Berhida",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-berzence",
+      "name": "Berzence",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-besenyszog",
+      "name": "Besenyszög",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-besenyotelek",
+      "name": "Besenyőtelek",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-biatorbagy",
+      "name": "Biatorbágy",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-bicske",
+      "name": "Bicske",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-bicskei_jaras",
+      "name": "Bicskei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-biharkeresztes",
+      "name": "Biharkeresztes",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-biharnagybajom",
+      "name": "Biharnagybajom",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-bodajk",
+      "name": "Bodajk",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-bogyiszlo",
+      "name": "Bogyiszló",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-bogacs",
+      "name": "Bogács",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-boldog",
+      "name": "Boldog",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-boldva",
+      "name": "Boldva",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-bonyhad",
+      "name": "Bonyhád",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-bonyhadi_jaras",
+      "name": "Bonyhádi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-bordany",
+      "name": "Bordány",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-borsodnadasd",
+      "name": "Borsodnádasd",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bucsa",
+      "name": "Bucsa",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-budakalasz",
+      "name": "Budakalász",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-budakeszi",
+      "name": "Budakeszi",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-budakeszi_jaras",
+      "name": "Budakeszi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest",
+      "name": "Budapest",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_i_kerulet",
+      "name": "Budapest I. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_ii_kerulet",
+      "name": "Budapest II. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_iii_kerulet",
+      "name": "Budapest III. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_iv_kerulet",
+      "name": "Budapest IV. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_vi_kerulet",
+      "name": "Budapest VI. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_viii_kerulet",
+      "name": "Budapest VIII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_x_kerulet",
+      "name": "Budapest X. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xi_kerulet",
+      "name": "Budapest XI. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xii_kerulet",
+      "name": "Budapest XII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xiii_kerulet",
+      "name": "Budapest XIII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xv_kerulet",
+      "name": "Budapest XV. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xvi_kerulet",
+      "name": "Budapest XVI. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xvii_kerulet",
+      "name": "Budapest XVII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xviii_kerulet",
+      "name": "Budapest XVIII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xx_kerulet",
+      "name": "Budapest XX. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xxi_kerulet",
+      "name": "Budapest XXI. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xxii_kerulet",
+      "name": "Budapest XXII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-budapest_xxiii_kerulet",
+      "name": "Budapest XXIII. kerület",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-budaors",
+      "name": "Budaörs",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-bugac",
+      "name": "Bugac",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-bugyi",
+      "name": "Bugyi",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-buj",
+      "name": "Buj",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-bujak",
+      "name": "Buják",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-bacsalmas",
+      "name": "Bácsalmás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-bacsalmasi_jaras",
+      "name": "Bácsalmási Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-bacsbokod",
+      "name": "Bácsbokod",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-barand",
+      "name": "Báránd",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-bata",
+      "name": "Báta",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-bataszek",
+      "name": "Bátaszék",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-batonyterenye",
+      "name": "Bátonyterenye",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-batonyterenyei_jaras",
+      "name": "Bátonyterenyei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-batya",
+      "name": "Bátya",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bekes",
+      "name": "Békés",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bekescsaba",
+      "name": "Békéscsaba",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bekescsabai_jaras",
+      "name": "Békéscsabai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bekesi_jaras",
+      "name": "Békési Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bekesszentandras",
+      "name": "Békésszentandrás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-bekessamson",
+      "name": "Békéssámson",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-belapatfalva",
+      "name": "Bélapátfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-belapatfalvai_jaras",
+      "name": "Bélapátfalvai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-boly",
+      "name": "Bóly",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-bolyi_jaras",
+      "name": "Bólyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-bohonye",
+      "name": "Böhönye",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-bokony",
+      "name": "Bököny",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-bolcske",
+      "name": "Bölcske",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-buk",
+      "name": "Bük",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-bukkosd",
+      "name": "Bükkösd",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-bocs",
+      "name": "Bőcs",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-bony",
+      "name": "Bőny",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-bosarkany",
+      "name": "Bősárkány",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-cece",
+      "name": "Cece",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-cegled",
+      "name": "Cegléd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-cegledbercel",
+      "name": "Ceglédbercel",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-cegledi_jaras",
+      "name": "Ceglédi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-celldomolk",
+      "name": "Celldömölk",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-celldomolki_jaras",
+      "name": "Celldömölki Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-cibakhaza",
+      "name": "Cibakháza",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-cigand",
+      "name": "Cigánd",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-cigandi_jaras",
+      "name": "Cigándi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-csabrendek",
+      "name": "Csabrendek",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-csanytelek",
+      "name": "Csanytelek",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-csanadapaca",
+      "name": "Csanádapáca",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-csanadpalota",
+      "name": "Csanádpalota",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-csemo",
+      "name": "Csemő",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-csengele",
+      "name": "Csengele",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-csenger",
+      "name": "Csenger",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-csengeri_jaras",
+      "name": "Csengeri Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-csengod",
+      "name": "Csengőd",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-csepreg",
+      "name": "Csepreg",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-cserkeszolo",
+      "name": "Cserkeszőlő",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-cserszegtomaj",
+      "name": "Cserszegtomaj",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-cseteny",
+      "name": "Csetény",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-csobanka",
+      "name": "Csobánka",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-csongrad",
+      "name": "Csongrád",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-csongradi_jaras",
+      "name": "Csongrádi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-csopak",
+      "name": "Csopak",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-csorna",
+      "name": "Csorna",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-csornai_jaras",
+      "name": "Csornai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-csorvas",
+      "name": "Csorvás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-csurgo",
+      "name": "Csurgó",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-csurgoi_jaras",
+      "name": "Csurgói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-csakvar",
+      "name": "Csákvár",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-csany",
+      "name": "Csány",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-csaszartoltes",
+      "name": "Császártöltés",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-csavoly",
+      "name": "Csávoly",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-csokmo",
+      "name": "Csökmő",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-csomor",
+      "name": "Csömör",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dabas",
+      "name": "Dabas",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dabasi_jaras",
+      "name": "Dabasi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-debrecen",
+      "name": "Debrecen",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-debreceni_jaras",
+      "name": "Debreceni Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-decs",
+      "name": "Decs",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-demecser",
+      "name": "Demecser",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-derecske",
+      "name": "Derecske",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-derecskei_jaras",
+      "name": "Derecskei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-deszk",
+      "name": "Deszk",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-devecser",
+      "name": "Devecser",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-devecseri_jaras",
+      "name": "Devecseri Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-diosd",
+      "name": "Diósd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-diosjeno",
+      "name": "Diósjenő",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-doboz",
+      "name": "Doboz",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-domaszek",
+      "name": "Domaszék",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-dombegyhaz",
+      "name": "Dombegyház",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-dombrad",
+      "name": "Dombrád",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-dombovar",
+      "name": "Dombóvár",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-dombovari_jaras",
+      "name": "Dombóvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-domony",
+      "name": "Domony",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-domoszlo",
+      "name": "Domoszló",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dunabogdany",
+      "name": "Dunabogdány",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-dunafoldvar",
+      "name": "Dunaföldvár",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dunaharaszti",
+      "name": "Dunaharaszti",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dunakeszi",
+      "name": "Dunakeszi",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dunakeszi_jaras",
+      "name": "Dunakeszi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-dunapataj",
+      "name": "Dunapataj",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-dunaszekcso",
+      "name": "Dunaszekcső",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-dunaszentgyorgy",
+      "name": "Dunaszentgyörgy",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dunavarsany",
+      "name": "Dunavarsány",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-dunavecse",
+      "name": "Dunavecse",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-dunaujvaros",
+      "name": "dunaújváros",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-dunaujvarosi_jaras",
+      "name": "Dunaújvárosi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-dusnok",
+      "name": "Dusnok",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-danszentmiklos",
+      "name": "Dánszentmiklós",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-dany",
+      "name": "Dány",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-davod",
+      "name": "Dávod",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-deg",
+      "name": "Dég",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-delegyhaza",
+      "name": "Délegyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-devavanya",
+      "name": "Dévaványa",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-dobrokoz",
+      "name": "Döbrököz",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-doge",
+      "name": "Döge",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-domsod",
+      "name": "Dömsöd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-ebes",
+      "name": "Ebes",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-ecser",
+      "name": "Ecser",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-ecsed",
+      "name": "Ecséd",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-edeleny",
+      "name": "Edelény",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-edelenyi_jaras",
+      "name": "Edelényi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-eger",
+      "name": "Eger",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-egerszalok",
+      "name": "Egerszalók",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-egri_jaras",
+      "name": "Egri Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-egyek",
+      "name": "Egyek",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-elek",
+      "name": "Elek",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-eloszallas",
+      "name": "Előszállás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-emod",
+      "name": "Emőd",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-encs",
+      "name": "Encs",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-encsencs",
+      "name": "Encsencs",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-encsi_jaras",
+      "name": "Encsi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-enying",
+      "name": "Enying",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-enyingi_jaras",
+      "name": "Enyingi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-ercsi",
+      "name": "Ercsi",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-erdokertes",
+      "name": "Erdőkertes",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-erdotelek",
+      "name": "Erdőtelek",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-erzsebetvaros",
+      "name": "Erzsébetváros",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-etyek",
+      "name": "Etyek",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-fadd",
+      "name": "Fadd",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-farkaslyuk",
+      "name": "Farkaslyuk",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-farmos",
+      "name": "Farmos",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-farad",
+      "name": "Farád",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-fegyvernek",
+      "name": "Fegyvernek",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-fehergyarmat",
+      "name": "Fehérgyarmat",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-fehergyarmati_jaras",
+      "name": "Fehérgyarmati Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-fehervarcsurgo",
+      "name": "Fehérvárcsurgó",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-felsopakony",
+      "name": "Felsőpakony",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-felsoszentivan",
+      "name": "Felsőszentiván",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-felsotarkany",
+      "name": "Felsőtárkány",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-felsozsolca",
+      "name": "Felsőzsolca",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-fertod",
+      "name": "Fertőd",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-fertorakos",
+      "name": "Fertőrákos",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-fertoszentmiklos",
+      "name": "Fertőszentmiklós",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-fonyod",
+      "name": "Fonyód",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-fonyodi_jaras",
+      "name": "Fonyódi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-forraskut",
+      "name": "Forráskút",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-forropuszta",
+      "name": "Forrópuszta",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-fabiansebestyen",
+      "name": "Fábiánsebestyén",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-fenyeslitke",
+      "name": "Fényeslitke",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-fot",
+      "name": "Fót",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-foldes",
+      "name": "Földes",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-foldeak",
+      "name": "Földeák",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-fulopjakab",
+      "name": "Fülöpjakab",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-fulopszallas",
+      "name": "Fülöpszállás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-fuzesabony",
+      "name": "Füzesabony",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-fuzesabonyi_jaras",
+      "name": "Füzesabonyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-fuzesgyarmat",
+      "name": "Füzesgyarmat",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-galgaheviz",
+      "name": "Galgahévíz",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-galgamacsa",
+      "name": "Galgamácsa",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-gara",
+      "name": "Gara",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-gencsapati",
+      "name": "Gencsapáti",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-gesztely",
+      "name": "Gesztely",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-gomba",
+      "name": "Gomba",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-gyenesdias",
+      "name": "Gyenesdiás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-gyomaendrod",
+      "name": "Gyomaendrőd",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-gyomaendrodi_jaras",
+      "name": "Gyomaendrődi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-gyula",
+      "name": "Gyula",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-gyulahaza",
+      "name": "Gyulaháza",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-gyulai_jaras",
+      "name": "Gyulai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-gyal",
+      "name": "Gyál",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-gyali_jaras",
+      "name": "Gyáli Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-gyomro",
+      "name": "Gyömrő",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-gyongyos",
+      "name": "Gyöngyös",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-gyongyoshalasz",
+      "name": "Gyöngyöshalász",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-gyongyosi_jaras",
+      "name": "Gyöngyösi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-gyongyospata",
+      "name": "Gyöngyöspata",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-gyongyossolymos",
+      "name": "Gyöngyössolymos",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-gyongyostarjan",
+      "name": "Gyöngyöstarján",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-gyonk",
+      "name": "Gyönk",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-gyor",
+      "name": "Győr",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-gyori_jaras",
+      "name": "Győri Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-gyorszemere",
+      "name": "Győrszemere",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-gyorujbarat",
+      "name": "Győrújbarát",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-gadoros",
+      "name": "Gádoros",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-gardony",
+      "name": "Gárdony",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-gardonyi_jaras",
+      "name": "Gárdonyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-gegeny",
+      "name": "Gégény",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-god",
+      "name": "Göd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-godollo",
+      "name": "Gödöllő",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-godolloi_jaras",
+      "name": "Gödöllői Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-gonc",
+      "name": "Gönc",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-gonci_jaras",
+      "name": "Gönci Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-gorbehaza",
+      "name": "Görbeháza",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hadjuszoboszloi_jaras",
+      "name": "Hadjúszoboszlói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajdubagos",
+      "name": "Hajdúbagos",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajduboszormeny",
+      "name": "Hajdúböszörmény",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajduboszormenyi_jaras",
+      "name": "Hajdúböszörményi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajdudorog",
+      "name": "Hajdúdorog",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajduhadhaz",
+      "name": "Hajdúhadház",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajduhadhazi_jaras",
+      "name": "Hajdúhadházi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajdunanas",
+      "name": "Hajdúnánás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajdunanasi_jaras",
+      "name": "Hajdúnánási Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajduszoboszlo",
+      "name": "Hajdúszoboszló",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajduszovat",
+      "name": "Hajdúszovát",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hajdusamson",
+      "name": "Hajdúsámson",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-hajmasker",
+      "name": "Hajmáskér",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-hajos",
+      "name": "Hajós",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-halmaj",
+      "name": "Halmaj",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-halaszi",
+      "name": "Halászi",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-halasztelek",
+      "name": "Halásztelek",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-harkany",
+      "name": "Harkány",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-harsany",
+      "name": "Harsány",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-harta",
+      "name": "Harta",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-hatvan",
+      "name": "Hatvan",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-hatvani_jaras",
+      "name": "Hatvani Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-hegyhati_jaras",
+      "name": "Hegyháti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-hejobaba",
+      "name": "Hejőbába",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-helvecia",
+      "name": "Helvécia",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-hercegszanto",
+      "name": "Hercegszántó",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-herend",
+      "name": "Herend",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-hernad",
+      "name": "Hernád",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-hernadnemeti",
+      "name": "Hernádnémeti",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-hered",
+      "name": "Heréd",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-heves",
+      "name": "Heves",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-hevesi_jaras",
+      "name": "Hevesi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-hidas",
+      "name": "Hidas",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-hodasz",
+      "name": "Hodász",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-hort",
+      "name": "Hort",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hortobagy",
+      "name": "Hortobágy",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-hosszuheteny",
+      "name": "Hosszúhetény",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-hosszupalyi",
+      "name": "Hosszúpályi",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-hehalom",
+      "name": "Héhalom",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-heviz",
+      "name": "Hévíz",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-hevizgyork",
+      "name": "Hévízgyörk",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-hodmezovasarhely",
+      "name": "Hódmezővásárhely",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-hodmezovasarhelyi_jaras",
+      "name": "Hódmezővásárhelyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-hogyesz",
+      "name": "Hőgyész",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-ibrany",
+      "name": "Ibrány",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-ibranyi_jaras",
+      "name": "Ibrányi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-iklad",
+      "name": "Iklad",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-inarcs",
+      "name": "Inárcs",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-iregszemcse",
+      "name": "Iregszemcse",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-isaszeg",
+      "name": "Isaszeg",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-ivancsa",
+      "name": "Iváncsa",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-izsak",
+      "name": "Izsák",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-izsofalva",
+      "name": "Izsófalva",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-jobbagyi",
+      "name": "Jobbágyi",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-jak",
+      "name": "Ják",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-janoshalma",
+      "name": "Jánoshalma",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-janoshalmai_jaras",
+      "name": "Jánoshalmai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-janoshida",
+      "name": "Jánoshida",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-janoshaza",
+      "name": "Jánosháza",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-janossomorja",
+      "name": "Jánossomorja",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-jardanhaza",
+      "name": "Járdánháza",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszalsoszentgyorgy",
+      "name": "Jászalsószentgyörgy",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszapati",
+      "name": "Jászapáti",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszapati_jaras",
+      "name": "Jászapáti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszbereny",
+      "name": "Jászberény",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszberenyi_jaras",
+      "name": "Jászberényi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszdozsa",
+      "name": "Jászdózsa",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszjakohalma",
+      "name": "Jászjákóhalma",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-jaszkarajeno",
+      "name": "Jászkarajenő",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszkiser",
+      "name": "Jászkisér",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszladany",
+      "name": "Jászladány",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszszentandras",
+      "name": "Jászszentandrás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-jaszszentlaszlo",
+      "name": "Jászszentlászló",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-jaszarokszallas",
+      "name": "Jászárokszállás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-jozsefvaros",
+      "name": "Józsefváros",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-kaba",
+      "name": "Kaba",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-kadarkut",
+      "name": "Kadarkút",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kakucs",
+      "name": "Kakucs",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kalocsa",
+      "name": "Kalocsa",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kalocsai_jaras",
+      "name": "Kalocsai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-kaposmero",
+      "name": "Kaposmérő",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-kaposvar",
+      "name": "Kaposvár",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-kaposvari_jaras",
+      "name": "Kaposvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-kapuvar",
+      "name": "Kapuvár",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-kapuvari_jaras",
+      "name": "Kapuvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-karancskeszi",
+      "name": "Karancskeszi",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-karancslapujto",
+      "name": "Karancslapujtő",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-karcag",
+      "name": "Karcag",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-karcagi_jaras",
+      "name": "Karcagi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-karcsa",
+      "name": "Karcsa",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kartal",
+      "name": "Kartal",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-karacsond",
+      "name": "Karácsond",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-karad",
+      "name": "Karád",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-kaszaper",
+      "name": "Kaszaper",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-katymar",
+      "name": "Katymár",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-kazincbarcika",
+      "name": "Kazincbarcika",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-kazincbarcikai_jaras",
+      "name": "Kazincbarcikai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-kazar",
+      "name": "Kazár",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kecel",
+      "name": "Kecel",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kecskemet",
+      "name": "Kecskemét",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kecskemeti_jaras",
+      "name": "Kecskeméti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kelebia",
+      "name": "Kelebia",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kemecse",
+      "name": "Kemecse",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kemecsei_jaras",
+      "name": "Kemecsei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kenderes",
+      "name": "Kenderes",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kengyel",
+      "name": "Kengyel",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-kerecsend",
+      "name": "Kerecsend",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kerekegyhaza",
+      "name": "Kerekegyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kerepes",
+      "name": "Kerepes",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-keszthely",
+      "name": "Keszthely",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-keszthelyi_jaras",
+      "name": "Keszthelyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-kevermes",
+      "name": "Kevermes",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-kimle",
+      "name": "Kimle",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-kincsesbanya",
+      "name": "Kincsesbánya",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskunfelegyhaza",
+      "name": "Kiskunfélegyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskunfelegyhazi_jaras",
+      "name": "Kiskunfélegyházi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskunhalas",
+      "name": "Kiskunhalas",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskunhalasi_jaras",
+      "name": "Kiskunhalasi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kiskunlachaza",
+      "name": "Kiskunlacháza",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskunmajsa",
+      "name": "Kiskunmajsa",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskunmajsai_jaras",
+      "name": "Kiskunmajsai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-kiskore",
+      "name": "Kisköre",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskoros",
+      "name": "Kiskőrös",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kiskorosi_jaras",
+      "name": "Kiskőrösi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-kislang",
+      "name": "Kisláng",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kisleta",
+      "name": "Kisléta",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kismaros",
+      "name": "Kismaros",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-kispest",
+      "name": "Kispest",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kisszallas",
+      "name": "Kisszállás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kistarcsa",
+      "name": "Kistarcsa",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-kistelek",
+      "name": "Kistelek",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-kisteleki_jaras",
+      "name": "Kisteleki Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kisvarda",
+      "name": "Kisvárda",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kisvardai_jaras",
+      "name": "Kisvárdai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-kiszombor",
+      "name": "Kiszombor",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kisujszallas",
+      "name": "Kisújszállás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kocsord",
+      "name": "Kocsord",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kocser",
+      "name": "Kocsér",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-komlo",
+      "name": "Komló",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-komloi_jaras",
+      "name": "Komlói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-kompolt",
+      "name": "Kompolt",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-komadi",
+      "name": "Komádi",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-kondoros",
+      "name": "Kondoros",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-konyar",
+      "name": "Konyár",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-kosd",
+      "name": "Kosd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-kozarmisleny",
+      "name": "Kozármisleny",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kunfeherto",
+      "name": "Kunfehértó",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kunhegyes",
+      "name": "Kunhegyes",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kunhegyesi_jaras",
+      "name": "Kunhegyesi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kunmadaras",
+      "name": "Kunmadaras",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kunszentmiklos",
+      "name": "Kunszentmiklós",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-kunszentmiklosi_jaras",
+      "name": "Kunszentmiklósi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kunszentmarton",
+      "name": "Kunszentmárton",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-kunszentmartoni_jaras",
+      "name": "Kunszentmártoni Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-kunagota",
+      "name": "Kunágota",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-kal",
+      "name": "Kál",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kallosemjen",
+      "name": "Kállósemjén",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kalmanhaza",
+      "name": "Kálmánháza",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-kaloz",
+      "name": "Káloz",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kantorjanosi",
+      "name": "Kántorjánosi",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-kapolnasnyek",
+      "name": "Kápolnásnyék",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kek",
+      "name": "Kék",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-ketegyhaza",
+      "name": "Kétegyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-kethely",
+      "name": "Kéthely",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-koka",
+      "name": "Kóka",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-kony",
+      "name": "Kóny",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-kotaj",
+      "name": "Kótaj",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-kormend",
+      "name": "Körmend",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-kormendi_jaras",
+      "name": "Körmendi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-korosladany",
+      "name": "Körösladány",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-korostarcsa",
+      "name": "Köröstarcsa",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-koszeg",
+      "name": "Kőszeg",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-koszegi_jaras",
+      "name": "Kőszegi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-lajoskomarom",
+      "name": "Lajoskomárom",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-lajosmizse",
+      "name": "Lajosmizse",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-lakitelek",
+      "name": "Lakitelek",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-lengyeltoti",
+      "name": "Lengyeltóti",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-lenti",
+      "name": "Lenti",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-lenti_jaras",
+      "name": "Lenti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-lepseny",
+      "name": "Lepsény",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-letenye",
+      "name": "Letenye",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-letenyei_jaras",
+      "name": "Letenyei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-levelek",
+      "name": "Levelek",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-leanyfalu",
+      "name": "Leányfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-liter",
+      "name": "Litér",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-lovasbereny",
+      "name": "Lovasberény",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-labod",
+      "name": "Lábod",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-lanycsok",
+      "name": "Lánycsók",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-lebeny",
+      "name": "Lébény",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-letavertes",
+      "name": "Létavértes",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-lokoshaza",
+      "name": "Lőkösháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-lorinci",
+      "name": "Lőrinci",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-madaras",
+      "name": "Madaras",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-madocsa",
+      "name": "Madocsa",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-maglod",
+      "name": "Maglód",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-magyarbanhegyes",
+      "name": "Magyarbánhegyes",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-maklar",
+      "name": "Maklár",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-mako",
+      "name": "Makó",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-makoi_jaras",
+      "name": "Makói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-marcali",
+      "name": "Marcali",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-marcali_jaras",
+      "name": "Marcali Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-maroslele",
+      "name": "Maroslele",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-martonvasar",
+      "name": "Martonvásár",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-martonvasari_jaras",
+      "name": "Martonvásári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-mecseknadasd",
+      "name": "Mecseknádasd",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-medgyesegyhaza",
+      "name": "Medgyesegyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-megyaszo",
+      "name": "Megyaszó",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-mende",
+      "name": "Mende",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-mezobereny",
+      "name": "Mezőberény",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mezocsat",
+      "name": "Mezőcsát",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mezocsati_jaras",
+      "name": "Mezőcsáti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-mezofalva",
+      "name": "Mezőfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-mezohegyes",
+      "name": "Mezőhegyes",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mezokeresztes",
+      "name": "Mezőkeresztes",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-mezokovacshaza",
+      "name": "Mezőkovácsháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-mezokovacshazai_jaras",
+      "name": "Mezőkovácsházai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mezokovesd",
+      "name": "Mezőkövesd",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mezokovesdi_jaras",
+      "name": "Mezőkövesdi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-mezoszilas",
+      "name": "Mezőszilas",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-mezotur",
+      "name": "Mezőtúr",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-mezoturi_jaras",
+      "name": "Mezőtúri Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mezozombor",
+      "name": "Mezőzombor",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-mihalyi",
+      "name": "Mihályi",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-mikepercs",
+      "name": "Mikepércs",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-mindszent",
+      "name": "Mindszent",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-miskolc",
+      "name": "Miskolc",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-miskolci_jaras",
+      "name": "Miskolci Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-mogyorod",
+      "name": "Mogyoród",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-mohacs",
+      "name": "Mohács",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-mohacsi_jaras",
+      "name": "Mohácsi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-monok",
+      "name": "Monok",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-monor",
+      "name": "Monor",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-monori_jaras",
+      "name": "Monori Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-monostorpalyi",
+      "name": "Monostorpályi",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-mosonmagyarovar",
+      "name": "Mosonmagyaróvár",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-mosonmagyarovari_jaras",
+      "name": "Mosonmagyaróvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-mosonszentmiklos",
+      "name": "Mosonszentmiklós",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-murakeresztur",
+      "name": "Murakeresztúr",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mad",
+      "name": "Mád",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-magocs",
+      "name": "Mágocs",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-malyi",
+      "name": "Mályi",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-mandok",
+      "name": "Mándok",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-many",
+      "name": "Mány",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-mariapocs",
+      "name": "Máriapócs",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-matraderecske",
+      "name": "Mátraderecske",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-matranovak",
+      "name": "Mátranovák",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-matraterenye",
+      "name": "Mátraterenye",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-matraverebely",
+      "name": "Mátraverebély",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-mateszalka",
+      "name": "Mátészalka",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-mateszalkai_jaras",
+      "name": "Mátészalkai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-mehkerek",
+      "name": "Méhkerék",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-melykut",
+      "name": "Mélykút",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-merk",
+      "name": "Mérk",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-mor",
+      "name": "Mór",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-morahalmi_jaras",
+      "name": "Mórahalmi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-morahalom",
+      "name": "Mórahalom",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-mori_jaras",
+      "name": "Móri Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-mucsony",
+      "name": "Múcsony",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-nagyatad",
+      "name": "Nagyatád",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-nagyatadi_jaras",
+      "name": "Nagyatádi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-nagybajom",
+      "name": "Nagybajom",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-nagybaracska",
+      "name": "Nagybaracska",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-nagycenk",
+      "name": "Nagycenk",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nagycserkesz",
+      "name": "Nagycserkesz",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nagydobos",
+      "name": "Nagydobos",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-nagydorog",
+      "name": "Nagydorog",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nagyecsed",
+      "name": "Nagyecsed",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nagyhalasz",
+      "name": "Nagyhalász",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-nagykanizsa",
+      "name": "Nagykanizsa",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-nagykanizsai_jaras",
+      "name": "Nagykanizsai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagykovacsi",
+      "name": "Nagykovácsi",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nagykallo",
+      "name": "Nagykálló",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nagykalloi_jaras",
+      "name": "Nagykállói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagykata",
+      "name": "Nagykáta",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagykatai_jaras",
+      "name": "Nagykátai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagykoros",
+      "name": "Nagykőrös",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagykorosi_jaras",
+      "name": "Nagykőrösi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagymaros",
+      "name": "Nagymaros",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-nagymanyok",
+      "name": "Nagymányok",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-nagyoroszi",
+      "name": "Nagyoroszi",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nagyrabe",
+      "name": "Nagyrábé",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-nagyrede",
+      "name": "Nagyréde",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-nagyszenas",
+      "name": "Nagyszénás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nagytarcsa",
+      "name": "Nagytarcsa",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-napkor",
+      "name": "Napkor",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-nemesnadudvar",
+      "name": "Nemesnádudvar",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-nemesvamos",
+      "name": "Nemesvámos",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-nyaregyhaza",
+      "name": "Nyáregyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-nyarlorinc",
+      "name": "Nyárlőrinc",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-nyekladhaza",
+      "name": "Nyékládháza",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nyiracsad",
+      "name": "Nyíracsád",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nyiradony",
+      "name": "Nyíradony",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nyiradonyi_jaras",
+      "name": "Nyíradonyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirbogdany",
+      "name": "Nyírbogdány",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirbogat",
+      "name": "Nyírbogát",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirbator",
+      "name": "Nyírbátor",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirbatori_jaras",
+      "name": "Nyírbátori Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirbeltek",
+      "name": "Nyírbéltek",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyircsaholy",
+      "name": "Nyírcsaholy",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyiregyhaza",
+      "name": "Nyíregyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyiregyhazi_jaras",
+      "name": "Nyíregyházi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirgyulaj",
+      "name": "Nyírgyulaj",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirkarasz",
+      "name": "Nyírkarász",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirlugos",
+      "name": "Nyírlugos",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirmada",
+      "name": "Nyírmada",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirmeggyes",
+      "name": "Nyírmeggyes",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirmihalydi",
+      "name": "Nyírmihálydi",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nyirmartonfalva",
+      "name": "Nyírmártonfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirpazony",
+      "name": "Nyírpazony",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirtass",
+      "name": "Nyírtass",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirtelek",
+      "name": "Nyírtelek",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-nyirvasvari",
+      "name": "Nyírvasvári",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nyirabrany",
+      "name": "Nyírábrány",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-nyul",
+      "name": "Nyúl",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-nadudvar",
+      "name": "Nádudvar",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-nemetker",
+      "name": "Németkér",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-okany",
+      "name": "Okány",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-olaszliszka",
+      "name": "Olaszliszka",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-onga",
+      "name": "Onga",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-orgovany",
+      "name": "Orgovány",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-oroshaza",
+      "name": "Orosháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-oroshazi_jaras",
+      "name": "Orosházi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-ostoros",
+      "name": "Ostoros",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-ozora",
+      "name": "Ozora",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-pacsa",
+      "name": "Pacsa",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-paks",
+      "name": "Paks",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-paksi_jaras",
+      "name": "Paksi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-palotas",
+      "name": "Palotás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-pannonhalma",
+      "name": "Pannonhalma",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-pannonhalmi_jaras",
+      "name": "Pannonhalmi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-parad",
+      "name": "Parád",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-paradsasvar",
+      "name": "Parádsasvár",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-pellerd",
+      "name": "Pellérd",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-perbal",
+      "name": "Perbál",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-perkata",
+      "name": "Perkáta",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-petnehaza",
+      "name": "Petneháza",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-petofibanya",
+      "name": "Petőfibánya",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilis",
+      "name": "Pilis",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilisborosjeno",
+      "name": "Pilisborosjenő",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-piliscsaba",
+      "name": "Piliscsaba",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilisszentivan",
+      "name": "Pilisszentiván",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilisszentkereszt",
+      "name": "Pilisszentkereszt",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilisszanto",
+      "name": "Pilisszántó",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilisvorosvar",
+      "name": "Pilisvörösvár",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pilisvorosvari_jaras",
+      "name": "Pilisvörösvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-pincehely",
+      "name": "Pincehely",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-pocsaj",
+      "name": "Pocsaj",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-polgar",
+      "name": "Polgár",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-polgardi",
+      "name": "Polgárdi",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pomaz",
+      "name": "Pomáz",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-porcsalma",
+      "name": "Porcsalma",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-poroszlo",
+      "name": "Poroszló",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-prugy",
+      "name": "Prügy",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-pusztafoldvar",
+      "name": "Pusztaföldvár",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-pusztaszabolcs",
+      "name": "Pusztaszabolcs",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-pusztaszer",
+      "name": "Pusztaszer",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-pusztavam",
+      "name": "Pusztavám",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-putnok",
+      "name": "Putnok",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-putnoki_jaras",
+      "name": "Putnoki Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-pakozd",
+      "name": "Pákozd",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-palmonostora",
+      "name": "Pálmonostora",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pand",
+      "name": "Pánd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-papa",
+      "name": "Pápa",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-papai_jaras",
+      "name": "Pápai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-paszto",
+      "name": "Pásztó",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-pasztoi_jaras",
+      "name": "Pásztói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-patroha",
+      "name": "Pátroha",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-paty",
+      "name": "Páty",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-pazmand",
+      "name": "Pázmánd",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-pecel",
+      "name": "Pécel",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-pecs",
+      "name": "Pécs",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-pecsi_jaras",
+      "name": "Pécsi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-pecsvarad",
+      "name": "Pécsvárad",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-pecsvaradi_jaras",
+      "name": "Pécsváradi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-per",
+      "name": "Pér",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-peteri",
+      "name": "Péteri",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-petervasara",
+      "name": "Pétervására",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-petervasarai_jaras",
+      "name": "Pétervásárai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-petfurdo",
+      "name": "Pétfürdő",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-puspokladany",
+      "name": "Püspökladány",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-puspokladanyi_jaras",
+      "name": "Püspökladányi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-rajka",
+      "name": "Rajka",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-rakamaz",
+      "name": "Rakamaz",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-recsk",
+      "name": "Recsk",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-ricse",
+      "name": "Ricse",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-rimoc",
+      "name": "Rimóc",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-romhany",
+      "name": "Romhány",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-rudabanya",
+      "name": "Rudabánya",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-ruzsa",
+      "name": "Ruzsa",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-rabapatona",
+      "name": "Rábapatona",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-racalmas",
+      "name": "Rácalmás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-rackeresztur",
+      "name": "Ráckeresztúr",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-rackeve",
+      "name": "Ráckeve",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-rackevei_jaras",
+      "name": "Ráckevei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-rakoczifalva",
+      "name": "Rákóczifalva",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-rakocziujfalu",
+      "name": "Rákócziújfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-repcelak",
+      "name": "Répcelak",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-retsag",
+      "name": "Rétság",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-retsagi_jaras",
+      "name": "Rétsági Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-revfulop",
+      "name": "Révfülöp",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-rozsaszentmarton",
+      "name": "Rózsaszentmárton",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-roszke",
+      "name": "Röszke",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajobabony",
+      "name": "Sajóbábony",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajokaza",
+      "name": "Sajókaza",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajolad",
+      "name": "Sajólád",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajoszentpeter",
+      "name": "Sajószentpéter",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajoszoged",
+      "name": "Sajószöged",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajovamos",
+      "name": "Sajóvámos",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sajooros",
+      "name": "Sajóörös",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-salgotarjan",
+      "name": "Salgótarján",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-salgotarjani_jaras",
+      "name": "Salgótarjáni Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-sarkad",
+      "name": "Sarkad",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-sarkadi_jaras",
+      "name": "Sarkadi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-segesd",
+      "name": "Segesd",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-sellye",
+      "name": "Sellye",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-sellyei_jaras",
+      "name": "Sellyei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-seregelyes",
+      "name": "Seregélyes",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-siklos",
+      "name": "Siklós",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-siklosi_jaras",
+      "name": "Siklósi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-simontornya",
+      "name": "Simontornya",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-sirok",
+      "name": "Sirok",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-siofok",
+      "name": "Siófok",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-siofoki_jaras",
+      "name": "Siófoki Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-solt",
+      "name": "Solt",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-soltvadkert",
+      "name": "Soltvadkert",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-solymar",
+      "name": "Solymár",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-somogyvar",
+      "name": "Somogyvár",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-somoskoujfalu",
+      "name": "Somoskőújfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-soponya",
+      "name": "Soponya",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-sopron",
+      "name": "Sopron",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-soproni_jaras",
+      "name": "Soproni Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-szabadbattyan",
+      "name": "Szabadbattyán",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-szabadkigyos",
+      "name": "Szabadkígyós",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-szabadszallas",
+      "name": "Szabadszállás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szada",
+      "name": "Szada",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-szajol",
+      "name": "Szajol",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-szakoly",
+      "name": "Szakoly",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-szalkszentmarton",
+      "name": "Szalkszentmárton",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-szamosszeg",
+      "name": "Szamosszeg",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-szank",
+      "name": "Szank",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-szany",
+      "name": "Szany",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-szarvas",
+      "name": "Szarvas",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-szarvasi_jaras",
+      "name": "Szarvasi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szatymaz",
+      "name": "Szatymaz",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-szedres",
+      "name": "Szedres",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szeged",
+      "name": "Szeged",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szegedi_jaras",
+      "name": "Szegedi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-szeghalmi_jaras",
+      "name": "Szeghalmi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-szeghalom",
+      "name": "Szeghalom",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szegvar",
+      "name": "Szegvár",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-szekszard",
+      "name": "Szekszárd",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-szekszardi_jaras",
+      "name": "Szekszárdi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-szeleveny",
+      "name": "Szelevény",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szendro",
+      "name": "Szendrő",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szentendre",
+      "name": "Szentendre",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szentendrei_jaras",
+      "name": "Szentendrei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szentes",
+      "name": "Szentes",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szentesi_jaras",
+      "name": "Szentesi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-szentgotthard",
+      "name": "Szentgotthárd",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-szentgotthardi_jaras",
+      "name": "Szentgotthárdi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-szentgalpuszta",
+      "name": "Szentgálpuszta",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szentistvan",
+      "name": "Szentistván",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-szentkiraly",
+      "name": "Szentkirály",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-szentkiralyszabadja",
+      "name": "Szentkirályszabadja",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-szentlorinc",
+      "name": "Szentlőrinc",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-szentlorinci_jaras",
+      "name": "Szentlőrinci Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szentlorinckata",
+      "name": "Szentlőrinckáta",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szentmartonkata",
+      "name": "Szentmártonkáta",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szerencs",
+      "name": "Szerencs",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szerencsi_jaras",
+      "name": "Szerencsi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szigetcsep",
+      "name": "Szigetcsép",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szigethalom",
+      "name": "Szigethalom",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szigetszentmiklos",
+      "name": "Szigetszentmiklós",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szigetszentmiklosi_jaras",
+      "name": "Szigetszentmiklósi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-szigetvar",
+      "name": "Szigetvár",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-szigetvari_jaras",
+      "name": "Szigetvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szigetujfalu",
+      "name": "Szigetújfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-szihalom",
+      "name": "Szihalom",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szikszo",
+      "name": "Szikszó",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szikszoi_jaras",
+      "name": "Szikszói Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-szilvasvarad",
+      "name": "Szilvásvárad",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-szirmabesenyo",
+      "name": "Szirmabesenyő",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szob",
+      "name": "Szob",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szobi_jaras",
+      "name": "Szobi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-szolnok",
+      "name": "Szolnok",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-szolnoki_jaras",
+      "name": "Szolnoki Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-szombathely",
+      "name": "Szombathely",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-szombathelyi_jaras",
+      "name": "Szombathelyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-szurdokpuspoki",
+      "name": "Szurdokpüspöki",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-szarliget",
+      "name": "Szárliget",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-szaszvar",
+      "name": "Szászvár",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szazhalombatta",
+      "name": "Százhalombatta",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-szecseny",
+      "name": "Szécsény",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-szecsenyi_jaras",
+      "name": "Szécsényi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-szekesfehervar",
+      "name": "Székesfehérvár",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-szekesfehervari_jaras",
+      "name": "Székesfehérvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-szekkutas",
+      "name": "Székkutas",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szod",
+      "name": "Sződ",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-szodliget",
+      "name": "Sződliget",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-saly",
+      "name": "Sály",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-sandorfalva",
+      "name": "Sándorfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-sarbogard",
+      "name": "Sárbogárd",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-sarbogardi_jaras",
+      "name": "Sárbogárdi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-sarkeresztur",
+      "name": "Sárkeresztúr",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-sarmellek",
+      "name": "Sármellék",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-sarosd",
+      "name": "Sárosd",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sarospatak",
+      "name": "Sárospatak",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-sarospataki_jaras",
+      "name": "Sárospataki Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-sarretudvari",
+      "name": "Sárrétudvari",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-sarszentmihaly",
+      "name": "Sárszentmihály",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-sarvar",
+      "name": "Sárvár",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-sarvari_jaras",
+      "name": "Sárvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-sarand",
+      "name": "Sáránd",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-sasd",
+      "name": "Sásd",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-satoraljaujhely",
+      "name": "Sátoraljaújhely",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-satoraljaujhelyi_jaras",
+      "name": "Sátoraljaújhelyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-soskut",
+      "name": "Sóskút",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-sukosd",
+      "name": "Sükösd",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-sulysap",
+      "name": "Sülysáp",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-sumeg",
+      "name": "Sümeg",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-sumegi_jaras",
+      "name": "Sümegi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-tab",
+      "name": "Tab",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-tabi_jaras",
+      "name": "Tabi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tahitotfalu",
+      "name": "Tahitótfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-taksony",
+      "name": "Taksony",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-taktaharkany",
+      "name": "Taktaharkány",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-taktaszada",
+      "name": "Taktaszada",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-tamasi",
+      "name": "Tamási",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-tamasi_jaras",
+      "name": "Tamási Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-tapolca",
+      "name": "Tapolca",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-tapolcai_jaras",
+      "name": "Tapolcai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-tar",
+      "name": "Tar",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tarcal",
+      "name": "Tarcal",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-tarnalelesz",
+      "name": "Tarnalelesz",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-tarnaors",
+      "name": "Tarnaörs",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tarpa",
+      "name": "Tarpa",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-tass",
+      "name": "Tass",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-taszar",
+      "name": "Taszár",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-telki",
+      "name": "Telki",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-tengelic",
+      "name": "Tengelic",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-tihany",
+      "name": "Tihany",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-tiszaalpar",
+      "name": "Tiszaalpár",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszabercel",
+      "name": "Tiszabercel",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszabezded",
+      "name": "Tiszabezdéd",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszabura",
+      "name": "Tiszabura",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszabo",
+      "name": "Tiszabő",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-tiszacsege",
+      "name": "Tiszacsege",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszadada",
+      "name": "Tiszadada",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszadob",
+      "name": "Tiszadob",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszaeszlar",
+      "name": "Tiszaeszlár",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszafoldvar",
+      "name": "Tiszaföldvár",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszafured",
+      "name": "Tiszafüred",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszafuredi_jaras",
+      "name": "Tiszafüredi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tiszakarad",
+      "name": "Tiszakarád",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tiszakeszi",
+      "name": "Tiszakeszi",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-tiszakecske",
+      "name": "Tiszakécske",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-tiszakecskei_jaras",
+      "name": "Tiszakécskei Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszalok",
+      "name": "Tiszalök",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tiszaluc",
+      "name": "Tiszalúc",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszanagyfalu",
+      "name": "Tiszanagyfalu",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-tiszanana",
+      "name": "Tiszanána",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszapuspoki",
+      "name": "Tiszapüspöki",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszaroff",
+      "name": "Tiszaroff",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszaszentimre",
+      "name": "Tiszaszentimre",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszaszolos",
+      "name": "Tiszaszőlős",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-tiszasuly",
+      "name": "Tiszasüly",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszavasvari",
+      "name": "Tiszavasvári",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tiszavasvari_jaras",
+      "name": "Tiszavasvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tiszaujvaros",
+      "name": "Tiszaújváros",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tiszaujvarosi_jaras",
+      "name": "Tiszaújvárosi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tokaj",
+      "name": "Tokaj",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tokaji_jaras",
+      "name": "Tokaji Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tolcsva",
+      "name": "Tolcsva",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-tolna",
+      "name": "Tolna",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-tolnai_jaras",
+      "name": "Tolnai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-tompa",
+      "name": "Tompa",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tornyospalca",
+      "name": "Tornyospálca",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tunyogmatolcs",
+      "name": "Tunyogmatolcs",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tura",
+      "name": "Tura",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tuzser",
+      "name": "Tuzsér",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-tyukod",
+      "name": "Tyukod",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-taborfalva",
+      "name": "Táborfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-tallya",
+      "name": "Tállya",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapiobicske",
+      "name": "Tápióbicske",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapiogyorgye",
+      "name": "Tápiógyörgye",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapioszecso",
+      "name": "Tápiószecső",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapioszele",
+      "name": "Tápiószele",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapioszentmarton",
+      "name": "Tápiószentmárton",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapioszolos",
+      "name": "Tápiószőlős",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tapiosag",
+      "name": "Tápióság",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-taplanszentkereszt",
+      "name": "Táplánszentkereszt",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tarnok",
+      "name": "Tárnok",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-tazlar",
+      "name": "Tázlár",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-teglas",
+      "name": "Téglás",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-tet",
+      "name": "Tét",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-teti_jaras",
+      "name": "Téti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-toalmas",
+      "name": "Tóalmás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-toszeg",
+      "name": "Tószeg",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-totkomlos",
+      "name": "Tótkomlós",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tokol",
+      "name": "Tököl",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-toltestava",
+      "name": "Töltéstava",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-tomorkeny",
+      "name": "Tömörkény",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-tortel",
+      "name": "Törtel",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-torokbalint",
+      "name": "Törökbálint",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-torokszentmiklos",
+      "name": "Törökszentmiklós",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-torokszentmiklosi_jaras",
+      "name": "Törökszentmiklósi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-turkeve",
+      "name": "Túrkeve",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-turje",
+      "name": "Türje",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-vaja",
+      "name": "Vaja",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-vajszlo",
+      "name": "Vajszló",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-valko",
+      "name": "Valkó",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-vaskut",
+      "name": "Vaskút",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-vasvar",
+      "name": "Vasvár",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-vasvari_jaras",
+      "name": "Vasvári Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-vecses",
+      "name": "Vecsés",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-vecsesi_jaras",
+      "name": "Vecsési Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-velence",
+      "name": "Velence",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-veresegyhaz",
+      "name": "Veresegyház",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-verpelet",
+      "name": "Verpelét",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-veroce",
+      "name": "Verőce",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-veszprem",
+      "name": "Veszprém",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-veszpremi_jaras",
+      "name": "Veszprémi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-baranya_county-villany",
+      "name": "Villány",
+      "countryIso2": "HU",
+      "stateId": "HU-baranya_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-visegrad",
+      "name": "Visegrád",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-vonyarcvashegy",
+      "name": "Vonyarcvashegy",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-vac",
+      "name": "Vác",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-vaci_jaras",
+      "name": "Váci Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-vacszentlaszlo",
+      "name": "Vácszentlászló",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-val",
+      "name": "Vál",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-vamosgyork",
+      "name": "Vámosgyörk",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-hajdu_bihar_county-vamospercs",
+      "name": "Vámospércs",
+      "countryIso2": "HU",
+      "stateId": "HU-hajdu_bihar_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-varosfold",
+      "name": "Városföld",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-varpalota",
+      "name": "Várpalota",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-varpalotai_jaras",
+      "name": "Várpalotai Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-vasarosnameny",
+      "name": "Vásárosnamény",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-vasarosnamenyi_jaras",
+      "name": "Vásárosnaményi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-vas_county-vep",
+      "name": "Vép",
+      "countryIso2": "HU",
+      "stateId": "HU-vas_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-veszto",
+      "name": "Vésztő",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-zagyvarekas",
+      "name": "Zagyvarékas",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-heves_county-zagyvaszanto",
+      "name": "Zagyvaszántó",
+      "countryIso2": "HU",
+      "stateId": "HU-heves_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-zalaegerszeg",
+      "name": "Zalaegerszeg",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-zalaegerszegi_jaras",
+      "name": "Zalaegerszegi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-zalakomar",
+      "name": "Zalakomár",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-zalalovo",
+      "name": "Zalalövő",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-zalaszentgrot",
+      "name": "Zalaszentgrót",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-zala_county-zalaszentgroti_jaras",
+      "name": "Zalaszentgróti Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-zala_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-zamardi",
+      "name": "Zamárdi",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-zirc",
+      "name": "Zirc",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-zirci_jaras",
+      "name": "Zirci Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-zomba",
+      "name": "Zomba",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-zsombo",
+      "name": "Zsombó",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-zsambok",
+      "name": "Zsámbok",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-zsambek",
+      "name": "Zsámbék",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-budapest-zuglo",
+      "name": "Zugló",
+      "countryIso2": "HU",
+      "stateId": "HU-budapest",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-zahony",
+      "name": "Záhony",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-zahonyi_jaras",
+      "name": "Záhonyi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-zakanyszek",
+      "name": "Zákányszék",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-fejer_county-zamoly",
+      "name": "Zámoly",
+      "countryIso2": "HU",
+      "stateId": "HU-fejer_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-zanka",
+      "name": "Zánka",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-somogy_county-adand",
+      "name": "Ádánd",
+      "countryIso2": "HU",
+      "stateId": "HU-somogy_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-agasegyhaza",
+      "name": "Ágasegyháza",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-agfalva",
+      "name": "Ágfalva",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-asotthalom",
+      "name": "Ásotthalom",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-asvanyraro",
+      "name": "Ásványráró",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-erd",
+      "name": "Érd",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-erdi_jaras",
+      "name": "Érdi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bacs_kiskun_county-ersekcsanad",
+      "name": "Érsekcsanád",
+      "countryIso2": "HU",
+      "stateId": "HU-bacs_kiskun_county",
+      "iata": null
+    },
+    {
+      "id": "HU-nograd_county-ersekvadkert",
+      "name": "Érsekvadkert",
+      "countryIso2": "HU",
+      "stateId": "HU-nograd_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-ocsa",
+      "name": "Ócsa",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-ofeherto",
+      "name": "Ófehértó",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-onod",
+      "name": "Ónod",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-opusztaszer",
+      "name": "Ópusztaszer",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-opalyi",
+      "name": "Ópályi",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-ozd",
+      "name": "Ózd",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-borsod_abauj_zemplen_county-ozdi_jaras",
+      "name": "Ózdi Járás",
+      "countryIso2": "HU",
+      "stateId": "HU-borsod_abauj_zemplen_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-ocsod",
+      "name": "Öcsöd",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-okoritofulpos",
+      "name": "Ököritófülpös",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-orkeny",
+      "name": "Örkény",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-gyor_moson_sopron_county-otteveny",
+      "name": "Öttevény",
+      "countryIso2": "HU",
+      "stateId": "HU-gyor_moson_sopron_county",
+      "iata": null
+    },
+    {
+      "id": "HU-szabolcs_szatmar_bereg_county-ujfeherto",
+      "name": "Újfehértó",
+      "countryIso2": "HU",
+      "stateId": "HU-szabolcs_szatmar_bereg_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-ujhartyan",
+      "name": "Újhartyán",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-bekes_county-ujkigyos",
+      "name": "Újkígyós",
+      "countryIso2": "HU",
+      "stateId": "HU-bekes_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-ujszilvas",
+      "name": "Újszilvás",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-jasz_nagykun_szolnok_county-ujszasz",
+      "name": "Újszász",
+      "countryIso2": "HU",
+      "stateId": "HU-jasz_nagykun_szolnok_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-uri",
+      "name": "Úri",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-urkut",
+      "name": "Úrkút",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    },
+    {
+      "id": "HU-csongrad_county-ulles",
+      "name": "Üllés",
+      "countryIso2": "HU",
+      "stateId": "HU-csongrad_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-ullo",
+      "name": "Üllő",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-urom",
+      "name": "Üröm",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-tolna_county-ocseny",
+      "name": "Őcsény",
+      "countryIso2": "HU",
+      "stateId": "HU-tolna_county",
+      "iata": null
+    },
+    {
+      "id": "HU-pest_county-orbottyan",
+      "name": "Őrbottyán",
+      "countryIso2": "HU",
+      "stateId": "HU-pest_county",
+      "iata": null
+    },
+    {
+      "id": "HU-veszprem_county-osi",
+      "name": "Ősi",
+      "countryIso2": "HU",
+      "stateId": "HU-veszprem_county",
+      "iata": null
+    }
+  ]
+}

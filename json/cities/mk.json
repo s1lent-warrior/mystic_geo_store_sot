@@ -1,0 +1,1386 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MK",
+  "cities": [
+    {
+      "id": "MK-studenicani_municipality-batinci",
+      "name": "Batinci",
+      "countryIso2": "MK",
+      "stateId": "MK-studenicani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kumanovo_municipality-bedinje",
+      "name": "Bedinje",
+      "countryIso2": "MK",
+      "stateId": "MK-kumanovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-debarca_municipality-belcista",
+      "name": "Belčišta",
+      "countryIso2": "MK",
+      "stateId": "MK-debarca_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-mogila_municipality-beranci",
+      "name": "Beranci",
+      "countryIso2": "MK",
+      "stateId": "MK-mogila_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-berovo_municipality-berovo",
+      "name": "Berovo",
+      "countryIso2": "MK",
+      "stateId": "MK-berovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-bistrica",
+      "name": "Bistrica",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-bitola",
+      "name": "Bitola",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vinica_municipality-blatec",
+      "name": "Blatec",
+      "countryIso2": "MK",
+      "stateId": "MK-vinica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bogdanci_municipality-bogdanci",
+      "name": "Bogdanci",
+      "countryIso2": "MK",
+      "stateId": "MK-bogdanci_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-caska_municipality-bogomila",
+      "name": "Bogomila",
+      "countryIso2": "MK",
+      "stateId": "MK-caska_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bogovinje_municipality-bogovinje",
+      "name": "Bogovinje",
+      "countryIso2": "MK",
+      "stateId": "MK-bogovinje_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-greater_skopje-bojane",
+      "name": "Bojane",
+      "countryIso2": "MK",
+      "stateId": "MK-greater_skopje",
+      "iata": null
+    },
+    {
+      "id": "MK-bosilovo_municipality-bosilovo",
+      "name": "Bosilovo",
+      "countryIso2": "MK",
+      "stateId": "MK-bosilovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-brvenica_municipality-brvenica",
+      "name": "Brvenica",
+      "countryIso2": "MK",
+      "stateId": "MK-brvenica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-saraj_municipality-bukovik",
+      "name": "Bukovik",
+      "countryIso2": "MK",
+      "stateId": "MK-saraj_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-butel_municipality-butel",
+      "name": "Butel",
+      "countryIso2": "MK",
+      "stateId": "MK-butel_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-krusevo_municipality-bucin",
+      "name": "Bučin",
+      "countryIso2": "MK",
+      "stateId": "MK-krusevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-capari",
+      "name": "Capari",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gostivar_municipality-cegrane",
+      "name": "Cegrane",
+      "countryIso2": "MK",
+      "stateId": "MK-gostivar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-centar_zupa_municipality-centar_zupa",
+      "name": "Centar Župa",
+      "countryIso2": "MK",
+      "stateId": "MK-centar_zupa_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gazi_baba_municipality-cresevo",
+      "name": "Cresevo",
+      "countryIso2": "MK",
+      "stateId": "MK-gazi_baba_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-dolneni_municipality-crniliste",
+      "name": "Crnilište",
+      "countryIso2": "MK",
+      "stateId": "MK-dolneni_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-delcevo_municipality-delcevo",
+      "name": "Delcevo",
+      "countryIso2": "MK",
+      "stateId": "MK-delcevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-delogozda",
+      "name": "Delogožda",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-demir_hisar_municipality-demir_hisar",
+      "name": "Demir Hisar",
+      "countryIso2": "MK",
+      "stateId": "MK-demir_hisar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-demir_kapija_municipality-demir_kapija",
+      "name": "Demir Kapija",
+      "countryIso2": "MK",
+      "stateId": "MK-demir_kapija_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-dolneni_municipality-desovo",
+      "name": "Desovo",
+      "countryIso2": "MK",
+      "stateId": "MK-dolneni_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-zelino_municipality-dobarce",
+      "name": "Dobarce",
+      "countryIso2": "MK",
+      "stateId": "MK-zelino_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vrapciste_municipality-dobri_dol",
+      "name": "Dobri Dol",
+      "countryIso2": "MK",
+      "stateId": "MK-vrapciste_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-dobroste",
+      "name": "Dobrošte",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-mogila_municipality-dobrusevo",
+      "name": "Dobruševo",
+      "countryIso2": "MK",
+      "stateId": "MK-mogila_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gostivar_municipality-dolna_banjica",
+      "name": "Dolna Banjica",
+      "countryIso2": "MK",
+      "stateId": "MK-gostivar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-dolneni_municipality-dolneni",
+      "name": "Dolneni",
+      "countryIso2": "MK",
+      "stateId": "MK-dolneni_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-studenicani_municipality-dolno_kolicani",
+      "name": "Dolno Količani",
+      "countryIso2": "MK",
+      "stateId": "MK-studenicani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-dolno_orizari",
+      "name": "Dolno Orizari",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bogovinje_municipality-dolno_palciste",
+      "name": "Dolno Palčište",
+      "countryIso2": "MK",
+      "stateId": "MK-bogovinje_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-mogila_municipality-dolno_srpci",
+      "name": "Dolno Srpci",
+      "countryIso2": "MK",
+      "stateId": "MK-mogila_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-greater_skopje-dracevo",
+      "name": "Dračevo",
+      "countryIso2": "MK",
+      "stateId": "MK-greater_skopje",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-drugovo",
+      "name": "Drugovo",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-dzepciste",
+      "name": "Džepčište",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gostivar_municipality-forino",
+      "name": "Forino",
+      "countryIso2": "MK",
+      "stateId": "MK-gostivar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gevgelija_municipality-gevgelija",
+      "name": "Gevgelija",
+      "countryIso2": "MK",
+      "stateId": "MK-gevgelija_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gjorce_petrov_municipality-gjorce_petro",
+      "name": "Gjorče Petro",
+      "countryIso2": "MK",
+      "stateId": "MK-gjorce_petrov_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-golema_recica",
+      "name": "Golema Rečica",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-gorno_orizari",
+      "name": "Gorno Orizari",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-veles_municipality-gorno_orizari",
+      "name": "Gorno Orizari",
+      "countryIso2": "MK",
+      "stateId": "MK-veles_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-sveti_nikole_municipality-gorobinci",
+      "name": "Gorobinci",
+      "countryIso2": "MK",
+      "stateId": "MK-sveti_nikole_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gostivar_municipality-gostivar",
+      "name": "Gostivar",
+      "countryIso2": "MK",
+      "stateId": "MK-gostivar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bogovinje_municipality-gradec",
+      "name": "Gradec",
+      "countryIso2": "MK",
+      "stateId": "MK-bogovinje_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vinica_municipality-gradec",
+      "name": "Gradec",
+      "countryIso2": "MK",
+      "stateId": "MK-vinica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gradsko_municipality-gradsko",
+      "name": "Gradsko",
+      "countryIso2": "MK",
+      "stateId": "MK-gradsko_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-resen_municipality-grncari",
+      "name": "Grnčari",
+      "countryIso2": "MK",
+      "stateId": "MK-resen_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-saraj_municipality-grcec",
+      "name": "Grčec",
+      "countryIso2": "MK",
+      "stateId": "MK-saraj_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-brvenica_municipality-gurgurnica",
+      "name": "Gurgurnica",
+      "countryIso2": "MK",
+      "stateId": "MK-brvenica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ilinden_municipality-ilinden",
+      "name": "Ilinden",
+      "countryIso2": "MK",
+      "stateId": "MK-ilinden_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bosilovo_municipality-ilovica",
+      "name": "Ilovica",
+      "countryIso2": "MK",
+      "stateId": "MK-bosilovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-veles_municipality-ivankovci",
+      "name": "Ivankovci",
+      "countryIso2": "MK",
+      "stateId": "MK-veles_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-izvor",
+      "name": "Izvor",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-resen_municipality-jankovec",
+      "name": "Jankovec",
+      "countryIso2": "MK",
+      "stateId": "MK-resen_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-jegunovce_municipality-jegunovce",
+      "name": "Jegunovce",
+      "countryIso2": "MK",
+      "stateId": "MK-jegunovce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ilinden_municipality-kadino",
+      "name": "Kadino",
+      "countryIso2": "MK",
+      "stateId": "MK-ilinden_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bogovinje_municipality-kamenjane",
+      "name": "Kamenjane",
+      "countryIso2": "MK",
+      "stateId": "MK-bogovinje_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-prilep_municipality-kanatlarci",
+      "name": "Kanatlarci",
+      "countryIso2": "MK",
+      "stateId": "MK-prilep_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-karbinci-karbinci",
+      "name": "Karbinci",
+      "countryIso2": "MK",
+      "stateId": "MK-karbinci",
+      "iata": null
+    },
+    {
+      "id": "MK-kavadarci_municipality-kavadarci",
+      "name": "Kavadarci",
+      "countryIso2": "MK",
+      "stateId": "MK-kavadarci_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kisela_voda_municipality-kisela_voda",
+      "name": "Kisela Voda",
+      "countryIso2": "MK",
+      "stateId": "MK-kisela_voda_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-kicevo",
+      "name": "Kičevo",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kocani_municipality-kochani",
+      "name": "Kochani",
+      "countryIso2": "MK",
+      "stateId": "MK-kocani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-saraj_municipality-kondovo",
+      "name": "Kondovo",
+      "countryIso2": "MK",
+      "stateId": "MK-saraj_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-konce_municipality-konce",
+      "name": "Konče",
+      "countryIso2": "MK",
+      "stateId": "MK-konce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ohrid_municipality-kosel",
+      "name": "Kosel",
+      "countryIso2": "MK",
+      "stateId": "MK-ohrid_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-resen_municipality-krani",
+      "name": "Krani",
+      "countryIso2": "MK",
+      "stateId": "MK-resen_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kratovo_municipality-kratovo",
+      "name": "Kratovo",
+      "countryIso2": "MK",
+      "stateId": "MK-kratovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kriva_palanka_municipality-kriva_palanka",
+      "name": "Kriva Palanka",
+      "countryIso2": "MK",
+      "stateId": "MK-kriva_palanka_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-krivogastani_municipality-krivogashtani",
+      "name": "Krivogashtani",
+      "countryIso2": "MK",
+      "stateId": "MK-krivogastani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-krusevo_municipality-krusevo",
+      "name": "Krusevo",
+      "countryIso2": "MK",
+      "stateId": "MK-krusevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-saraj_municipality-krusopek",
+      "name": "Krušopek",
+      "countryIso2": "MK",
+      "stateId": "MK-saraj_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-strumica_municipality-kuklis",
+      "name": "Kuklis",
+      "countryIso2": "MK",
+      "stateId": "MK-strumica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-kukurecani",
+      "name": "Kukurečani",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kumanovo_municipality-kumanovo",
+      "name": "Kumanovo",
+      "countryIso2": "MK",
+      "stateId": "MK-kumanovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-labunista",
+      "name": "Labunista",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-zelino_municipality-larce",
+      "name": "Larce",
+      "countryIso2": "MK",
+      "stateId": "MK-zelino_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-dolneni_municipality-lazani",
+      "name": "Lažani",
+      "countryIso2": "MK",
+      "stateId": "MK-dolneni_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-lipkovo",
+      "name": "Lipkovo",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-plasnica_municipality-lisicani",
+      "name": "Lisičani",
+      "countryIso2": "MK",
+      "stateId": "MK-plasnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-greater_skopje-ljubin",
+      "name": "Ljubin",
+      "countryIso2": "MK",
+      "stateId": "MK-greater_skopje",
+      "iata": null
+    },
+    {
+      "id": "MK-bitola_municipality-logovardi",
+      "name": "Logovardi",
+      "countryIso2": "MK",
+      "stateId": "MK-bitola_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-lojane",
+      "name": "Lojane",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lozovo_municipality-lozovo",
+      "name": "Lozovo",
+      "countryIso2": "MK",
+      "stateId": "MK-lozovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-lukovo",
+      "name": "Lukovo",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-makedonska_kamenica_municipality-makedonska_kamenica",
+      "name": "Makedonska Kamenica",
+      "countryIso2": "MK",
+      "stateId": "MK-makedonska_kamenica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-makedonski_brod_municipality-makedonski_brod",
+      "name": "Makedonski Brod",
+      "countryIso2": "MK",
+      "stateId": "MK-makedonski_brod_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ilinden_municipality-marino",
+      "name": "Marino",
+      "countryIso2": "MK",
+      "stateId": "MK-ilinden_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-prilep_municipality-markov_grad",
+      "name": "Markov Grad",
+      "countryIso2": "MK",
+      "stateId": "MK-prilep_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-matejce",
+      "name": "Matejce",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-debarca_municipality-meseista",
+      "name": "Mešeišta",
+      "countryIso2": "MK",
+      "stateId": "MK-debarca_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ilinden_municipality-miladinovci",
+      "name": "Miladinovci",
+      "countryIso2": "MK",
+      "stateId": "MK-ilinden_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-brvenica_municipality-miletino",
+      "name": "Miletino",
+      "countryIso2": "MK",
+      "stateId": "MK-brvenica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gevgelija_municipality-miravci",
+      "name": "Miravci",
+      "countryIso2": "MK",
+      "stateId": "MK-gevgelija_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-mislesevo",
+      "name": "Mislesevo",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-mogila_municipality-mogila",
+      "name": "Mogila",
+      "countryIso2": "MK",
+      "stateId": "MK-mogila_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-studenicani_municipality-morani",
+      "name": "Morani",
+      "countryIso2": "MK",
+      "stateId": "MK-studenicani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-strumica_municipality-murtino",
+      "name": "Murtino",
+      "countryIso2": "MK",
+      "stateId": "MK-strumica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-negotino_municipality-negotino",
+      "name": "Negotino",
+      "countryIso2": "MK",
+      "stateId": "MK-negotino_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vrapciste_municipality-negotino",
+      "name": "Negotino",
+      "countryIso2": "MK",
+      "stateId": "MK-vrapciste_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tearce_municipality-neraste",
+      "name": "Nerašte",
+      "countryIso2": "MK",
+      "stateId": "MK-tearce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-novaci_municipality-novaci",
+      "name": "Novaci",
+      "countryIso2": "MK",
+      "stateId": "MK-novaci_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-novo_selo_municipality-novo_selo",
+      "name": "Novo Selo",
+      "countryIso2": "MK",
+      "stateId": "MK-novo_selo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-cesinovo_oblesevo_municipality-oblesevo",
+      "name": "Oblesevo",
+      "countryIso2": "MK",
+      "stateId": "MK-cesinovo_oblesevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-krivogastani_municipality-obrsani",
+      "name": "Obršani",
+      "countryIso2": "MK",
+      "stateId": "MK-krivogastani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ohrid_municipality-ohrid",
+      "name": "Ohrid",
+      "countryIso2": "MK",
+      "stateId": "MK-ohrid_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ohrid_municipality-ohrid_opstina",
+      "name": "Ohrid Opština",
+      "countryIso2": "MK",
+      "stateId": "MK-ohrid_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-oktisi",
+      "name": "Oktisi",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-radovis_municipality-oraovica",
+      "name": "Oraovica",
+      "countryIso2": "MK",
+      "stateId": "MK-radovis_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tearce_municipality-orashac",
+      "name": "Orashac",
+      "countryIso2": "MK",
+      "stateId": "MK-tearce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kocani_municipality-orizari",
+      "name": "Orizari",
+      "countryIso2": "MK",
+      "stateId": "MK-kocani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-otlja",
+      "name": "Otlja",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-pehcevo_municipality-pehcevo",
+      "name": "Pehčevo",
+      "countryIso2": "MK",
+      "stateId": "MK-pehcevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-valandovo_municipality-pirava",
+      "name": "Pirava",
+      "countryIso2": "MK",
+      "stateId": "MK-valandovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-pirok",
+      "name": "Pirok",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-plasnica_municipality-plasnica",
+      "name": "Plasnica",
+      "countryIso2": "MK",
+      "stateId": "MK-plasnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-radovis_municipality-podares",
+      "name": "Podareš",
+      "countryIso2": "MK",
+      "stateId": "MK-radovis_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-poroj",
+      "name": "Poroj",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-prilep_municipality-prilep",
+      "name": "Prilep",
+      "countryIso2": "MK",
+      "stateId": "MK-prilep_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-probistip_municipality-probishtip",
+      "name": "Probishtip",
+      "countryIso2": "MK",
+      "stateId": "MK-probistip_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tearce_municipality-prsovce",
+      "name": "Pršovce",
+      "countryIso2": "MK",
+      "stateId": "MK-tearce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-butel_municipality-radishani",
+      "name": "Radishani",
+      "countryIso2": "MK",
+      "stateId": "MK-butel_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-radolista",
+      "name": "Radolista",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-radovis_municipality-radovis",
+      "name": "Radovis",
+      "countryIso2": "MK",
+      "stateId": "MK-radovis_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-resen_municipality-resen",
+      "name": "Resen",
+      "countryIso2": "MK",
+      "stateId": "MK-resen_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kumanovo_municipality-romanovci",
+      "name": "Romanovci",
+      "countryIso2": "MK",
+      "stateId": "MK-kumanovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-rosoman_municipality-rosoman",
+      "name": "Rosoman",
+      "countryIso2": "MK",
+      "stateId": "MK-rosoman_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-mavrovo_and_rostusa_municipality-rostusa",
+      "name": "Rostusa",
+      "countryIso2": "MK",
+      "stateId": "MK-mavrovo_and_rostusa_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-berovo_municipality-rusinovo",
+      "name": "Rusinovo",
+      "countryIso2": "MK",
+      "stateId": "MK-berovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-makedonski_brod_municipality-samokov",
+      "name": "Samokov",
+      "countryIso2": "MK",
+      "stateId": "MK-makedonski_brod_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-greater_skopje-saraj",
+      "name": "Saraj",
+      "countryIso2": "MK",
+      "stateId": "MK-greater_skopje",
+      "iata": null
+    },
+    {
+      "id": "MK-zelino_municipality-sedlarevo",
+      "name": "Sedlarevo",
+      "countryIso2": "MK",
+      "stateId": "MK-zelino_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bosilovo_municipality-sekirnik",
+      "name": "Sekirnik",
+      "countryIso2": "MK",
+      "stateId": "MK-bosilovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-selce",
+      "name": "Selce",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-stip_municipality-shtip",
+      "name": "Shtip",
+      "countryIso2": "MK",
+      "stateId": "MK-stip_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-karpos_municipality-skopje",
+      "name": "Skopje",
+      "countryIso2": "MK",
+      "stateId": "MK-karpos_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tearce_municipality-slatino",
+      "name": "Slatino",
+      "countryIso2": "MK",
+      "stateId": "MK-tearce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-demir_hisar_municipality-slepce",
+      "name": "Slepče",
+      "countryIso2": "MK",
+      "stateId": "MK-demir_hisar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-demir_hisar_municipality-sopotnica",
+      "name": "Sopotnica",
+      "countryIso2": "MK",
+      "stateId": "MK-demir_hisar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-srbica",
+      "name": "Srbica",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gostivar_municipality-srbinovo",
+      "name": "Srbinovo",
+      "countryIso2": "MK",
+      "stateId": "MK-gostivar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-petrovec_municipality-sredno_konjare",
+      "name": "Sredno Konjare",
+      "countryIso2": "MK",
+      "stateId": "MK-petrovec_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-dojran_municipality-star_dojran",
+      "name": "Star Dojran",
+      "countryIso2": "MK",
+      "stateId": "MK-dojran_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-bogdanci_municipality-stojakovo",
+      "name": "Stojakovo",
+      "countryIso2": "MK",
+      "stateId": "MK-bogdanci_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-strelci",
+      "name": "Strelci",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-zelino_municipality-strimnica",
+      "name": "Strimnica",
+      "countryIso2": "MK",
+      "stateId": "MK-zelino_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-struga",
+      "name": "Struga",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-strumica_municipality-strumica",
+      "name": "Strumica",
+      "countryIso2": "MK",
+      "stateId": "MK-strumica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-studenicani_municipality-studenicane",
+      "name": "Studeničane",
+      "countryIso2": "MK",
+      "stateId": "MK-studenicani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-novo_selo_municipality-susica",
+      "name": "Sušica",
+      "countryIso2": "MK",
+      "stateId": "MK-novo_selo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-sveti_nikole_municipality-sveti_nikole",
+      "name": "Sveti Nikole",
+      "countryIso2": "MK",
+      "stateId": "MK-sveti_nikole_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tearce_municipality-tearce",
+      "name": "Tearce",
+      "countryIso2": "MK",
+      "stateId": "MK-tearce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-tetovo",
+      "name": "Tetovo",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-prilep_municipality-topolcani",
+      "name": "Topolčani",
+      "countryIso2": "MK",
+      "stateId": "MK-prilep_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-tuin",
+      "name": "Tuin",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-greater_skopje-usje",
+      "name": "Usje",
+      "countryIso2": "MK",
+      "stateId": "MK-greater_skopje",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-vaksince",
+      "name": "Vaksince",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-valandovo_municipality-valandovo",
+      "name": "Valandovo",
+      "countryIso2": "MK",
+      "stateId": "MK-valandovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vasilevo_municipality-vasilevo",
+      "name": "Vasilevo",
+      "countryIso2": "MK",
+      "stateId": "MK-vasilevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kavadarci_municipality-vatasa",
+      "name": "Vataša",
+      "countryIso2": "MK",
+      "stateId": "MK-kavadarci_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-veles_municipality-veles",
+      "name": "Veles",
+      "countryIso2": "MK",
+      "stateId": "MK-veles_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-struga_municipality-velesta",
+      "name": "Velesta",
+      "countryIso2": "MK",
+      "stateId": "MK-struga_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-strumica_municipality-veljusa",
+      "name": "Veljusa",
+      "countryIso2": "MK",
+      "stateId": "MK-strumica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vevcani_municipality-vevcani",
+      "name": "Vevčani",
+      "countryIso2": "MK",
+      "stateId": "MK-vevcani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vinica_municipality-vinica",
+      "name": "Vinica",
+      "countryIso2": "MK",
+      "stateId": "MK-vinica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-berovo_municipality-vladimirovo",
+      "name": "Vladimirovo",
+      "countryIso2": "MK",
+      "stateId": "MK-berovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-vranestica",
+      "name": "Vraneštica",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-vrapciste_municipality-vrapciste",
+      "name": "Vrapčište",
+      "countryIso2": "MK",
+      "stateId": "MK-vrapciste_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-jegunovce_municipality-vratnica",
+      "name": "Vratnica",
+      "countryIso2": "MK",
+      "stateId": "MK-jegunovce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-gostivar_municipality-vrutok",
+      "name": "Vrutok",
+      "countryIso2": "MK",
+      "stateId": "MK-gostivar_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-kicevo_municipality-zajas",
+      "name": "Zajas",
+      "countryIso2": "MK",
+      "stateId": "MK-kicevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-zelenikovo_municipality-zelenikovo",
+      "name": "Zelenikovo",
+      "countryIso2": "MK",
+      "stateId": "MK-zelenikovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-zelino_municipality-zelino",
+      "name": "Zelino",
+      "countryIso2": "MK",
+      "stateId": "MK-zelino_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-probistip_municipality-zletovo",
+      "name": "Zletovo",
+      "countryIso2": "MK",
+      "stateId": "MK-probistip_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-zrnovci_municipality-zrnovci",
+      "name": "Zrnovci",
+      "countryIso2": "MK",
+      "stateId": "MK-zrnovci_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-cair_municipality-cair",
+      "name": "Čair",
+      "countryIso2": "MK",
+      "stateId": "MK-cair_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-caska_municipality-caska",
+      "name": "Čaška",
+      "countryIso2": "MK",
+      "stateId": "MK-caska_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-brvenica_municipality-celopek",
+      "name": "Čelopek",
+      "countryIso2": "MK",
+      "stateId": "MK-brvenica_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-cesinovo_oblesevo_municipality-cesinovo",
+      "name": "Češinovo",
+      "countryIso2": "MK",
+      "stateId": "MK-cesinovo_oblesevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-tetovo_municipality-sipkovica",
+      "name": "Šipkovica",
+      "countryIso2": "MK",
+      "stateId": "MK-tetovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-suto_orizari_municipality-suto_orizare",
+      "name": "Šuto Orizare",
+      "countryIso2": "MK",
+      "stateId": "MK-suto_orizari_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-dolneni_municipality-zitose",
+      "name": "Žitoše",
+      "countryIso2": "MK",
+      "stateId": "MK-dolneni_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-aracinovo_municipality-x",
+      "name": "Арачиново",
+      "countryIso2": "MK",
+      "stateId": "MK-aracinovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ilinden_municipality-x",
+      "name": "Идризово",
+      "countryIso2": "MK",
+      "stateId": "MK-ilinden_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-krivogastani_municipality-x",
+      "name": "Клечовце",
+      "countryIso2": "MK",
+      "stateId": "MK-krivogastani_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-petrovec_municipality-x",
+      "name": "Петровец",
+      "countryIso2": "MK",
+      "stateId": "MK-petrovec_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-rankovce_municipality-x",
+      "name": "Ранковце",
+      "countryIso2": "MK",
+      "stateId": "MK-rankovce_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-lipkovo_municipality-x",
+      "name": "Слупчане",
+      "countryIso2": "MK",
+      "stateId": "MK-lipkovo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-sopiste_municipality-x",
+      "name": "Сопиште",
+      "countryIso2": "MK",
+      "stateId": "MK-sopiste_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-staro_nagoricane_municipality-x",
+      "name": "Старо Нагоричане",
+      "countryIso2": "MK",
+      "stateId": "MK-staro_nagoricane_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-cucer_sandevo_municipality-x",
+      "name": "Чучер - Сандево",
+      "countryIso2": "MK",
+      "stateId": "MK-cucer_sandevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "MK-ilinden_municipality-x",
+      "name": "Јурумлери",
+      "countryIso2": "MK",
+      "stateId": "MK-ilinden_municipality",
+      "iata": null
+    }
+  ]
+}

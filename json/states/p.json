@@ -1,0 +1,1171 @@
+{
+  "schemaVersion": 1,
+  "bucket": "P",
+  "states": [
+    {
+      "id": "PA-bocas_del_toro_province",
+      "name": "Bocas del Toro Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-chiriqui_province",
+      "name": "Chiriquí Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-cocle_province",
+      "name": "Coclé Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-colon_province",
+      "name": "Colón Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-darien_province",
+      "name": "Darién Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-embera_wounaan_comarca",
+      "name": "Emberá-Wounaan Comarca",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-guna_yala",
+      "name": "Guna Yala",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-herrera_province",
+      "name": "Herrera Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-los_santos_province",
+      "name": "Los Santos Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca",
+      "name": "Ngöbe-Buglé Comarca",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-panama_oeste_province",
+      "name": "Panamá Oeste Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-panama_province",
+      "name": "Panamá Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PA-veraguas_province",
+      "name": "Veraguas Province",
+      "countryIso2": "PA"
+    },
+    {
+      "id": "PE-amazonas",
+      "name": "Amazonas",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-apurimac",
+      "name": "Apurímac",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-arequipa",
+      "name": "Arequipa",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-ayacucho",
+      "name": "Ayacucho",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-cajamarca",
+      "name": "Cajamarca",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-callao",
+      "name": "Callao",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-cusco",
+      "name": "Cusco",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-huancavelica",
+      "name": "Huancavelica",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-huanuco",
+      "name": "Huanuco",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-ica",
+      "name": "Ica",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-junin",
+      "name": "Junín",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-lambayeque",
+      "name": "Lambayeque",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-lima",
+      "name": "Lima",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-madre_de_dios",
+      "name": "Madre de Dios",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-moquegua",
+      "name": "Moquegua",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-pasco",
+      "name": "Pasco",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-piura",
+      "name": "Piura",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-puno",
+      "name": "Puno",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-san_martin",
+      "name": "San Martín",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-tacna",
+      "name": "Tacna",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-tumbes",
+      "name": "Tumbes",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-ucayali",
+      "name": "Ucayali",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PE-ancash",
+      "name": "Áncash",
+      "countryIso2": "PE"
+    },
+    {
+      "id": "PG-bougainville",
+      "name": "Bougainville",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-central_province",
+      "name": "Central Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-chimbu_province",
+      "name": "Chimbu Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-east_new_britain",
+      "name": "East New Britain",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-eastern_highlands_province",
+      "name": "Eastern Highlands Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-enga_province",
+      "name": "Enga Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-gulf",
+      "name": "Gulf",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-hela",
+      "name": "Hela",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-jiwaka_province",
+      "name": "Jiwaka Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-madang_province",
+      "name": "Madang Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-manus_province",
+      "name": "Manus Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-milne_bay_province",
+      "name": "Milne Bay Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-morobe_province",
+      "name": "Morobe Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-new_ireland_province",
+      "name": "New Ireland Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-oro_province",
+      "name": "Oro Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-port_moresby",
+      "name": "Port Moresby",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-sandaun_province",
+      "name": "Sandaun Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-southern_highlands_province",
+      "name": "Southern Highlands Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-west_new_britain_province",
+      "name": "West New Britain Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-western_highlands_province",
+      "name": "Western Highlands Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PG-western_province",
+      "name": "Western Province",
+      "countryIso2": "PG"
+    },
+    {
+      "id": "PH-abra",
+      "name": "Abra",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-agusan_del_norte",
+      "name": "Agusan del Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-agusan_del_sur",
+      "name": "Agusan del Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-aklan",
+      "name": "Aklan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-albay",
+      "name": "Albay",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-antique",
+      "name": "Antique",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-apayao",
+      "name": "Apayao",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-aurora",
+      "name": "Aurora",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-autonomous_region_in_muslim_mindanao",
+      "name": "Autonomous Region in Muslim Mindanao",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-basilan",
+      "name": "Basilan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-bataan",
+      "name": "Bataan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-batanes",
+      "name": "Batanes",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-batangas",
+      "name": "Batangas",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-benguet",
+      "name": "Benguet",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-bicol_region",
+      "name": "Bicol Region",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-biliran",
+      "name": "Biliran",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-bohol",
+      "name": "Bohol",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-bukidnon",
+      "name": "Bukidnon",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-bulacan",
+      "name": "Bulacan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-cagayan",
+      "name": "Cagayan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-cagayan_valley",
+      "name": "Cagayan Valley",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-calabarzon",
+      "name": "Calabarzon",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-camarines_norte",
+      "name": "Camarines Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-camarines_sur",
+      "name": "Camarines Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-camiguin",
+      "name": "Camiguin",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-capiz",
+      "name": "Capiz",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-caraga",
+      "name": "Caraga",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-catanduanes",
+      "name": "Catanduanes",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-cavite",
+      "name": "Cavite",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-cebu",
+      "name": "Cebu",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-central_luzon",
+      "name": "Central Luzon",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-central_visayas",
+      "name": "Central Visayas",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-compostela_valley",
+      "name": "Compostela Valley",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-cordillera_administrative_region",
+      "name": "Cordillera Administrative Region",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-cotabato",
+      "name": "Cotabato",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-davao_occidental",
+      "name": "Davao Occidental",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-davao_oriental",
+      "name": "Davao Oriental",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-davao_region",
+      "name": "Davao Region",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-davao_del_norte",
+      "name": "Davao del Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-davao_del_sur",
+      "name": "Davao del Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-dinagat_islands",
+      "name": "Dinagat Islands",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-eastern_samar",
+      "name": "Eastern Samar",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-eastern_visayas",
+      "name": "Eastern Visayas",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-guimaras",
+      "name": "Guimaras",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-ifugao",
+      "name": "Ifugao",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-ilocos_norte",
+      "name": "Ilocos Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-ilocos_region",
+      "name": "Ilocos Region",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-ilocos_sur",
+      "name": "Ilocos Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-iloilo",
+      "name": "Iloilo",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-isabela",
+      "name": "Isabela",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-kalinga",
+      "name": "Kalinga",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-la_union",
+      "name": "La Union",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-laguna",
+      "name": "Laguna",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-lanao_del_norte",
+      "name": "Lanao del Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-lanao_del_sur",
+      "name": "Lanao del Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-leyte",
+      "name": "Leyte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-maguindanao",
+      "name": "Maguindanao",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-marinduque",
+      "name": "Marinduque",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-masbate",
+      "name": "Masbate",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-metro_manila",
+      "name": "Metro Manila",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-mimaropa",
+      "name": "Mimaropa",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-misamis_occidental",
+      "name": "Misamis Occidental",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-misamis_oriental",
+      "name": "Misamis Oriental",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-mountain_province",
+      "name": "Mountain Province",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-negros_occidental",
+      "name": "Negros Occidental",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-negros_oriental",
+      "name": "Negros Oriental",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-northern_mindanao",
+      "name": "Northern Mindanao",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-northern_samar",
+      "name": "Northern Samar",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-nueva_ecija",
+      "name": "Nueva Ecija",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-nueva_vizcaya",
+      "name": "Nueva Vizcaya",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-occidental_mindoro",
+      "name": "Occidental Mindoro",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-oriental_mindoro",
+      "name": "Oriental Mindoro",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-palawan",
+      "name": "Palawan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-pampanga",
+      "name": "Pampanga",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-pangasinan",
+      "name": "Pangasinan",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-quezon",
+      "name": "Quezon",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-quirino",
+      "name": "Quirino",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-rizal",
+      "name": "Rizal",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-romblon",
+      "name": "Romblon",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-sarangani",
+      "name": "Sarangani",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-siquijor",
+      "name": "Siquijor",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-soccsksargen",
+      "name": "Soccsksargen",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-sorsogon",
+      "name": "Sorsogon",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-south_cotabato",
+      "name": "South Cotabato",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-southern_leyte",
+      "name": "Southern Leyte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-sultan_kudarat",
+      "name": "Sultan Kudarat",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-sulu",
+      "name": "Sulu",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-surigao_del_norte",
+      "name": "Surigao del Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-surigao_del_sur",
+      "name": "Surigao del Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-tarlac",
+      "name": "Tarlac",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-tawi_tawi",
+      "name": "Tawi-Tawi",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-western_visayas",
+      "name": "Western Visayas",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-zambales",
+      "name": "Zambales",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-zamboanga_peninsula",
+      "name": "Zamboanga Peninsula",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-zamboanga_sibugay",
+      "name": "Zamboanga Sibugay",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-zamboanga_del_norte",
+      "name": "Zamboanga del Norte",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PH-zamboanga_del_sur",
+      "name": "Zamboanga del Sur",
+      "countryIso2": "PH"
+    },
+    {
+      "id": "PK-azad_kashmir",
+      "name": "Azad Kashmir",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-balochistan",
+      "name": "Balochistan",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas",
+      "name": "Federally Administered Tribal Areas",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-gilgit_baltistan",
+      "name": "Gilgit-Baltistan",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-islamabad_capital_territory",
+      "name": "Islamabad Capital Territory",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa",
+      "name": "Khyber Pakhtunkhwa",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-punjab",
+      "name": "Punjab",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PK-sindh",
+      "name": "Sindh",
+      "countryIso2": "PK"
+    },
+    {
+      "id": "PL-greater_poland_voivodeship",
+      "name": "Greater Poland Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-kielce",
+      "name": "Kielce",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-kuyavian_pomeranian_voivodeship",
+      "name": "Kuyavian-Pomeranian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-lesser_poland_voivodeship",
+      "name": "Lesser Poland Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-lower_silesian_voivodeship",
+      "name": "Lower Silesian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-lublin_voivodeship",
+      "name": "Lublin Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-lubusz_voivodeship",
+      "name": "Lubusz Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-masovian_voivodeship",
+      "name": "Masovian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-opole_voivodeship",
+      "name": "Opole Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-podkarpackie_voivodeship",
+      "name": "Podkarpackie Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-podlaskie_voivodeship",
+      "name": "Podlaskie Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-pomeranian_voivodeship",
+      "name": "Pomeranian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-silesian_voivodeship",
+      "name": "Silesian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-warmian_masurian_voivodeship",
+      "name": "Warmian-Masurian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-west_pomeranian_voivodeship",
+      "name": "West Pomeranian Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-odz_voivodeship",
+      "name": "Łódź Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PL-swietokrzyskie_voivodeship",
+      "name": "Świętokrzyskie Voivodeship",
+      "countryIso2": "PL"
+    },
+    {
+      "id": "PT-aveiro_district",
+      "name": "Aveiro District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-azores",
+      "name": "Azores",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-beja_district",
+      "name": "Beja District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-braga_district",
+      "name": "Braga District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-braganca_district",
+      "name": "Bragança District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-castelo_branco_district",
+      "name": "Castelo Branco District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-coimbra_district",
+      "name": "Coimbra District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-faro_district",
+      "name": "Faro District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-guarda_district",
+      "name": "Guarda District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-leiria_district",
+      "name": "Leiria District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-lisbon_district",
+      "name": "Lisbon District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-madeira",
+      "name": "Madeira",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-portalegre_district",
+      "name": "Portalegre District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-porto_district",
+      "name": "Porto District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-santarem_district",
+      "name": "Santarém District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-setubal_district",
+      "name": "Setúbal District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-viana_do_castelo_district",
+      "name": "Viana do Castelo District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-vila_real_district",
+      "name": "Vila Real District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-viseu_district",
+      "name": "Viseu District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PT-evora_district",
+      "name": "Évora District",
+      "countryIso2": "PT"
+    },
+    {
+      "id": "PW-aimeliik",
+      "name": "Aimeliik",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-airai",
+      "name": "Airai",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-angaur",
+      "name": "Angaur",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-hatohobei",
+      "name": "Hatohobei",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-kayangel",
+      "name": "Kayangel",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-koror",
+      "name": "Koror",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-melekeok",
+      "name": "Melekeok",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngaraard",
+      "name": "Ngaraard",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngarchelong",
+      "name": "Ngarchelong",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngardmau",
+      "name": "Ngardmau",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngatpang",
+      "name": "Ngatpang",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngchesar",
+      "name": "Ngchesar",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngeremlengui",
+      "name": "Ngeremlengui",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-ngiwal",
+      "name": "Ngiwal",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-peleliu",
+      "name": "Peleliu",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PW-sonsorol",
+      "name": "Sonsorol",
+      "countryIso2": "PW"
+    },
+    {
+      "id": "PY-alto_paraguay_department",
+      "name": "Alto Paraguay Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-alto_parana_department",
+      "name": "Alto Paraná Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-amambay_department",
+      "name": "Amambay Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-boqueron_department",
+      "name": "Boquerón Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-caaguazu",
+      "name": "Caaguazú",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-caazapa",
+      "name": "Caazapá",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-canindeyu",
+      "name": "Canindeyú",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-central_department",
+      "name": "Central Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-concepcion_department",
+      "name": "Concepción Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-cordillera_department",
+      "name": "Cordillera Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-guaira_department",
+      "name": "Guairá Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-itapua",
+      "name": "Itapúa",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-misiones_department",
+      "name": "Misiones Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-paraguari_department",
+      "name": "Paraguarí Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-presidente_hayes_department",
+      "name": "Presidente Hayes Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-san_pedro_department",
+      "name": "San Pedro Department",
+      "countryIso2": "PY"
+    },
+    {
+      "id": "PY-neembucu_department",
+      "name": "Ñeembucú Department",
+      "countryIso2": "PY"
+    }
+  ]
+}

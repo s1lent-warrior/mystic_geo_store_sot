@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MM",
+  "cities": [
+    {
+      "id": "MM-bago-bago",
+      "name": "Bago",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-kachin_state-bhamo",
+      "name": "Bhamo",
+      "countryIso2": "MM",
+      "stateId": "MM-kachin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-bogale",
+      "name": "Bogale",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-chauk",
+      "name": "Chauk",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-tanintharyi_region-dawei",
+      "name": "Dawei",
+      "countryIso2": "MM",
+      "stateId": "MM-tanintharyi_region",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-dellok",
+      "name": "Dellok",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-chin_state-falam",
+      "name": "Falam",
+      "countryIso2": "MM",
+      "stateId": "MM-chin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-chin_state-hakha",
+      "name": "Hakha",
+      "countryIso2": "MM",
+      "stateId": "MM-chin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-hinthada",
+      "name": "Hinthada",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-hpa_an",
+      "name": "Hpa-An",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-yangon_region-kanbe",
+      "name": "Kanbe",
+      "countryIso2": "MM",
+      "stateId": "MM-yangon_region",
+      "iata": null
+    },
+    {
+      "id": "MM-tanintharyi_region-kawthoung",
+      "name": "Kawthoung",
+      "countryIso2": "MM",
+      "stateId": "MM-tanintharyi_region",
+      "iata": null
+    },
+    {
+      "id": "MM-yangon_region-kayan",
+      "name": "Kayan",
+      "countryIso2": "MM",
+      "stateId": "MM-yangon_region",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-klonhtoug",
+      "name": "Klonhtoug",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-mon_state-kyaikkami",
+      "name": "Kyaikkami",
+      "countryIso2": "MM",
+      "stateId": "MM-mon_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-kyaiklat",
+      "name": "Kyaiklat",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mon_state-kyaikto",
+      "name": "Kyaikto",
+      "countryIso2": "MM",
+      "stateId": "MM-mon_state",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-kyain_seikgyi_township",
+      "name": "Kyain Seikgyi Township",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-kyaukse",
+      "name": "Kyaukse",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-shan_state-lashio",
+      "name": "Lashio",
+      "countryIso2": "MM",
+      "stateId": "MM-shan_state",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-letpandan",
+      "name": "Letpandan",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-kayah_state-loikaw",
+      "name": "Loikaw",
+      "countryIso2": "MM",
+      "stateId": "MM-kayah_state",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-magway",
+      "name": "Magway",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-mandalay",
+      "name": "Mandalay",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mon_state-martaban",
+      "name": "Martaban",
+      "countryIso2": "MM",
+      "stateId": "MM-mon_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-maubin",
+      "name": "Maubin",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-sagaing_region-mawlaik",
+      "name": "Mawlaik",
+      "countryIso2": "MM",
+      "stateId": "MM-sagaing_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mon_state-mawlamyine",
+      "name": "Mawlamyine",
+      "countryIso2": "MM",
+      "stateId": "MM-mon_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-mawlamyinegyunn",
+      "name": "Mawlamyinegyunn",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-meiktila",
+      "name": "Meiktila",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-mikenaungea",
+      "name": "Mikenaungea",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-minbu",
+      "name": "Minbu",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-mogok",
+      "name": "Mogok",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-sagaing_region-monywa",
+      "name": "Monywa",
+      "countryIso2": "MM",
+      "stateId": "MM-sagaing_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mon_state-mudon",
+      "name": "Mudon",
+      "countryIso2": "MM",
+      "stateId": "MM-mon_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-myanaung",
+      "name": "Myanaung",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-myawadi",
+      "name": "Myawadi",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-myaydo",
+      "name": "Myaydo",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-tanintharyi_region-myeik",
+      "name": "Myeik",
+      "countryIso2": "MM",
+      "stateId": "MM-tanintharyi_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-myingyan",
+      "name": "Myingyan",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-kachin_state-myitkyina",
+      "name": "Myitkyina",
+      "countryIso2": "MM",
+      "stateId": "MM-kachin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-naypyidaw_union_territory-nay_pyi_taw",
+      "name": "Nay Pyi Taw",
+      "countryIso2": "MM",
+      "stateId": "MM-naypyidaw_union_territory",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-nyaungdon",
+      "name": "Nyaungdon",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-nyaunglebin",
+      "name": "Nyaunglebin",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-nyaungshwe",
+      "name": "Nyaungshwe",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-pakokku",
+      "name": "Pakokku",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-pathein",
+      "name": "Pathein",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-paungde",
+      "name": "Paungde",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-pulei",
+      "name": "Pulei",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-pyapon",
+      "name": "Pyapon",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-pyay",
+      "name": "Pyay",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-pyin_oo_lwin",
+      "name": "Pyin Oo Lwin",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-naypyidaw_union_territory-pyinmana",
+      "name": "Pyinmana",
+      "countryIso2": "MM",
+      "stateId": "MM-naypyidaw_union_territory",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-pyu",
+      "name": "Pyu",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-sagaing_region-sagaing",
+      "name": "Sagaing",
+      "countryIso2": "MM",
+      "stateId": "MM-sagaing_region",
+      "iata": null
+    },
+    {
+      "id": "MM-sagaing_region-shwebo",
+      "name": "Shwebo",
+      "countryIso2": "MM",
+      "stateId": "MM-sagaing_region",
+      "iata": null
+    },
+    {
+      "id": "MM-rakhine_state-sittwe",
+      "name": "Sittwe",
+      "countryIso2": "MM",
+      "stateId": "MM-rakhine_state",
+      "iata": null
+    },
+    {
+      "id": "MM-yangon_region-syriam",
+      "name": "Syriam",
+      "countryIso2": "MM",
+      "stateId": "MM-yangon_region",
+      "iata": null
+    },
+    {
+      "id": "MM-shan_state-tachilek",
+      "name": "Tachilek",
+      "countryIso2": "MM",
+      "stateId": "MM-shan_state",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-tagondaing",
+      "name": "Tagondaing",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-kayin_state-tamoowoug",
+      "name": "Tamoowoug",
+      "countryIso2": "MM",
+      "stateId": "MM-kayin_state",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-taungdwingyi",
+      "name": "Taungdwingyi",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-shan_state-taunggyi",
+      "name": "Taunggyi",
+      "countryIso2": "MM",
+      "stateId": "MM-shan_state",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-taungoo",
+      "name": "Taungoo",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-thanatpin",
+      "name": "Thanatpin",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-bago-tharyarwady",
+      "name": "Tharyarwady",
+      "countryIso2": "MM",
+      "stateId": "MM-bago",
+      "iata": null
+    },
+    {
+      "id": "MM-mon_state-thaton",
+      "name": "Thaton",
+      "countryIso2": "MM",
+      "stateId": "MM-mon_state",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-thayetmyo",
+      "name": "Thayetmyo",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    },
+    {
+      "id": "MM-yangon_region-thongwa",
+      "name": "Thongwa",
+      "countryIso2": "MM",
+      "stateId": "MM-yangon_region",
+      "iata": null
+    },
+    {
+      "id": "MM-yangon_region-twante",
+      "name": "Twante",
+      "countryIso2": "MM",
+      "stateId": "MM-yangon_region",
+      "iata": null
+    },
+    {
+      "id": "MM-ayeyarwady_region-wakema",
+      "name": "Wakema",
+      "countryIso2": "MM",
+      "stateId": "MM-ayeyarwady_region",
+      "iata": null
+    },
+    {
+      "id": "MM-mandalay_region-yamethin",
+      "name": "Yamethin",
+      "countryIso2": "MM",
+      "stateId": "MM-mandalay_region",
+      "iata": null
+    },
+    {
+      "id": "MM-yangon_region-yangon",
+      "name": "Yangon",
+      "countryIso2": "MM",
+      "stateId": "MM-yangon_region",
+      "iata": null
+    },
+    {
+      "id": "MM-magway_region-yenangyaung",
+      "name": "Yenangyaung",
+      "countryIso2": "MM",
+      "stateId": "MM-magway_region",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "EE",
+  "cities": [
+    {
+      "id": "EE-viljandi_county-abja_paluoja",
+      "name": "Abja-Paluoja",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-alatskivi",
+      "name": "Alatskivi",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-anija_vald",
+      "name": "Anija vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-antsla",
+      "name": "Antsla",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-antsla_vald",
+      "name": "Antsla vald",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-arukula",
+      "name": "Aruküla",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-aseri",
+      "name": "Aseri",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-audru",
+      "name": "Audru",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-elva",
+      "name": "Elva",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-haabneeme",
+      "name": "Haabneeme",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-haapsalu",
+      "name": "Haapsalu",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-haapsalu_linn",
+      "name": "Haapsalu linn",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-haljala",
+      "name": "Haljala",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-haljala_vald",
+      "name": "Haljala vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-harku",
+      "name": "Harku",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-harku_vald",
+      "name": "Harku vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-hullo",
+      "name": "Hullo",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-iisaku",
+      "name": "Iisaku",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-jarva_jaani",
+      "name": "Järva-Jaani",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-jarvakandi",
+      "name": "Järvakandi",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-joelahtme_vald",
+      "name": "Jõelähtme vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jogeva_county-jogeva",
+      "name": "Jõgeva",
+      "countryIso2": "EE",
+      "stateId": "EE-jogeva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jogeva_county-jogeva_vald",
+      "name": "Jõgeva vald",
+      "countryIso2": "EE",
+      "stateId": "EE-jogeva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-johvi",
+      "name": "Jõhvi",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-johvi_vald",
+      "name": "Jõhvi vald",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-juri",
+      "name": "Jüri",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-kadrina",
+      "name": "Kadrina",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-kadrina_vald",
+      "name": "Kadrina vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-kallaste",
+      "name": "Kallaste",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-kambja_vald",
+      "name": "Kambja vald",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-polva_county-kanepi",
+      "name": "Kanepi",
+      "countryIso2": "EE",
+      "stateId": "EE-polva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-polva_county-kanepi_vald",
+      "name": "Kanepi vald",
+      "countryIso2": "EE",
+      "stateId": "EE-polva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-karksi_nuia",
+      "name": "Karksi-Nuia",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-kehra",
+      "name": "Kehra",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-kehtna",
+      "name": "Kehtna",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-kehtna_vald",
+      "name": "Kehtna vald",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-keila",
+      "name": "Keila",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-kihnu_vald",
+      "name": "Kihnu vald",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-kiili",
+      "name": "Kiili",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-kiili_vald",
+      "name": "Kiili vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-kilingi_nomme",
+      "name": "Kilingi-Nõmme",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-kivioli",
+      "name": "Kiviõli",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-koeru",
+      "name": "Koeru",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-kohila",
+      "name": "Kohila",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-kohila_vald",
+      "name": "Kohila vald",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-kohtla_jarve",
+      "name": "Kohtla-Järve",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-kohtla_nomme",
+      "name": "Kohtla-Nõmme",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-kose",
+      "name": "Kose",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-kunda",
+      "name": "Kunda",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-kurepalu",
+      "name": "Kurepalu",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-kuressaare",
+      "name": "Kuressaare",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-kuusalu",
+      "name": "Kuusalu",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-hiiu_county-kardla",
+      "name": "Kärdla",
+      "countryIso2": "EE",
+      "stateId": "EE-hiiu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-korvekula",
+      "name": "Kõrveküla",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-laagri",
+      "name": "Laagri",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-lihula",
+      "name": "Lihula",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-liiva",
+      "name": "Liiva",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-linakula",
+      "name": "Linaküla",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-loksa",
+      "name": "Loksa",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-loksa_linn",
+      "name": "Loksa linn",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-loo",
+      "name": "Loo",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-luunja",
+      "name": "Luunja",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-luunja_vald",
+      "name": "Luunja vald",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-laane_nigula_vald",
+      "name": "Lääne-Nigula vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-luganuse_vald",
+      "name": "Lüganuse vald",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-maardu",
+      "name": "Maardu",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-maardu_linn",
+      "name": "Maardu linn",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-muhu_vald",
+      "name": "Muhu vald",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jogeva_county-mustvee",
+      "name": "Mustvee",
+      "countryIso2": "EE",
+      "stateId": "EE-jogeva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-marjamaa",
+      "name": "Märjamaa",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-marjamaa_vald",
+      "name": "Märjamaa vald",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-moisakula",
+      "name": "Mõisaküla",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-narva",
+      "name": "Narva",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-narva_joesuu",
+      "name": "Narva-Jõesuu",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-narva_joesuu_linn",
+      "name": "Narva-Jõesuu linn",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-noo",
+      "name": "Nõo",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-noo_vald",
+      "name": "Nõo vald",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-orissaare",
+      "name": "Orissaare",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-valga_county-otepaa_vald",
+      "name": "Otepää vald",
+      "countryIso2": "EE",
+      "stateId": "EE-valga_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-paide",
+      "name": "Paide",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-paide_linn",
+      "name": "Paide linn",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-paikuse",
+      "name": "Paikuse",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-pajusti",
+      "name": "Pajusti",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-paldiski",
+      "name": "Paldiski",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-peipsiaare_vald",
+      "name": "Peipsiääre vald",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-pringi",
+      "name": "Pringi",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-puhja",
+      "name": "Puhja",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-parnu",
+      "name": "Pärnu",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-parnu_linn",
+      "name": "Pärnu linn",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-parnu_jaagupi",
+      "name": "Pärnu-Jaagupi",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jogeva_county-poltsamaa",
+      "name": "Põltsamaa",
+      "countryIso2": "EE",
+      "stateId": "EE-jogeva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jogeva_county-poltsamaa_vald",
+      "name": "Põltsamaa vald",
+      "countryIso2": "EE",
+      "stateId": "EE-jogeva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-polva_county-polva",
+      "name": "Põlva",
+      "countryIso2": "EE",
+      "stateId": "EE-polva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-polva_county-polva_vald",
+      "name": "Põlva vald",
+      "countryIso2": "EE",
+      "stateId": "EE-polva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-pussi",
+      "name": "Püssi",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-raasiku",
+      "name": "Raasiku",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-rae_vald",
+      "name": "Rae vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-rakke",
+      "name": "Rakke",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-rakvere",
+      "name": "Rakvere",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-rakvere_vald",
+      "name": "Rakvere vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-rapla",
+      "name": "Rapla",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-rapla_county-rapla_vald",
+      "name": "Rapla vald",
+      "countryIso2": "EE",
+      "stateId": "EE-rapla_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-riisipere",
+      "name": "Riisipere",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-ruhnu",
+      "name": "Ruhnu",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-ruhnu_vald",
+      "name": "Ruhnu vald",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-rummu",
+      "name": "Rummu",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-polva_county-rapina",
+      "name": "Räpina",
+      "countryIso2": "EE",
+      "stateId": "EE-polva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-polva_county-rapina_vald",
+      "name": "Räpina vald",
+      "countryIso2": "EE",
+      "stateId": "EE-polva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-rouge",
+      "name": "Rõuge",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-rouge_vald",
+      "name": "Rõuge vald",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-saarde_vald",
+      "name": "Saarde vald",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-saku",
+      "name": "Saku",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-saku_vald",
+      "name": "Saku vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-saue",
+      "name": "Saue",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-saue_vald",
+      "name": "Saue vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-sauga",
+      "name": "Sauga",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-sillamae",
+      "name": "Sillamäe",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-sindi",
+      "name": "Sindi",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-suure_jaani",
+      "name": "Suure-Jaani",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-sarevere",
+      "name": "Särevere",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-someru",
+      "name": "Sõmeru",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-tabasalu",
+      "name": "Tabasalu",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-taebla",
+      "name": "Taebla",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-tallinn",
+      "name": "Tallinn",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-tamsalu",
+      "name": "Tamsalu",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-tapa",
+      "name": "Tapa",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-tapa_vald",
+      "name": "Tapa vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-tartu",
+      "name": "Tartu",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-tartu_linn",
+      "name": "Tartu linn",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-tartu_vald",
+      "name": "Tartu vald",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-saare_county-tehumardi",
+      "name": "Tehumardi",
+      "countryIso2": "EE",
+      "stateId": "EE-saare_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-toila",
+      "name": "Toila",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-tootsi",
+      "name": "Tootsi",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-tori_vald",
+      "name": "Tori vald",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-turba",
+      "name": "Turba",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-valga_county-torva",
+      "name": "Tõrva",
+      "countryIso2": "EE",
+      "stateId": "EE-valga_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-turi",
+      "name": "Türi",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-jarva_county-turi_vald",
+      "name": "Türi vald",
+      "countryIso2": "EE",
+      "stateId": "EE-jarva_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-uuemoisa",
+      "name": "Uuemõisa",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-uulu",
+      "name": "Uulu",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-vaiatu",
+      "name": "Vaiatu",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-vaida",
+      "name": "Vaida",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-valga_county-valga",
+      "name": "Valga",
+      "countryIso2": "EE",
+      "stateId": "EE-valga_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-vana_antsla",
+      "name": "Vana-Antsla",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-viimsi",
+      "name": "Viimsi",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-harju_county-viimsi_vald",
+      "name": "Viimsi vald",
+      "countryIso2": "EE",
+      "stateId": "EE-harju_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-viiratsi",
+      "name": "Viiratsi",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-viljandi",
+      "name": "Viljandi",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-viljandi_vald",
+      "name": "Viljandi vald",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-vinni",
+      "name": "Vinni",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-vinni_vald",
+      "name": "Vinni vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-viru_nigula_vald",
+      "name": "Viru-Nigula vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-ida_viru_county-voka",
+      "name": "Voka",
+      "countryIso2": "EE",
+      "stateId": "EE-ida_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_county-vormsi_vald",
+      "name": "Vormsi vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-vaike_maarja",
+      "name": "Väike-Maarja",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-laane_viru_county-vaike_maarja_vald",
+      "name": "Väike-Maarja vald",
+      "countryIso2": "EE",
+      "stateId": "EE-laane_viru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-parnu_county-vandra",
+      "name": "Vändra",
+      "countryIso2": "EE",
+      "stateId": "EE-parnu_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-varska",
+      "name": "Värska",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-viljandi_county-vohma",
+      "name": "Võhma",
+      "countryIso2": "EE",
+      "stateId": "EE-viljandi_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-voru",
+      "name": "Võru",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-voru_county-voru_vald",
+      "name": "Võru vald",
+      "countryIso2": "EE",
+      "stateId": "EE-voru_county",
+      "iata": null
+    },
+    {
+      "id": "EE-tartu_county-ulenurme",
+      "name": "Ülenurme",
+      "countryIso2": "EE",
+      "stateId": "EE-tartu_county",
+      "iata": null
+    }
+  ]
+}

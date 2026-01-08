@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "FJ",
+  "cities": [
+    {
+      "id": "FJ-western_division-ba",
+      "name": "Ba",
+      "countryIso2": "FJ",
+      "stateId": "FJ-western_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-western_division-ba_province",
+      "name": "Ba Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-western_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-northern_division-bua_province",
+      "name": "Bua Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-northern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-northern_division-cakaudrove_province",
+      "name": "Cakaudrove Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-northern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-eastern_division-kadavu_province",
+      "name": "Kadavu Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-eastern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-northern_division-labasa",
+      "name": "Labasa",
+      "countryIso2": "FJ",
+      "stateId": "FJ-northern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-eastern_division-lau_province",
+      "name": "Lau Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-eastern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-western_division-lautoka",
+      "name": "Lautoka",
+      "countryIso2": "FJ",
+      "stateId": "FJ-western_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-eastern_division-levuka",
+      "name": "Levuka",
+      "countryIso2": "FJ",
+      "stateId": "FJ-eastern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-eastern_division-lomaiviti_province",
+      "name": "Lomaiviti Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-eastern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-northern_division-macuata_province",
+      "name": "Macuata Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-northern_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-western_division-nadi",
+      "name": "Nadi",
+      "countryIso2": "FJ",
+      "stateId": "FJ-western_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-central_division-naitasiri_province",
+      "name": "Naitasiri Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-central_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-central_division-namosi_province",
+      "name": "Namosi Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-central_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-western_division-nandronga_and_navosa_province",
+      "name": "Nandronga and Navosa Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-western_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-western_division-ra_province",
+      "name": "Ra Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-western_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-central_division-rewa_province",
+      "name": "Rewa Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-central_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-central_division-serua_province",
+      "name": "Serua Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-central_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-central_division-suva",
+      "name": "Suva",
+      "countryIso2": "FJ",
+      "stateId": "FJ-central_division",
+      "iata": null
+    },
+    {
+      "id": "FJ-central_division-tailevu_province",
+      "name": "Tailevu Province",
+      "countryIso2": "FJ",
+      "stateId": "FJ-central_division",
+      "iata": null
+    }
+  ]
+}

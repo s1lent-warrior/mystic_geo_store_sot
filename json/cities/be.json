@@ -1,0 +1,3857 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BE",
+  "cities": [
+    {
+      "id": "BE-flanders-aalst",
+      "name": "Aalst",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-aalter",
+      "name": "Aalter",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-aarschot",
+      "name": "Aarschot",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-aartselaar",
+      "name": "Aartselaar",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-aiseau",
+      "name": "Aiseau",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-alken",
+      "name": "Alken",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-alveringem",
+      "name": "Alveringem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-amay",
+      "name": "Amay",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ambleve",
+      "name": "Amblève",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-andenne",
+      "name": "Andenne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-anderlues",
+      "name": "Anderlues",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-anhee",
+      "name": "Anhée",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ans",
+      "name": "Ans",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-anthisnes",
+      "name": "Anthisnes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-antoing",
+      "name": "Antoing",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-antwerpen",
+      "name": "Antwerpen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-anzegem",
+      "name": "Anzegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ardooie",
+      "name": "Ardooie",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-arendonk",
+      "name": "Arendonk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-arlon",
+      "name": "Arlon",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-as",
+      "name": "As",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-asse",
+      "name": "Asse",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-assenede",
+      "name": "Assenede",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-assesse",
+      "name": "Assesse",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ath",
+      "name": "Ath",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-attert",
+      "name": "Attert",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-aubange",
+      "name": "Aubange",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-aubel",
+      "name": "Aubel",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-avelgem",
+      "name": "Avelgem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-awans",
+      "name": "Awans",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-aywaille",
+      "name": "Aywaille",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-baarle_hertog",
+      "name": "Baarle-Hertog",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-baelen",
+      "name": "Baelen",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-balen",
+      "name": "Balen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-basse_lasne",
+      "name": "Basse Lasne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bassenge",
+      "name": "Bassenge",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bastogne",
+      "name": "Bastogne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-beaumont",
+      "name": "Beaumont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-beauraing",
+      "name": "Beauraing",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-beauvechain",
+      "name": "Beauvechain",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-beernem",
+      "name": "Beernem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-beerse",
+      "name": "Beerse",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-beersel",
+      "name": "Beersel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-begijnendijk",
+      "name": "Begijnendijk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bekkevoort",
+      "name": "Bekkevoort",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-beloeil",
+      "name": "Beloeil",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-beringen",
+      "name": "Beringen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-berlaar",
+      "name": "Berlaar",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-berlare",
+      "name": "Berlare",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-berloz",
+      "name": "Berloz",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bernissart",
+      "name": "Bernissart",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bertem",
+      "name": "Bertem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bertogne",
+      "name": "Bertogne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bertrix",
+      "name": "Bertrix",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bever",
+      "name": "Bever",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-beveren",
+      "name": "Beveren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-beyne_heusay",
+      "name": "Beyne-Heusay",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bierbeek",
+      "name": "Bierbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bilzen",
+      "name": "Bilzen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-binche",
+      "name": "Binche",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bievre",
+      "name": "Bièvre",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-blankenberge",
+      "name": "Blankenberge",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-blegny",
+      "name": "Blégny",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bocholt",
+      "name": "Bocholt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-boechout",
+      "name": "Boechout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bonheiden",
+      "name": "Bonheiden",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-boom",
+      "name": "Boom",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-boortmeerbeek",
+      "name": "Boortmeerbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-borgloon",
+      "name": "Borgloon",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bornem",
+      "name": "Bornem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-borsbeek",
+      "name": "Borsbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bouillon",
+      "name": "Bouillon",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-boussu",
+      "name": "Boussu",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-boutersem",
+      "name": "Boutersem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-braine_l_alleud",
+      "name": "Braine-l'Alleud",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-braine_le_chateau",
+      "name": "Braine-le-Château",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-braine_le_comte",
+      "name": "Braine-le-Comte",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-braives",
+      "name": "Braives",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-brasschaat",
+      "name": "Brasschaat",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-brecht",
+      "name": "Brecht",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bredene",
+      "name": "Bredene",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-bree",
+      "name": "Bree",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-brugelette",
+      "name": "Brugelette",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-brugge",
+      "name": "Brugge",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-brunehault",
+      "name": "Brunehault",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-brussels_capital_region-brussels",
+      "name": "Brussels",
+      "countryIso2": "BE",
+      "stateId": "BE-brussels_capital_region",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-buggenhout",
+      "name": "Buggenhout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-bullange",
+      "name": "Bullange",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-burdinne",
+      "name": "Burdinne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-butgenbach",
+      "name": "Butgenbach",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-celles",
+      "name": "Celles",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-cerfontaine",
+      "name": "Cerfontaine",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chapelle_lez_herlaimont",
+      "name": "Chapelle-lez-Herlaimont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-charleroi",
+      "name": "Charleroi",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chastre_villeroux_blanmont",
+      "name": "Chastre-Villeroux-Blanmont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chaudfontaine",
+      "name": "Chaudfontaine",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chaumont_gistoux",
+      "name": "Chaumont-Gistoux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chimay",
+      "name": "Chimay",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chiny",
+      "name": "Chiny",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chievres",
+      "name": "Chièvres",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-chatelet",
+      "name": "Châtelet",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ciney",
+      "name": "Ciney",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-clavier",
+      "name": "Clavier",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-colfontaine",
+      "name": "Colfontaine",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-comblain_au_pont",
+      "name": "Comblain-au-Pont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-courcelles",
+      "name": "Courcelles",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-court_saint_etienne",
+      "name": "Court-Saint-Étienne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-couvin",
+      "name": "Couvin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-crisnee",
+      "name": "Crisnée",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-dalhem",
+      "name": "Dalhem",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-damme",
+      "name": "Damme",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-daverdisse",
+      "name": "Daverdisse",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-de_haan",
+      "name": "De Haan",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-de_panne",
+      "name": "De Panne",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-de_pinte",
+      "name": "De Pinte",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-deerlijk",
+      "name": "Deerlijk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-deinze",
+      "name": "Deinze",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-denderleeuw",
+      "name": "Denderleeuw",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-dendermonde",
+      "name": "Dendermonde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-dentergem",
+      "name": "Dentergem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-dessel",
+      "name": "Dessel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-destelbergen",
+      "name": "Destelbergen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-deurne",
+      "name": "Deurne",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-diegem",
+      "name": "Diegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-diepenbeek",
+      "name": "Diepenbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-diest",
+      "name": "Diest",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-diksmuide",
+      "name": "Diksmuide",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-dilbeek",
+      "name": "Dilbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-dinant",
+      "name": "Dinant",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-dison",
+      "name": "Dison",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-doische",
+      "name": "Doische",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-donceel",
+      "name": "Donceel",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-dour",
+      "name": "Dour",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-drogenbos",
+      "name": "Drogenbos",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-duffel",
+      "name": "Duffel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-durbuy",
+      "name": "Durbuy",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-edegem",
+      "name": "Edegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-eeklo",
+      "name": "Eeklo",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ellezelles",
+      "name": "Ellezelles",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-enghien",
+      "name": "Enghien",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-engis",
+      "name": "Engis",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-erquelinnes",
+      "name": "Erquelinnes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-esneux",
+      "name": "Esneux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-essen",
+      "name": "Essen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-estaimpuis",
+      "name": "Estaimpuis",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-estinnes_au_val",
+      "name": "Estinnes-au-Val",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-eupen",
+      "name": "Eupen",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-evergem",
+      "name": "Evergem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-faimes",
+      "name": "Faimes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-farciennes",
+      "name": "Farciennes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-fauvillers",
+      "name": "Fauvillers",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ferrieres",
+      "name": "Ferrières",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-fexhe_le_haut_clocher",
+      "name": "Fexhe-le-Haut-Clocher",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-fleurus",
+      "name": "Fleurus",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-flobecq",
+      "name": "Flobecq",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-floreffe",
+      "name": "Floreffe",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-florennes",
+      "name": "Florennes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-florenville",
+      "name": "Florenville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-flemalle_haute",
+      "name": "Flémalle-Haute",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-fleron",
+      "name": "Fléron",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-forville",
+      "name": "Forville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-fosses_la_ville",
+      "name": "Fosses-la-Ville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-frameries",
+      "name": "Frameries",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-frasnes_lez_buissenal",
+      "name": "Frasnes-lez-Buissenal",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-froidchapelle",
+      "name": "Froidchapelle",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-galmaarden",
+      "name": "Galmaarden",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-gavere",
+      "name": "Gavere",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-gedinne",
+      "name": "Gedinne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-geel",
+      "name": "Geel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-geer",
+      "name": "Geer",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-geetbets",
+      "name": "Geetbets",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-gembloux",
+      "name": "Gembloux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-genappe",
+      "name": "Genappe",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-genk",
+      "name": "Genk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-gent",
+      "name": "Gent",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-geraardsbergen",
+      "name": "Geraardsbergen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-gerpinnes",
+      "name": "Gerpinnes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-gesves",
+      "name": "Gesves",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-gingelom",
+      "name": "Gingelom",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-gistel",
+      "name": "Gistel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-glabbeek",
+      "name": "Glabbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-gooik",
+      "name": "Gooik",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-gouvy",
+      "name": "Gouvy",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-grez_doiceau",
+      "name": "Grez-Doiceau",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-grimbergen",
+      "name": "Grimbergen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-grobbendonk",
+      "name": "Grobbendonk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-haacht",
+      "name": "Haacht",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-haaltert",
+      "name": "Haaltert",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-habay_la_vieille",
+      "name": "Habay-la-Vieille",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-halen",
+      "name": "Halen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-halle",
+      "name": "Halle",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hamme",
+      "name": "Hamme",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-hamoir",
+      "name": "Hamoir",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-hamois",
+      "name": "Hamois",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-hannut",
+      "name": "Hannut",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-harelbeke",
+      "name": "Harelbeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hasselt",
+      "name": "Hasselt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-hastiere_lavaux",
+      "name": "Hastière-Lavaux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-havelange",
+      "name": "Havelange",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-heers",
+      "name": "Heers",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-heist_op_den_berg",
+      "name": "Heist-op-den-Berg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-helchteren",
+      "name": "Helchteren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hemiksem",
+      "name": "Hemiksem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-hensies",
+      "name": "Hensies",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-herbeumont",
+      "name": "Herbeumont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herent",
+      "name": "Herent",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herentals",
+      "name": "Herentals",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herenthout",
+      "name": "Herenthout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herk_de_stad",
+      "name": "Herk-de-Stad",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herne",
+      "name": "Herne",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herselt",
+      "name": "Herselt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-herstal",
+      "name": "Herstal",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-herve",
+      "name": "Herve",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-herzele",
+      "name": "Herzele",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-heusden",
+      "name": "Heusden",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hoboken",
+      "name": "Hoboken",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hoegaarden",
+      "name": "Hoegaarden",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hoeilaart",
+      "name": "Hoeilaart",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hoeselt",
+      "name": "Hoeselt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-holsbeek",
+      "name": "Holsbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hooglede",
+      "name": "Hooglede",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hoogstraten",
+      "name": "Hoogstraten",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-hotton",
+      "name": "Hotton",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-houffalize",
+      "name": "Houffalize",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-houthalen",
+      "name": "Houthalen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-houthulst",
+      "name": "Houthulst",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-houyet",
+      "name": "Houyet",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hove",
+      "name": "Hove",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-huldenberg",
+      "name": "Huldenberg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-hulshout",
+      "name": "Hulshout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-huy",
+      "name": "Huy",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-heron",
+      "name": "Héron",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ichtegem",
+      "name": "Ichtegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ieper",
+      "name": "Ieper",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-incourt",
+      "name": "Incourt",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ingelmunster",
+      "name": "Ingelmunster",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ittre",
+      "name": "Ittre",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-izegem",
+      "name": "Izegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-jabbeke",
+      "name": "Jabbeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-jalhay",
+      "name": "Jalhay",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-jodoigne",
+      "name": "Jodoigne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-juprelle",
+      "name": "Juprelle",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-jurbise",
+      "name": "Jurbise",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kalmthout",
+      "name": "Kalmthout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kampenhout",
+      "name": "Kampenhout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kapelle_op_den_bos",
+      "name": "Kapelle-op-den-Bos",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kapellen",
+      "name": "Kapellen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kaprijke",
+      "name": "Kaprijke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kasterlee",
+      "name": "Kasterlee",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-keerbergen",
+      "name": "Keerbergen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kinrooi",
+      "name": "Kinrooi",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-knesselare",
+      "name": "Knesselare",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-knokke_heist",
+      "name": "Knokke-Heist",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-koekelare",
+      "name": "Koekelare",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-koksijde",
+      "name": "Koksijde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kontich",
+      "name": "Kontich",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kortemark",
+      "name": "Kortemark",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kortenaken",
+      "name": "Kortenaken",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kortenberg",
+      "name": "Kortenberg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kortessem",
+      "name": "Kortessem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kortrijk",
+      "name": "Kortrijk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kraainem",
+      "name": "Kraainem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kruibeke",
+      "name": "Kruibeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kruishoutem",
+      "name": "Kruishoutem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-kuurne",
+      "name": "Kuurne",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-la_bruyere",
+      "name": "La Bruyère",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-la_calamine",
+      "name": "La Calamine",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-la_hulpe",
+      "name": "La Hulpe",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-la_louviere",
+      "name": "La Louvière",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-la_roche_en_ardenne",
+      "name": "La Roche-en-Ardenne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-laarne",
+      "name": "Laarne",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lanaken",
+      "name": "Lanaken",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-landen",
+      "name": "Landen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lebbeke",
+      "name": "Lebbeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lede",
+      "name": "Lede",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ledeberg",
+      "name": "Ledeberg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ledegem",
+      "name": "Ledegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lendelede",
+      "name": "Lendelede",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-lens",
+      "name": "Lens",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-leopoldsburg",
+      "name": "Leopoldsburg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-lessines",
+      "name": "Lessines",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-leuven",
+      "name": "Leuven",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-libin",
+      "name": "Libin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lichtervelde",
+      "name": "Lichtervelde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-liedekerke",
+      "name": "Liedekerke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lier",
+      "name": "Lier",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-lierneux",
+      "name": "Lierneux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lille",
+      "name": "Lille",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-limbourg",
+      "name": "Limbourg",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-lincent",
+      "name": "Lincent",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-linkebeek",
+      "name": "Linkebeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lint",
+      "name": "Lint",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-liege",
+      "name": "Liège",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-lobbes",
+      "name": "Lobbes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lochristi",
+      "name": "Lochristi",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lokeren",
+      "name": "Lokeren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lommel",
+      "name": "Lommel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-londerzeel",
+      "name": "Londerzeel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-lontzen",
+      "name": "Lontzen",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-louvain_la_neuve",
+      "name": "Louvain-la-Neuve",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lovendegem",
+      "name": "Lovendegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lubbeek",
+      "name": "Lubbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-lummen",
+      "name": "Lummen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-leglise",
+      "name": "Léglise",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-maaseik",
+      "name": "Maaseik",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-maasmechelen",
+      "name": "Maasmechelen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-machelen",
+      "name": "Machelen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-maldegem",
+      "name": "Maldegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-malmedy",
+      "name": "Malmédy",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-manage",
+      "name": "Manage",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-manhay",
+      "name": "Manhay",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-marche_en_famenne",
+      "name": "Marche-en-Famenne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-marchin",
+      "name": "Marchin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-martelange",
+      "name": "Martelange",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-mechelen",
+      "name": "Mechelen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-meerhout",
+      "name": "Meerhout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-meise",
+      "name": "Meise",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-meix_devant_virton",
+      "name": "Meix-devant-Virton",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-melle",
+      "name": "Melle",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-menen",
+      "name": "Menen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-merbes_le_chateau",
+      "name": "Merbes-le-Château",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-merchtem",
+      "name": "Merchtem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-merelbeke",
+      "name": "Merelbeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-merksplas",
+      "name": "Merksplas",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-messancy",
+      "name": "Messancy",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-mettet",
+      "name": "Mettet",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-meulebeke",
+      "name": "Meulebeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-middelkerke",
+      "name": "Middelkerke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-modave",
+      "name": "Modave",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-moerbeke",
+      "name": "Moerbeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-mol",
+      "name": "Mol",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-momignies",
+      "name": "Momignies",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-mons",
+      "name": "Mons",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-mons_lez_liege",
+      "name": "Mons-lez-Liège",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-mont_saint_guibert",
+      "name": "Mont-Saint-Guibert",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-moorslede",
+      "name": "Moorslede",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-morlanwelz_mariemont",
+      "name": "Morlanwelz-Mariemont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-mortsel",
+      "name": "Mortsel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-mouscron",
+      "name": "Mouscron",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-musson",
+      "name": "Musson",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-namur",
+      "name": "Namur",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-nandrin",
+      "name": "Nandrin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-nassogne",
+      "name": "Nassogne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-nazareth",
+      "name": "Nazareth",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-neerpelt",
+      "name": "Neerpelt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-neufchateau",
+      "name": "Neufchâteau",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-nevele",
+      "name": "Nevele",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-niel",
+      "name": "Niel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-nieuwerkerken",
+      "name": "Nieuwerkerken",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-nieuwpoort",
+      "name": "Nieuwpoort",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-nijlen",
+      "name": "Nijlen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ninove",
+      "name": "Ninove",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-nivelles",
+      "name": "Nivelles",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-noville_les_bois",
+      "name": "Noville-les-Bois",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ohey",
+      "name": "Ohey",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-olen",
+      "name": "Olen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-olne",
+      "name": "Olne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-onhaye",
+      "name": "Onhaye",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oostduinkerke",
+      "name": "Oostduinkerke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oosterzele",
+      "name": "Oosterzele",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oostkamp",
+      "name": "Oostkamp",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oostmalle",
+      "name": "Oostmalle",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oostrozebeke",
+      "name": "Oostrozebeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-opglabbeek",
+      "name": "Opglabbeek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-opwijk",
+      "name": "Opwijk",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-oreye",
+      "name": "Oreye",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ostend",
+      "name": "Ostend",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ottignies",
+      "name": "Ottignies",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oud_heverlee",
+      "name": "Oud-Heverlee",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oud_turnhout",
+      "name": "Oud-Turnhout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oudenaarde",
+      "name": "Oudenaarde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-oudenburg",
+      "name": "Oudenburg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ouffet",
+      "name": "Ouffet",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-oupeye",
+      "name": "Oupeye",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-overijse",
+      "name": "Overijse",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-overpelt",
+      "name": "Overpelt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-paliseul",
+      "name": "Paliseul",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-pecq",
+      "name": "Pecq",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-peer",
+      "name": "Peer",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-pepingen",
+      "name": "Pepingen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-pepinster",
+      "name": "Pepinster",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-perre",
+      "name": "Perre",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-perwez",
+      "name": "Perwez",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-philippeville",
+      "name": "Philippeville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-pittem",
+      "name": "Pittem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-plombieres",
+      "name": "Plombières",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-pont_a_celles",
+      "name": "Pont-à-Celles",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-poperinge",
+      "name": "Poperinge",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-profondeville",
+      "name": "Profondeville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-province_de_liege",
+      "name": "Province de Liège",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-province_de_namur",
+      "name": "Province de Namur",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-province_du_brabant_wallon",
+      "name": "Province du Brabant Wallon",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-province_du_hainaut",
+      "name": "Province du Hainaut",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-province_du_luxembourg",
+      "name": "Province du Luxembourg",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-provincie_antwerpen",
+      "name": "Provincie Antwerpen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-provincie_limburg",
+      "name": "Provincie Limburg",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-provincie_oost_vlaanderen",
+      "name": "Provincie Oost-Vlaanderen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-provincie_vlaams_brabant",
+      "name": "Provincie Vlaams-Brabant",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-provincie_west_vlaanderen",
+      "name": "Provincie West-Vlaanderen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-putte",
+      "name": "Putte",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-puurs",
+      "name": "Puurs",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-peruwelz",
+      "name": "Péruwelz",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-quaregnon",
+      "name": "Quaregnon",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-quievrain",
+      "name": "Quiévrain",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-quevy_le_petit",
+      "name": "Quévy-le-Petit",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-raeren",
+      "name": "Raeren",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ramillies",
+      "name": "Ramillies",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ranst",
+      "name": "Ranst",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ravels",
+      "name": "Ravels",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-rebecq_rognon",
+      "name": "Rebecq-Rognon",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-remicourt",
+      "name": "Remicourt",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-rendeux",
+      "name": "Rendeux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-retie",
+      "name": "Retie",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-riemst",
+      "name": "Riemst",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-rijkevorsel",
+      "name": "Rijkevorsel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-rixensart",
+      "name": "Rixensart",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-rochefort",
+      "name": "Rochefort",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-roeselare",
+      "name": "Roeselare",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-roeulx",
+      "name": "Roeulx",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ronse",
+      "name": "Ronse",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-rotselaar",
+      "name": "Rotselaar",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-rouvroy",
+      "name": "Rouvroy",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ruiselede",
+      "name": "Ruiselede",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-rumes",
+      "name": "Rumes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-rumst",
+      "name": "Rumst",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-saint_ghislain",
+      "name": "Saint-Ghislain",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-saint_hubert",
+      "name": "Saint-Hubert",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-saint_leger",
+      "name": "Saint-Léger",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-saint_nicolas",
+      "name": "Saint-Nicolas",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-saint_vith",
+      "name": "Saint-Vith",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-sainte_ode",
+      "name": "Sainte-Ode",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-schelle",
+      "name": "Schelle",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-schilde",
+      "name": "Schilde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-schoten",
+      "name": "Schoten",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-seneffe",
+      "name": "Seneffe",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-seraing",
+      "name": "Seraing",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-silly",
+      "name": "Silly",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_amands",
+      "name": "Sint-Amands",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_genesius_rode",
+      "name": "Sint-Genesius-Rode",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_gillis_waas",
+      "name": "Sint-Gillis-Waas",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_joris",
+      "name": "Sint-Joris",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_katelijne_waver",
+      "name": "Sint-Katelijne-Waver",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_kruis",
+      "name": "Sint-Kruis",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_laureins",
+      "name": "Sint-Laureins",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_lievens_houtem",
+      "name": "Sint-Lievens-Houtem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_maria_lierde",
+      "name": "Sint-Maria-Lierde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_martens_latem",
+      "name": "Sint-Martens-Latem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_martens_lennik",
+      "name": "Sint-Martens-Lennik",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_niklaas",
+      "name": "Sint-Niklaas",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_pieters_leeuw",
+      "name": "Sint-Pieters-Leeuw",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_pieters_voeren",
+      "name": "Sint-Pieters-Voeren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-sint_truiden",
+      "name": "Sint-Truiden",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-soignies",
+      "name": "Soignies",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-sombreffe",
+      "name": "Sombreffe",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-somme_leuze",
+      "name": "Somme-Leuze",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-soumagne",
+      "name": "Soumagne",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-spa",
+      "name": "Spa",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-sprimont",
+      "name": "Sprimont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-stabroek",
+      "name": "Stabroek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-staden",
+      "name": "Staden",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-stavelot",
+      "name": "Stavelot",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-steenokkerzeel",
+      "name": "Steenokkerzeel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-stekene",
+      "name": "Stekene",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-stoumont",
+      "name": "Stoumont",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-tellin",
+      "name": "Tellin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-temse",
+      "name": "Temse",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-tenneville",
+      "name": "Tenneville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-terkoest",
+      "name": "Terkoest",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-ternat",
+      "name": "Ternat",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-tervuren",
+      "name": "Tervuren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-tessenderlo",
+      "name": "Tessenderlo",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-theux",
+      "name": "Theux",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-thuin",
+      "name": "Thuin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-tielt",
+      "name": "Tielt",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-tienen",
+      "name": "Tienen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-tinlot",
+      "name": "Tinlot",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-tintigny",
+      "name": "Tintigny",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-tongeren",
+      "name": "Tongeren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-torhout",
+      "name": "Torhout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-tournai",
+      "name": "Tournai",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-tremelo",
+      "name": "Tremelo",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-trois_ponts",
+      "name": "Trois-Ponts",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-trooz",
+      "name": "Trooz",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-tubize",
+      "name": "Tubize",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-turnhout",
+      "name": "Turnhout",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-vaux_sur_sure",
+      "name": "Vaux-sur-Sûre",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-verlaine",
+      "name": "Verlaine",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-verviers",
+      "name": "Verviers",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-veurne",
+      "name": "Veurne",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-vielsalm",
+      "name": "Vielsalm",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-villers_la_ville",
+      "name": "Villers-la-Ville",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-villers_le_bouillet",
+      "name": "Villers-le-Bouillet",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-vilvoorde",
+      "name": "Vilvoorde",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-virton",
+      "name": "Virton",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-vise",
+      "name": "Visé",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-vorselaar",
+      "name": "Vorselaar",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-vosselaar",
+      "name": "Vosselaar",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-waarschoot",
+      "name": "Waarschoot",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-waasmunster",
+      "name": "Waasmunster",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wachtebeke",
+      "name": "Wachtebeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-waimes",
+      "name": "Waimes",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-walcourt",
+      "name": "Walcourt",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-walhain_saint_paul",
+      "name": "Walhain-Saint-Paul",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-wanze",
+      "name": "Wanze",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-waregem",
+      "name": "Waregem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-waremme",
+      "name": "Waremme",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-wasseiges",
+      "name": "Wasseiges",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-waterloo",
+      "name": "Waterloo",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-wavre",
+      "name": "Wavre",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-welkenraedt",
+      "name": "Welkenraedt",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wellen",
+      "name": "Wellen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-wellin",
+      "name": "Wellin",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wemmel",
+      "name": "Wemmel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wenduine",
+      "name": "Wenduine",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wervik",
+      "name": "Wervik",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-westerlo",
+      "name": "Westerlo",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wetteren",
+      "name": "Wetteren",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wevelgem",
+      "name": "Wevelgem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wezembeek_oppem",
+      "name": "Wezembeek-Oppem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wichelen",
+      "name": "Wichelen",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wielsbeke",
+      "name": "Wielsbeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wijnegem",
+      "name": "Wijnegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-willebroek",
+      "name": "Willebroek",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wingene",
+      "name": "Wingene",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wommelgem",
+      "name": "Wommelgem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-wuustwezel",
+      "name": "Wuustwezel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-yvoir",
+      "name": "Yvoir",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zandhoven",
+      "name": "Zandhoven",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zaventem",
+      "name": "Zaventem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zedelgem",
+      "name": "Zedelgem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zeebrugge",
+      "name": "Zeebrugge",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zele",
+      "name": "Zele",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zelzate",
+      "name": "Zelzate",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zemst",
+      "name": "Zemst",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zingem",
+      "name": "Zingem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zoersel",
+      "name": "Zoersel",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zomergem",
+      "name": "Zomergem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zonhoven",
+      "name": "Zonhoven",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zonnebeke",
+      "name": "Zonnebeke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zottegem",
+      "name": "Zottegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zoutleeuw",
+      "name": "Zoutleeuw",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zuienkerke",
+      "name": "Zuienkerke",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zulte",
+      "name": "Zulte",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zutendaal",
+      "name": "Zutendaal",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zwevegem",
+      "name": "Zwevegem",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-flanders-zwijndrecht",
+      "name": "Zwijndrecht",
+      "countryIso2": "BE",
+      "stateId": "BE-flanders",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-ecaussinnes_d_enghien",
+      "name": "Écaussinnes-d’Enghien",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-eghezee",
+      "name": "Éghezée",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-erezee",
+      "name": "Érezée",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    },
+    {
+      "id": "BE-wallonia-etalle",
+      "name": "Étalle",
+      "countryIso2": "BE",
+      "stateId": "BE-wallonia",
+      "iata": null
+    }
+  ]
+}

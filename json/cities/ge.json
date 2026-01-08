@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GE",
+  "cities": [
+    {
+      "id": "GE-samegrelo_zemo_svaneti-abasha",
+      "name": "Abasha",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-adigeni",
+      "name": "Adigeni",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-adigeni_municipality",
+      "name": "Adigeni Municipality",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-agara",
+      "name": "Agara",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-akhaldaba",
+      "name": "Akhaldaba",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-akhaldaba",
+      "name": "Akhaldaba",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-akhalgori",
+      "name": "Akhalgori",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-akhalk_alak_i",
+      "name": "Akhalk’alak’i",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-akhaltsikhe",
+      "name": "Akhaltsikhe",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-akhaltsikhis_munitsip_alit_et_i",
+      "name": "Akhaltsikhis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-akhmet_a",
+      "name": "Akhmet’a",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-akhmet_is_munitsip_alit_et_i",
+      "name": "Akhmet’is Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-racha_lechkhumi_and_kvemo_svaneti-ambrolauri",
+      "name": "Ambrolauri",
+      "countryIso2": "GE",
+      "stateId": "GE-racha_lechkhumi_and_kvemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-racha_lechkhumi_and_kvemo_svaneti-ambrolauris_munitsip_alit_et_i",
+      "name": "Ambrolauris Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-racha_lechkhumi_and_kvemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-aspindza",
+      "name": "Aspindza",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-asp_indzis_munitsip_alit_et_i",
+      "name": "Asp’indzis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-baghdatis_munitsip_alit_et_i",
+      "name": "Baghdatis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-bakuriani",
+      "name": "Bakuriani",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-batumi",
+      "name": "Batumi",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-bich_vinta",
+      "name": "Bich’vinta",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-bolnisi",
+      "name": "Bolnisi",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-bolnisis_munitsip_alit_et_i",
+      "name": "Bolnisis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-borjomi",
+      "name": "Borjomi",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-chakvi",
+      "name": "Chakvi",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-chiat_ura",
+      "name": "Chiat’ura",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-didi_lilo",
+      "name": "Didi Lilo",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-dioknisi",
+      "name": "Dioknisi",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-dmanisis_munitsip_alit_et_i",
+      "name": "Dmanisis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-dranda",
+      "name": "Dranda",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-dzegvi",
+      "name": "Dzegvi",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-gagra",
+      "name": "Gagra",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-gali",
+      "name": "Gali",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-gantiadi",
+      "name": "Gantiadi",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-gardabani",
+      "name": "Gardabani",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-gardabnis_munitsip_alit_et_i",
+      "name": "Gardabnis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-gori",
+      "name": "Gori",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-goris_munitsip_alit_et_i",
+      "name": "Goris Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-gudauri",
+      "name": "Gudauri",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-gudauta",
+      "name": "Gudauta",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-gurjaani",
+      "name": "Gurjaani",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-java",
+      "name": "Java",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-jvari",
+      "name": "Jvari",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-kaspi",
+      "name": "Kaspi",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-kelasuri",
+      "name": "Kelasuri",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-kharagauli",
+      "name": "Kharagauli",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-khashuri",
+      "name": "Khashuri",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-khelvachauri",
+      "name": "Khelvachauri",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-khobi",
+      "name": "Khobi",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-khoni",
+      "name": "Khoni",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-khulo",
+      "name": "Khulo",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-kobuleti",
+      "name": "Kobuleti",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-kutaisi",
+      "name": "Kutaisi",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-kveda_chkhorots_q_u",
+      "name": "Kveda Chkhorots’q’u",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-k_alak_i_chiat_ura",
+      "name": "K’alak’i Chiat’ura",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-k_ulashi",
+      "name": "K’ulashi",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-lagodekhi",
+      "name": "Lagodekhi",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-guria-lanchkhuti",
+      "name": "Lanchkhuti",
+      "countryIso2": "GE",
+      "stateId": "GE-guria",
+      "iata": null
+    },
+    {
+      "id": "GE-racha_lechkhumi_and_kvemo_svaneti-lent_ekhi",
+      "name": "Lent’ekhi",
+      "countryIso2": "GE",
+      "stateId": "GE-racha_lechkhumi_and_kvemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-makhinjauri",
+      "name": "Makhinjauri",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-manglisi",
+      "name": "Manglisi",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-marneuli",
+      "name": "Marneuli",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-marneulis_munitsip_alit_et_i",
+      "name": "Marneulis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-mart_vili",
+      "name": "Mart’vili",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-mest_ia",
+      "name": "Mest’ia",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-mest_iis_munitsip_alit_et_i",
+      "name": "Mest’iis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-mtskheta",
+      "name": "Mtskheta",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-naghvarevi",
+      "name": "Naghvarevi",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-guria-naruja",
+      "name": "Naruja",
+      "countryIso2": "GE",
+      "stateId": "GE-guria",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-ninotsminda",
+      "name": "Ninotsminda",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-ochkhamuri",
+      "name": "Ochkhamuri",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-och_amch_ire",
+      "name": "Och’amch’ire",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-racha_lechkhumi_and_kvemo_svaneti-oni",
+      "name": "Oni",
+      "countryIso2": "GE",
+      "stateId": "GE-racha_lechkhumi_and_kvemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-orsant_ia",
+      "name": "Orsant’ia",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-guria-ozurgeti",
+      "name": "Ozurgeti",
+      "countryIso2": "GE",
+      "stateId": "GE-guria",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-p_asanauri",
+      "name": "P’asanauri",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-p_ot_i",
+      "name": "P’ot’i",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-p_rimorsk_oe",
+      "name": "P’rimorsk’oe",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-qvareli",
+      "name": "Qvareli",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-rust_avi",
+      "name": "Rust’avi",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-sach_khere",
+      "name": "Sach’khere",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-sagarejo",
+      "name": "Sagarejo",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-samtredia",
+      "name": "Samtredia",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-senak_i",
+      "name": "Senak’i",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-shorapani",
+      "name": "Shorapani",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-shuakhevi",
+      "name": "Shuakhevi",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-sighnaghi",
+      "name": "Sighnaghi",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-sighnaghis_munitsip_alit_et_i",
+      "name": "Sighnaghis Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-sokhumi",
+      "name": "Sokhumi",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-stantsiya_novyy_afon",
+      "name": "Stantsiya Novyy Afon",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-step_antsminda",
+      "name": "Step’antsminda",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-surami",
+      "name": "Surami",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-tbilisi-tbilisi",
+      "name": "Tbilisi",
+      "countryIso2": "GE",
+      "stateId": "GE-tbilisi",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-telavi",
+      "name": "Telavi",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-tetrits_q_alos_munitsip_alit_et_i",
+      "name": "Tetrits’q’alos Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-tqibuli",
+      "name": "Tqibuli",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-autonomous_republic_of_abkhazia-tqvarch_eli",
+      "name": "Tqvarch'eli",
+      "countryIso2": "GE",
+      "stateId": "GE-autonomous_republic_of_abkhazia",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-tsaghveri",
+      "name": "Tsaghveri",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-tsalenjikha",
+      "name": "Tsalenjikha",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-tsalka",
+      "name": "Tsalka",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-adjara-tsikhisdziri",
+      "name": "Tsikhisdziri",
+      "countryIso2": "GE",
+      "stateId": "GE-adjara",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-tsinandali",
+      "name": "Tsinandali",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-kakheti-tsnori",
+      "name": "Tsnori",
+      "countryIso2": "GE",
+      "stateId": "GE-kakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-tsqaltubo",
+      "name": "Tsqaltubo",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-ts_alk_is_munitsip_alit_et_i",
+      "name": "Ts’alk’is Munitsip’alit’et’i",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-shida_kartli-ts_khinvali",
+      "name": "Ts’khinvali",
+      "countryIso2": "GE",
+      "stateId": "GE-shida_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-kvemo_kartli-t_et_ri_tsqaro",
+      "name": "T’et’ri Tsqaro",
+      "countryIso2": "GE",
+      "stateId": "GE-kvemo_kartli",
+      "iata": null
+    },
+    {
+      "id": "GE-guria-urek_i",
+      "name": "Urek’i",
+      "countryIso2": "GE",
+      "stateId": "GE-guria",
+      "iata": null
+    },
+    {
+      "id": "GE-samtskhe_javakheti-vale",
+      "name": "Vale",
+      "countryIso2": "GE",
+      "stateId": "GE-samtskhe_javakheti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-vani",
+      "name": "Vani",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-imereti-zestap_oni",
+      "name": "Zestap’oni",
+      "countryIso2": "GE",
+      "stateId": "GE-imereti",
+      "iata": null
+    },
+    {
+      "id": "GE-mtskheta_mtianeti-zhinvali",
+      "name": "Zhinvali",
+      "countryIso2": "GE",
+      "stateId": "GE-mtskheta_mtianeti",
+      "iata": null
+    },
+    {
+      "id": "GE-samegrelo_zemo_svaneti-zugdidi",
+      "name": "Zugdidi",
+      "countryIso2": "GE",
+      "stateId": "GE-samegrelo_zemo_svaneti",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NA",
+  "cities": [
+    {
+      "id": "NA-erongo_region-arandis",
+      "name": "Arandis",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-hardap_region-aranos",
+      "name": "Aranos",
+      "countryIso2": "NA",
+      "stateId": "NA-hardap_region",
+      "iata": null
+    },
+    {
+      "id": "NA-zambezi_region-bagani",
+      "name": "Bagani",
+      "countryIso2": "NA",
+      "stateId": "NA-zambezi_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-bethanie",
+      "name": "Bethanie",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-epupa_constituency",
+      "name": "Epupa Constituency",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-omaheke_region-gobabis",
+      "name": "Gobabis",
+      "countryIso2": "NA",
+      "stateId": "NA-omaheke_region",
+      "iata": null
+    },
+    {
+      "id": "NA-otjozondjupa_region-grootfontein",
+      "name": "Grootfontein",
+      "countryIso2": "NA",
+      "stateId": "NA-otjozondjupa_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-hentiesbaai",
+      "name": "Hentiesbaai",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-hardap_region-hoachanas",
+      "name": "Hoachanas",
+      "countryIso2": "NA",
+      "stateId": "NA-hardap_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-karasburg",
+      "name": "Karasburg",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-karibib",
+      "name": "Karibib",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-zambezi_region-katima_mulilo",
+      "name": "Katima Mulilo",
+      "countryIso2": "NA",
+      "stateId": "NA-zambezi_region",
+      "iata": null
+    },
+    {
+      "id": "NA-khomas_region-katutura",
+      "name": "Katutura",
+      "countryIso2": "NA",
+      "stateId": "NA-khomas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-keetmanshoop",
+      "name": "Keetmanshoop",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-khorixas",
+      "name": "Khorixas",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-khorixas_constituency",
+      "name": "Khorixas Constituency",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-luderitz",
+      "name": "Lüderitz",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-hardap_region-maltahohe",
+      "name": "Maltahöhe",
+      "countryIso2": "NA",
+      "stateId": "NA-hardap_region",
+      "iata": null
+    },
+    {
+      "id": "NA-hardap_region-mariental",
+      "name": "Mariental",
+      "countryIso2": "NA",
+      "stateId": "NA-hardap_region",
+      "iata": null
+    },
+    {
+      "id": "NA-otjozondjupa_region-okahandja",
+      "name": "Okahandja",
+      "countryIso2": "NA",
+      "stateId": "NA-otjozondjupa_region",
+      "iata": null
+    },
+    {
+      "id": "NA-omusati_region-okahao",
+      "name": "Okahao",
+      "countryIso2": "NA",
+      "stateId": "NA-omusati_region",
+      "iata": null
+    },
+    {
+      "id": "NA-otjozondjupa_region-okakarara",
+      "name": "Okakarara",
+      "countryIso2": "NA",
+      "stateId": "NA-otjozondjupa_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-omaruru",
+      "name": "Omaruru",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-oshikoto_region-omuthiya",
+      "name": "Omuthiya",
+      "countryIso2": "NA",
+      "stateId": "NA-oshikoto_region",
+      "iata": null
+    },
+    {
+      "id": "NA-oshana_region-ondangwa",
+      "name": "Ondangwa",
+      "countryIso2": "NA",
+      "stateId": "NA-oshana_region",
+      "iata": null
+    },
+    {
+      "id": "NA-omusati_region-ongandjera",
+      "name": "Ongandjera",
+      "countryIso2": "NA",
+      "stateId": "NA-omusati_region",
+      "iata": null
+    },
+    {
+      "id": "NA-oshana_region-ongwediva",
+      "name": "Ongwediva",
+      "countryIso2": "NA",
+      "stateId": "NA-oshana_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-opuwo",
+      "name": "Opuwo",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-opuwo_constituency",
+      "name": "Opuwo Constituency",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-oranjemund",
+      "name": "Oranjemund",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-oshana_region-oshakati",
+      "name": "Oshakati",
+      "countryIso2": "NA",
+      "stateId": "NA-oshana_region",
+      "iata": null
+    },
+    {
+      "id": "NA-ohangwena_region-oshikango",
+      "name": "Oshikango",
+      "countryIso2": "NA",
+      "stateId": "NA-ohangwena_region",
+      "iata": null
+    },
+    {
+      "id": "NA-otjozondjupa_region-otavi",
+      "name": "Otavi",
+      "countryIso2": "NA",
+      "stateId": "NA-otjozondjupa_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-otjimbingwe",
+      "name": "Otjimbingwe",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-otjozondjupa_region-otjiwarongo",
+      "name": "Otjiwarongo",
+      "countryIso2": "NA",
+      "stateId": "NA-otjozondjupa_region",
+      "iata": null
+    },
+    {
+      "id": "NA-omusati_region-outapi",
+      "name": "Outapi",
+      "countryIso2": "NA",
+      "stateId": "NA-omusati_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-outjo",
+      "name": "Outjo",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-hardap_region-rehoboth",
+      "name": "Rehoboth",
+      "countryIso2": "NA",
+      "stateId": "NA-hardap_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kavango_east_region-rundu",
+      "name": "Rundu",
+      "countryIso2": "NA",
+      "stateId": "NA-kavango_east_region",
+      "iata": null
+    },
+    {
+      "id": "NA-kunene_region-sesfontein_constituency",
+      "name": "Sesfontein Constituency",
+      "countryIso2": "NA",
+      "stateId": "NA-kunene_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-swakopmund",
+      "name": "Swakopmund",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-swakopmund_constituency",
+      "name": "Swakopmund Constituency",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-tses",
+      "name": "Tses",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-oshikoto_region-tsumeb",
+      "name": "Tsumeb",
+      "countryIso2": "NA",
+      "stateId": "NA-oshikoto_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-usakos",
+      "name": "Usakos",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-erongo_region-walvis_bay",
+      "name": "Walvis Bay",
+      "countryIso2": "NA",
+      "stateId": "NA-erongo_region",
+      "iata": null
+    },
+    {
+      "id": "NA-karas_region-warmbad",
+      "name": "Warmbad",
+      "countryIso2": "NA",
+      "stateId": "NA-karas_region",
+      "iata": null
+    },
+    {
+      "id": "NA-khomas_region-windhoek",
+      "name": "Windhoek",
+      "countryIso2": "NA",
+      "stateId": "NA-khomas_region",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,7560 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CA",
+  "cities": [
+    {
+      "id": "CA-british_columbia-abbotsford",
+      "name": "Abbotsford",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-abitibi_temiscamingue",
+      "name": "Abitibi-Témiscamingue",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-acton_vale",
+      "name": "Acton Vale",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-adstock",
+      "name": "Adstock",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-agassiz",
+      "name": "Agassiz",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-airdrie",
+      "name": "Airdrie",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ajax",
+      "name": "Ajax",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-albanel",
+      "name": "Albanel",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-alberton",
+      "name": "Alberton",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-aldergrove",
+      "name": "Aldergrove",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-aldergrove_east",
+      "name": "Aldergrove East",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-algoma",
+      "name": "Algoma",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-alliston",
+      "name": "Alliston",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-alma",
+      "name": "Alma",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-altona",
+      "name": "Altona",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-amherst",
+      "name": "Amherst",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-amherstburg",
+      "name": "Amherstburg",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-amigo_beach",
+      "name": "Amigo Beach",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-amos",
+      "name": "Amos",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-amqui",
+      "name": "Amqui",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ancaster",
+      "name": "Ancaster",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-ange_gardien",
+      "name": "Ange-Gardien",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-angus",
+      "name": "Angus",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-anmore",
+      "name": "Anmore",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-annapolis_county",
+      "name": "Annapolis County",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-antigonish",
+      "name": "Antigonish",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-arbutus_ridge",
+      "name": "Arbutus Ridge",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-armstrong",
+      "name": "Armstrong",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-arnprior",
+      "name": "Arnprior",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-asbestos",
+      "name": "Asbestos",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-ashcroft",
+      "name": "Ashcroft",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-assiniboia",
+      "name": "Assiniboia",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-athabasca",
+      "name": "Athabasca",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-atikokan",
+      "name": "Atikokan",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-attawapiskat",
+      "name": "Attawapiskat",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-aurora",
+      "name": "Aurora",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-aylmer",
+      "name": "Aylmer",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-azilda",
+      "name": "Azilda",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-baie_ste_anne",
+      "name": "Baie Ste. Anne",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-baie_comeau",
+      "name": "Baie-Comeau",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-baie_d_urfe",
+      "name": "Baie-D'Urfé",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-baie_saint_paul",
+      "name": "Baie-Saint-Paul",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ballantrae",
+      "name": "Ballantrae",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-bancroft",
+      "name": "Bancroft",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-banff",
+      "name": "Banff",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-barraute",
+      "name": "Barraute",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-barrhead",
+      "name": "Barrhead",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-barrie",
+      "name": "Barrie",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-barriere",
+      "name": "Barrière",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-bas_saint_laurent",
+      "name": "Bas-Saint-Laurent",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-bassano",
+      "name": "Bassano",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-bath",
+      "name": "Bath",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-bathurst",
+      "name": "Bathurst",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-bay_roberts",
+      "name": "Bay Roberts",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-bay_st_george_south",
+      "name": "Bay St. George South",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-beaconsfield",
+      "name": "Beaconsfield",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-beauceville",
+      "name": "Beauceville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-beauharnois",
+      "name": "Beauharnois",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-beaumont",
+      "name": "Beaumont",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-beaupre",
+      "name": "Beaupré",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-beausejour",
+      "name": "Beausejour",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-beaverlodge",
+      "name": "Beaverlodge",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-bedford",
+      "name": "Bedford",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-behchoko",
+      "name": "Behchokǫ̀",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-belfast",
+      "name": "Belfast",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-belleville",
+      "name": "Belleville",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-bells_corners",
+      "name": "Bells Corners",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-belmont",
+      "name": "Belmont",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-beloeil",
+      "name": "Beloeil",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-berthierville",
+      "name": "Berthierville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-berwick",
+      "name": "Berwick",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-biggar",
+      "name": "Biggar",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-binbrook",
+      "name": "Binbrook",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-black_diamond",
+      "name": "Black Diamond",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-blackfalds",
+      "name": "Blackfalds",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-blainville",
+      "name": "Blainville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-bluewater",
+      "name": "Bluewater",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-bois_des_filion",
+      "name": "Bois-des-Filion",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-boisbriand",
+      "name": "Boisbriand",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-boissevain",
+      "name": "Boissevain",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-bon_accord",
+      "name": "Bon Accord",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-bonaventure",
+      "name": "Bonaventure",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-bonavista",
+      "name": "Bonavista",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-bonnyville",
+      "name": "Bonnyville",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-botwood",
+      "name": "Botwood",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-boucherville",
+      "name": "Boucherville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-bouctouche",
+      "name": "Bouctouche",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-bourget",
+      "name": "Bourget",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-bow_island",
+      "name": "Bow Island",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-bowen_island",
+      "name": "Bowen Island",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-bracebridge",
+      "name": "Bracebridge",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-brampton",
+      "name": "Brampton",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-brandon",
+      "name": "Brandon",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-brant",
+      "name": "Brant",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-brantford",
+      "name": "Brantford",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-breakeyville",
+      "name": "Breakeyville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-bridgewater",
+      "name": "Bridgewater",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-brockville",
+      "name": "Brockville",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-bromont",
+      "name": "Bromont",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-brooks",
+      "name": "Brooks",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-brossard",
+      "name": "Brossard",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-brownsburg_chatham",
+      "name": "Brownsburg-Chatham",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-brussels",
+      "name": "Brussels",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-buckingham",
+      "name": "Buckingham",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-burford",
+      "name": "Burford",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-burgeo",
+      "name": "Burgeo",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-burlington",
+      "name": "Burlington",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-burnaby",
+      "name": "Burnaby",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-burns_lake",
+      "name": "Burns Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-becancour",
+      "name": "Bécancour",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cabano",
+      "name": "Cabano",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-cache_creek",
+      "name": "Cache Creek",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cacouna",
+      "name": "Cacouna",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-calgary",
+      "name": "Calgary",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-calmar",
+      "name": "Calmar",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-cambridge",
+      "name": "Cambridge",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-camlachie",
+      "name": "Camlachie",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-campbell_river",
+      "name": "Campbell River",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-campbellton",
+      "name": "Campbellton",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-camrose",
+      "name": "Camrose",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-candiac",
+      "name": "Candiac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-canmore",
+      "name": "Canmore",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-canora",
+      "name": "Canora",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cantley",
+      "name": "Cantley",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cap_chat",
+      "name": "Cap-Chat",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cap_sante",
+      "name": "Cap-Santé",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-cape_breton_county",
+      "name": "Cape Breton County",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-capitale_nationale",
+      "name": "Capitale-Nationale",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-capreol",
+      "name": "Capreol",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-carberry",
+      "name": "Carberry",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-carbonear",
+      "name": "Carbonear",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-cardston",
+      "name": "Cardston",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-carignan",
+      "name": "Carignan",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-carleton",
+      "name": "Carleton",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-carleton_place",
+      "name": "Carleton Place",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-carleton_sur_mer",
+      "name": "Carleton-sur-Mer",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-carlyle",
+      "name": "Carlyle",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-carman",
+      "name": "Carman",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-carstairs",
+      "name": "Carstairs",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-casselman",
+      "name": "Casselman",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-castlegar",
+      "name": "Castlegar",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-catalina",
+      "name": "Catalina",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-cedar",
+      "name": "Cedar",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-central_coast_regional_district",
+      "name": "Central Coast Regional District",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-centre_du_quebec",
+      "name": "Centre-du-Québec",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chambly",
+      "name": "Chambly",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chambord",
+      "name": "Chambord",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chandler",
+      "name": "Chandler",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-channel_port_aux_basques",
+      "name": "Channel-Port aux Basques",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chapais",
+      "name": "Chapais",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-charlemagne",
+      "name": "Charlemagne",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-charlottetown",
+      "name": "Charlottetown",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-chase",
+      "name": "Chase",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-chatham",
+      "name": "Chatham",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-chatham_kent",
+      "name": "Chatham-Kent",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chaudiere_appalaches",
+      "name": "Chaudière-Appalaches",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-chemainus",
+      "name": "Chemainus",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chertsey",
+      "name": "Chertsey",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-chester",
+      "name": "Chester",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-chestermere",
+      "name": "Chestermere",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-chetwynd",
+      "name": "Chetwynd",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chibougamau",
+      "name": "Chibougamau",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-chilliwack",
+      "name": "Chilliwack",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chute_aux_outardes",
+      "name": "Chute-aux-Outardes",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chateau_richer",
+      "name": "Château-Richer",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-chateauguay",
+      "name": "Châteauguay",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-clarence_rockland",
+      "name": "Clarence-Rockland",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-clarenville_shoal_harbour",
+      "name": "Clarenville-Shoal Harbour",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-claresholm",
+      "name": "Claresholm",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-nunavut-clyde_river",
+      "name": "Clyde River",
+      "countryIso2": "CA",
+      "stateId": "CA-nunavut",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-coaldale",
+      "name": "Coaldale",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-coalhurst",
+      "name": "Coalhurst",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-coaticook",
+      "name": "Coaticook",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-cobourg",
+      "name": "Cobourg",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-cochrane",
+      "name": "Cochrane",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-cochrane_district",
+      "name": "Cochrane District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-colchester",
+      "name": "Colchester",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-cold_lake",
+      "name": "Cold Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-cole_harbour",
+      "name": "Cole Harbour",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-collingwood",
+      "name": "Collingwood",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-colwood",
+      "name": "Colwood",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-conception_bay_south",
+      "name": "Conception Bay South",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-concord",
+      "name": "Concord",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-constance_bay",
+      "name": "Constance Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-contrecoeur",
+      "name": "Contrecoeur",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cookshire",
+      "name": "Cookshire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cookshire_eaton",
+      "name": "Cookshire-Eaton",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-cookstown",
+      "name": "Cookstown",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-coombs",
+      "name": "Coombs",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-coquitlam",
+      "name": "Coquitlam",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-corner_brook",
+      "name": "Corner Brook",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-cornwall",
+      "name": "Cornwall",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-cornwall",
+      "name": "Cornwall",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-corunna",
+      "name": "Corunna",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-coteau_du_lac",
+      "name": "Coteau-du-Lac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-courtenay",
+      "name": "Courtenay",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-cow_bay",
+      "name": "Cow Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cowansville",
+      "name": "Cowansville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-cowichan_bay",
+      "name": "Cowichan Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-crabtree",
+      "name": "Crabtree",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-cranbrook",
+      "name": "Cranbrook",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-creston",
+      "name": "Creston",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-cross_lake_19a",
+      "name": "Cross Lake 19A",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-crossfield",
+      "name": "Crossfield",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-cumberland",
+      "name": "Cumberland",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cote_nord",
+      "name": "Côte-Nord",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-cote_saint_luc",
+      "name": "Côte-Saint-Luc",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-dalmeny",
+      "name": "Dalmeny",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-danville",
+      "name": "Danville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-dartmouth",
+      "name": "Dartmouth",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-dauphin",
+      "name": "Dauphin",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-daveluyville",
+      "name": "Daveluyville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-yukon-dawson_city",
+      "name": "Dawson City",
+      "countryIso2": "CA",
+      "stateId": "CA-yukon",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-dawson_creek",
+      "name": "Dawson Creek",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-de_salaberry",
+      "name": "De Salaberry",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-deep_river",
+      "name": "Deep River",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-deer_lake",
+      "name": "Deer Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-delaware",
+      "name": "Delaware",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-deloraine",
+      "name": "Deloraine",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-delson",
+      "name": "Delson",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-delta",
+      "name": "Delta",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-denman_island",
+      "name": "Denman Island",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-denman_island_trust_area",
+      "name": "Denman Island Trust Area",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-deseronto",
+      "name": "Deseronto",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-deux_montagnes",
+      "name": "Deux-Montagnes",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-devon",
+      "name": "Devon",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-didsbury",
+      "name": "Didsbury",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-dieppe",
+      "name": "Dieppe",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-digby",
+      "name": "Digby",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-digby_county",
+      "name": "Digby County",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-disraeli",
+      "name": "Disraeli",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-dolbeau_mistassini",
+      "name": "Dolbeau-Mistassini",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-dollard_des_ormeaux",
+      "name": "Dollard-Des Ormeaux",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-donnacona",
+      "name": "Donnacona",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-dorchester",
+      "name": "Dorchester",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-dorval",
+      "name": "Dorval",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-dowling",
+      "name": "Dowling",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-drayton_valley",
+      "name": "Drayton Valley",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-drummondville",
+      "name": "Drummondville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-dryden",
+      "name": "Dryden",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-duck_lake",
+      "name": "Duck Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-duncan",
+      "name": "Duncan",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-dunham",
+      "name": "Dunham",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-durham",
+      "name": "Durham",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ear_falls",
+      "name": "Ear Falls",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-east_angus",
+      "name": "East Angus",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-east_broughton",
+      "name": "East Broughton",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-east_gwillimbury",
+      "name": "East Gwillimbury",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-east_wellington",
+      "name": "East Wellington",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-east_york",
+      "name": "East York",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-edmonton",
+      "name": "Edmonton",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-edmundston",
+      "name": "Edmundston",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-edson",
+      "name": "Edson",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-elk_point",
+      "name": "Elk Point",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-elkford",
+      "name": "Elkford",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-elliot_lake",
+      "name": "Elliot Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-ellison",
+      "name": "Ellison",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-elmvale",
+      "name": "Elmvale",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-enderby",
+      "name": "Enderby",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-englehart",
+      "name": "Englehart",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-english_corner",
+      "name": "English Corner",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-eskasoni_3",
+      "name": "Eskasoni 3",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-espanola",
+      "name": "Espanola",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-essex",
+      "name": "Essex",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-esterhazy",
+      "name": "Esterhazy",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-estevan",
+      "name": "Estevan",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-etobicoke",
+      "name": "Etobicoke",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-fairview",
+      "name": "Fairview",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-fairwinds",
+      "name": "Fairwinds",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-falher",
+      "name": "Falher",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-fall_river",
+      "name": "Fall River",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-fallingbrook",
+      "name": "Fallingbrook",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-farnham",
+      "name": "Farnham",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-ferme_neuve",
+      "name": "Ferme-Neuve",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-fermont",
+      "name": "Fermont",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-fernie",
+      "name": "Fernie",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-flin_flon",
+      "name": "Flin Flon",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-florenceville_bristol",
+      "name": "Florenceville-Bristol",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-foam_lake",
+      "name": "Foam Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-fogo_island",
+      "name": "Fogo Island",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-forestville",
+      "name": "Forestville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-fort_erie",
+      "name": "Fort Erie",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-fort_frances",
+      "name": "Fort Frances",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-fort_macleod",
+      "name": "Fort Macleod",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-fort_mcmurray",
+      "name": "Fort McMurray",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-fort_mcpherson",
+      "name": "Fort McPherson",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-fort_nelson",
+      "name": "Fort Nelson",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-fort_saskatchewan",
+      "name": "Fort Saskatchewan",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-fort_smith",
+      "name": "Fort Smith",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-fort_st_john",
+      "name": "Fort St. John",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-fort_coulonge",
+      "name": "Fort-Coulonge",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-fossambault_sur_le_lac",
+      "name": "Fossambault-sur-le-Lac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-fox_creek",
+      "name": "Fox Creek",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-franklin",
+      "name": "Franklin",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-fraser_valley_regional_district",
+      "name": "Fraser Valley Regional District",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-fredericton",
+      "name": "Fredericton",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-french_creek",
+      "name": "French Creek",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-fruitvale",
+      "name": "Fruitvale",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-fundy_bay",
+      "name": "Fundy Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-gambo",
+      "name": "Gambo",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-gananoque",
+      "name": "Gananoque",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-gaspe",
+      "name": "Gaspé",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-gaspesie_iles_de_la_madeleine",
+      "name": "Gaspésie-Îles-de-la-Madeleine",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-gatineau",
+      "name": "Gatineau",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-gibbons",
+      "name": "Gibbons",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-gibsons",
+      "name": "Gibsons",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-gimli",
+      "name": "Gimli",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-nunavut-gjoa_haven",
+      "name": "Gjoa Haven",
+      "countryIso2": "CA",
+      "stateId": "CA-nunavut",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-glace_bay",
+      "name": "Glace Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-glencoe",
+      "name": "Glencoe",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-godefroy",
+      "name": "Godefroy",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-goderich",
+      "name": "Goderich",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-golden",
+      "name": "Golden",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-golden",
+      "name": "Golden",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-goulds",
+      "name": "Goulds",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-granby",
+      "name": "Granby",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-grand_bank",
+      "name": "Grand Bank",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-grand_centre",
+      "name": "Grand Centre",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-grand_falls_windsor",
+      "name": "Grand Falls-Windsor",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-grand_forks",
+      "name": "Grand Forks",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-grande_cache",
+      "name": "Grande Cache",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-grande_prairie",
+      "name": "Grande Prairie",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-grande_digue",
+      "name": "Grande-Digue",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-gravelbourg",
+      "name": "Gravelbourg",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-gravenhurst",
+      "name": "Gravenhurst",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-greater_lakeburn",
+      "name": "Greater Lakeburn",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-greater_napanee",
+      "name": "Greater Napanee",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-greater_sudbury",
+      "name": "Greater Sudbury",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-greenstone",
+      "name": "Greenstone",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-greenwood",
+      "name": "Greenwood",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-grimshaw",
+      "name": "Grimshaw",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-grunthal",
+      "name": "Grunthal",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-guelph",
+      "name": "Guelph",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-yukon-haines_junction",
+      "name": "Haines Junction",
+      "countryIso2": "CA",
+      "stateId": "CA-yukon",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-haldimand_county",
+      "name": "Haldimand County",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-haliburton_village",
+      "name": "Haliburton Village",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-halifax",
+      "name": "Halifax",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-halton",
+      "name": "Halton",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-hamilton",
+      "name": "Hamilton",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-hampstead",
+      "name": "Hampstead",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-hampton",
+      "name": "Hampton",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-hanceville",
+      "name": "Hanceville",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-hanna",
+      "name": "Hanna",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-hanover",
+      "name": "Hanover",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-hantsport",
+      "name": "Hantsport",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-happy_valley_goose_bay",
+      "name": "Happy Valley-Goose Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-harbour_breton",
+      "name": "Harbour Breton",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-harrison_brook",
+      "name": "Harrison Brook",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-harriston",
+      "name": "Harriston",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-hauterive",
+      "name": "Hauterive",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-havre_saint_pierre",
+      "name": "Havre-Saint-Pierre",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-hawkesbury",
+      "name": "Hawkesbury",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-hay_river",
+      "name": "Hay River",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-hayes_subdivision",
+      "name": "Hayes Subdivision",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-headingley",
+      "name": "Headingley",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-hearst",
+      "name": "Hearst",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-heritage_pointe",
+      "name": "Heritage Pointe",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-high_level",
+      "name": "High Level",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-high_prairie",
+      "name": "High Prairie",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-high_river",
+      "name": "High River",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-hinton",
+      "name": "Hinton",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-hope",
+      "name": "Hope",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-hornby_island",
+      "name": "Hornby Island",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-hornepayne",
+      "name": "Hornepayne",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-houston",
+      "name": "Houston",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-hudson",
+      "name": "Hudson",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-hudson_bay",
+      "name": "Hudson Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-humboldt",
+      "name": "Humboldt",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-huntingdon",
+      "name": "Huntingdon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-huntsville",
+      "name": "Huntsville",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-huron_east",
+      "name": "Huron East",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-herouxville",
+      "name": "Hérouxville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-ile_des_chenes",
+      "name": "Ile des Chênes",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-indian_head",
+      "name": "Indian Head",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ingersoll",
+      "name": "Ingersoll",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-innisfil",
+      "name": "Innisfil",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-inuvik",
+      "name": "Inuvik",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-invermere",
+      "name": "Invermere",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nunavut-iqaluit",
+      "name": "Iqaluit",
+      "countryIso2": "CA",
+      "stateId": "CA-nunavut",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-iroquois_falls",
+      "name": "Iroquois Falls",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-irricana",
+      "name": "Irricana",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-jarvis",
+      "name": "Jarvis",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-jasper_park_lodge",
+      "name": "Jasper Park Lodge",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-joliette",
+      "name": "Joliette",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-jonquiere",
+      "name": "Jonquière",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-kamloops",
+      "name": "Kamloops",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-kamsack",
+      "name": "Kamsack",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kanata",
+      "name": "Kanata",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kapuskasing",
+      "name": "Kapuskasing",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kawartha_lakes",
+      "name": "Kawartha Lakes",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-kelowna",
+      "name": "Kelowna",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kenora",
+      "name": "Kenora",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-kensington",
+      "name": "Kensington",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-kentville",
+      "name": "Kentville",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-kerrobert",
+      "name": "Kerrobert",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-keswick",
+      "name": "Keswick",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-keswick_ridge",
+      "name": "Keswick Ridge",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-killam",
+      "name": "Killam",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-killarney",
+      "name": "Killarney",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-kimberley",
+      "name": "Kimberley",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kincardine",
+      "name": "Kincardine",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-kindersley",
+      "name": "Kindersley",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-king",
+      "name": "King",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-kingsey_falls",
+      "name": "Kingsey Falls",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kingston",
+      "name": "Kingston",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-kirkland",
+      "name": "Kirkland",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kirkland_lake",
+      "name": "Kirkland Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-kitchener",
+      "name": "Kitchener",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-kitimat",
+      "name": "Kitimat",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nunavut-kugluktuk",
+      "name": "Kugluktuk",
+      "countryIso2": "CA",
+      "stateId": "CA-nunavut",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-l_ancienne_lorette",
+      "name": "L'Ancienne-Lorette",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-l_ange_gardien",
+      "name": "L'Ange-Gardien",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-l_ascension_de_notre_seigneur",
+      "name": "L'Ascension-de-Notre-Seigneur",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-l_assomption",
+      "name": "L'Assomption",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-l_orignal",
+      "name": "L'Orignal",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-l_epiphanie",
+      "name": "L'Épiphanie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-l_ile_perrot",
+      "name": "L'Île-Perrot",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-la_broquerie",
+      "name": "La Broquerie",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_conception",
+      "name": "La Conception",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_haute_saint_charles",
+      "name": "La Haute-Saint-Charles",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_malbaie",
+      "name": "La Malbaie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_minerve",
+      "name": "La Minerve",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_pocatiere",
+      "name": "La Pocatière",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_prairie",
+      "name": "La Prairie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-la_ronge",
+      "name": "La Ronge",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_sarre",
+      "name": "La Sarre",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-la_tuque",
+      "name": "La Tuque",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-labelle",
+      "name": "Labelle",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-labrador_city",
+      "name": "Labrador City",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-lac_du_bonnet",
+      "name": "Lac du Bonnet",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-lac_la_biche",
+      "name": "Lac La Biche",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lac_alouette",
+      "name": "Lac-Alouette",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lac_brome",
+      "name": "Lac-Brome",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lac_connelly",
+      "name": "Lac-Connelly",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lac_lapierre",
+      "name": "Lac-Lapierre",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lac_megantic",
+      "name": "Lac-Mégantic",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lac_simon",
+      "name": "Lac-Simon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lachute",
+      "name": "Lachute",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lacolle",
+      "name": "Lacolle",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-lacombe",
+      "name": "Lacombe",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-ladner",
+      "name": "Ladner",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-ladysmith",
+      "name": "Ladysmith",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-lake_cowichan",
+      "name": "Lake Cowichan",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-lake_echo",
+      "name": "Lake Echo",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-lakefield",
+      "name": "Lakefield",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-lambton_shores",
+      "name": "Lambton Shores",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-lamont",
+      "name": "Lamont",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-landmark",
+      "name": "Landmark",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-langenburg",
+      "name": "Langenburg",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-langford",
+      "name": "Langford",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-langham",
+      "name": "Langham",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-langley",
+      "name": "Langley",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-lanigan",
+      "name": "Lanigan",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lanoraie",
+      "name": "Lanoraie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-lantz",
+      "name": "Lantz",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-lappe",
+      "name": "Lappe",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-larkspur",
+      "name": "Larkspur",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-laurel",
+      "name": "Laurel",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-laval",
+      "name": "Laval",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lavaltrie",
+      "name": "Lavaltrie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-le_bic",
+      "name": "Le Bic",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-le_plateau",
+      "name": "le Plateau",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-leamington",
+      "name": "Leamington",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lebel_sur_quevillon",
+      "name": "Lebel-sur-Quévillon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-leblanc",
+      "name": "Leblanc",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-leduc",
+      "name": "Leduc",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-les_coteaux",
+      "name": "Les Coteaux",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-les_cedres",
+      "name": "Les Cèdres",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-les_escoumins",
+      "name": "Les Escoumins",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-lethbridge",
+      "name": "Lethbridge",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-lewisporte",
+      "name": "Lewisporte",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-lillooet",
+      "name": "Lillooet",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-limoges",
+      "name": "Limoges",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-lincoln",
+      "name": "Lincoln",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-lindsay",
+      "name": "Lindsay",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-liniere",
+      "name": "Linière",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-lions_bay",
+      "name": "Lions Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-listowel",
+      "name": "Listowel",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-little_current",
+      "name": "Little Current",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-lively",
+      "name": "Lively",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-lloydminster",
+      "name": "Lloydminster",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-logan_lake",
+      "name": "Logan Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-london",
+      "name": "London",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-longueuil",
+      "name": "Longueuil",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-lorette",
+      "name": "Lorette",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-lorraine",
+      "name": "Lorraine",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-louiseville",
+      "name": "Louiseville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-lower_sackville",
+      "name": "Lower Sackville",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-lucan",
+      "name": "Lucan",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-luceville",
+      "name": "Luceville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-lumby",
+      "name": "Lumby",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-lumsden",
+      "name": "Lumsden",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-lunenburg",
+      "name": "Lunenburg",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-lutes_mountain",
+      "name": "Lutes Mountain",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-levis",
+      "name": "Lévis",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-macamic",
+      "name": "Macamic",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-mackenzie",
+      "name": "Mackenzie",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-macklin",
+      "name": "Macklin",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-madoc",
+      "name": "Madoc",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-magog",
+      "name": "Magog",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-magrath",
+      "name": "Magrath",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-malartic",
+      "name": "Malartic",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-maliotenam",
+      "name": "Maliotenam",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-manawan",
+      "name": "Manawan",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mandeville",
+      "name": "Mandeville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-manitoulin_district",
+      "name": "Manitoulin District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-manitouwadge",
+      "name": "Manitouwadge",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-maniwaki",
+      "name": "Maniwaki",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-manning",
+      "name": "Manning",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-mannville",
+      "name": "Mannville",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-maple_creek",
+      "name": "Maple Creek",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-maple_ridge",
+      "name": "Maple Ridge",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-maple_ridge",
+      "name": "Maple Ridge",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-marathon",
+      "name": "Marathon",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-maria",
+      "name": "Maria",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-marieville",
+      "name": "Marieville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-markdale",
+      "name": "Markdale",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-markham",
+      "name": "Markham",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-martensville",
+      "name": "Martensville",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-marystown",
+      "name": "Marystown",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mascouche",
+      "name": "Mascouche",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-maskinonge",
+      "name": "Maskinongé",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-matagami",
+      "name": "Matagami",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-matane",
+      "name": "Matane",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-mattawa",
+      "name": "Mattawa",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mauricie",
+      "name": "Mauricie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-mayerthorpe",
+      "name": "Mayerthorpe",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-mcewen",
+      "name": "McEwen",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-meadow_lake",
+      "name": "Meadow Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-meaford",
+      "name": "Meaford",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-medicine_hat",
+      "name": "Medicine Hat",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-melfort",
+      "name": "Melfort",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-melita",
+      "name": "Melita",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-melocheville",
+      "name": "Melocheville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-melville",
+      "name": "Melville",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mercier",
+      "name": "Mercier",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-merritt",
+      "name": "Merritt",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-metabetchouan_lac_a_la_croix",
+      "name": "Metabetchouan-Lac-a-la-Croix",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-metcalfe",
+      "name": "Metcalfe",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-metchosin",
+      "name": "Metchosin",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-metro_vancouver_regional_district",
+      "name": "Metro Vancouver Regional District",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-middleton",
+      "name": "Middleton",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-midland",
+      "name": "Midland",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-mildmay",
+      "name": "Mildmay",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-mill_woods_town_centre",
+      "name": "Mill Woods Town Centre",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-millbrook",
+      "name": "Millbrook",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-millet",
+      "name": "Millet",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-milton",
+      "name": "Milton",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-minnedosa",
+      "name": "Minnedosa",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mirabel",
+      "name": "Mirabel",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-miramichi",
+      "name": "Miramichi",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-mission",
+      "name": "Mission",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-mississauga",
+      "name": "Mississauga",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-mississauga_beach",
+      "name": "Mississauga Beach",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mistissini",
+      "name": "Mistissini",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-moncton",
+      "name": "Moncton",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mont_joli",
+      "name": "Mont-Joli",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mont_laurier",
+      "name": "Mont-Laurier",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mont_royal",
+      "name": "Mont-Royal",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mont_saint_gregoire",
+      "name": "Mont-Saint-Grégoire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mont_saint_hilaire",
+      "name": "Mont-Saint-Hilaire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-mont_tremblant",
+      "name": "Mont-Tremblant",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-montague",
+      "name": "Montague",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-montmagny",
+      "name": "Montmagny",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-montreal",
+      "name": "Montréal",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-montreal_est",
+      "name": "Montréal-Est",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-montreal_ouest",
+      "name": "Montréal-Ouest",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-moose_factory",
+      "name": "Moose Factory",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-moose_jaw",
+      "name": "Moose Jaw",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-moose_lake",
+      "name": "Moose Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-moosomin",
+      "name": "Moosomin",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-moosonee",
+      "name": "Moosonee",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-morden",
+      "name": "Morden",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-morin_heights",
+      "name": "Morin-Heights",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-morinville",
+      "name": "Morinville",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-morris",
+      "name": "Morris",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-morrisburg",
+      "name": "Morrisburg",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-mount_albert",
+      "name": "Mount Albert",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-mount_brydges",
+      "name": "Mount Brydges",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-mount_pearl",
+      "name": "Mount Pearl",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-metabetchouan",
+      "name": "Métabetchouan",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-nackawic",
+      "name": "Nackawic",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-nakusp",
+      "name": "Nakusp",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-nanaimo",
+      "name": "Nanaimo",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-nanton",
+      "name": "Nanton",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-napanee",
+      "name": "Napanee",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-napanee_downtown",
+      "name": "Napanee Downtown",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-napierville",
+      "name": "Napierville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-neebing",
+      "name": "Neebing",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-neepawa",
+      "name": "Neepawa",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-nelson",
+      "name": "Nelson",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-nepean",
+      "name": "Nepean",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-neuville",
+      "name": "Neuville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-new_carlisle",
+      "name": "New Carlisle",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-new_glasgow",
+      "name": "New Glasgow",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-new_hamburg",
+      "name": "New Hamburg",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-new_maryland",
+      "name": "New Maryland",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-new_westminster",
+      "name": "New Westminster",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-new_richmond",
+      "name": "New-Richmond",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-newmarket",
+      "name": "Newmarket",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-niagara_falls",
+      "name": "Niagara Falls",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-nicolet",
+      "name": "Nicolet",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-nipawin",
+      "name": "Nipawin",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-nipissing_district",
+      "name": "Nipissing District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-niverville",
+      "name": "Niverville",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-noonan",
+      "name": "Noonan",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-nord_du_quebec",
+      "name": "Nord-du-Québec",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-norfolk_county",
+      "name": "Norfolk County",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-norman_wells",
+      "name": "Norman Wells",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-normandin",
+      "name": "Normandin",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-north_battleford",
+      "name": "North Battleford",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-north_bay",
+      "name": "North Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-north_cowichan",
+      "name": "North Cowichan",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-north_oyster_yellow_point",
+      "name": "North Oyster/Yellow Point",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-north_perth",
+      "name": "North Perth",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-north_saanich",
+      "name": "North Saanich",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-north_vancouver",
+      "name": "North Vancouver",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-north_york",
+      "name": "North York",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-norwood",
+      "name": "Norwood",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-notre_dame_de_grace",
+      "name": "Notre-Dame-de-Grâce",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-notre_dame_de_l_ile_perrot",
+      "name": "Notre-Dame-de-l'Île-Perrot",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-notre_dame_des_prairies",
+      "name": "Notre-Dame-des-Prairies",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-notre_dame_du_lac",
+      "name": "Notre-Dame-du-Lac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-notre_dame_du_mont_carmel",
+      "name": "Notre-Dame-du-Mont-Carmel",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-oak_bay",
+      "name": "Oak Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-oakville",
+      "name": "Oakville",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-oka",
+      "name": "Oka",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-okanagan",
+      "name": "Okanagan",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-okanagan_falls",
+      "name": "Okanagan Falls",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-okotoks",
+      "name": "Okotoks",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-olds",
+      "name": "Olds",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-oliver",
+      "name": "Oliver",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-omemee",
+      "name": "Omemee",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-orangeville",
+      "name": "Orangeville",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-orillia",
+      "name": "Orillia",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-ormstown",
+      "name": "Ormstown",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-oromocto",
+      "name": "Oromocto",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-osgoode",
+      "name": "Osgoode",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-oshawa",
+      "name": "Oshawa",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-osoyoos",
+      "name": "Osoyoos",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ottawa",
+      "name": "Ottawa",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-otterburn_park",
+      "name": "Otterburn Park",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-outaouais",
+      "name": "Outaouais",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-outlook",
+      "name": "Outlook",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-owen_sound",
+      "name": "Owen Sound",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-oxbow",
+      "name": "Oxbow",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-oxford",
+      "name": "Oxford",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-paisley",
+      "name": "Paisley",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nunavut-pangnirtung",
+      "name": "Pangnirtung",
+      "countryIso2": "CA",
+      "stateId": "CA-nunavut",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-papineauville",
+      "name": "Papineauville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-parc_boutin",
+      "name": "Parc-Boutin",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-paris",
+      "name": "Paris",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-parkhill",
+      "name": "Parkhill",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-parksville",
+      "name": "Parksville",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-parrsboro",
+      "name": "Parrsboro",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-parry_sound",
+      "name": "Parry Sound",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-parry_sound_district",
+      "name": "Parry Sound District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-pasadena",
+      "name": "Pasadena",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-peace_river",
+      "name": "Peace River",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-peace_river_regional_district",
+      "name": "Peace River Regional District",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-peachland",
+      "name": "Peachland",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-peel",
+      "name": "Peel",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-pelican_narrows",
+      "name": "Pelican Narrows",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-pemberton",
+      "name": "Pemberton",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-pembroke",
+      "name": "Pembroke",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-penhold",
+      "name": "Penhold",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-penticton",
+      "name": "Penticton",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-perth",
+      "name": "Perth",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-petawawa",
+      "name": "Petawawa",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-peterborough",
+      "name": "Peterborough",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-petrolia",
+      "name": "Petrolia",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-pickering",
+      "name": "Pickering",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-picton",
+      "name": "Picton",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-pictou",
+      "name": "Pictou",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-pictou_county",
+      "name": "Pictou County",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-picture_butte",
+      "name": "Picture Butte",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-piedmont",
+      "name": "Piedmont",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pierreville",
+      "name": "Pierreville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-pilot_butte",
+      "name": "Pilot Butte",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-pincher_creek",
+      "name": "Pincher Creek",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pincourt",
+      "name": "Pincourt",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-pitt_meadows",
+      "name": "Pitt Meadows",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-plantagenet",
+      "name": "Plantagenet",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-plattsville",
+      "name": "Plattsville",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-plessisville",
+      "name": "Plessisville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pohenegamook",
+      "name": "Pohénégamook",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pointe_calumet",
+      "name": "Pointe-Calumet",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pointe_claire",
+      "name": "Pointe-Claire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pointe_du_lac",
+      "name": "Pointe-du-Lac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-ponoka",
+      "name": "Ponoka",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pont_rouge",
+      "name": "Pont Rouge",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-pont_rouge",
+      "name": "Pont-Rouge",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-port_alberni",
+      "name": "Port Alberni",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-port_colborne",
+      "name": "Port Colborne",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-port_coquitlam",
+      "name": "Port Coquitlam",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-port_hawkesbury",
+      "name": "Port Hawkesbury",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-port_hope",
+      "name": "Port Hope",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-port_mcneill",
+      "name": "Port McNeill",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-port_moody",
+      "name": "Port Moody",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-port_rowan",
+      "name": "Port Rowan",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-port_stanley",
+      "name": "Port Stanley",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-port_williams",
+      "name": "Port Williams",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-port_cartier",
+      "name": "Port-Cartier",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-portage_la_prairie",
+      "name": "Portage la Prairie",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-portneuf",
+      "name": "Portneuf",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-powassan",
+      "name": "Powassan",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-powell_river",
+      "name": "Powell River",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-preeceville",
+      "name": "Preeceville",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-prescott",
+      "name": "Prescott",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-prince_albert",
+      "name": "Prince Albert",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-prince_edward",
+      "name": "Prince Edward",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-prince_george",
+      "name": "Prince George",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-prince_rupert",
+      "name": "Prince Rupert",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-princeton",
+      "name": "Princeton",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-princeville",
+      "name": "Princeville",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-princeville",
+      "name": "Princeville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-provost",
+      "name": "Provost",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-prevost",
+      "name": "Prévost",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-puntledge",
+      "name": "Puntledge",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-queenswood_heights",
+      "name": "Queenswood Heights",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-quesnel",
+      "name": "Quesnel",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-quinte_west",
+      "name": "Quinte West",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-quebec",
+      "name": "Québec",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-rainy_river_district",
+      "name": "Rainy River District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nunavut-rankin_inlet",
+      "name": "Rankin Inlet",
+      "countryIso2": "CA",
+      "stateId": "CA-nunavut",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rawdon",
+      "name": "Rawdon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-raymond",
+      "name": "Raymond",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-rayside_balfour",
+      "name": "Rayside-Balfour",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-red_deer",
+      "name": "Red Deer",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-red_lake",
+      "name": "Red Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-regina",
+      "name": "Regina",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-regina_beach",
+      "name": "Regina Beach",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-regional_district_of_alberni_clayoquot",
+      "name": "Regional District of Alberni-Clayoquot",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-regional_district_of_central_okanagan",
+      "name": "Regional District of Central Okanagan",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-regional_municipality_of_waterloo",
+      "name": "Regional Municipality of Waterloo",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-renfrew",
+      "name": "Renfrew",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-repentigny",
+      "name": "Repentigny",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-revelstoke",
+      "name": "Revelstoke",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-richelieu",
+      "name": "Richelieu",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-richibucto",
+      "name": "Richibucto",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-richmond",
+      "name": "Richmond",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-richmond",
+      "name": "Richmond",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-richmond",
+      "name": "Richmond",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-richmond_hill",
+      "name": "Richmond Hill",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-rideau_park",
+      "name": "Rideau Park",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-ridgetown",
+      "name": "Ridgetown",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rigaud",
+      "name": "Rigaud",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-rimbey",
+      "name": "Rimbey",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rimouski",
+      "name": "Rimouski",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-rivers",
+      "name": "Rivers",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-riviere_du_loup",
+      "name": "Rivière-du-Loup",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-riviere_rouge",
+      "name": "Rivière-Rouge",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-roberval",
+      "name": "Roberval",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-roblin",
+      "name": "Roblin",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rock_forest",
+      "name": "Rock Forest",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-rockwood",
+      "name": "Rockwood",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-rocky_mountain_house",
+      "name": "Rocky Mountain House",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rosemere",
+      "name": "Rosemère",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-rosetown",
+      "name": "Rosetown",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-rossland",
+      "name": "Rossland",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-rosthern",
+      "name": "Rosthern",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rougemont",
+      "name": "Rougemont",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-rouyn_noranda",
+      "name": "Rouyn-Noranda",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-royston",
+      "name": "Royston",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-russell",
+      "name": "Russell",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-sackville",
+      "name": "Sackville",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sacre_coeur",
+      "name": "Sacré-Coeur",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saguenay",
+      "name": "Saguenay",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-saint_andrews",
+      "name": "Saint Andrews",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-saint_john",
+      "name": "Saint John",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_adolphe_d_howard",
+      "name": "Saint-Adolphe-d'Howard",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_alexandre",
+      "name": "Saint-Alexandre",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_amable",
+      "name": "Saint-Amable",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_ambroise",
+      "name": "Saint-Ambroise",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_andre_avellin",
+      "name": "Saint-André-Avellin",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_anselme",
+      "name": "Saint-Anselme",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-saint_antoine",
+      "name": "Saint-Antoine",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_antoine_de_tilly",
+      "name": "Saint-Antoine-de-Tilly",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_augustin",
+      "name": "Saint-Augustin",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_augustin_de_desmaures",
+      "name": "Saint-Augustin-de-Desmaures",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_barnabe_sud",
+      "name": "Saint-Barnabé-Sud",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_basile_le_grand",
+      "name": "Saint-Basile-le-Grand",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_boniface",
+      "name": "Saint-Boniface",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_bruno",
+      "name": "Saint-Bruno",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_bruno_de_guigues",
+      "name": "Saint-Bruno-de-Guigues",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_bruno_de_montarville",
+      "name": "Saint-Bruno-de-Montarville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_canut",
+      "name": "Saint-Canut",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_charles",
+      "name": "Saint-Charles",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_constant",
+      "name": "Saint-Constant",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_cyrille_de_wendover",
+      "name": "Saint-Cyrille-de-Wendover",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_cesaire",
+      "name": "Saint-Césaire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_come_liniere",
+      "name": "Saint-Côme--Linière",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_damase",
+      "name": "Saint-Damase",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_denis_sur_richelieu",
+      "name": "Saint-Denis-sur-Richelieu",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_donat_de_montcalm",
+      "name": "Saint-Donat-de-Montcalm",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_elzear",
+      "name": "Saint-Elzéar",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_eustache",
+      "name": "Saint-Eustache",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_felicien",
+      "name": "Saint-Félicien",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_felix_de_valois",
+      "name": "Saint-Félix-de-Valois",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_gabriel",
+      "name": "Saint-Gabriel",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_georges",
+      "name": "Saint-Georges",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_germain_de_grantham",
+      "name": "Saint-Germain-de-Grantham",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_gedeon",
+      "name": "Saint-Gédéon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_henri",
+      "name": "Saint-Henri",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_hippolyte",
+      "name": "Saint-Hippolyte",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_honore",
+      "name": "Saint-Honoré",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_hyacinthe",
+      "name": "Saint-Hyacinthe",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_isidore",
+      "name": "Saint-Isidore",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_jacques_le_mineur",
+      "name": "Saint-Jacques-le-Mineur",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_jean_baptiste",
+      "name": "Saint-Jean-Baptiste",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_jean_sur_richelieu",
+      "name": "Saint-Jean-sur-Richelieu",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_joseph",
+      "name": "Saint-Joseph",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_joseph_de_beauce",
+      "name": "Saint-Joseph-de-Beauce",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_joseph_de_coleraine",
+      "name": "Saint-Joseph-de-Coleraine",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_joseph_du_lac",
+      "name": "Saint-Joseph-du-Lac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_jerome",
+      "name": "Saint-Jérôme",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_lambert_de_lauzon",
+      "name": "Saint-Lambert-de-Lauzon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_laurent",
+      "name": "Saint-Laurent",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_lazare",
+      "name": "Saint-Lazare",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_liboire",
+      "name": "Saint-Liboire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_lin_laurentides",
+      "name": "Saint-Lin-Laurentides",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-saint_leonard",
+      "name": "Saint-Léonard",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_leonard",
+      "name": "Saint-Léonard",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_leonard_d_aston",
+      "name": "Saint-Léonard-d'Aston",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_marc_des_carrieres",
+      "name": "Saint-Marc-des-Carrières",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_mathieu",
+      "name": "Saint-Mathieu",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_michel",
+      "name": "Saint-Michel",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_michel_des_saints",
+      "name": "Saint-Michel-des-Saints",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_nazaire",
+      "name": "Saint-Nazaire",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_norbert",
+      "name": "Saint-Norbert",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_pacome",
+      "name": "Saint-Pacôme",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_pascal",
+      "name": "Saint-Pascal",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_philippe_de_la_prairie",
+      "name": "Saint-Philippe-de-La Prairie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_pie",
+      "name": "Saint-Pie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_pierre_les_becquets",
+      "name": "Saint-Pierre-les-Becquets",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_prime",
+      "name": "Saint-Prime",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_raphael",
+      "name": "Saint-Raphaël",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_raymond",
+      "name": "Saint-Raymond",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_remi",
+      "name": "Saint-Rémi",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_remi_de_tingwick",
+      "name": "Saint-Rémi-de-Tingwick",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_sauveur",
+      "name": "Saint-Sauveur",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_sauveur_des_monts",
+      "name": "Saint-Sauveur-des-Monts",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_simeon",
+      "name": "Saint-Siméon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_thomas",
+      "name": "Saint-Thomas",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_tite",
+      "name": "Saint-Tite",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_victor",
+      "name": "Saint-Victor",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_zotique",
+      "name": "Saint-Zotique",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_edouard",
+      "name": "Saint-Édouard",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-saint_ephrem_de_beauce",
+      "name": "Saint-Éphrem-de-Beauce",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_catherine_de_la_jacques_cartier",
+      "name": "Sainte Catherine de la Jacques Cartier",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_adele",
+      "name": "Sainte-Adèle",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_agathe_des_monts",
+      "name": "Sainte-Agathe-des-Monts",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_anne_de_bellevue",
+      "name": "Sainte-Anne-de-Bellevue",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_anne_des_monts",
+      "name": "Sainte-Anne-des-Monts",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_anne_des_plaines",
+      "name": "Sainte-Anne-des-Plaines",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_beatrix",
+      "name": "Sainte-Béatrix",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_catherine",
+      "name": "Sainte-Catherine",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_croix",
+      "name": "Sainte-Croix",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_julie",
+      "name": "Sainte-Julie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_julienne",
+      "name": "Sainte-Julienne",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_madeleine",
+      "name": "Sainte-Madeleine",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_marie",
+      "name": "Sainte-Marie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_marthe_sur_le_lac",
+      "name": "Sainte-Marthe-sur-le-Lac",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_martine",
+      "name": "Sainte-Martine",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_sophie",
+      "name": "Sainte-Sophie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_thecle",
+      "name": "Sainte-Thècle",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_therese",
+      "name": "Sainte-Thérèse",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sainte_elisabeth",
+      "name": "Sainte-Élisabeth",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-salaberry_de_valleyfield",
+      "name": "Salaberry-de-Valleyfield",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-salisbury",
+      "name": "Salisbury",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-salluit",
+      "name": "Salluit",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-salmo",
+      "name": "Salmo",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-salmon_arm",
+      "name": "Salmon Arm",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-salt_spring_island",
+      "name": "Salt Spring Island",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-saltair",
+      "name": "Saltair",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-sarnia",
+      "name": "Sarnia",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-saskatoon",
+      "name": "Saskatoon",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-sault_ste_marie",
+      "name": "Sault Ste. Marie",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-scarborough",
+      "name": "Scarborough",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-seaforth",
+      "name": "Seaforth",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-sechelt",
+      "name": "Sechelt",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-selkirk",
+      "name": "Selkirk",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-senneterre",
+      "name": "Senneterre",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sept_iles",
+      "name": "Sept-Îles",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-sexsmith",
+      "name": "Sexsmith",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-shannon",
+      "name": "Shannon",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-shaunavon",
+      "name": "Shaunavon",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-shawinigan",
+      "name": "Shawinigan",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-shawville",
+      "name": "Shawville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-shediac",
+      "name": "Shediac",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-shediac_bridge_shediac_river",
+      "name": "Shediac Bridge-Shediac River",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-shelburne",
+      "name": "Shelburne",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-shelburne",
+      "name": "Shelburne",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-shellbrook",
+      "name": "Shellbrook",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sherbrooke",
+      "name": "Sherbrooke",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-sherwood_park",
+      "name": "Sherwood Park",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-shilo",
+      "name": "Shilo",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-shippagan",
+      "name": "Shippagan",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-sicamous",
+      "name": "Sicamous",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-silver_berry",
+      "name": "Silver Berry",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-simcoe",
+      "name": "Simcoe",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-sioux_lookout",
+      "name": "Sioux Lookout",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-six_mile",
+      "name": "Six Mile",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-skatepark",
+      "name": "Skatepark",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-slave_lake",
+      "name": "Slave Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-smithers",
+      "name": "Smithers",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-smiths_falls",
+      "name": "Smiths Falls",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-smoky_lake",
+      "name": "Smoky Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-sooke",
+      "name": "Sooke",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sorel_tracy",
+      "name": "Sorel-Tracy",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-souris",
+      "name": "Souris",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-souris",
+      "name": "Souris",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-south_huron",
+      "name": "South Huron",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-south_pender_harbour",
+      "name": "South Pender Harbour",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-south_river",
+      "name": "South River",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-sparwood",
+      "name": "Sparwood",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-spirit_river",
+      "name": "Spirit River",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-springbrook",
+      "name": "Springbrook",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-springdale",
+      "name": "Springdale",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-springhill",
+      "name": "Springhill",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-spruce_grove",
+      "name": "Spruce Grove",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-st_jean_port_joli",
+      "name": "St-Jean-Port-Joli",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-st_adolphe",
+      "name": "St. Adolphe",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-st_albert",
+      "name": "St. Albert",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-st_anthony",
+      "name": "St. Anthony",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-st_catharines",
+      "name": "St. Catharines",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-st_george",
+      "name": "St. George",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-st_john_s",
+      "name": "St. John's",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-st_thomas",
+      "name": "St. Thomas",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-starlight_village",
+      "name": "Starlight Village",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-steinbach",
+      "name": "Steinbach",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-stephenville",
+      "name": "Stephenville",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-stephenville_crossing",
+      "name": "Stephenville Crossing",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-stettler",
+      "name": "Stettler",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-stirling",
+      "name": "Stirling",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-stonewall",
+      "name": "Stonewall",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-stoney_point",
+      "name": "Stoney Point",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-stony_plain",
+      "name": "Stony Plain",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-stratford",
+      "name": "Stratford",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-strathmore",
+      "name": "Strathmore",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-sudbury",
+      "name": "Sudbury",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-summerland",
+      "name": "Summerland",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-prince_edward_island-summerside",
+      "name": "Summerside",
+      "countryIso2": "CA",
+      "stateId": "CA-prince_edward_island",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-sundre",
+      "name": "Sundre",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-surrey",
+      "name": "Surrey",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-sussex",
+      "name": "Sussex",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-sutton",
+      "name": "Sutton",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-swan_hills",
+      "name": "Swan Hills",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-swan_river",
+      "name": "Swan River",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-swift_current",
+      "name": "Swift Current",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-sydney",
+      "name": "Sydney",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-sydney_mines",
+      "name": "Sydney Mines",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-sylvan_lake",
+      "name": "Sylvan Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-taber",
+      "name": "Taber",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-tamarack",
+      "name": "Tamarack",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-tavistock",
+      "name": "Tavistock",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-temiskaming_shores",
+      "name": "Temiskaming Shores",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-terrace",
+      "name": "Terrace",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-terrasse_des_pins",
+      "name": "Terrasse-des-Pins",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-terrebonne",
+      "name": "Terrebonne",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-the_pas",
+      "name": "The Pas",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-thessalon",
+      "name": "Thessalon",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-thetford_mines",
+      "name": "Thetford-Mines",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-thompson",
+      "name": "Thompson",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-thorold",
+      "name": "Thorold",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-three_hills",
+      "name": "Three Hills",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-thunder_bay",
+      "name": "Thunder Bay",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-thunder_bay_district",
+      "name": "Thunder Bay District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-thurso",
+      "name": "Thurso",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-timiskaming_district",
+      "name": "Timiskaming District",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-timmins",
+      "name": "Timmins",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-tisdale",
+      "name": "Tisdale",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-tobermory",
+      "name": "Tobermory",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-tofield",
+      "name": "Tofield",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-tofino",
+      "name": "Tofino",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-torbay",
+      "name": "Torbay",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-toronto",
+      "name": "Toronto",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-toronto_county",
+      "name": "Toronto county",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-tottenham",
+      "name": "Tottenham",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-tracadie_sheila",
+      "name": "Tracadie-Sheila",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-trail",
+      "name": "Trail",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-trois_rivieres",
+      "name": "Trois-Rivières",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-truro",
+      "name": "Truro",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-tsawwassen",
+      "name": "Tsawwassen",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-tumbler_ridge",
+      "name": "Tumbler Ridge",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-tweed",
+      "name": "Tweed",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-two_hills",
+      "name": "Two Hills",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-temiscaming",
+      "name": "Témiscaming",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-ucluelet",
+      "name": "Ucluelet",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-unity",
+      "name": "Unity",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-upper_island_cove",
+      "name": "Upper Island Cove",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-uxbridge",
+      "name": "Uxbridge",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-val_d_or",
+      "name": "Val-d'Or",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-val_david",
+      "name": "Val-David",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-val_des_monts",
+      "name": "Val-des-Monts",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-val_morin",
+      "name": "Val-Morin",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-valcourt",
+      "name": "Valcourt",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-valley_east",
+      "name": "Valley East",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-valleyview",
+      "name": "Valleyview",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-vallee_jonction",
+      "name": "Vallée-Jonction",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-vancouver",
+      "name": "Vancouver",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-vanderhoof",
+      "name": "Vanderhoof",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-vanier",
+      "name": "Vanier",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-varennes",
+      "name": "Varennes",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-vaudreuil_dorion",
+      "name": "Vaudreuil-Dorion",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-vaughan",
+      "name": "Vaughan",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-vegreville",
+      "name": "Vegreville",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-venise_en_quebec",
+      "name": "Venise-en-Québec",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-vercheres",
+      "name": "Verchères",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-vermilion",
+      "name": "Vermilion",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-vernon",
+      "name": "Vernon",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-victoria",
+      "name": "Victoria",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-victoriaville",
+      "name": "Victoriaville",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-viking",
+      "name": "Viking",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-ville_marie",
+      "name": "Ville-Marie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-vineland",
+      "name": "Vineland",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-virden",
+      "name": "Virden",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-virgil",
+      "name": "Virgil",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-vulcan",
+      "name": "Vulcan",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-newfoundland_and_labrador-wabana",
+      "name": "Wabana",
+      "countryIso2": "CA",
+      "stateId": "CA-newfoundland_and_labrador",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-wadena",
+      "name": "Wadena",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-wainwright",
+      "name": "Wainwright",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-wakefield",
+      "name": "Wakefield",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-walnut_grove",
+      "name": "Walnut Grove",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-walpole_island",
+      "name": "Walpole Island",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-warman",
+      "name": "Warman",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-warwick",
+      "name": "Warwick",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-wasaga_beach",
+      "name": "Wasaga Beach",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-waskaganish",
+      "name": "Waskaganish",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-waswanipi",
+      "name": "Waswanipi",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-waterford",
+      "name": "Waterford",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-waterloo",
+      "name": "Waterloo",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-waterloo",
+      "name": "Waterloo",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-watford",
+      "name": "Watford",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-watrous",
+      "name": "Watrous",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-yukon-watson_lake",
+      "name": "Watson Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-yukon",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-wawa",
+      "name": "Wawa",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-weedon_centre",
+      "name": "Weedon Centre",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-welcome_beach",
+      "name": "Welcome Beach",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-welland",
+      "name": "Welland",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-wellesley",
+      "name": "Wellesley",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-new_brunswick-wells",
+      "name": "Wells",
+      "countryIso2": "CA",
+      "stateId": "CA-new_brunswick",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-wembley",
+      "name": "Wembley",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-wendover",
+      "name": "Wendover",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-west_end",
+      "name": "West End",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-west_kelowna",
+      "name": "West Kelowna",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-west_lorne",
+      "name": "West Lorne",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-west_st_paul",
+      "name": "West St. Paul",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-west_vancouver",
+      "name": "West Vancouver",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-westlake",
+      "name": "Westlake",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-westlock",
+      "name": "Westlock",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-westmount",
+      "name": "Westmount",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-wetaskiwin",
+      "name": "Wetaskiwin",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-weyburn",
+      "name": "Weyburn",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-weymontachie",
+      "name": "Weymontachie",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-whistler",
+      "name": "Whistler",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-white_city",
+      "name": "White City",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-white_rock",
+      "name": "White Rock",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-whitecourt",
+      "name": "Whitecourt",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-yukon-whitehorse",
+      "name": "Whitehorse",
+      "countryIso2": "CA",
+      "stateId": "CA-yukon",
+      "iata": null
+    },
+    {
+      "id": "CA-alberta-wild_rose",
+      "name": "Wild Rose",
+      "countryIso2": "CA",
+      "stateId": "CA-alberta",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-wilkie",
+      "name": "Wilkie",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-british_columbia-williams_lake",
+      "name": "Williams Lake",
+      "countryIso2": "CA",
+      "stateId": "CA-british_columbia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-willowdale",
+      "name": "Willowdale",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-winchester",
+      "name": "Winchester",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-windsor",
+      "name": "Windsor",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-windsor",
+      "name": "Windsor",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-windsor",
+      "name": "Windsor",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-wingham",
+      "name": "Wingham",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-winkler",
+      "name": "Winkler",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-manitoba-winnipeg",
+      "name": "Winnipeg",
+      "countryIso2": "CA",
+      "stateId": "CA-manitoba",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-wolfville",
+      "name": "Wolfville",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-woodstock",
+      "name": "Woodstock",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-wynyard",
+      "name": "Wynyard",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    },
+    {
+      "id": "CA-quebec-yamachiche",
+      "name": "Yamachiche",
+      "countryIso2": "CA",
+      "stateId": "CA-quebec",
+      "iata": null
+    },
+    {
+      "id": "CA-nova_scotia-yarmouth",
+      "name": "Yarmouth",
+      "countryIso2": "CA",
+      "stateId": "CA-nova_scotia",
+      "iata": null
+    },
+    {
+      "id": "CA-northwest_territories-yellowknife",
+      "name": "Yellowknife",
+      "countryIso2": "CA",
+      "stateId": "CA-northwest_territories",
+      "iata": null
+    },
+    {
+      "id": "CA-ontario-york",
+      "name": "York",
+      "countryIso2": "CA",
+      "stateId": "CA-ontario",
+      "iata": null
+    },
+    {
+      "id": "CA-saskatchewan-yorkton",
+      "name": "Yorkton",
+      "countryIso2": "CA",
+      "stateId": "CA-saskatchewan",
+      "iata": null
+    }
+  ]
+}

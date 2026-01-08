@@ -1,0 +1,3255 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "VN",
+  "cities": [
+    {
+      "id": "VN-ong_nai-bien_hoa",
+      "name": "Biên Hòa",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_lak-buon_ma_thuot",
+      "name": "Buôn Ma Thuột",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_lak",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-binh_long",
+      "name": "Bình Long",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_lieu-bac_lieu",
+      "name": "Bạc Liêu",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_lieu",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-bao_loc",
+      "name": "Bảo Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_giang-bac_giang",
+      "name": "Bắc Giang",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-bac_kan",
+      "name": "Bắc Kạn",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_ninh-bac_ninh",
+      "name": "Bắc Ninh",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-ben_tre",
+      "name": "Bến Tre",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-bim_son",
+      "name": "Bỉm Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-cam_ranh",
+      "name": "Cam Ranh",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-cao_bang",
+      "name": "Cao Bằng",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-cao_lanh",
+      "name": "Cao Lãnh",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-cho_dok",
+      "name": "Cho Dok",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_ninh-cung_kiem",
+      "name": "Cung Kiệm",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ca_mau-ca_mau",
+      "name": "Cà Mau",
+      "countryIso2": "VN",
+      "stateId": "VN-ca_mau",
+      "iata": null
+    },
+    {
+      "id": "VN-haiphong-cat_ba",
+      "name": "Cát Bà",
+      "countryIso2": "VN",
+      "stateId": "VN-haiphong",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-con_son",
+      "name": "Côn Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-can_giuoc",
+      "name": "Cần Giuộc",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ho_chi_minh_city-can_gio",
+      "name": "Cần Giờ",
+      "countryIso2": "VN",
+      "stateId": "VN-ho_chi_minh_city",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-cam_pha",
+      "name": "Cẩm Phả",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-cam_pha_mines",
+      "name": "Cẩm Phả Mines",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ho_chi_minh_city-cu_chi",
+      "name": "Củ Chi",
+      "countryIso2": "VN",
+      "stateId": "VN-ho_chi_minh_city",
+      "iata": null
+    },
+    {
+      "id": "VN-da_nang-da_nang",
+      "name": "Da Nang",
+      "countryIso2": "VN",
+      "stateId": "VN-da_nang",
+      "iata": null
+    },
+    {
+      "id": "VN-ien_bien-dien_bien_phu",
+      "name": "Dien Bien Phu",
+      "countryIso2": "VN",
+      "stateId": "VN-ien_bien",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-don_luan",
+      "name": "Don Luan",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_duong-di_an",
+      "name": "Dĩ An",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-duong_ong",
+      "name": "Dương Đông",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-haiphong-haiphong",
+      "name": "Haiphong",
+      "countryIso2": "VN",
+      "stateId": "VN-haiphong",
+      "iata": null
+    },
+    {
+      "id": "VN-hanoi-hanoi",
+      "name": "Hanoi",
+      "countryIso2": "VN",
+      "stateId": "VN-hanoi",
+      "iata": null
+    },
+    {
+      "id": "VN-ho_chi_minh_city-ho_chi_minh_city",
+      "name": "Ho Chi Minh City",
+      "countryIso2": "VN",
+      "stateId": "VN-ho_chi_minh_city",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-huyen_lam_thao",
+      "name": "Huyen Lam Thao",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-ca_mau-huyen_nam_can",
+      "name": "Huyen Nam Can",
+      "countryIso2": "VN",
+      "stateId": "VN-ca_mau",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-huyen_nga_nam",
+      "name": "Huyen Nga Nam",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_phuc_hoa",
+      "name": "Huyen Phuc Hoa",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-huyen_a_luoi",
+      "name": "Huyện A Lưới",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_an_bien",
+      "name": "Huyện An Biên",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-huyen_an_lao",
+      "name": "Huyện An Lão",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_an_minh",
+      "name": "Huyện An Minh",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-huyen_an_phu",
+      "name": "Huyện An Phú",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_anh_son",
+      "name": "Huyện Anh Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-huyen_ba_be",
+      "name": "Huyện Ba Bể",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_ba_che",
+      "name": "Huyện Ba Chẽ",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-huyen_ba_tri",
+      "name": "Huyện Ba Tri",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_ba_to",
+      "name": "Huyện Ba Tơ",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_lak-huyen_buon_on",
+      "name": "Huyện Buôn Đôn",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_lak",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_ba_thuoc",
+      "name": "Huyện Bá Thước",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_bat_xat",
+      "name": "Huyện Bát Xát",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_binh_gia",
+      "name": "Huyện Bình Gia",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-huyen_binh_giang",
+      "name": "Huyện Bình Giang",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_binh_lieu",
+      "name": "Huyện Bình Liêu",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_nam-huyen_binh_luc",
+      "name": "Huyện Bình Lục",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_binh_son",
+      "name": "Huyện Bình Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_phuc-huyen_binh_xuyen",
+      "name": "Huyện Bình Xuyên",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_phuc",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-huyen_binh_ai",
+      "name": "Huyện Bình Đại",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-huyen_bu_op",
+      "name": "Huyện Bù Đốp",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-huyen_bach_thong",
+      "name": "Huyện Bạch Thông",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_bao_lac",
+      "name": "Huyện Bảo Lac",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_bao_lam",
+      "name": "Huyện Bảo Lâm",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-huyen_bao_lam",
+      "name": "Huyện Bảo Lâm",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_bao_yen",
+      "name": "Huyện Bảo Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-huyen_bac_binh",
+      "name": "Huyện Bắc Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_bac_ha",
+      "name": "Huyện Bắc Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_bac_me",
+      "name": "Huyện Bắc Mê",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_bac_quang",
+      "name": "Huyện Bắc Quang",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_bac_son",
+      "name": "Huyện Bắc Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_bac_yen",
+      "name": "Huyện Bắc Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-huyen_ben_cau",
+      "name": "Huyện Bến Cầu",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_ben_luc",
+      "name": "Huyện Bến Lức",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_cai_lay",
+      "name": "Huyện Cai Lậy",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_cam_lo",
+      "name": "Huyện Cam Lộ",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-huyen_can_loc",
+      "name": "Huyện Can Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_cao_loc",
+      "name": "Huyện Cao Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-hoa_binh-huyen_cao_phong",
+      "name": "Huyện Cao Phong",
+      "countryIso2": "VN",
+      "stateId": "VN-hoa_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_chi_lang",
+      "name": "Huyện Chi Lăng",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-huyen_chiem_hoa",
+      "name": "Huyện Chiêm Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-huyen_chau_phu",
+      "name": "Huyện Châu Phú",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-huyen_chau_thanh",
+      "name": "Huyện Châu Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_chau_thanh",
+      "name": "Huyện Châu Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_chau_thanh",
+      "name": "Huyện Châu Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_chau_thanh",
+      "name": "Huyện Châu Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_chau_thanh",
+      "name": "Huyện Châu Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-hau_giang-huyen_chau_thanh_a",
+      "name": "Huyện Châu Thành A",
+      "countryIso2": "VN",
+      "stateId": "VN-hau_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-huyen_chau_uc",
+      "name": "Huyện Châu Đức",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-huyen_chon_thanh",
+      "name": "Huyện Chơn Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_chu_prong",
+      "name": "Huyện Chư Prông",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_chu_pah",
+      "name": "Huyện Chư Păh",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_chu_se",
+      "name": "Huyện Chư Sê",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_cho_gao",
+      "name": "Huyện Chợ Gạo",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-huyen_cho_lach",
+      "name": "Huyện Chợ Lách",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-huyen_cho_moi",
+      "name": "Huyện Chợ Mới",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-huyen_cho_on",
+      "name": "Huyện Chợ Đồn",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_con_cuong",
+      "name": "Huyện Con Cuông",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-tra_vinh-huyen_cang_long",
+      "name": "Huyện Càng Long",
+      "countryIso2": "VN",
+      "stateId": "VN-tra_vinh",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_cai_be",
+      "name": "Huyện Cái Bè",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ca_mau-huyen_cai_nuoc",
+      "name": "Huyện Cái Nước",
+      "countryIso2": "VN",
+      "stateId": "VN-ca_mau",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_co_to",
+      "name": "Huyện Cô Tô",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_nong-huyen_cu_jut",
+      "name": "Huyện Cư Jút",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_nong",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_can_giuoc",
+      "name": "Huyện Cần Giuộc",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_can_uoc",
+      "name": "Huyện Cần Đước",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-tra_vinh-huyen_cau_ke",
+      "name": "Huyện Cầu Kè",
+      "countryIso2": "VN",
+      "stateId": "VN-tra_vinh",
+      "iata": null
+    },
+    {
+      "id": "VN-tra_vinh-huyen_cau_ngang",
+      "name": "Huyện Cầu Ngang",
+      "countryIso2": "VN",
+      "stateId": "VN-tra_vinh",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-huyen_cam_giang",
+      "name": "Huyện Cẩm Giàng",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-huyen_cam_khe",
+      "name": "Huyện Cẩm Khê",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_cam_thuy",
+      "name": "Huyện Cẩm Thủy",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-huyen_cam_xuyen",
+      "name": "Huyện Cẩm Xuyên",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-huyen_dien_khanh",
+      "name": "Huyện Diên Khánh",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_dien_chau",
+      "name": "Huyện Diễn Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_nam-huyen_duy_tien",
+      "name": "Huyện Duy Tiên",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_duy_xuyen",
+      "name": "Huyện Duy Xuyên",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-huyen_duong_minh_chau",
+      "name": "Huyện Dương Minh Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_lak-huyen_ea_h_leo",
+      "name": "Huyện Ea H'Leo",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_lak",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_lak-huyen_ea_sup",
+      "name": "Huyện Ea Súp",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_lak",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_ninh-huyen_gia_binh",
+      "name": "Huyện Gia Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-huyen_gia_loc",
+      "name": "Huyện Gia Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_giao_thuy",
+      "name": "Huyện Giao Thủy",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_gio_linh",
+      "name": "Huyện Gio Linh",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_lieu-huyen_gia_rai",
+      "name": "Huyện Giá Rai",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_lieu",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_giong_rieng",
+      "name": "Huyện Giồng Riềng",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-huyen_giong_trom",
+      "name": "Huyện Giồng Trôm",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_go_cong_tay",
+      "name": "Huyện Gò Công Tây",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_go_cong_ong",
+      "name": "Huyện Gò Công Đông",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-huyen_go_dau",
+      "name": "Huyện Gò Dầu",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_go_quao",
+      "name": "Huyện Gò Quao",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_hiep_uc",
+      "name": "Huyện Hiệp Đức",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_binh-huyen_hoa_lu",
+      "name": "Huyện Hoa Lư",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-huyen_hoai_nhon",
+      "name": "Huyện Hoài Nhơn",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_hoanh_bo",
+      "name": "Huyện Hoành Bồ",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_ha_quang",
+      "name": "Huyện Hà Quảng",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_ha_trung",
+      "name": "Huyện Hà Trung",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-huyen_ham_thuan_bac",
+      "name": "Huyện Hàm Thuận Bắc",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-huyen_ham_thuan_nam",
+      "name": "Huyện Hàm Thuận Nam",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-huyen_ham_tan",
+      "name": "Huyện Hàm Tân",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-huyen_ham_yen",
+      "name": "Huyện Hàm Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-huyen_hoa_thanh",
+      "name": "Huyện Hòa Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_hon_at",
+      "name": "Huyện Hòn Đất",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_huu_lung",
+      "name": "Huyện Hũu Lũng",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_hung_ha",
+      "name": "Huyện Hưng Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_hung_nguyen",
+      "name": "Huyện Hưng Nguyên",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_huong_hoa",
+      "name": "Huyện Hướng Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-huyen_ha_hoa",
+      "name": "Huyện Hạ Hòa",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_ha_lang",
+      "name": "Huyện Hạ Lang",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_hai_ha",
+      "name": "Huyện Hải Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_hai_hau",
+      "name": "Huyện Hải Hậu",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_hai_lang",
+      "name": "Huyện Hải Lăng",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_hau_loc",
+      "name": "Huyện Hậu Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_lieu-huyen_hong_dan",
+      "name": "Huyện Hồng Dân",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_lieu",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-huyen_hon_quan",
+      "name": "Huyện Hớn Quản",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_ia_grai",
+      "name": "Huyện Ia Grai",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_ia_h_drai",
+      "name": "Huyện Ia H'Drai",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_kbang",
+      "name": "Huyện KBang",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-huyen_khoai_chau",
+      "name": "Huyện Khoái Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-huyen_khanh_son",
+      "name": "Huyện Khánh Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-huyen_khanh_vinh",
+      "name": "Huyện Khánh Vĩnh",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_nam-huyen_kim_bang",
+      "name": "Huyện Kim Bảng",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_binh-huyen_kim_son",
+      "name": "Huyện Kim Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-huyen_kim_ong",
+      "name": "Huyện Kim Động",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-huyen_kinh_mon",
+      "name": "Huyện Kinh Môn",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_kien_hai",
+      "name": "Huyện Kiên Hải",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_kien_xuong",
+      "name": "Huyện Kiến Xương",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_kon_plong",
+      "name": "Huyện Kon Plông",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_nong-huyen_krong_no",
+      "name": "Huyện Krông Nô",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_nong",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_krong_pa",
+      "name": "Huyện Krông Pa",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_kong_chro",
+      "name": "Huyện Kông Chro",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-huyen_ke_sach",
+      "name": "Huyện Kế Sách",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-huyen_ky_anh",
+      "name": "Huyện Kỳ Anh",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-hoa_binh-huyen_ky_son",
+      "name": "Huyện Kỳ Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-hoa_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_ky_son",
+      "name": "Huyện Kỳ Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_lai_vung",
+      "name": "Huyện Lai Vung",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_lang_chanh",
+      "name": "Huyện Lang Chánh",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_long-huyen_long_ho",
+      "name": "Huyện Long Hồ",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_long",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-huyen_long_phu",
+      "name": "Huyện Long Phú",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_nai-huyen_long_thanh",
+      "name": "Huyện Long Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-huyen_lam_binh",
+      "name": "Huyện Lâm Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-huyen_lam_ha",
+      "name": "Huyện Lâm Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_nam-huyen_ly_nhan",
+      "name": "Huyện Lý Nhân",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_ly_son",
+      "name": "Huyện Lý Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-hoa_binh-huyen_luong_son",
+      "name": "Huyện Lương Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-hoa_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-hoa_binh-huyen_lac_thuy",
+      "name": "Huyện Lạc Thủy",
+      "countryIso2": "VN",
+      "stateId": "VN-hoa_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_lap_vo",
+      "name": "Huyện Lấp Vò",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_binh-huyen_le_thuy",
+      "name": "Huyện Lệ Thủy",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_giang-huyen_luc_nam",
+      "name": "Huyện Lục Nam",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_giang-huyen_luc_ngan",
+      "name": "Huyện Lục Ngạn",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-huyen_luc_yen",
+      "name": "Huyện Lục Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_mai_son",
+      "name": "Huyện Mai Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_long-huyen_mang_thit",
+      "name": "Huyện Mang Thít",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_long",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_mang_yang",
+      "name": "Huyện Mang Yang",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_minh_long",
+      "name": "Huyện Minh Long",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-huyen_mu_cang_chai",
+      "name": "Huyện Mù Cang Chải",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-lai_chau-huyen_muong_te",
+      "name": "Huyện Mưòng Tè",
+      "countryIso2": "VN",
+      "stateId": "VN-lai_chau",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_muong_khuong",
+      "name": "Huyện Mường Khương",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_muong_la",
+      "name": "Huyện Mường La",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_muong_lat",
+      "name": "Huyện Mường Lát",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ien_bien-huyen_muong_nhe",
+      "name": "Huyện Mường Nhé",
+      "countryIso2": "VN",
+      "stateId": "VN-ien_bien",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_mo_uc",
+      "name": "Huyện Mộ Đức",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_moc_chau",
+      "name": "Huyện Mộc Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_moc_hoa",
+      "name": "Huyện Mộc Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-huyen_my_hao",
+      "name": "Huyện Mỹ Hào",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_my_loc",
+      "name": "Huyện Mỹ Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-huyen_my_tu",
+      "name": "Huyện Mỹ Tú",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-huyen_my_xuyen",
+      "name": "Huyện Mỹ Xuyên",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-huyen_na_hang",
+      "name": "Huyện Na Hang",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-huyen_na_ri",
+      "name": "Huyện Na Rì",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_nam_giang",
+      "name": "Huyện Nam Giang",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-huyen_nam_sach",
+      "name": "Huyện Nam Sách",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_nam_truc",
+      "name": "Huyện Nam Trực",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_nam_an",
+      "name": "Huyện Nam Đàn",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-huyen_nam_ong",
+      "name": "Huyện Nam Đông",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_nga_son",
+      "name": "Huyện Nga Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_nghi_loc",
+      "name": "Huyện Nghi Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-huyen_nghi_xuan",
+      "name": "Huyện Nghi Xuân",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_nghia_hanh",
+      "name": "Huyện Nghĩa Hành",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_nghia_hung",
+      "name": "Huyện Nghĩa Hưng",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_nghia_an",
+      "name": "Huyện Nghĩa Đàn",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_nguyen_binh",
+      "name": "Huyện Nguyên Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-huyen_ngan_son",
+      "name": "Huyện Ngân Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_ngoc_hoi",
+      "name": "Huyện Ngọc Hồi",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_ngoc_lac",
+      "name": "Huyện Ngọc Lặc",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_binh-huyen_nho_quan",
+      "name": "Huyện Nho Quan",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_nhu_thanh",
+      "name": "Huyện Như Thanh",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_nhu_xuan",
+      "name": "Huyện Như Xuân",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_nong_cong",
+      "name": "Huyện Nông Cống",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_nui_thanh",
+      "name": "Huyện Núi Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-huyen_phong_ien",
+      "name": "Huyện Phong Điền",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-huyen_phu_cu",
+      "name": "Huyện Phù Cừ",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-huyen_phu_my",
+      "name": "Huyện Phù Mỹ",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_phu_yen",
+      "name": "Huyện Phù Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-huyen_phu_loc",
+      "name": "Huyện Phú Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_phu_quoc",
+      "name": "Huyện Phú Quốc",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-huyen_phu_tan",
+      "name": "Huyện Phú Tân",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-huyen_phu_vang",
+      "name": "Huyện Phú Vang",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_phuoc_son",
+      "name": "Huyện Phước Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_quan_hoa",
+      "name": "Huyện Quan Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_quan_son",
+      "name": "Huyện Quan Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_quang_binh",
+      "name": "Huyện Quang Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_binh-huyen_quang_ninh",
+      "name": "Huyện Quảng Ninh",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_binh-huyen_quang_trach",
+      "name": "Huyện Quảng Trạch",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_quang_xuong",
+      "name": "Huyện Quảng Xương",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-huyen_quang_ien",
+      "name": "Huyện Quảng Ðiền",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_que_phong",
+      "name": "Huyện Quế Phong",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-hanoi-huyen_quoc_oai",
+      "name": "Huyện Quốc Oai",
+      "countryIso2": "VN",
+      "stateId": "VN-hanoi",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_quy_chau",
+      "name": "Huyện Quỳ Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_quy_hop",
+      "name": "Huyện Quỳ Hợp",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_quynh_luu",
+      "name": "Huyện Quỳnh Lưu",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_quynh_nhai",
+      "name": "Huyện Quỳnh Nhai",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_quynh_phu",
+      "name": "Huyện Quỳnh Phụ",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_sa_pa",
+      "name": "Huyện Sa Pa",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_sa_thay",
+      "name": "Huyện Sa Thầy",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_si_ma_cai",
+      "name": "Huyện Si Ma Cai",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_yen-huyen_song_hinh",
+      "name": "Huyện Sông Hinh",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_song_ma",
+      "name": "Huyện Sông Mã",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-huyen_son_duong",
+      "name": "Huyện Sơn Dương",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_son_ha",
+      "name": "Huyện Sơn Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_yen-huyen_son_hoa",
+      "name": "Huyện Sơn Hòa",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_son_tay",
+      "name": "Huyện Sơn Tây",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_son_tinh",
+      "name": "Huyện Sơn Tịnh",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_long-huyen_tam_binh",
+      "name": "Huyện Tam Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_long",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_phuc-huyen_tam_duong",
+      "name": "Huyện Tam Dương",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_phuc",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_tam_nong",
+      "name": "Huyện Tam Nông",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-lai_chau-huyen_tam_uong",
+      "name": "Huyện Tam Đường",
+      "countryIso2": "VN",
+      "stateId": "VN-lai_chau",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_phuc-huyen_tam_ao",
+      "name": "Huyện Tam Đảo",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_phuc",
+      "iata": null
+    },
+    {
+      "id": "VN-lai_chau-huyen_than_uyen",
+      "name": "Huyện Than Uyên",
+      "countryIso2": "VN",
+      "stateId": "VN-lai_chau",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-huyen_thanh_ba",
+      "name": "Huyện Thanh Ba",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_thanh_binh",
+      "name": "Huyện Thanh Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_thanh_chuong",
+      "name": "Huyện Thanh Chương",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_nam-huyen_thanh_liem",
+      "name": "Huyện Thanh Liêm",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-huyen_thanh_mien",
+      "name": "Huyện Thanh Miện",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_thieu_hoa",
+      "name": "Huyện Thiệu Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_thuan_chau",
+      "name": "Huyện Thuận Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_ninh-huyen_thuan_thanh",
+      "name": "Huyện Thuận Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_thai_thuy",
+      "name": "Huyện Thái Thụy",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_thap_muoi",
+      "name": "Huyện Tháp Mười",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_thong_nong",
+      "name": "Huyện Thông Nông",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_thuong_xuan",
+      "name": "Huyện Thường Xuân",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_thach_an",
+      "name": "Huyện Thạch An",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-huyen_thach_ha",
+      "name": "Huyện Thạch Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_thanh_hoa",
+      "name": "Huyện Thạnh Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-huyen_thanh_phu",
+      "name": "Huyện Thạnh Phú",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-huyen_thanh_tri",
+      "name": "Huyện Thạnh Trị",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_tho_xuan",
+      "name": "Huyện Thọ Xuân",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_nai-huyen_thong_nhat",
+      "name": "Huyện Thống Nhất",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-ca_mau-huyen_thoi_binh",
+      "name": "Huyện Thới Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-ca_mau",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_thu_thua",
+      "name": "Huyện Thủ Thừa",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_ninh-huyen_tien_du",
+      "name": "Huyện Tiên Du",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-huyen_tien_lu",
+      "name": "Huyện Tiên Lữ",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_tien_phuoc",
+      "name": "Huyện Tiên Phước",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_tien_yen",
+      "name": "Huyện Tiên Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_tien_hai",
+      "name": "Huyện Tiền Hải",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-tra_vinh-huyen_tieu_can",
+      "name": "Huyện Tiểu Cần",
+      "countryIso2": "VN",
+      "stateId": "VN-tra_vinh",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-huyen_tri_ton",
+      "name": "Huyện Tri Tôn",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_trieu_phong",
+      "name": "Huyện Triệu Phong",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_trieu_son",
+      "name": "Huyện Triệu Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_tra_bong",
+      "name": "Huyện Trà Bồng",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-tra_vinh-huyen_tra_cu",
+      "name": "Huyện Trà Cú",
+      "countryIso2": "VN",
+      "stateId": "VN-tra_vinh",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_tra_linh",
+      "name": "Huyện Trà Lĩnh",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_tra_my",
+      "name": "Huyện Trà My",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_long-huyen_tra_on",
+      "name": "Huyện Trà Ôn",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_long",
+      "iata": null
+    },
+    {
+      "id": "VN-cao_bang-huyen_trung_khanh",
+      "name": "Huyện Trùng Khánh",
+      "countryIso2": "VN",
+      "stateId": "VN-cao_bang",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-huyen_tram_tau",
+      "name": "Huyện Trạm Tấu",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_nai-huyen_trang_bom",
+      "name": "Huyện Trảng Bom",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-huyen_trang_bang",
+      "name": "Huyện Trảng Bàng",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-huyen_tran_yen",
+      "name": "Huyện Trấn Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_truc_ninh",
+      "name": "Huyện Trực Ninh",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-huyen_tuy_phong",
+      "name": "Huyện Tuy Phong",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-huyen_tuy_phuoc",
+      "name": "Huyện Tuy Phước",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_binh-huyen_tuyen_hoa",
+      "name": "Huyện Tuyên Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-ien_bien-huyen_tuan_giao",
+      "name": "Huyện Tuần Giáo",
+      "countryIso2": "VN",
+      "stateId": "VN-ien_bien",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-huyen_tanh_linh",
+      "name": "Huyện Tánh Linh",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-huyen_tan_chau",
+      "name": "Huyện Tân Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_tan_hiep",
+      "name": "Huyện Tân Hiệp",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_tan_hung",
+      "name": "Huyện Tân Hưng",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-huyen_tan_hong",
+      "name": "Huyện Tân Hồng",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-hoa_binh-huyen_tan_lac",
+      "name": "Huyện Tân Lạc",
+      "countryIso2": "VN",
+      "stateId": "VN-hoa_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_nai-huyen_tan_phu",
+      "name": "Huyện Tân Phú",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-huyen_tan_phuoc",
+      "name": "Huyện Tân Phước",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-huyen_tan_thanh",
+      "name": "Huyện Tân Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_tan_thanh",
+      "name": "Huyện Tân Thạnh",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_tan_tru",
+      "name": "Huyện Tân Trụ",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-huyen_tay_son",
+      "name": "Huyện Tây Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_tu_nghia",
+      "name": "Huyện Tư Nghĩa",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_tuong_duong",
+      "name": "Huyện Tương Dương",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-ien_bien-huyen_tua_chua",
+      "name": "Huyện Tủa Chùa",
+      "countryIso2": "VN",
+      "stateId": "VN-ien_bien",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_van_on",
+      "name": "Huyện Vân Đồn",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-huyen_van_ban",
+      "name": "Huyện Văn Bàn",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-huyen_van_chan",
+      "name": "Huyện Văn Chấn",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-huyen_van_yen",
+      "name": "Huyện Văn Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_nai-huyen_vinh_cuu",
+      "name": "Huyện Vĩnh Cửu",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_vinh_hung",
+      "name": "Huyện Vĩnh Hưng",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_vinh_linh",
+      "name": "Huyện Vĩnh Linh",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_vinh_loc",
+      "name": "Huyện Vĩnh Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-huyen_vinh_thuan",
+      "name": "Huyện Vĩnh Thuận",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-huyen_vinh_thanh",
+      "name": "Huyện Vĩnh Thạnh",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_vu_thu",
+      "name": "Huyện Vũ Thư",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_long-huyen_vung_liem",
+      "name": "Huyện Vũng Liêm",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_long",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-huyen_van_ninh",
+      "name": "Huyện Vạn Ninh",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_van_quan",
+      "name": "Huyện Vặn Quan",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_vi_xuyen",
+      "name": "Huyện Vị Xuyên",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_vu_ban",
+      "name": "Huyện Vụ Bản",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-huyen_xuyen_moc",
+      "name": "Huyện Xuyên Mộc",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_xin_man",
+      "name": "Huyện Xín Mần",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-huyen_yen_chau",
+      "name": "Huyện Yên Châu",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_binh-huyen_yen_khanh",
+      "name": "Huyện Yên Khánh",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_phuc-huyen_yen_lac",
+      "name": "Huyện Yên Lạc",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_phuc",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-huyen_yen_lap",
+      "name": "Huyện Yên Lập",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_yen_minh",
+      "name": "Huyện Yên Minh",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_binh-huyen_yen_mo",
+      "name": "Huyện Yên Mô",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_ninh-huyen_yen_phong",
+      "name": "Huyện Yên Phong",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-huyen_yen_son",
+      "name": "Huyện Yên Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_yen_thanh",
+      "name": "Huyện Yên Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_giang-huyen_yen_the",
+      "name": "Huyện Yên Thế",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_yen_inh",
+      "name": "Huyện Yên Định",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-huyen_an_thi",
+      "name": "Huyện Ân Thi",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-huyen_ong_hung",
+      "name": "Huyện Ðông Hưng",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-huyen_uc_tho",
+      "name": "Huyện Ðức Thọ",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-huyen_y_yen",
+      "name": "Huyện Ý Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-huyen_a_krong",
+      "name": "Huyện Đa Krông",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-ien_bien-huyen_ien_bien_ong",
+      "name": "Huyện Điện Biên Đông",
+      "countryIso2": "VN",
+      "stateId": "VN-ien_bien",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_ien_ban",
+      "name": "Huyện Điện Bàn",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-huyen_oan_hung",
+      "name": "Huyện Đoan Hùng",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-huyen_inh_lap",
+      "name": "Huyện Đình Lập",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-huyen_o_luong",
+      "name": "Huyện Đô Lương",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-huyen_ong_son",
+      "name": "Huyện Đông Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_ong_trieu",
+      "name": "Huyện Đông Triều",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-huyen_on_duong",
+      "name": "Huyện Đơn Dương",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-huyen_a_huoai",
+      "name": "Huyện Đạ Huoai",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-huyen_a_teh",
+      "name": "Huyện Đạ Tẻh",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-huyen_ai_loc",
+      "name": "Huyện Đại Lộc",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-huyen_at_o",
+      "name": "Huyện Đất Đỏ",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-ca_mau-huyen_am_doi",
+      "name": "Huyện Đầm Dơi",
+      "countryIso2": "VN",
+      "stateId": "VN-ca_mau",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-huyen_am_ha",
+      "name": "Huyện Đầm Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_ak_glei",
+      "name": "Huyện Đắk Glei",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_ak_ha",
+      "name": "Huyện Đắk Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-ak_nong-huyen_ak_r_lap",
+      "name": "Huyện Đắk R’Lấp",
+      "countryIso2": "VN",
+      "stateId": "VN-ak_nong",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-huyen_ak_to",
+      "name": "Huyện Đắk Tô",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_nai-huyen_inh_quan",
+      "name": "Huyện Định Quán",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_nai",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-huyen_ong_phu",
+      "name": "Huyện Đồng Phú",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-huyen_ong_van",
+      "name": "Huyện Đồng Văn",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-huyen_uc_co",
+      "name": "Huyện Đức Cơ",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_uc_hue",
+      "name": "Huyện Đức Huệ",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-huyen_uc_hoa",
+      "name": "Huyện Đức Hòa",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-huyen_uc_pho",
+      "name": "Huyện Đức Phổ",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-huyen_uc_trong",
+      "name": "Huyện Đức Trọng",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-thua_thien_hue-hue",
+      "name": "Huế",
+      "countryIso2": "VN",
+      "stateId": "VN-thua_thien_hue",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_giang-ha_giang",
+      "name": "Hà Giang",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-ha_tien",
+      "name": "Hà Tiên",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tinh-ha_tinh",
+      "name": "Hà Tĩnh",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tinh",
+      "iata": null
+    },
+    {
+      "id": "VN-hanoi-ha_ong",
+      "name": "Hà Đông",
+      "countryIso2": "VN",
+      "stateId": "VN-hanoi",
+      "iata": null
+    },
+    {
+      "id": "VN-hoa_binh-hoa_binh",
+      "name": "Hòa Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-hoa_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-hung_yen-hung_yen",
+      "name": "Hưng Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-hung_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-ha_long",
+      "name": "Hạ Long",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-hai_duong",
+      "name": "Hải Dương",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-hoi_an",
+      "name": "Hội An",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-kien_luong_town",
+      "name": "Kien Luong Town",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-kon_tum-kon_tum",
+      "name": "Kon Tum",
+      "countryIso2": "VN",
+      "stateId": "VN-kon_tum",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_binh-kwang_binh",
+      "name": "Kwang Binh",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-la_gi",
+      "name": "La Gi",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-lao_chai",
+      "name": "Lao Chải",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-long_xuyen",
+      "name": "Long Xuyên",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-an_giang-long_xuyen_city",
+      "name": "Long Xuyên City",
+      "countryIso2": "VN",
+      "stateId": "VN-an_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-lao_cai",
+      "name": "Lào Cai",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-lang_son-lang_son",
+      "name": "Lạng Sơn",
+      "countryIso2": "VN",
+      "stateId": "VN-lang_son",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-mong_cai",
+      "name": "Móng Cái",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-my_tho",
+      "name": "Mỹ Tho",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-nam_inh-nam_inh",
+      "name": "Nam Định",
+      "countryIso2": "VN",
+      "stateId": "VN-nam_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-nha_trang",
+      "name": "Nha Trang",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_binh-ninh_binh",
+      "name": "Ninh Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-ninh_thuan-phan_rang_thap_cham",
+      "name": "Phan Rang-Tháp Chàm",
+      "countryIso2": "VN",
+      "stateId": "VN-ninh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-phan_thiet",
+      "name": "Phan Thiết",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_tay-phu_ninh",
+      "name": "Phù Ninh",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_tay",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-phu_khuong",
+      "name": "Phú Khương",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-ha_nam-phu_ly",
+      "name": "Phủ Lý",
+      "countryIso2": "VN",
+      "stateId": "VN-ha_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-gia_lai-pleiku",
+      "name": "Pleiku",
+      "countryIso2": "VN",
+      "stateId": "VN-gia_lai",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_inh-qui_nhon",
+      "name": "Qui Nhon",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_inh",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ngai-quang_ngai",
+      "name": "Quảng Ngãi",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ngai",
+      "iata": null
+    },
+    {
+      "id": "VN-hanoi-quan_ba_inh",
+      "name": "Quận Ba Đình",
+      "countryIso2": "VN",
+      "stateId": "VN-hanoi",
+      "iata": null
+    },
+    {
+      "id": "VN-hanoi-quan_ha_ong",
+      "name": "Quận Hà Đông",
+      "countryIso2": "VN",
+      "stateId": "VN-hanoi",
+      "iata": null
+    },
+    {
+      "id": "VN-kien_giang-rach_gia",
+      "name": "Rạch Giá",
+      "countryIso2": "VN",
+      "stateId": "VN-kien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-sa_dec",
+      "name": "Sa Dec",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-sa_dec_city",
+      "name": "Sa Dec city",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-lao_cai-sa_pa",
+      "name": "Sa Pa",
+      "countryIso2": "VN",
+      "stateId": "VN-lao_cai",
+      "iata": null
+    },
+    {
+      "id": "VN-soc_trang-soc_trang",
+      "name": "Sóc Trăng",
+      "countryIso2": "VN",
+      "stateId": "VN-soc_trang",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_yen-song_cau",
+      "name": "Sông Cầu",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-son_la-son_la",
+      "name": "Sơn La",
+      "countryIso2": "VN",
+      "stateId": "VN-son_la",
+      "iata": null
+    },
+    {
+      "id": "VN-hanoi-son_tay",
+      "name": "Sơn Tây",
+      "countryIso2": "VN",
+      "stateId": "VN-hanoi",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_nam-tam_ky",
+      "name": "Tam Kỳ",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_nam",
+      "iata": null
+    },
+    {
+      "id": "VN-thanh_hoa-thanh_hoa",
+      "name": "Thanh Hóa",
+      "countryIso2": "VN",
+      "stateId": "VN-thanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-thanh_pho_cam_ranh",
+      "name": "Thành Phố Cam Ranh",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-thanh_pho_my_tho",
+      "name": "Thành Phố Mỹ Tho",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-thanh_pho_nha_trang",
+      "name": "Thành Phố Nha Trang",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_thuan-thanh_pho_phan_thiet",
+      "name": "Thành Phố Phan Thiết",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_thuan",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_ninh-thanh_pho_uong_bi",
+      "name": "Thành Phố Uông Bí",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-thanh_pho_viet_tri",
+      "name": "Thành Phố Việt Trì",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-thanh_pho_vung_tau",
+      "name": "Thành Phố Vũng Tàu",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_binh-thai_binh",
+      "name": "Thái Bình",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_binh",
+      "iata": null
+    },
+    {
+      "id": "VN-thai_nguyen-thai_nguyen",
+      "name": "Thái Nguyên",
+      "countryIso2": "VN",
+      "stateId": "VN-thai_nguyen",
+      "iata": null
+    },
+    {
+      "id": "VN-ong_thap-thi_tran_tan_thanh",
+      "name": "Thị Trấn Tân Thành",
+      "countryIso2": "VN",
+      "stateId": "VN-ong_thap",
+      "iata": null
+    },
+    {
+      "id": "VN-bac_kan-thi_xa_bac_kan",
+      "name": "Thị Xã Bắc Kạn",
+      "countryIso2": "VN",
+      "stateId": "VN-bac_kan",
+      "iata": null
+    },
+    {
+      "id": "VN-hai_duong-thi_xa_chi_linh",
+      "name": "Thị Xã Chí Linh",
+      "countryIso2": "VN",
+      "stateId": "VN-hai_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-tien_giang-thi_xa_go_cong",
+      "name": "Thị Xã Gò Công",
+      "countryIso2": "VN",
+      "stateId": "VN-tien_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-ien_bien-thi_xa_muong_lay",
+      "name": "Thị Xã Mưòng Lay",
+      "countryIso2": "VN",
+      "stateId": "VN-ien_bien",
+      "iata": null
+    },
+    {
+      "id": "VN-khanh_hoa-thi_xa_ninh_hoa",
+      "name": "Thị Xã Ninh Hòa",
+      "countryIso2": "VN",
+      "stateId": "VN-khanh_hoa",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-thi_xa_phu_my",
+      "name": "Thị Xã Phú Mỹ",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-thi_xa_phu_tho",
+      "name": "Thị xã Phú Thọ",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_phuoc-thi_xa_phuoc_long",
+      "name": "Thị Xã Phước Long",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_phuoc",
+      "iata": null
+    },
+    {
+      "id": "VN-binh_duong-thu_dau_mot",
+      "name": "Thủ Dầu Một",
+      "countryIso2": "VN",
+      "stateId": "VN-binh_duong",
+      "iata": null
+    },
+    {
+      "id": "VN-tra_vinh-tra_vinh",
+      "name": "Trà Vinh",
+      "countryIso2": "VN",
+      "stateId": "VN-tra_vinh",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_yen-tuy_hoa",
+      "name": "Tuy Hòa",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_yen",
+      "iata": null
+    },
+    {
+      "id": "VN-tuyen_quang-tuyen_quang",
+      "name": "Tuyên Quang",
+      "countryIso2": "VN",
+      "stateId": "VN-tuyen_quang",
+      "iata": null
+    },
+    {
+      "id": "VN-long_an-tan_an",
+      "name": "Tân An",
+      "countryIso2": "VN",
+      "stateId": "VN-long_an",
+      "iata": null
+    },
+    {
+      "id": "VN-tay_ninh-tay_ninh",
+      "name": "Tây Ninh",
+      "countryIso2": "VN",
+      "stateId": "VN-tay_ninh",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-vinh",
+      "name": "Vinh",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-phu_tho-viet_tri",
+      "name": "Việt Trì",
+      "countryIso2": "VN",
+      "stateId": "VN-phu_tho",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_long-vinh_long",
+      "name": "Vĩnh Long",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_long",
+      "iata": null
+    },
+    {
+      "id": "VN-vinh_phuc-vinh_yen",
+      "name": "Vĩnh Yên",
+      "countryIso2": "VN",
+      "stateId": "VN-vinh_phuc",
+      "iata": null
+    },
+    {
+      "id": "VN-ba_ria_vung_tau-vung_tau",
+      "name": "Vũng Tàu",
+      "countryIso2": "VN",
+      "stateId": "VN-ba_ria_vung_tau",
+      "iata": null
+    },
+    {
+      "id": "VN-hau_giang-vi_thanh",
+      "name": "Vị Thanh",
+      "countryIso2": "VN",
+      "stateId": "VN-hau_giang",
+      "iata": null
+    },
+    {
+      "id": "VN-yen_bai-yen_bai",
+      "name": "Yên Bái",
+      "countryIso2": "VN",
+      "stateId": "VN-yen_bai",
+      "iata": null
+    },
+    {
+      "id": "VN-nghe_an-yen_vinh",
+      "name": "Yên Vinh",
+      "countryIso2": "VN",
+      "stateId": "VN-nghe_an",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-a_lat",
+      "name": "Ðà Lạt",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-quang_tri-ong_ha",
+      "name": "Ðông Hà",
+      "countryIso2": "VN",
+      "stateId": "VN-quang_tri",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-am_rong",
+      "name": "Đam Rong",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-inh_van",
+      "name": "Đinh Văn",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-lam_ong-uc_trong",
+      "name": "Đưc Trọng",
+      "countryIso2": "VN",
+      "stateId": "VN-lam_ong",
+      "iata": null
+    },
+    {
+      "id": "VN-ben_tre-ap_tan_ngai",
+      "name": "Ấp Tân Ngãi",
+      "countryIso2": "VN",
+      "stateId": "VN-ben_tre",
+      "iata": null
+    }
+  ]
+}

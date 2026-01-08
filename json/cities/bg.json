@@ -1,0 +1,3528 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BG",
+  "cities": [
+    {
+      "id": "BG-burgas_province-aheloy",
+      "name": "Aheloy",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-ahtopol",
+      "name": "Ahtopol",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-aksakovo",
+      "name": "Aksakovo",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-alfatar",
+      "name": "Alfatar",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-anton",
+      "name": "Anton",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-antonovo",
+      "name": "Antonovo",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-apriltsi",
+      "name": "Apriltsi",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-ardino",
+      "name": "Ardino",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-asen",
+      "name": "Asen",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-asenovgrad",
+      "name": "Asenovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-asparuhovo",
+      "name": "Asparuhovo",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-aytos",
+      "name": "Aytos",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-balchik",
+      "name": "Balchik",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-balgarevo",
+      "name": "Balgarevo",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-banite",
+      "name": "Banite",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-bansko",
+      "name": "Bansko",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-bata",
+      "name": "Bata",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-batak",
+      "name": "Batak",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-batanovtsi",
+      "name": "Batanovtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-belene",
+      "name": "Belene",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-belitsa",
+      "name": "Belitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-belogradchik",
+      "name": "Belogradchik",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-beloslav",
+      "name": "Beloslav",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-belovo",
+      "name": "Belovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-berkovitsa",
+      "name": "Berkovitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-blagoevgrad",
+      "name": "Blagoevgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-boboshevo",
+      "name": "Boboshevo",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-bobov_dol",
+      "name": "Bobov Dol",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-bolyarovo",
+      "name": "Bolyarovo",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-borino",
+      "name": "Borino",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-borovan",
+      "name": "Borovan",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-borovo",
+      "name": "Borovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-botevgrad",
+      "name": "Botevgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-boychinovtsi",
+      "name": "Boychinovtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-boynitsa",
+      "name": "Boynitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-bozhurishte",
+      "name": "Bozhurishte",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-bratsigovo",
+      "name": "Bratsigovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-bregovo",
+      "name": "Bregovo",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-breznik",
+      "name": "Breznik",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-brezovo",
+      "name": "Brezovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-brusartsi",
+      "name": "Brusartsi",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_city_province-buhovo",
+      "name": "Buhovo",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_city_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-burgas",
+      "name": "Burgas",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-byala",
+      "name": "Byala",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-byala_cherkva",
+      "name": "Byala Cherkva",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-byala_slatina",
+      "name": "Byala Slatina",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-chavdar",
+      "name": "Chavdar",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-chelopech",
+      "name": "Chelopech",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-chepelare",
+      "name": "Chepelare",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-chernomorets",
+      "name": "Chernomorets",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-cherven_bryag",
+      "name": "Cherven Bryag",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-chiprovtsi",
+      "name": "Chiprovtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-chirpan",
+      "name": "Chirpan",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-chuprene",
+      "name": "Chuprene",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-dalgopol",
+      "name": "Dalgopol",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-debelets",
+      "name": "Debelets",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-devin",
+      "name": "Devin",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-devnya",
+      "name": "Devnya",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-dimitrovgrad",
+      "name": "Dimitrovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-dimovo",
+      "name": "Dimovo",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-dobrich",
+      "name": "Dobrich",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-dolna_banya",
+      "name": "Dolna Banya",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-dolna_mitropolia",
+      "name": "Dolna Mitropolia",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-dolni_chiflik",
+      "name": "Dolni Chiflik",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-dolni_dabnik",
+      "name": "Dolni Dabnik",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-dospat",
+      "name": "Dospat",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-dragoman",
+      "name": "Dragoman",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-drenovets",
+      "name": "Drenovets",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-dryanovo",
+      "name": "Dryanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-dulovo",
+      "name": "Dulovo",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-dunavtsi",
+      "name": "Dunavtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-dupnitsa",
+      "name": "Dupnitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-dve_mogili",
+      "name": "Dve Mogili",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-dzhebel",
+      "name": "Dzhebel",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-elena",
+      "name": "Elena",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-elhovo",
+      "name": "Elhovo",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-elin_pelin",
+      "name": "Elin Pelin",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-etropole",
+      "name": "Etropole",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-gabrovo",
+      "name": "Gabrovo",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-garmen",
+      "name": "Garmen",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-general_toshevo",
+      "name": "General Toshevo",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-glavinitsa",
+      "name": "Glavinitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-godech",
+      "name": "Godech",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-gorna_malina",
+      "name": "Gorna Malina",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-gorna_oryahovitsa",
+      "name": "Gorna Oryahovitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-gotse_delchev",
+      "name": "Gotse Delchev",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-gramada",
+      "name": "Gramada",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-gulyantsi",
+      "name": "Gulyantsi",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-gurkovo",
+      "name": "Gurkovo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-gyovren",
+      "name": "Gyovren",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-gulubovo",
+      "name": "Gŭlŭbovo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-hadzhidimovo",
+      "name": "Hadzhidimovo",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-harmanli",
+      "name": "Harmanli",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-haskovo",
+      "name": "Haskovo",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-hayredin",
+      "name": "Hayredin",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-hisarya",
+      "name": "Hisarya",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-ihtiman",
+      "name": "Ihtiman",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-iskar",
+      "name": "Iskar",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-isperih",
+      "name": "Isperih",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-ivanovo",
+      "name": "Ivanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-ivaylovgrad",
+      "name": "Ivaylovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-kalofer",
+      "name": "Kalofer",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-kaloyanovo",
+      "name": "Kaloyanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-kameno",
+      "name": "Kameno",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-kardzhali",
+      "name": "Kardzhali",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-karlovo",
+      "name": "Karlovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-karnobat",
+      "name": "Karnobat",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-kavarna",
+      "name": "Kavarna",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-kaynardzha",
+      "name": "Kaynardzha",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-kazanlak",
+      "name": "Kazanlak",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-kermen",
+      "name": "Kermen",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-kilifarevo",
+      "name": "Kilifarevo",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-kirkovo",
+      "name": "Kirkovo",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-kiten",
+      "name": "Kiten",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-kiten",
+      "name": "Kiten",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-klisura",
+      "name": "Klisura",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-knezha",
+      "name": "Knezha",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-kocherinovo",
+      "name": "Kocherinovo",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-kolarovo",
+      "name": "Kolarovo",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-koprivshtitsa",
+      "name": "Koprivshtitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-kostinbrod",
+      "name": "Kostinbrod",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-kotel",
+      "name": "Kotel",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-koynare",
+      "name": "Koynare",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-kozloduy",
+      "name": "Kozloduy",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-kresna",
+      "name": "Kresna",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-krichim",
+      "name": "Krichim",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-krivodol",
+      "name": "Krivodol",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-krumovgrad",
+      "name": "Krumovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-krushari",
+      "name": "Krushari",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-kubrat",
+      "name": "Kubrat",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-kula",
+      "name": "Kula",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-kyustendil",
+      "name": "Kyustendil",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-lakatnik",
+      "name": "Lakatnik",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-laki",
+      "name": "Laki",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-lesichovo",
+      "name": "Lesichovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-letnitsa",
+      "name": "Letnitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-levski",
+      "name": "Levski",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-lom",
+      "name": "Lom",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-lovech",
+      "name": "Lovech",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-loznitsa",
+      "name": "Loznitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-lukovit",
+      "name": "Lukovit",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-lyaskovets",
+      "name": "Lyaskovets",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-lyubimets",
+      "name": "Lyubimets",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-madan",
+      "name": "Madan",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-madzharovo",
+      "name": "Madzharovo",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-maglizh",
+      "name": "Maglizh",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-makresh",
+      "name": "Makresh",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-malko_tarnovo",
+      "name": "Malko Tarnovo",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-medkovets",
+      "name": "Medkovets",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-medovene",
+      "name": "Medovene",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-mezdra",
+      "name": "Mezdra",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-mineralni_bani",
+      "name": "Mineralni Bani",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-mirkovo",
+      "name": "Mirkovo",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-mizia",
+      "name": "Mizia",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-montana",
+      "name": "Montana",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-nedelino",
+      "name": "Nedelino",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-nesebar",
+      "name": "Nesebar",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-nevestino",
+      "name": "Nevestino",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-nikolaevo",
+      "name": "Nikolaevo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-nikopol",
+      "name": "Nikopol",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-nova_zagora",
+      "name": "Nova Zagora",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-novo_selo",
+      "name": "Novo Selo",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_aksakovo",
+      "name": "Obshtina Aksakovo",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_alfatar",
+      "name": "Obshtina Alfatar",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_anton",
+      "name": "Obshtina Anton",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-obshtina_antonovo",
+      "name": "Obshtina Antonovo",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-obshtina_ardino",
+      "name": "Obshtina Ardino",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_asenovgrad",
+      "name": "Obshtina Asenovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_avren",
+      "name": "Obshtina Avren",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_aytos",
+      "name": "Obshtina Aytos",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_balchik",
+      "name": "Obshtina Balchik",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_banite",
+      "name": "Obshtina Banite",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_bansko",
+      "name": "Obshtina Bansko",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_batak",
+      "name": "Obshtina Batak",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_belene",
+      "name": "Obshtina Belene",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_belitsa",
+      "name": "Obshtina Belitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_belogradchik",
+      "name": "Obshtina Belogradchik",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_beloslav",
+      "name": "Obshtina Beloslav",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_belovo",
+      "name": "Obshtina Belovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_blagoevgrad",
+      "name": "Obshtina Blagoevgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_boboshevo",
+      "name": "Obshtina Boboshevo",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_bobov_dol",
+      "name": "Obshtina Bobov Dol",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-obshtina_bolyarovo",
+      "name": "Obshtina Bolyarovo",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_borino",
+      "name": "Obshtina Borino",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_borovan",
+      "name": "Obshtina Borovan",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_borovo",
+      "name": "Obshtina Borovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_botevgrad",
+      "name": "Obshtina Botevgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_boychinovtsi",
+      "name": "Obshtina Boychinovtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_boynitsa",
+      "name": "Obshtina Boynitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_bozhurishte",
+      "name": "Obshtina Bozhurishte",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_bratsigovo",
+      "name": "Obshtina Bratsigovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_bratya_daskalovi",
+      "name": "Obshtina Bratya Daskalovi",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_burgas",
+      "name": "Obshtina Burgas",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_byala",
+      "name": "Obshtina Byala",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_byala",
+      "name": "Obshtina Byala",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_chavdar",
+      "name": "Obshtina Chavdar",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_chelopech",
+      "name": "Obshtina Chelopech",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_chepelare",
+      "name": "Obshtina Chepelare",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-obshtina_chernoochene",
+      "name": "Obshtina Chernoochene",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_cherven_bryag",
+      "name": "Obshtina Cherven Bryag",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_chiprovtsi",
+      "name": "Obshtina Chiprovtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_chirpan",
+      "name": "Obshtina Chirpan",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_dalgopol",
+      "name": "Obshtina Dalgopol",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_devin",
+      "name": "Obshtina Devin",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_devnya",
+      "name": "Obshtina Devnya",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_dimitrovgrad",
+      "name": "Obshtina Dimitrovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_dimovo",
+      "name": "Obshtina Dimovo",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_dobrich",
+      "name": "Obshtina Dobrich",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_dobrich_selska",
+      "name": "Obshtina Dobrich-Selska",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_dolna_banya",
+      "name": "Obshtina Dolna Banya",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_dolna_mitropolia",
+      "name": "Obshtina Dolna Mitropolia",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_dolni_chiflik",
+      "name": "Obshtina Dolni Chiflik",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_dolni_dabnik",
+      "name": "Obshtina Dolni Dabnik",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_dospat",
+      "name": "Obshtina Dospat",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_dragoman",
+      "name": "Obshtina Dragoman",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-obshtina_dryanovo",
+      "name": "Obshtina Dryanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_dulovo",
+      "name": "Obshtina Dulovo",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_dupnitsa",
+      "name": "Obshtina Dupnitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_dve_mogili",
+      "name": "Obshtina Dve Mogili",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-obshtina_dzhebel",
+      "name": "Obshtina Dzhebel",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_elena",
+      "name": "Obshtina Elena",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-obshtina_elhovo",
+      "name": "Obshtina Elhovo",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_elin_pelin",
+      "name": "Obshtina Elin Pelin",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_etropole",
+      "name": "Obshtina Etropole",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-obshtina_gabrovo",
+      "name": "Obshtina Gabrovo",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_galabovo",
+      "name": "Obshtina Galabovo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_garmen",
+      "name": "Obshtina Garmen",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_general_toshevo",
+      "name": "Obshtina General Toshevo",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_georgi_damyanovo",
+      "name": "Obshtina Georgi Damyanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_glavinitsa",
+      "name": "Obshtina Glavinitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_gorna_malina",
+      "name": "Obshtina Gorna Malina",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_gorna_oryahovitsa",
+      "name": "Obshtina Gorna Oryahovitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_gotse_delchev",
+      "name": "Obshtina Gotse Delchev",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_gramada",
+      "name": "Obshtina Gramada",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_gulyantsi",
+      "name": "Obshtina Gulyantsi",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_gurkovo",
+      "name": "Obshtina Gurkovo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_harmanli",
+      "name": "Obshtina Harmanli",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_haskovo",
+      "name": "Obshtina Haskovo",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_hayredin",
+      "name": "Obshtina Hayredin",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_hisarya",
+      "name": "Obshtina Hisarya",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_iskar",
+      "name": "Obshtina Iskar",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_isperih",
+      "name": "Obshtina Isperih",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_ivanovo",
+      "name": "Obshtina Ivanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_ivaylovgrad",
+      "name": "Obshtina Ivaylovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_kaloyanovo",
+      "name": "Obshtina Kaloyanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_kameno",
+      "name": "Obshtina Kameno",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-obshtina_kardzhali",
+      "name": "Obshtina Kardzhali",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_karlovo",
+      "name": "Obshtina Karlovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_karnobat",
+      "name": "Obshtina Karnobat",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_kavarna",
+      "name": "Obshtina Kavarna",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_kaynardzha",
+      "name": "Obshtina Kaynardzha",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_kazanluk",
+      "name": "Obshtina Kazanlŭk",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-obshtina_kirkovo",
+      "name": "Obshtina Kirkovo",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_knezha",
+      "name": "Obshtina Knezha",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_kocherinovo",
+      "name": "Obshtina Kocherinovo",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_koprivshtitsa",
+      "name": "Obshtina Koprivshtitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_kostenets",
+      "name": "Obshtina Kostenets",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_kostinbrod",
+      "name": "Obshtina Kostinbrod",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-obshtina_kotel",
+      "name": "Obshtina Kotel",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-obshtina_kovachevtsi",
+      "name": "Obshtina Kovachevtsi",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_kozloduy",
+      "name": "Obshtina Kozloduy",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_kresna",
+      "name": "Obshtina Kresna",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_krichim",
+      "name": "Obshtina Krichim",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_krivodol",
+      "name": "Obshtina Krivodol",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_krushari",
+      "name": "Obshtina Krushari",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_kubrat",
+      "name": "Obshtina Kubrat",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_kuklen",
+      "name": "Obshtina Kuklen",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_kula",
+      "name": "Obshtina Kula",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_kyustendil",
+      "name": "Obshtina Kyustendil",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_laki",
+      "name": "Obshtina Laki",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_lesichovo",
+      "name": "Obshtina Lesichovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_levski",
+      "name": "Obshtina Levski",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_lom",
+      "name": "Obshtina Lom",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-obshtina_lovech",
+      "name": "Obshtina Lovech",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_loznitsa",
+      "name": "Obshtina Loznitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_lyaskovets",
+      "name": "Obshtina Lyaskovets",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_madan",
+      "name": "Obshtina Madan",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_madzharovo",
+      "name": "Obshtina Madzharovo",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_maglizh",
+      "name": "Obshtina Maglizh",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_malko_tarnovo",
+      "name": "Obshtina Malko Tarnovo",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_maritsa",
+      "name": "Obshtina Maritsa",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_mezdra",
+      "name": "Obshtina Mezdra",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_mineralni_bani",
+      "name": "Obshtina Mineralni Bani",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_mirkovo",
+      "name": "Obshtina Mirkovo",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_mizia",
+      "name": "Obshtina Mizia",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kardzhali_province-obshtina_momchilgrad",
+      "name": "Obshtina Momchilgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-kardzhali_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_montana",
+      "name": "Obshtina Montana",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_nedelino",
+      "name": "Obshtina Nedelino",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_nesebar",
+      "name": "Obshtina Nesebar",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_nevestino",
+      "name": "Obshtina Nevestino",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_nikolaevo",
+      "name": "Obshtina Nikolaevo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_nikopol",
+      "name": "Obshtina Nikopol",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-obshtina_nova_zagora",
+      "name": "Obshtina Nova Zagora",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-obshtina_omurtag",
+      "name": "Obshtina Omurtag",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-obshtina_opaka",
+      "name": "Obshtina Opaka",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_opan",
+      "name": "Obshtina Opan",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_oryahovo",
+      "name": "Obshtina Oryahovo",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_panagyurishte",
+      "name": "Obshtina Panagyurishte",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_parvomay",
+      "name": "Obshtina Parvomay",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_pavel_banya",
+      "name": "Obshtina Pavel Banya",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_pavlikeni",
+      "name": "Obshtina Pavlikeni",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_pazardzhik",
+      "name": "Obshtina Pazardzhik",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-obshtina_pernik",
+      "name": "Obshtina Pernik",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_perushtitsa",
+      "name": "Obshtina Perushtitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_peshtera",
+      "name": "Obshtina Peshtera",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_petrich",
+      "name": "Obshtina Petrich",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_pirdop",
+      "name": "Obshtina Pirdop",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_pleven",
+      "name": "Obshtina Pleven",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_plovdiv",
+      "name": "Obshtina Plovdiv",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_polski_trambesh",
+      "name": "Obshtina Polski Trambesh",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_pomorie",
+      "name": "Obshtina Pomorie",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-obshtina_popovo",
+      "name": "Obshtina Popovo",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-obshtina_pordim",
+      "name": "Obshtina Pordim",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_pravets",
+      "name": "Obshtina Pravets",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_primorsko",
+      "name": "Obshtina Primorsko",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_provadia",
+      "name": "Obshtina Provadia",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_radnevo",
+      "name": "Obshtina Radnevo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-obshtina_radomir",
+      "name": "Obshtina Radomir",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_rakitovo",
+      "name": "Obshtina Rakitovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_rakovski",
+      "name": "Obshtina Rakovski",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_razgrad",
+      "name": "Obshtina Razgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_razlog",
+      "name": "Obshtina Razlog",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_rila",
+      "name": "Obshtina Rila",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_rodopi",
+      "name": "Obshtina Rodopi",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_roman",
+      "name": "Obshtina Roman",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_rudozem",
+      "name": "Obshtina Rudozem",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_ruse",
+      "name": "Obshtina Ruse",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_ruzhintsi",
+      "name": "Obshtina Ruzhintsi",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_sadovo",
+      "name": "Obshtina Sadovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_saedinenie",
+      "name": "Obshtina Saedinenie",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_samokov",
+      "name": "Obshtina Samokov",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_samuil",
+      "name": "Obshtina Samuil",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_sandanski",
+      "name": "Obshtina Sandanski",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_sapareva_banya",
+      "name": "Obshtina Sapareva Banya",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_satovcha",
+      "name": "Obshtina Satovcha",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_septemvri",
+      "name": "Obshtina Septemvri",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-obshtina_sevlievo",
+      "name": "Obshtina Sevlievo",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_shabla",
+      "name": "Obshtina Shabla",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_silistra",
+      "name": "Obshtina Silistra",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_simitli",
+      "name": "Obshtina Simitli",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_sitovo",
+      "name": "Obshtina Sitovo",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-obshtina_sliven",
+      "name": "Obshtina Sliven",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_slivnitsa",
+      "name": "Obshtina Slivnitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_slivo_pole",
+      "name": "Obshtina Slivo Pole",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_smolyan",
+      "name": "Obshtina Smolyan",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_sopot",
+      "name": "Obshtina Sopot",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_sozopol",
+      "name": "Obshtina Sozopol",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-obshtina_stamboliyski",
+      "name": "Obshtina Stamboliyski",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_stambolovo",
+      "name": "Obshtina Stambolovo",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-obshtina_stara_zagora",
+      "name": "Obshtina Stara Zagora",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-obshtina_straldzha",
+      "name": "Obshtina Straldzha",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_strazhitsa",
+      "name": "Obshtina Strazhitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_strelcha",
+      "name": "Obshtina Strelcha",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_strumyani",
+      "name": "Obshtina Strumyani",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_suhindol",
+      "name": "Obshtina Suhindol",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obshtina_sungurlare",
+      "name": "Obshtina Sungurlare",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_suvorovo",
+      "name": "Obshtina Suvorovo",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_svilengrad",
+      "name": "Obshtina Svilengrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_svishtov",
+      "name": "Obshtina Svishtov",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_svoge",
+      "name": "Obshtina Svoge",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-obshtina_targovishte",
+      "name": "Obshtina Targovishte",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-obshtina_tervel",
+      "name": "Obshtina Tervel",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-obshtina_teteven",
+      "name": "Obshtina Teteven",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-obshtina_topolovgrad",
+      "name": "Obshtina Topolovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-obshtina_treklyano",
+      "name": "Obshtina Treklyano",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-obshtina_tryavna",
+      "name": "Obshtina Tryavna",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_tsar_kaloyan",
+      "name": "Obshtina Tsar Kaloyan",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_tsenovo",
+      "name": "Obshtina Tsenovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-obshtina_tundzha",
+      "name": "Obshtina Tundzha",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-obshtina_tutrakan",
+      "name": "Obshtina Tutrakan",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-obshtina_tvarditsa",
+      "name": "Obshtina Tvarditsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-obshtina_ugarchin",
+      "name": "Obshtina Ugarchin",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_valchedram",
+      "name": "Obshtina Valchedram",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_valchidol",
+      "name": "Obshtina Valchidol",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_varna",
+      "name": "Obshtina Varna",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_varshets",
+      "name": "Obshtina Varshets",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_veliko_turnovo",
+      "name": "Obshtina Veliko Tŭrnovo",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-obshtina_velingrad",
+      "name": "Obshtina Velingrad",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-obshtina_vetovo",
+      "name": "Obshtina Vetovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-obshtina_vetrino",
+      "name": "Obshtina Vetrino",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-obshtina_vidin",
+      "name": "Obshtina Vidin",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-obshtina_vratsa",
+      "name": "Obshtina Vratsa",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-obshtina_yakimovo",
+      "name": "Obshtina Yakimovo",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-obshtina_yakoruda",
+      "name": "Obshtina Yakoruda",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-obshtina_yambol",
+      "name": "Obshtina Yambol",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-obshtina_zavet",
+      "name": "Obshtina Zavet",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-obshtina_zemen",
+      "name": "Obshtina Zemen",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-obshtina_zlataritsa",
+      "name": "Obshtina Zlataritsa",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-obshtina_zlatitsa",
+      "name": "Obshtina Zlatitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-obshtina_zlatograd",
+      "name": "Obshtina Zlatograd",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-obzor",
+      "name": "Obzor",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-omurtag",
+      "name": "Omurtag",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-opaka",
+      "name": "Opaka",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-oryahovo",
+      "name": "Oryahovo",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-panagyurishte",
+      "name": "Panagyurishte",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-parvomay",
+      "name": "Parvomay",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-parvomaytsi",
+      "name": "Parvomaytsi",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-pavel_banya",
+      "name": "Pavel Banya",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-pavlikeni",
+      "name": "Pavlikeni",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-pazardzhik",
+      "name": "Pazardzhik",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-pernik",
+      "name": "Pernik",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-perushtitsa",
+      "name": "Perushtitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-peshtera",
+      "name": "Peshtera",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-petrich",
+      "name": "Petrich",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-pirdop",
+      "name": "Pirdop",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-pleven",
+      "name": "Pleven",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-plovdiv",
+      "name": "Plovdiv",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-polski_trambesh",
+      "name": "Polski Trambesh",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-pomorie",
+      "name": "Pomorie",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-popovo",
+      "name": "Popovo",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-pordim",
+      "name": "Pordim",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-pravets",
+      "name": "Pravets",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-primorsko",
+      "name": "Primorsko",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-provadia",
+      "name": "Provadia",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-radnevo",
+      "name": "Radnevo",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-radomir",
+      "name": "Radomir",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-rakitovo",
+      "name": "Rakitovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-rakovski",
+      "name": "Rakovski",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-ravda",
+      "name": "Ravda",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-razgrad",
+      "name": "Razgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-razlog",
+      "name": "Razlog",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-rila",
+      "name": "Rila",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-roman",
+      "name": "Roman",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-rudozem",
+      "name": "Rudozem",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-ruen",
+      "name": "Ruen",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-ruse",
+      "name": "Ruse",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-ruzhintsi",
+      "name": "Ruzhintsi",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-sadovo",
+      "name": "Sadovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-saedinenie",
+      "name": "Saedinenie",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-samokov",
+      "name": "Samokov",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-samuil",
+      "name": "Samuil",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-sandanski",
+      "name": "Sandanski",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-kyustendil_province-sapareva_banya",
+      "name": "Sapareva Banya",
+      "countryIso2": "BG",
+      "stateId": "BG-kyustendil_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-sarafovo",
+      "name": "Sarafovo",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-sarnitsa",
+      "name": "Sarnitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-sarnitsa_obshtina",
+      "name": "Sarnitsa Obshtina",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-satovcha",
+      "name": "Satovcha",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-senovo",
+      "name": "Senovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-septemvri",
+      "name": "Septemvri",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-sevlievo",
+      "name": "Sevlievo",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-shabla",
+      "name": "Shabla",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-shipka",
+      "name": "Shipka",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-silistra",
+      "name": "Silistra",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-simeonovgrad",
+      "name": "Simeonovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-simitli",
+      "name": "Simitli",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-sitovo",
+      "name": "Sitovo",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pleven_province-slavyanovo",
+      "name": "Slavyanovo",
+      "countryIso2": "BG",
+      "stateId": "BG-pleven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-sliven",
+      "name": "Sliven",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-slivnitsa",
+      "name": "Slivnitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-slivo_pole",
+      "name": "Slivo Pole",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-smolyan",
+      "name": "Smolyan",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_city_province-sofia",
+      "name": "Sofia",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_city_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-sozopol",
+      "name": "Sozopol",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-sredets",
+      "name": "Sredets",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-stamboliyski",
+      "name": "Stamboliyski",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-stara_kresna",
+      "name": "Stara Kresna",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-stara_zagora_province-stara_zagora",
+      "name": "Stara Zagora",
+      "countryIso2": "BG",
+      "stateId": "BG-stara_zagora_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_city_province-stolichna_obshtina",
+      "name": "Stolichna Obshtina",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_city_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-straldzha",
+      "name": "Straldzha",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-strazhitsa",
+      "name": "Strazhitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-strelcha",
+      "name": "Strelcha",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-strumyani",
+      "name": "Strumyani",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-suhindol",
+      "name": "Suhindol",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-sungurlare",
+      "name": "Sungurlare",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-suvorovo",
+      "name": "Suvorovo",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-sveti_vlas",
+      "name": "Sveti Vlas",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-svilengrad",
+      "name": "Svilengrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-svishtov",
+      "name": "Svishtov",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-svoge",
+      "name": "Svoge",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-targovishte_province-targovishte",
+      "name": "Targovishte",
+      "countryIso2": "BG",
+      "stateId": "BG-targovishte_province",
+      "iata": null
+    },
+    {
+      "id": "BG-dobrich_province-tervel",
+      "name": "Tervel",
+      "countryIso2": "BG",
+      "stateId": "BG-dobrich_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-teteven",
+      "name": "Teteven",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-haskovo_province-topolovgrad",
+      "name": "Topolovgrad",
+      "countryIso2": "BG",
+      "stateId": "BG-haskovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-plovdiv_province-topolovo",
+      "name": "Topolovo",
+      "countryIso2": "BG",
+      "stateId": "BG-plovdiv_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-tran",
+      "name": "Tran",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-troyan",
+      "name": "Troyan",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-gabrovo_province-tryavna",
+      "name": "Tryavna",
+      "countryIso2": "BG",
+      "stateId": "BG-gabrovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-tsar_kaloyan",
+      "name": "Tsar Kaloyan",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-burgas_province-tsarevo",
+      "name": "Tsarevo",
+      "countryIso2": "BG",
+      "stateId": "BG-burgas_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-tsenovo",
+      "name": "Tsenovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-silistra_province-tutrakan",
+      "name": "Tutrakan",
+      "countryIso2": "BG",
+      "stateId": "BG-silistra_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sliven_province-tvarditsa",
+      "name": "Tvarditsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sliven_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-ugarchin",
+      "name": "Ugarchin",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-valchedram",
+      "name": "Valchedram",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-valchidol",
+      "name": "Valchidol",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-varna",
+      "name": "Varna",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-varshets",
+      "name": "Varshets",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-veliko_turnovo",
+      "name": "Veliko Tŭrnovo",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pazardzhik_province-velingrad",
+      "name": "Velingrad",
+      "countryIso2": "BG",
+      "stateId": "BG-pazardzhik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-ruse_province-vetovo",
+      "name": "Vetovo",
+      "countryIso2": "BG",
+      "stateId": "BG-ruse_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-vetrino",
+      "name": "Vetrino",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vidin_province-vidin",
+      "name": "Vidin",
+      "countryIso2": "BG",
+      "stateId": "BG-vidin_province",
+      "iata": null
+    },
+    {
+      "id": "BG-vratsa_province-vratsa",
+      "name": "Vratsa",
+      "countryIso2": "BG",
+      "stateId": "BG-vratsa_province",
+      "iata": null
+    },
+    {
+      "id": "BG-lovech_province-yablanitsa",
+      "name": "Yablanitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-lovech_province",
+      "iata": null
+    },
+    {
+      "id": "BG-montana_province-yakimovo",
+      "name": "Yakimovo",
+      "countryIso2": "BG",
+      "stateId": "BG-montana_province",
+      "iata": null
+    },
+    {
+      "id": "BG-blagoevgrad_province-yakoruda",
+      "name": "Yakoruda",
+      "countryIso2": "BG",
+      "stateId": "BG-blagoevgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-yambol_province-yambol",
+      "name": "Yambol",
+      "countryIso2": "BG",
+      "stateId": "BG-yambol_province",
+      "iata": null
+    },
+    {
+      "id": "BG-razgrad_province-zavet",
+      "name": "Zavet",
+      "countryIso2": "BG",
+      "stateId": "BG-razgrad_province",
+      "iata": null
+    },
+    {
+      "id": "BG-pernik_province-zemen",
+      "name": "Zemen",
+      "countryIso2": "BG",
+      "stateId": "BG-pernik_province",
+      "iata": null
+    },
+    {
+      "id": "BG-veliko_tarnovo_province-zlataritsa",
+      "name": "Zlataritsa",
+      "countryIso2": "BG",
+      "stateId": "BG-veliko_tarnovo_province",
+      "iata": null
+    },
+    {
+      "id": "BG-sofia_province-zlatitsa",
+      "name": "Zlatitsa",
+      "countryIso2": "BG",
+      "stateId": "BG-sofia_province",
+      "iata": null
+    },
+    {
+      "id": "BG-varna_province-zlatni_pyasatsi",
+      "name": "Zlatni Pyasatsi",
+      "countryIso2": "BG",
+      "stateId": "BG-varna_province",
+      "iata": null
+    },
+    {
+      "id": "BG-smolyan_province-zlatograd",
+      "name": "Zlatograd",
+      "countryIso2": "BG",
+      "stateId": "BG-smolyan_province",
+      "iata": null
+    }
+  ]
+}

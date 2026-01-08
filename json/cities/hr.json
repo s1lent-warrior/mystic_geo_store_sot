@@ -1,0 +1,4655 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "HR",
+  "cities": [
+    {
+      "id": "HR-vukovar_syrmia_county-andrijasevci",
+      "name": "Andrijaševci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-antunovac",
+      "name": "Antunovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-babina_greda",
+      "name": "Babina Greda",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-bakar",
+      "name": "Bakar",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-bale",
+      "name": "Bale",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-bale_valle",
+      "name": "Bale-Valle",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-banjol",
+      "name": "Banjol",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-batrina",
+      "name": "Batrina",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-baska",
+      "name": "Baška",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-baska_voda",
+      "name": "Baška Voda",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-bedekovcina",
+      "name": "Bedekovčina",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-beli_manastir",
+      "name": "Beli Manastir",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-belica",
+      "name": "Belica",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-belisce",
+      "name": "Belišće",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-benkovac",
+      "name": "Benkovac",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-beretinec",
+      "name": "Beretinec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-bestovje",
+      "name": "Bestovje",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-bibinje",
+      "name": "Bibinje",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-bijelo_brdo",
+      "name": "Bijelo Brdo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-bilje",
+      "name": "Bilje",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-biograd_na_moru",
+      "name": "Biograd na Moru",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-bistra",
+      "name": "Bistra",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-bistrinci",
+      "name": "Bistrinci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-bizovac",
+      "name": "Bizovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-bjelovar",
+      "name": "Bjelovar",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-bobota",
+      "name": "Bobota",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-bogdanovci",
+      "name": "Bogdanovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-bol",
+      "name": "Bol",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-borovo",
+      "name": "Borovo",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-borovo_selo",
+      "name": "Borovo Selo",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-bosnjaci",
+      "name": "Bošnjaci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-brckovljani",
+      "name": "Brckovljani",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-brdovec",
+      "name": "Brdovec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-bregana",
+      "name": "Bregana",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-brela",
+      "name": "Brela",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-brestovac",
+      "name": "Brestovac",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-breznica",
+      "name": "Breznica",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-breznicki_hum",
+      "name": "Breznički Hum",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-brezovac",
+      "name": "Brezovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-brezovica",
+      "name": "Brezovica",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-bribir",
+      "name": "Bribir",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-brijest",
+      "name": "Brijest",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-brinje",
+      "name": "Brinje",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-brnaze",
+      "name": "Brnaze",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-brodarica",
+      "name": "Brodarica",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-brodski_varos",
+      "name": "Brodski Varoš",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-brtonigla",
+      "name": "Brtonigla",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-brtonigla_verteneglio",
+      "name": "Brtonigla-Verteneglio",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-brsadin",
+      "name": "Bršadin",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-budasevo",
+      "name": "Budaševo",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-budinscina",
+      "name": "Budinščina",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-budrovci",
+      "name": "Budrovci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-buje",
+      "name": "Buje",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-buje_buie",
+      "name": "Buje-Buie",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-bukovlje",
+      "name": "Bukovlje",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-buzdohanj",
+      "name": "Buzdohanj",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-buzet",
+      "name": "Buzet",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-cavtat",
+      "name": "Cavtat",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-centar",
+      "name": "Centar",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-ceric",
+      "name": "Cerić",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-cerna",
+      "name": "Cerna",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-cernik",
+      "name": "Cernik",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-cernik",
+      "name": "Cernik",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-cestica",
+      "name": "Cestica",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-cres",
+      "name": "Cres",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-crikvenica",
+      "name": "Crikvenica",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-crnac",
+      "name": "Crnac",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-dalj",
+      "name": "Dalj",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-darda",
+      "name": "Darda",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-daruvar",
+      "name": "Daruvar",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-davor",
+      "name": "Davor",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-dekanovec",
+      "name": "Dekanovec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-delnice",
+      "name": "Delnice",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-dezanovac",
+      "name": "Dežanovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-dicmo",
+      "name": "Dicmo",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-domasinec",
+      "name": "Domašinec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-donja_bistra",
+      "name": "Donja Bistra",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-donja_lomnica",
+      "name": "Donja Lomnica",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-donja_zdencina",
+      "name": "Donja Zdenčina",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-donje_ladanje",
+      "name": "Donje Ladanje",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-donji_andrijevci",
+      "name": "Donji Andrijevci",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-donji_miholjac",
+      "name": "Donji Miholjac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-donji_stupnik",
+      "name": "Donji Stupnik",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-donji_vinjani",
+      "name": "Donji Vinjani",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-draz",
+      "name": "Draž",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-drazice",
+      "name": "Dražice",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-drenova",
+      "name": "Drenova",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-drenovci",
+      "name": "Drenovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-drnis",
+      "name": "Drniš",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-drnje",
+      "name": "Drnje",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-dubrava",
+      "name": "Dubrava",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-dubrovacko_primorje",
+      "name": "Dubrovačko primorje",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-dugi_rat_opcina",
+      "name": "Dugi Rat Općina",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-dugopolje",
+      "name": "Dugopolje",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-duce",
+      "name": "Duće",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-dvor",
+      "name": "Dvor",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-erdut",
+      "name": "Erdut",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-ernestinovo",
+      "name": "Ernestinovo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-farkasevac",
+      "name": "Farkaševac",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-fazana",
+      "name": "Fažana",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-fazana_fasana",
+      "name": "Fažana-Fasana",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-ferdinandovac",
+      "name": "Ferdinandovac",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-fericanci",
+      "name": "Feričanci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-funtana",
+      "name": "Funtana",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-funtana_fontane",
+      "name": "Funtana-Fontane",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-fuzine",
+      "name": "Fužine",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-gala",
+      "name": "Gala",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-galizana",
+      "name": "Galižana",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-galovac",
+      "name": "Galovac",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-garesnica",
+      "name": "Garešnica",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-garcin",
+      "name": "Garčin",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-glina",
+      "name": "Glina",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-gola",
+      "name": "Gola",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-gorican",
+      "name": "Goričan",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-gorjani",
+      "name": "Gorjani",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-gornja_bistra",
+      "name": "Gornja Bistra",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-gornja_rijeka",
+      "name": "Gornja Rijeka",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-gornje_vratno",
+      "name": "Gornje Vratno",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-gornji_bogicevci",
+      "name": "Gornji Bogićevci",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-gornji_karin",
+      "name": "Gornji Karin",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-gornji_kneginec",
+      "name": "Gornji Kneginec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-gospic",
+      "name": "Gospić",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grabovci",
+      "name": "Grabovci",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-grad_beli_manastir",
+      "name": "Grad Beli Manastir",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-grad_biograd_na_moru",
+      "name": "Grad Biograd na Moru",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-grad_bjelovar",
+      "name": "Grad Bjelovar",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-grad_buzet",
+      "name": "Grad Buzet",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_crikvenica",
+      "name": "Grad Crikvenica",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-grad_daruvar",
+      "name": "Grad Daruvar",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_delnice",
+      "name": "Grad Delnice",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-grad_donja_stubica",
+      "name": "Grad Donja Stubica",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-grad_donji_miholjac",
+      "name": "Grad Donji Miholjac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-grad_drnis",
+      "name": "Grad Drniš",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-grad_dubrovnik",
+      "name": "Grad Dubrovnik",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_dugo_selo",
+      "name": "Grad Dugo Selo",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-grad_garesnica",
+      "name": "Grad Garešnica",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-grad_glina",
+      "name": "Grad Glina",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-grad_grubisno_polje",
+      "name": "Grad Grubišno Polje",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-grad_hrvatska_kostajnica",
+      "name": "Grad Hrvatska Kostajnica",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_hvar",
+      "name": "Grad Hvar",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_imotski",
+      "name": "Grad Imotski",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-grad_ivanec",
+      "name": "Grad Ivanec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_jastrebarsko",
+      "name": "Grad Jastrebarsko",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-grad_klanjec",
+      "name": "Grad Klanjec",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-grad_koprivnica",
+      "name": "Grad Koprivnica",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-grad_korcula",
+      "name": "Grad Korčula",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-grad_krapina",
+      "name": "Grad Krapina",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-grad_krizevci",
+      "name": "Grad Križevci",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_krk",
+      "name": "Grad Krk",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-grad_kutina",
+      "name": "Grad Kutina",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-grad_labin",
+      "name": "Grad Labin",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-grad_ludbreg",
+      "name": "Grad Ludbreg",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_makarska",
+      "name": "Grad Makarska",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-grad_nasice",
+      "name": "Grad Našice",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-grad_nova_gradiska",
+      "name": "Grad Nova Gradiška",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-grad_novi_marof",
+      "name": "Grad Novi Marof",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-grad_novska",
+      "name": "Grad Novska",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_omis",
+      "name": "Grad Omiš",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_opatija",
+      "name": "Grad Opatija",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-grad_orahovica",
+      "name": "Grad Orahovica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-grad_osijek",
+      "name": "Grad Osijek",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-grad_pakrac",
+      "name": "Grad Pakrac",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-grad_pazin",
+      "name": "Grad Pazin",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-grad_petrinja",
+      "name": "Grad Petrinja",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-grad_ploce",
+      "name": "Grad Ploče",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-grad_pozega",
+      "name": "Grad Požega",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_rijeka",
+      "name": "Grad Rijeka",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_samobor",
+      "name": "Grad Samobor",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_sinj",
+      "name": "Grad Sinj",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-grad_sisak",
+      "name": "Grad Sisak",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-grad_slatina",
+      "name": "Grad Slatina",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-grad_slavonski_brod",
+      "name": "Grad Slavonski Brod",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_split",
+      "name": "Grad Split",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_supetar",
+      "name": "Grad Supetar",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_sveti_ivan_zelina",
+      "name": "Grad Sveti Ivan Zelina",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_trogir",
+      "name": "Grad Trogir",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-grad_valpovo",
+      "name": "Grad Valpovo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-grad_varazdin",
+      "name": "Grad Varaždin",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_velika_gorica",
+      "name": "Grad Velika Gorica",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-grad_vinkovci",
+      "name": "Grad Vinkovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-grad_virovitica",
+      "name": "Grad Virovitica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_vis",
+      "name": "Grad Vis",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_vrbovec",
+      "name": "Grad Vrbovec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_vrbovsko",
+      "name": "Grad Vrbovsko",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grad_vrgorac",
+      "name": "Grad Vrgorac",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-grad_vukovar",
+      "name": "Grad Vukovar",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-grad_zabok",
+      "name": "Grad Zabok",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-grad_zapresic",
+      "name": "Grad Zaprešić",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-grad_zlatar",
+      "name": "Grad Zlatar",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-grad_cabar",
+      "name": "Grad Čabar",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-grad_cakovec",
+      "name": "Grad Čakovec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-grad_cazma",
+      "name": "Grad Čazma",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-grad_sibenik",
+      "name": "Grad Šibenik",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-grad_zupanja",
+      "name": "Grad Županja",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-gradac",
+      "name": "Gradac",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-gradec",
+      "name": "Gradec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-gradina",
+      "name": "Gradina",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-gradici",
+      "name": "Gradići",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-gradiste",
+      "name": "Gradište",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-gradska_cetvrt_donji_grad",
+      "name": "Gradska četvrt Donji grad",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-gradska_cetvrt_gornji_grad_medvescak",
+      "name": "Gradska četvrt Gornji Grad - Medvescak",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-gradska_cetvrt_podsljeme",
+      "name": "Gradska četvrt Podsljeme",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-gracac",
+      "name": "Gračac",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-gracec",
+      "name": "Gračec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-greda",
+      "name": "Greda",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-groznjan",
+      "name": "Grožnjan",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-groznjan_grisignana",
+      "name": "Grožnjan-Grisignana",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-grubine",
+      "name": "Grubine",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-grubisno_polje",
+      "name": "Grubišno Polje",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-gudovac",
+      "name": "Gudovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-gundinci",
+      "name": "Gundinci",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-gunja",
+      "name": "Gunja",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-gvozd",
+      "name": "Gvozd",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-hercegovac",
+      "name": "Hercegovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-hlebine",
+      "name": "Hlebine",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-hodosan",
+      "name": "Hodošan",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-horvati",
+      "name": "Horvati",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-hrascica",
+      "name": "Hrašćica",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-hreljin",
+      "name": "Hreljin",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-hrvace",
+      "name": "Hrvace",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-hrvatska_kostajnica",
+      "name": "Hrvatska Kostajnica",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-hvar",
+      "name": "Hvar",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-ilok",
+      "name": "Ilok",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-imotski",
+      "name": "Imotski",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-ivanec",
+      "name": "Ivanec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-ivankovo",
+      "name": "Ivankovo",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-ivanovec",
+      "name": "Ivanovec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-ivanska",
+      "name": "Ivanska",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-jablanovec",
+      "name": "Jablanovec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-jadranovo",
+      "name": "Jadranovo",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-jagodnjak",
+      "name": "Jagodnjak",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-jakovlje",
+      "name": "Jakovlje",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-jaksic",
+      "name": "Jakšić",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-jalkovec",
+      "name": "Jalkovec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-jalzabet",
+      "name": "Jalžabet",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-jankomir",
+      "name": "Jankomir",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-jarmina",
+      "name": "Jarmina",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-jasenice",
+      "name": "Jasenice",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-jastrebarsko",
+      "name": "Jastrebarsko",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-jelisavac",
+      "name": "Jelisavac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-jelsa",
+      "name": "Jelsa",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-jesenice",
+      "name": "Jesenice",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-jesenje",
+      "name": "Jesenje",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-jezdovec",
+      "name": "Ježdovec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-josipovac",
+      "name": "Josipovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-kali",
+      "name": "Kali",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-kalinovac",
+      "name": "Kalinovac",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kamen",
+      "name": "Kamen",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-kampor",
+      "name": "Kampor",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-kanfanar",
+      "name": "Kanfanar",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-kapela",
+      "name": "Kapela",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-kaptol",
+      "name": "Kaptol",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-karanac",
+      "name": "Karanac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-karlobag",
+      "name": "Karlobag",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-karojba",
+      "name": "Karojba",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-kastav",
+      "name": "Kastav",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-kasina",
+      "name": "Kašina",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastel_gomilica",
+      "name": "Kaštel Gomilica",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastel_kambelovac",
+      "name": "Kaštel Kambelovac",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastel_luksic",
+      "name": "Kaštel Lukšić",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastel_novi",
+      "name": "Kaštel Novi",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastel_stari",
+      "name": "Kaštel Stari",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastel_stafilic",
+      "name": "Kaštel Štafilić",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kastela",
+      "name": "Kaštela",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-kastelir_labinci",
+      "name": "Kaštelir-Labinci",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-kerestinec",
+      "name": "Kerestinec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-kistanje",
+      "name": "Kistanje",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-klana",
+      "name": "Klana",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-klanjec",
+      "name": "Klanjec",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-klenovnik",
+      "name": "Klenovnik",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-klis",
+      "name": "Klis",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-knezevi_vinogradi",
+      "name": "Kneževi Vinogradi",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-knin",
+      "name": "Knin",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-komin",
+      "name": "Komin",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-komiza",
+      "name": "Komiža",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-komletinci",
+      "name": "Komletinci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-konavle",
+      "name": "Konavle",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-konjscina",
+      "name": "Konjščina",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-koncanica",
+      "name": "Končanica",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-koprivnica",
+      "name": "Koprivnica",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-koprivnicki_ivanec",
+      "name": "Koprivnički Ivanec",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-korenica",
+      "name": "Korenica",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-korcula",
+      "name": "Korčula",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-kotoriba",
+      "name": "Kotoriba",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-koska",
+      "name": "Koška",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-kosute",
+      "name": "Košute",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-kraljevica",
+      "name": "Kraljevica",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-krapina",
+      "name": "Krapina",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-krasica",
+      "name": "Krasica",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-kriz",
+      "name": "Križ",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-krizevci",
+      "name": "Križevci",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-krk",
+      "name": "Krk",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-krusevica",
+      "name": "Kruševica",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-krusevo",
+      "name": "Kruševo",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-kumrovec",
+      "name": "Kumrovec",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-kursanec",
+      "name": "Kuršanec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-kutina",
+      "name": "Kutina",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-kutjevo",
+      "name": "Kutjevo",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-kucan_marof",
+      "name": "Kućan Marof",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-kuce",
+      "name": "Kuče",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-kusevac",
+      "name": "Kuševac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-labin",
+      "name": "Labin",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-ladimirevci",
+      "name": "Ladimirevci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-laslovo",
+      "name": "Laslovo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-lastovo",
+      "name": "Lastovo",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-legrad",
+      "name": "Legrad",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-lekenik",
+      "name": "Lekenik",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-lepoglava",
+      "name": "Lepoglava",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-lipik",
+      "name": "Lipik",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-lipovljani",
+      "name": "Lipovljani",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-licki_osik",
+      "name": "Lički Osik",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-liznjan",
+      "name": "Ližnjan",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-liznjan_lisignano",
+      "name": "Ližnjan-Lisignano",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-ljubescica",
+      "name": "Ljubešćica",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-lokvicici",
+      "name": "Lokvičići",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-lonjica",
+      "name": "Lonjica",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-lopar",
+      "name": "Lopar",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-lopatinec",
+      "name": "Lopatinec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-lovas",
+      "name": "Lovas",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-lovran",
+      "name": "Lovran",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-lovrec",
+      "name": "Lovreć",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-ludbreg",
+      "name": "Ludbreg",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-luka",
+      "name": "Luka",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-lukavec",
+      "name": "Lukavec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-lumbarda",
+      "name": "Lumbarda",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-lupoglav",
+      "name": "Lupoglav",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-lupoglav",
+      "name": "Lupoglav",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-lucko",
+      "name": "Lučko",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-luzani",
+      "name": "Lužani",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-magadenovac",
+      "name": "Magadenovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-makarska",
+      "name": "Makarska",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-mala_subotica",
+      "name": "Mala Subotica",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-mali_losinj",
+      "name": "Mali Lošinj",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-malinska_dubasnica",
+      "name": "Malinska-Dubašnica",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-marija_bistrica",
+      "name": "Marija Bistrica",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-marijanci",
+      "name": "Marijanci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-marinici",
+      "name": "Marinići",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-marjanci",
+      "name": "Marjanci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-markovac_nasicki",
+      "name": "Markovac Našički",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-markusica",
+      "name": "Markušica",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-martin",
+      "name": "Martin",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-martinska_ves",
+      "name": "Martinska Ves",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-marcana",
+      "name": "Marčana",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-marcelji",
+      "name": "Marčelji",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-matulji",
+      "name": "Matulji",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-mace",
+      "name": "Mače",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-mackovec",
+      "name": "Mačkovec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-medulin",
+      "name": "Medulin",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-metkovic",
+      "name": "Metković",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-mihotici",
+      "name": "Mihotići",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-mihovljan",
+      "name": "Mihovljan",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-mihovljan",
+      "name": "Mihovljan",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-mikleus",
+      "name": "Mikleuš",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-milna",
+      "name": "Milna",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-mirkovci",
+      "name": "Mirkovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-micevec",
+      "name": "Mičevec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-mljet",
+      "name": "Mljet",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-mokosica",
+      "name": "Mokošica",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-molve",
+      "name": "Molve",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-motovun",
+      "name": "Motovun",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-motovun_montona",
+      "name": "Motovun-Montona",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-mraclin",
+      "name": "Mraclin",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-mravince",
+      "name": "Mravince",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-mrkopalj",
+      "name": "Mrkopalj",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-mursko_sredisce",
+      "name": "Mursko Središće",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-murter",
+      "name": "Murter",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-murter_kornati",
+      "name": "Murter-Kornati",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-muc",
+      "name": "Muć",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-nasice",
+      "name": "Našice",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-nedelisce",
+      "name": "Nedelišće",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-nedeljanec",
+      "name": "Nedeljanec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-negoslavci",
+      "name": "Negoslavci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-nerezisca",
+      "name": "Nerežišća",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-nijemci",
+      "name": "Nijemci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-nin",
+      "name": "Nin",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-njivice",
+      "name": "Njivice",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-nova_bukovica",
+      "name": "Nova Bukovica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-nova_gradiska",
+      "name": "Nova Gradiška",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-novalja",
+      "name": "Novalja",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-novi_vinodolski",
+      "name": "Novi Vinodolski",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-novi_zagreb",
+      "name": "Novi Zagreb",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-novigrad",
+      "name": "Novigrad",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-novigrad_opcina",
+      "name": "Novigrad Općina",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-novigrad_cittanova",
+      "name": "Novigrad-Cittanova",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-novo_selo_rok",
+      "name": "Novo Selo Rok",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-novo_virje",
+      "name": "Novo Virje",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-novo_cice",
+      "name": "Novo Čiče",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-novoselec",
+      "name": "Novoselec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-novska",
+      "name": "Novska",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-nustar",
+      "name": "Nuštar",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-obrovac",
+      "name": "Obrovac",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-odra",
+      "name": "Odra",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-okrug",
+      "name": "Okrug",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-okrug_gornji",
+      "name": "Okrug Gornji",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-okucani",
+      "name": "Okučani",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-omis",
+      "name": "Omiš",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-omisalj",
+      "name": "Omišalj",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-opatija",
+      "name": "Opatija",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-oprisavci",
+      "name": "Oprisavci",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-oprtalj_portole",
+      "name": "Oprtalj-Portole",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-opuzen",
+      "name": "Opuzen",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-opcina_dubrava",
+      "name": "Općina Dubrava",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-opcina_dvor",
+      "name": "Općina Dvor",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-opcina_gvozd",
+      "name": "Općina Gvozd",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-opcina_lanisce",
+      "name": "Općina Lanišće",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-opcina_lastovo",
+      "name": "Općina Lastovo",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-orahovica",
+      "name": "Orahovica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-orebic",
+      "name": "Orebić",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-orehovica",
+      "name": "Orehovica",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-oresje",
+      "name": "Orešje",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-oriovac",
+      "name": "Oriovac",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-oroslavje",
+      "name": "Oroslavje",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-osijek",
+      "name": "Osijek",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-osljak",
+      "name": "Osljak",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-otok",
+      "name": "Otok",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-otok",
+      "name": "Otok",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-otocac",
+      "name": "Otočac",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-pag",
+      "name": "Pag",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-pakostane",
+      "name": "Pakoštane",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-pakrac",
+      "name": "Pakrac",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-pazin",
+      "name": "Pazin",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-peklenica",
+      "name": "Peklenica",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-perusic",
+      "name": "Perušić",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-peteranec",
+      "name": "Peteranec",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-petlovac",
+      "name": "Petlovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-petrijanec",
+      "name": "Petrijanec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-petrijevci",
+      "name": "Petrijevci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-petrinja",
+      "name": "Petrinja",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-pirovac",
+      "name": "Pirovac",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-pitomaca",
+      "name": "Pitomača",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-piskorevci",
+      "name": "Piškorevci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-pleternica",
+      "name": "Pleternica",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-plitvicka_jezera",
+      "name": "Plitvička Jezera",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-podgora",
+      "name": "Podgora",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-podgorac",
+      "name": "Podgorač",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-podhum",
+      "name": "Podhum",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-podravska_moslavina",
+      "name": "Podravska Moslavina",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-podstrana",
+      "name": "Podstrana",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-podturen",
+      "name": "Podturen",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-podvinje",
+      "name": "Podvinje",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-pojatno",
+      "name": "Pojatno",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-pojezerje",
+      "name": "Pojezerje",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-polaca",
+      "name": "Polača",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-policnik",
+      "name": "Poličnik",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-popovaca",
+      "name": "Popovača",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-popovaca",
+      "name": "Popovača",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-porec",
+      "name": "Poreč",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-porec_parenzo",
+      "name": "Poreč-Parenzo",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-posedarje",
+      "name": "Posedarje",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-postira",
+      "name": "Postira",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-pozega",
+      "name": "Požega",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-predavac",
+      "name": "Predavac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-pregrada",
+      "name": "Pregrada",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-preko",
+      "name": "Preko",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-prelog",
+      "name": "Prelog",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-preseka",
+      "name": "Preseka",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-pribislavec",
+      "name": "Pribislavec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-pridraga",
+      "name": "Pridraga",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-prigorje_brdovecko",
+      "name": "Prigorje Brdovečko",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-primosten",
+      "name": "Primošten",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-privlaka",
+      "name": "Privlaka",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-privlaka",
+      "name": "Privlaka",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-prolozac",
+      "name": "Proložac",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-promina",
+      "name": "Promina",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-pula",
+      "name": "Pula",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-pula_pola",
+      "name": "Pula-Pola",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-punat",
+      "name": "Punat",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-pucisca",
+      "name": "Pučišća",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-pusca",
+      "name": "Pušća",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-rab",
+      "name": "Rab",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-rabac",
+      "name": "Rabac",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-radoboj",
+      "name": "Radoboj",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-rakitje",
+      "name": "Rakitje",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-rakov_potok",
+      "name": "Rakov Potok",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-rasinja",
+      "name": "Rasinja",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-rasa",
+      "name": "Raša",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-razanac",
+      "name": "Ražanac",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-reka",
+      "name": "Reka",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-remetinec",
+      "name": "Remetinec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-repusnica",
+      "name": "Repušnica",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-retkovci",
+      "name": "Retkovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-rezovac",
+      "name": "Rezovac",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-resetari",
+      "name": "Rešetari",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-rijeka",
+      "name": "Rijeka",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-rogoznica",
+      "name": "Rogoznica",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-rogoznica_opcina",
+      "name": "Rogoznica Općina",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-rokovci",
+      "name": "Rokovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-rovinj",
+      "name": "Rovinj",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-rovinj_rovigno",
+      "name": "Rovinj-Rovigno",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-rovisce",
+      "name": "Rovišće",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-rubesi",
+      "name": "Rubeši",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-rude",
+      "name": "Rude",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-runovic",
+      "name": "Runović",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-runovici",
+      "name": "Runovići",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-ruscica",
+      "name": "Ruščica",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-sali",
+      "name": "Sali",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-samobor",
+      "name": "Samobor",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-sarvas",
+      "name": "Sarvaš",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-satnica_akovacka",
+      "name": "Satnica Đakovačka",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-seget",
+      "name": "Seget",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-seget_vranjica",
+      "name": "Seget Vranjica",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-selca",
+      "name": "Selca",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-selce",
+      "name": "Selce",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-semeljci",
+      "name": "Semeljci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-lika_senj_county-senj",
+      "name": "Senj",
+      "countryIso2": "HR",
+      "stateId": "HR-lika_senj_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-sesvete",
+      "name": "Sesvete",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-severin",
+      "name": "Severin",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-sibinj",
+      "name": "Sibinj",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-sigetec",
+      "name": "Sigetec",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-sikirevci",
+      "name": "Sikirevci",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-sinj",
+      "name": "Sinj",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-sirac",
+      "name": "Sirač",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-sisak",
+      "name": "Sisak",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-skrad",
+      "name": "Skrad",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-skradin",
+      "name": "Skradin",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-slatina",
+      "name": "Slatina",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-slatine",
+      "name": "Slatine",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-slavonski_brod",
+      "name": "Slavonski Brod",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-slivno",
+      "name": "Slivno",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-slobodnica",
+      "name": "Slobodnica",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-smokvica",
+      "name": "Smokvica",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-solin",
+      "name": "Solin",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-soljani",
+      "name": "Soljani",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-sopje",
+      "name": "Sopje",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-split",
+      "name": "Split",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-sracinec",
+      "name": "Sračinec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-srinjine",
+      "name": "Srinjine",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-stari_grad",
+      "name": "Stari Grad",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-stari_grad",
+      "name": "Stari Grad",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-stari_jankovci",
+      "name": "Stari Jankovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-stari_perkovci",
+      "name": "Stari Perkovci",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-starigrad",
+      "name": "Starigrad",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-stenjevec",
+      "name": "Stenjevec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-stobrec",
+      "name": "Stobreč",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-ston",
+      "name": "Ston",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-strahoninec",
+      "name": "Strahoninec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-strizivojna",
+      "name": "Strizivojna",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-strmec",
+      "name": "Strmec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-stubicke_toplice",
+      "name": "Stubičke Toplice",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-stupnik",
+      "name": "Stupnik",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-suhopolje",
+      "name": "Suhopolje",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-sukosan",
+      "name": "Sukošan",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-sunja",
+      "name": "Sunja",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-supetar",
+      "name": "Supetar",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-supetarska_draga",
+      "name": "Supetarska Draga",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-sveta_nedelja",
+      "name": "Sveta Nedelja",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-sveta_nedelja",
+      "name": "Sveta Nedelja",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-sveta_nedjelja",
+      "name": "Sveta Nedjelja",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-sveti_filip_i_jakov",
+      "name": "Sveti Filip i Jakov",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-sveti_juraj_na_bregu",
+      "name": "Sveti Juraj na Bregu",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-sveti_kriz_zacretje",
+      "name": "Sveti Križ Začretje",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-sveti_lovrec",
+      "name": "Sveti Lovreč",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-sveti_ur",
+      "name": "Sveti Đurđ",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-tar",
+      "name": "Tar",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-tar_vabriga_torre_abrega",
+      "name": "Tar-Vabriga-Torre Abrega",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-tenja",
+      "name": "Tenja",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-tisno",
+      "name": "Tisno",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-tkon",
+      "name": "Tkon",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-tordinci",
+      "name": "Tordinci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-tovarnik",
+      "name": "Tovarnik",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-tribunj",
+      "name": "Tribunj",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-trilj",
+      "name": "Trilj",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-trogir",
+      "name": "Trogir",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-trpinja",
+      "name": "Trpinja",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-turanj",
+      "name": "Turanj",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-turjaci",
+      "name": "Turjaci",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-tucepi",
+      "name": "Tučepi",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-tuzno",
+      "name": "Tužno",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-ugljan",
+      "name": "Ugljan",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-umag",
+      "name": "Umag",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-umag_umago",
+      "name": "Umag-Umago",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-valbandon",
+      "name": "Valbandon",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-valpovo",
+      "name": "Valpovo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-varazdin",
+      "name": "Varaždin",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-vela_luka",
+      "name": "Vela Luka",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-velika",
+      "name": "Velika",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-velika_gorica",
+      "name": "Velika Gorica",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-velika_kopanica",
+      "name": "Velika Kopanica",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-velika_mlaka",
+      "name": "Velika Mlaka",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-velika_ostrna",
+      "name": "Velika Ostrna",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-velika_pisanica",
+      "name": "Velika Pisanica",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-veliki_drvenik",
+      "name": "Veliki Drvenik",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-veliki_gr_evac",
+      "name": "Veliki Grđevac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-velimirovac",
+      "name": "Velimirovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-pozega_slavonia_county-vidovci",
+      "name": "Vidovci",
+      "countryIso2": "HR",
+      "stateId": "HR-pozega_slavonia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-vidovec",
+      "name": "Vidovec",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-viljevo",
+      "name": "Viljevo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-vinez",
+      "name": "Vinež",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-varazdin_county-vinica",
+      "name": "Vinica",
+      "countryIso2": "HR",
+      "stateId": "HR-varazdin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-vinkovci",
+      "name": "Vinkovci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-vinodolska_opcina",
+      "name": "Vinodolska općina",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-vir",
+      "name": "Vir",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-virje",
+      "name": "Virje",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-virovitica",
+      "name": "Virovitica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-vis",
+      "name": "Vis",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-viskovci",
+      "name": "Viškovci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-viskovo",
+      "name": "Viškovo",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-visnjan_visignano",
+      "name": "Višnjan-Visignano",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-visnjevac",
+      "name": "Višnjevac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-vizinada_visinada",
+      "name": "Vižinada-Visinada",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-vladislavci",
+      "name": "Vladislavci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-vodice",
+      "name": "Vodice",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-vodnjan",
+      "name": "Vodnjan",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-vodnjan_dignano",
+      "name": "Vodnjan-Dignano",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sisak_moslavina_county-voloder",
+      "name": "Voloder",
+      "countryIso2": "HR",
+      "stateId": "HR-sisak_moslavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-vocin",
+      "name": "Voćin",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-vo_inci",
+      "name": "Vođinci",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-vranjic",
+      "name": "Vranjic",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-vratisinec",
+      "name": "Vratišinec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-vrbanja",
+      "name": "Vrbanja",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-vrbnik",
+      "name": "Vrbnik",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-vrbovec",
+      "name": "Vrbovec",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-vrbovsko",
+      "name": "Vrbovsko",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-vrgorac",
+      "name": "Vrgorac",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-vrlika",
+      "name": "Vrlika",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-brod_posavina_county-vrpolje",
+      "name": "Vrpolje",
+      "countryIso2": "HR",
+      "stateId": "HR-brod_posavina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-vrsar",
+      "name": "Vrsar",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-vrsar_orsera",
+      "name": "Vrsar-Orsera",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-vrsi",
+      "name": "Vrsi",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-vuka",
+      "name": "Vuka",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-vukovar",
+      "name": "Vukovar",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-zabok",
+      "name": "Zabok",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-zadar",
+      "name": "Zadar",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-zadvorsko",
+      "name": "Zadvorsko",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb-zagreb",
+      "name": "Zagreb",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-zagvozd",
+      "name": "Zagvozd",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-zapresic",
+      "name": "Zaprešić",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-zazablje",
+      "name": "Zažablje",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-zdenci",
+      "name": "Zdenci",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zagreb_county-zdenci_brdovecki",
+      "name": "Zdenci Brdovečki",
+      "countryIso2": "HR",
+      "stateId": "HR-zagreb_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-zlatar",
+      "name": "Zlatar",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-zlatar_bistrica",
+      "name": "Zlatar Bistrica",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-zmijavci",
+      "name": "Zmijavci",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-zrinski_topolovac",
+      "name": "Zrinski Topolovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-cakovec",
+      "name": "Čakovec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-cavle",
+      "name": "Čavle",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-cazma",
+      "name": "Čazma",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-cacinci",
+      "name": "Čačinci",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-ca_avica",
+      "name": "Čađavica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-ceminac",
+      "name": "Čeminac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-cepin",
+      "name": "Čepin",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-cibaca",
+      "name": "Čibača",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-akovo",
+      "name": "Đakovo",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-elekovec",
+      "name": "Đelekovec",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-ulovac",
+      "name": "Đulovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-krapina_zagorje_county-urmanec",
+      "name": "Đurmanec",
+      "countryIso2": "HR",
+      "stateId": "HR-krapina_zagorje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-ur_enovac",
+      "name": "Đurđenovac",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county-ur_evac",
+      "name": "Đurđevac",
+      "countryIso2": "HR",
+      "stateId": "HR-koprivnica_krizevci_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-sandrovac",
+      "name": "Šandrovac",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-me_imurje_county-senkovec",
+      "name": "Šenkovec",
+      "countryIso2": "HR",
+      "stateId": "HR-me_imurje_county",
+      "iata": null
+    },
+    {
+      "id": "HR-sibenik_knin_county-sibenik",
+      "name": "Šibenik",
+      "countryIso2": "HR",
+      "stateId": "HR-sibenik_knin_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-siroko_polje",
+      "name": "Široko Polje",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-zadar_county-skabrnja",
+      "name": "Škabrnja",
+      "countryIso2": "HR",
+      "stateId": "HR-zadar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county-skrljevo",
+      "name": "Škrljevo",
+      "countryIso2": "HR",
+      "stateId": "HR-primorje_gorski_kotar_county",
+      "iata": null
+    },
+    {
+      "id": "HR-osijek_baranja_county-sodolovci",
+      "name": "Šodolovci",
+      "countryIso2": "HR",
+      "stateId": "HR-osijek_baranja_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-solta",
+      "name": "Šolta",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-virovitica_podravina_county-spisic_bukovica",
+      "name": "Špišić Bukovica",
+      "countryIso2": "HR",
+      "stateId": "HR-virovitica_podravina_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-stitar",
+      "name": "Štitar",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county-zdralovi",
+      "name": "Ždralovi",
+      "countryIso2": "HR",
+      "stateId": "HR-bjelovar_bilogora_county",
+      "iata": null
+    },
+    {
+      "id": "HR-istria_county-zminj",
+      "name": "Žminj",
+      "countryIso2": "HR",
+      "stateId": "HR-istria_county",
+      "iata": null
+    },
+    {
+      "id": "HR-split_dalmatia_county-zrnovnica",
+      "name": "Žrnovnica",
+      "countryIso2": "HR",
+      "stateId": "HR-split_dalmatia_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-zrnovo",
+      "name": "Žrnovo",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county-zupa_dubrovacka",
+      "name": "Župa dubrovačka",
+      "countryIso2": "HR",
+      "stateId": "HR-dubrovnik_neretva_county",
+      "iata": null
+    },
+    {
+      "id": "HR-vukovar_syrmia_county-zupanja",
+      "name": "Županja",
+      "countryIso2": "HR",
+      "stateId": "HR-vukovar_syrmia_county",
+      "iata": null
+    }
+  ]
+}

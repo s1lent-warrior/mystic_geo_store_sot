@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TD",
+  "cities": [
+    {
+      "id": "TD-ouaddai_region-abeche",
+      "name": "Abéché",
+      "countryIso2": "TD",
+      "stateId": "TD-ouaddai_region",
+      "iata": null
+    },
+    {
+      "id": "TD-ouaddai_region-adre",
+      "name": "Adré",
+      "countryIso2": "TD",
+      "stateId": "TD-ouaddai_region",
+      "iata": null
+    },
+    {
+      "id": "TD-salamat_region-am_timan",
+      "name": "Am Timan",
+      "countryIso2": "TD",
+      "stateId": "TD-salamat_region",
+      "iata": null
+    },
+    {
+      "id": "TD-tibesti_region-aozou",
+      "name": "Aozou",
+      "countryIso2": "TD",
+      "stateId": "TD-tibesti_region",
+      "iata": null
+    },
+    {
+      "id": "TD-batha_region-ati",
+      "name": "Ati",
+      "countryIso2": "TD",
+      "stateId": "TD-batha_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_occidental_region-benoy",
+      "name": "Benoy",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_occidental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_occidental_region-beinamar",
+      "name": "Beïnamar",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_occidental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-wadi_fira_region-biltine",
+      "name": "Biltine",
+      "countryIso2": "TD",
+      "stateId": "TD-wadi_fira_region",
+      "iata": null
+    },
+    {
+      "id": "TD-guera_region-bitkine",
+      "name": "Bitkine",
+      "countryIso2": "TD",
+      "stateId": "TD-guera_region",
+      "iata": null
+    },
+    {
+      "id": "TD-hadjer_lamis-bokoro",
+      "name": "Bokoro",
+      "countryIso2": "TD",
+      "stateId": "TD-hadjer_lamis",
+      "iata": null
+    },
+    {
+      "id": "TD-lac_region-bol",
+      "name": "Bol",
+      "countryIso2": "TD",
+      "stateId": "TD-lac_region",
+      "iata": null
+    },
+    {
+      "id": "TD-mayo_kebbi_est_region-bongor",
+      "name": "Bongor",
+      "countryIso2": "TD",
+      "stateId": "TD-mayo_kebbi_est_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_oriental_region-beboto",
+      "name": "Béboto",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_oriental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_oriental_region-bebedja",
+      "name": "Bébédja",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_oriental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-tandjile_region-bere",
+      "name": "Béré",
+      "countryIso2": "TD",
+      "stateId": "TD-tandjile_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_oriental_region-doba",
+      "name": "Doba",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_oriental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-ennedi_ouest-fada",
+      "name": "Fada",
+      "countryIso2": "TD",
+      "stateId": "TD-ennedi_ouest",
+      "iata": null
+    },
+    {
+      "id": "TD-borkou-faya_largeau",
+      "name": "Faya-Largeau",
+      "countryIso2": "TD",
+      "stateId": "TD-borkou",
+      "iata": null
+    },
+    {
+      "id": "TD-mandoul_region-goundi",
+      "name": "Goundi",
+      "countryIso2": "TD",
+      "stateId": "TD-mandoul_region",
+      "iata": null
+    },
+    {
+      "id": "TD-mayo_kebbi_est_region-gounou_gaya",
+      "name": "Gounou Gaya",
+      "countryIso2": "TD",
+      "stateId": "TD-mayo_kebbi_est_region",
+      "iata": null
+    },
+    {
+      "id": "TD-sila_region-goz_beida",
+      "name": "Goz Beïda",
+      "countryIso2": "TD",
+      "stateId": "TD-sila_region",
+      "iata": null
+    },
+    {
+      "id": "TD-ouaddai_region-goz_beida",
+      "name": "Goz Béïda",
+      "countryIso2": "TD",
+      "stateId": "TD-ouaddai_region",
+      "iata": null
+    },
+    {
+      "id": "TD-mayo_kebbi_est_region-guelendeng",
+      "name": "Guelendeng",
+      "countryIso2": "TD",
+      "stateId": "TD-mayo_kebbi_est_region",
+      "iata": null
+    },
+    {
+      "id": "TD-wadi_fira_region-iriba",
+      "name": "Iriba",
+      "countryIso2": "TD",
+      "stateId": "TD-wadi_fira_region",
+      "iata": null
+    },
+    {
+      "id": "TD-tandjile_region-kelo",
+      "name": "Kelo",
+      "countryIso2": "TD",
+      "stateId": "TD-tandjile_region",
+      "iata": null
+    },
+    {
+      "id": "TD-mandoul_region-koumra",
+      "name": "Koumra",
+      "countryIso2": "TD",
+      "stateId": "TD-mandoul_region",
+      "iata": null
+    },
+    {
+      "id": "TD-moyen_chari_region-kyabe",
+      "name": "Kyabé",
+      "countryIso2": "TD",
+      "stateId": "TD-moyen_chari_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_occidental_region-lac_wey",
+      "name": "Lac Wey",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_occidental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-tandjile_region-lai",
+      "name": "Laï",
+      "countryIso2": "TD",
+      "stateId": "TD-tandjile_region",
+      "iata": null
+    },
+    {
+      "id": "TD-kanem_region-mao",
+      "name": "Mao",
+      "countryIso2": "TD",
+      "stateId": "TD-kanem_region",
+      "iata": null
+    },
+    {
+      "id": "TD-hadjer_lamis-massaguet",
+      "name": "Massaguet",
+      "countryIso2": "TD",
+      "stateId": "TD-hadjer_lamis",
+      "iata": null
+    },
+    {
+      "id": "TD-hadjer_lamis-massakory",
+      "name": "Massakory",
+      "countryIso2": "TD",
+      "stateId": "TD-hadjer_lamis",
+      "iata": null
+    },
+    {
+      "id": "TD-mayo_kebbi_ouest_region-mboursou_lere",
+      "name": "Mboursou Léré",
+      "countryIso2": "TD",
+      "stateId": "TD-mayo_kebbi_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "TD-guera_region-melfi",
+      "name": "Melfi",
+      "countryIso2": "TD",
+      "stateId": "TD-guera_region",
+      "iata": null
+    },
+    {
+      "id": "TD-guera_region-mongo",
+      "name": "Mongo",
+      "countryIso2": "TD",
+      "stateId": "TD-guera_region",
+      "iata": null
+    },
+    {
+      "id": "TD-logone_occidental_region-moundou",
+      "name": "Moundou",
+      "countryIso2": "TD",
+      "stateId": "TD-logone_occidental_region",
+      "iata": null
+    },
+    {
+      "id": "TD-bahr_el_gazel-moussoro",
+      "name": "Moussoro",
+      "countryIso2": "TD",
+      "stateId": "TD-bahr_el_gazel",
+      "iata": null
+    },
+    {
+      "id": "TD-mandoul_region-moissala",
+      "name": "Moïssala",
+      "countryIso2": "TD",
+      "stateId": "TD-mandoul_region",
+      "iata": null
+    },
+    {
+      "id": "TD-batha_region-oum_hadjer",
+      "name": "Oum Hadjer",
+      "countryIso2": "TD",
+      "stateId": "TD-batha_region",
+      "iata": null
+    },
+    {
+      "id": "TD-mayo_kebbi_ouest_region-pala",
+      "name": "Pala",
+      "countryIso2": "TD",
+      "stateId": "TD-mayo_kebbi_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "TD-moyen_chari_region-sarh",
+      "name": "Sarh",
+      "countryIso2": "TD",
+      "stateId": "TD-moyen_chari_region",
+      "iata": null
+    }
+  ]
+}

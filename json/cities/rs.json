@@ -1,0 +1,2345 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "RS",
+  "cities": [
+    {
+      "id": "RS-vojvodina-adorjan",
+      "name": "Adorjan",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-aleksandrovo",
+      "name": "Aleksandrovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-alibunar",
+      "name": "Alibunar",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-apatin",
+      "name": "Apatin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-aradac",
+      "name": "Aradac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-aran_elovac",
+      "name": "Aranđelovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-arilje",
+      "name": "Arilje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-badovinci",
+      "name": "Badovinci",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-bajina_basta",
+      "name": "Bajina Bašta",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-banatska_topola",
+      "name": "Banatska Topola",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-banatski_despotovac",
+      "name": "Banatski Despotovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-banatski_dvor",
+      "name": "Banatski Dvor",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-banatski_karlovac",
+      "name": "Banatski Karlovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-banatsko_kara_or_evo",
+      "name": "Banatsko Karađorđevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-banatsko_veliko_selo",
+      "name": "Banatsko Veliko Selo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-banovo_polje",
+      "name": "Banovo Polje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-baranda",
+      "name": "Baranda",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-barice",
+      "name": "Barice",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-baric",
+      "name": "Barič",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-backa_palanka",
+      "name": "Bačka Palanka",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-backa_topola",
+      "name": "Bačka Topola",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-backi_breg",
+      "name": "Bački Breg",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-backi_petrovac",
+      "name": "Bački Petrovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-backo_gradiste",
+      "name": "Bačko Gradište",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-backo_petrovo_selo",
+      "name": "Bačko Petrovo Selo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-basaid",
+      "name": "Bašaid",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-bela_crkva",
+      "name": "Bela Crkva",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-belegis",
+      "name": "Belegiš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-belgrade",
+      "name": "Belgrade",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-belo_blato",
+      "name": "Belo Blato",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-belotic",
+      "name": "Belotić",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-becej",
+      "name": "Bečej",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-becmen",
+      "name": "Bečmen",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-beska",
+      "name": "Beška",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-biljaca",
+      "name": "Biljača",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-bogatic",
+      "name": "Bogatić",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-bogojevo",
+      "name": "Bogojevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-bogosavac",
+      "name": "Bogosavac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-boka",
+      "name": "Boka",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-boljevci",
+      "name": "Boljevci",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-bor",
+      "name": "Bor",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-bosut",
+      "name": "Bosut",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-botos",
+      "name": "Botoš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-bocar",
+      "name": "Bočar",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-brdarica",
+      "name": "Brdarica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-bukor",
+      "name": "Bukor",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-bu_anovci",
+      "name": "Buđanovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-crepaja",
+      "name": "Crepaja",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-crna_bara",
+      "name": "Crna Bara",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-debeljaca",
+      "name": "Debeljača",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-despotovo",
+      "name": "Despotovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-dobanovci",
+      "name": "Dobanovci",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-dobrica",
+      "name": "Dobrica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-dobric",
+      "name": "Dobrić",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-donji_dobric",
+      "name": "Donji Dobrić",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-donji_milanovac",
+      "name": "Donji Milanovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-doroslovo",
+      "name": "Doroslovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-draginje",
+      "name": "Draginje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-drenovac",
+      "name": "Drenovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-dublje",
+      "name": "Dublje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-duboka",
+      "name": "Duboka",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-elemir",
+      "name": "Elemir",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ecka",
+      "name": "Ečka",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-farkazdin",
+      "name": "Farkaždin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-gakovo",
+      "name": "Gakovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-gardinovci",
+      "name": "Gardinovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-glozan",
+      "name": "Gložan",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-glusci",
+      "name": "Glušci",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-golubac",
+      "name": "Golubac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-golubinci",
+      "name": "Golubinci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-gornja_bukovica",
+      "name": "Gornja Bukovica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-gornji_breg",
+      "name": "Gornji Breg",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-gornji_milanovac",
+      "name": "Gornji Milanovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-grabovac",
+      "name": "Grabovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-grabovci",
+      "name": "Grabovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-gudurica",
+      "name": "Gudurica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-hajducica",
+      "name": "Hajdučica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-hetin",
+      "name": "Hetin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-hrtkovci",
+      "name": "Hrtkovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-idvor",
+      "name": "Idvor",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ilandza",
+      "name": "Ilandža",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-in_ija",
+      "name": "Inđija",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-irig",
+      "name": "Irig",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-izbiste",
+      "name": "Izbište",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-jablanica",
+      "name": "Jablanica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-jadranska_lesnica",
+      "name": "Jadranska Lešnica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-jagodina",
+      "name": "Jagodina",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-janosik",
+      "name": "Janošik",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-jarak",
+      "name": "Jarak",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-jarebice",
+      "name": "Jarebice",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-jarkovac",
+      "name": "Jarkovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-jazovo",
+      "name": "Jazovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-jasa_tomic",
+      "name": "Jaša Tomić",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-jelenca",
+      "name": "Jelenča",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-jermenovci",
+      "name": "Jermenovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-jevremovac",
+      "name": "Jevremovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-joseva",
+      "name": "Joševa",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-kamenica",
+      "name": "Kamenica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kanjiza",
+      "name": "Kanjiža",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kikinda",
+      "name": "Kikinda",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kisac",
+      "name": "Kisač",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-klek",
+      "name": "Klek",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-klenak",
+      "name": "Klenak",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-klenje",
+      "name": "Klenje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-knicanin",
+      "name": "Knićanin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-knjazevac",
+      "name": "Knjazevac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-kolubara",
+      "name": "Kolubara",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kolut",
+      "name": "Kolut",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-konak",
+      "name": "Konak",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kovacica",
+      "name": "Kovačica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kovilj",
+      "name": "Kovilj",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kovin",
+      "name": "Kovin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-kozjak",
+      "name": "Kozjak",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kozjak",
+      "name": "Kozjak",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-kragujevac",
+      "name": "Kragujevac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-krajisnik",
+      "name": "Krajišnik",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-kraljevo",
+      "name": "Kraljevo",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-krivaja",
+      "name": "Krivaja",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-krupanj",
+      "name": "Krupanj",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-krusevac",
+      "name": "Kruševac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-krcedin",
+      "name": "Krčedin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kulpin",
+      "name": "Kulpin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kumane",
+      "name": "Kumane",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kupinovo",
+      "name": "Kupinovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kupusina",
+      "name": "Kupusina",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-kustilj",
+      "name": "Kuštilj",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lagja_e_poshtme",
+      "name": "Lagja e Poshtme",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lapovo",
+      "name": "Lapovo",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lazarevac",
+      "name": "Lazarevac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-lazarevo",
+      "name": "Lazarevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-leskovac",
+      "name": "Leskovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lesnica",
+      "name": "Lešnica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lipnicki_sor",
+      "name": "Lipnički Šor",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lipolist",
+      "name": "Lipolist",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-ljig",
+      "name": "Ljig",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-ljubovija",
+      "name": "Ljubovija",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ljukovo",
+      "name": "Ljukovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-lok",
+      "name": "Lok",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-lokve",
+      "name": "Lokve",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-lugavcina",
+      "name": "Lugavčina",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-lukicevo",
+      "name": "Lukićevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-maglic",
+      "name": "Maglić",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-majdanpek",
+      "name": "Majdanpek",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-majur",
+      "name": "Majur",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-mala_mostanica",
+      "name": "Mala Moštanica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-mali_zvornik",
+      "name": "Mali Zvornik",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-margita",
+      "name": "Margita",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-macva",
+      "name": "Mačva",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-macvanska_mitrovica",
+      "name": "Mačvanska Mitrovica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-melenci",
+      "name": "Melenci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-metkovic",
+      "name": "Metković",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-me_a",
+      "name": "Međa",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-mihajlovo",
+      "name": "Mihajlovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-miratovac",
+      "name": "Miratovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-mokrin",
+      "name": "Mokrin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-mol",
+      "name": "Mol",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-morava",
+      "name": "Morava",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-mosorin",
+      "name": "Mošorin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-nakovo",
+      "name": "Nakovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-negotin",
+      "name": "Negotin",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-neuzina",
+      "name": "Neuzina",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-nikinci",
+      "name": "Nikinci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-nikolinci",
+      "name": "Nikolinci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-nis",
+      "name": "Niš",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-nisava",
+      "name": "Nišava",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-nova_crnja",
+      "name": "Nova Crnja",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-nova_pazova",
+      "name": "Nova Pazova",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_banovci",
+      "name": "Novi Banovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_itebej",
+      "name": "Novi Itebej",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_karlovci",
+      "name": "Novi Karlovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_knezevac",
+      "name": "Novi Kneževac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_kozarci",
+      "name": "Novi Kozarci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-novi_pazar",
+      "name": "Novi Pazar",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_sad",
+      "name": "Novi Sad",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novi_slankamen",
+      "name": "Novi Slankamen",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-novo_milosevo",
+      "name": "Novo Miloševo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-novo_selo",
+      "name": "Novo Selo",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-obrenovac",
+      "name": "Obrenovac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-obrovac",
+      "name": "Obrovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-opovo",
+      "name": "Opovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-orlovat",
+      "name": "Orlovat",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-osecina",
+      "name": "Osečina",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-osjecenik",
+      "name": "Osječenik",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ostojicevo",
+      "name": "Ostojićevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-ostruznica",
+      "name": "Ostružnica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-ovca",
+      "name": "Ovča",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-padej",
+      "name": "Padej",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-padina",
+      "name": "Padina",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-pancevo",
+      "name": "Pančevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-paracin",
+      "name": "Paraćin",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-pavlis",
+      "name": "Pavliš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-perlez",
+      "name": "Perlez",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-petkovica",
+      "name": "Petkovica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-petrovaradin",
+      "name": "Petrovaradin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-pecinci",
+      "name": "Pećinci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-pirot",
+      "name": "Pirot",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-plandiste",
+      "name": "Plandište",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-platicevo",
+      "name": "Platičevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-pocerski_pricinovic",
+      "name": "Pocerski Pričinović",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-podunavlje_district",
+      "name": "Podunavlje District",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-pomoravlje",
+      "name": "Pomoravlje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-pozarevac",
+      "name": "Požarevac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-priboj",
+      "name": "Priboj",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-prigrevica",
+      "name": "Prigrevica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-prijepolje",
+      "name": "Prijepolje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-prislonica",
+      "name": "Prislonica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-prnjavor",
+      "name": "Prnjavor",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-prokuplje",
+      "name": "Prokuplje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-putinci",
+      "name": "Putinci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-pcinja",
+      "name": "Pčinja",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-radenka",
+      "name": "Radenka",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-radenkovic",
+      "name": "Radenković",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-radojevo",
+      "name": "Radojevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-radovnica",
+      "name": "Radovnica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-rajince",
+      "name": "Rajince",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-rasina",
+      "name": "Rasina",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ravni_topolovac",
+      "name": "Ravni Topolovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ravnje",
+      "name": "Ravnje",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ravno_selo",
+      "name": "Ravno Selo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-raska",
+      "name": "Raška",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-ribari",
+      "name": "Ribari",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ri_ica",
+      "name": "Riđica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ruma",
+      "name": "Ruma",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-rumenka",
+      "name": "Rumenka",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-rumska",
+      "name": "Rumska",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-rusko_selo",
+      "name": "Rusko Selo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-rusanj",
+      "name": "Rušanj",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sajan",
+      "name": "Sajan",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sakule",
+      "name": "Sakule",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-salas_crnobarski",
+      "name": "Salaš Crnobarski",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-salas_nocajski",
+      "name": "Salaš Noćajski",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-samoljica",
+      "name": "Samoljica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-samos",
+      "name": "Samoš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sanad",
+      "name": "Sanad",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sefkerin",
+      "name": "Sefkerin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-seleus",
+      "name": "Seleuš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-senta",
+      "name": "Senta",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-secanj",
+      "name": "Sečanj",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sinosevic",
+      "name": "Sinošević",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sjenica",
+      "name": "Sjenica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-smederevo",
+      "name": "Smederevo",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-smederevska_palanka",
+      "name": "Smederevska Palanka",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sokolovica",
+      "name": "Sokolovica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sokolovo_brdo",
+      "name": "Sokolovo Brdo",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sombor",
+      "name": "Sombor",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sonta",
+      "name": "Sonta",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sremska_mitrovica",
+      "name": "Sremska Mitrovica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sremski_karlovci",
+      "name": "Sremski Karlovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sremcica",
+      "name": "Sremčica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-srpska_crnja",
+      "name": "Srpska Crnja",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-srpski_itebej",
+      "name": "Srpski Itebej",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-stajicevo",
+      "name": "Stajićevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-stanisic",
+      "name": "Stanišić",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-stara_pazova",
+      "name": "Stara Pazova",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-stari_banovci",
+      "name": "Stari Banovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-stari_lec",
+      "name": "Stari Lec",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-stepanovicevo",
+      "name": "Stepanovićevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-stepojevac",
+      "name": "Stepojevac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-stubline",
+      "name": "Stubline",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-subotica",
+      "name": "Subotica",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sumulice",
+      "name": "Sumulicë",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-surduk",
+      "name": "Surduk",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-surcin",
+      "name": "Surčin",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sutjeska",
+      "name": "Sutjeska",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-tabanovic",
+      "name": "Tabanović",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-taras",
+      "name": "Taraš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-tiszahegyes",
+      "name": "Tiszahegyes",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-titel",
+      "name": "Titel",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-toba",
+      "name": "Toba",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-tomasevac",
+      "name": "Tomaševac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-toplica",
+      "name": "Toplica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-torak",
+      "name": "Torak",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-torda",
+      "name": "Torda",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-trstenik",
+      "name": "Trstenik",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-trsic",
+      "name": "Tršić",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-turija",
+      "name": "Turija",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-tutin",
+      "name": "Tutin",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-ugrinovci",
+      "name": "Ugrinovci",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-uljma",
+      "name": "Uljma",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-umka",
+      "name": "Umka",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-uzdin",
+      "name": "Uzdin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-uzvece",
+      "name": "Uzveće",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-uzice",
+      "name": "Užice",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-valjevo",
+      "name": "Valjevo",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-varna",
+      "name": "Varna",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-velika_greda",
+      "name": "Velika Greda",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-velika_mostanica",
+      "name": "Velika Moštanica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-veliki_gaj",
+      "name": "Veliki Gaj",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-veliko_srediste",
+      "name": "Veliko Središte",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-veternik",
+      "name": "Veternik",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vilovo",
+      "name": "Vilovo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-visnjicevo",
+      "name": "Višnjićevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-vladimirci",
+      "name": "Vladimirci",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vladimirovac",
+      "name": "Vladimirovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vlajkovac",
+      "name": "Vlajkovac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vojka",
+      "name": "Vojka",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vojvoda_stepa",
+      "name": "Vojvoda Stepa",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-vranic",
+      "name": "Vranić",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-vranje",
+      "name": "Vranje",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vrbas",
+      "name": "Vrbas",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vrdnik",
+      "name": "Vrdnik",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-vrnjacka_banja",
+      "name": "Vrnjačka Banja",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-vrsac",
+      "name": "Vršac",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-zajecar",
+      "name": "Zaječar",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-zemun",
+      "name": "Zemun",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-zlatibor",
+      "name": "Zlatibor",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-zmajevo",
+      "name": "Zmajevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-zminjak",
+      "name": "Zminjak",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-zrenjanin",
+      "name": "Zrenjanin",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-zvecka",
+      "name": "Zvečka",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-urici",
+      "name": "Ðurići",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-ur_evo",
+      "name": "Ðurđevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-cicevac",
+      "name": "Ćićevac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-cuprija",
+      "name": "Ćuprija",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-cajetina",
+      "name": "Čajetina",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-cacak",
+      "name": "Čačak",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-celarevo",
+      "name": "Čelarevo",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-centa",
+      "name": "Čenta",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-cestereg",
+      "name": "Čestereg",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-coka",
+      "name": "Čoka",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-cokesina",
+      "name": "Čokešina",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-cortanovci",
+      "name": "Čortanovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-curug",
+      "name": "Čurug",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sabac",
+      "name": "Šabac",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sajkas",
+      "name": "Šajkaš",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-sasinci",
+      "name": "Šašinci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sevarice",
+      "name": "Ševarice",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sevica",
+      "name": "Ševica",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-simanovci",
+      "name": "Šimanovci",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-stitar",
+      "name": "Štitar",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-sumadija",
+      "name": "Šumadija",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-zabalj",
+      "name": "Žabalj",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-vojvodina-zitiste",
+      "name": "Žitište",
+      "countryIso2": "RS",
+      "stateId": "RS-vojvodina",
+      "iata": null
+    },
+    {
+      "id": "RS-central_banat_district-zujince",
+      "name": "Žujince",
+      "countryIso2": "RS",
+      "stateId": "RS-central_banat_district",
+      "iata": null
+    }
+  ]
+}

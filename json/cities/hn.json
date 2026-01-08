@@ -1,0 +1,3822 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "HN",
+  "cities": [
+    {
+      "id": "HN-francisco_morazan_department-agalteca",
+      "name": "Agalteca",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-agua_azul",
+      "name": "Agua Azul",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-agua_azul_rancho",
+      "name": "Agua Azul Rancho",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-agua_blanca_sur",
+      "name": "Agua Blanca Sur",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-agua_caliente",
+      "name": "Agua Caliente",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-agua_fria",
+      "name": "Agua Fría",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-agualote",
+      "name": "Agualote",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-aguanqueterique",
+      "name": "Aguanqueterique",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-aguas_del_padre",
+      "name": "Aguas del Padre",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-ahuas",
+      "name": "Ahuas",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-ajuterique",
+      "name": "Ajuterique",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-alauca",
+      "name": "Alauca",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-alianza",
+      "name": "Alianza",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-alubaren",
+      "name": "Alubarén",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-amapala",
+      "name": "Amapala",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-antigua_ocotepeque",
+      "name": "Antigua Ocotepeque",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-apacilagua",
+      "name": "Apacilagua",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-arada",
+      "name": "Arada",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-aramecina",
+      "name": "Aramecina",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-arauli",
+      "name": "Araulí",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-arenal",
+      "name": "Arenal",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-arimis",
+      "name": "Arimís",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-arizona",
+      "name": "Arizona",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-armenia",
+      "name": "Armenia",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-armenta",
+      "name": "Armenta",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-atenas_de_san_cristobal",
+      "name": "Atenas de San Cristóbal",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-atima",
+      "name": "Atima",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-auas",
+      "name": "Auas",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-auka",
+      "name": "Auka",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-ayapa",
+      "name": "Ayapa",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-azacualpa",
+      "name": "Azacualpa",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-baja_mar",
+      "name": "Baja Mar",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-balfate",
+      "name": "Balfate",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-baracoa",
+      "name": "Baracoa",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-barra_patuca",
+      "name": "Barra Patuca",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-bejuco",
+      "name": "Bejuco",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-belen",
+      "name": "Belén",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-belen_gualcho",
+      "name": "Belén Gualcho",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-berlin",
+      "name": "Berlín",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-bonito_oriental",
+      "name": "Bonito Oriental",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-brus_laguna",
+      "name": "Brus Laguna",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-balsamo_oriental",
+      "name": "Bálsamo Oriental",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-cabanas",
+      "name": "Cabañas",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-cabanas",
+      "name": "Cabañas",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-callejones",
+      "name": "Callejones",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-camalote",
+      "name": "Camalote",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-camasca",
+      "name": "Camasca",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-campamento",
+      "name": "Campamento",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-candelaria",
+      "name": "Candelaria",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-cane",
+      "name": "Cane",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-carbajales",
+      "name": "Carbajales",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-caridad",
+      "name": "Caridad",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-casa_quemada",
+      "name": "Casa Quemada",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-casa_quemada",
+      "name": "Casa Quemada",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-catacamas",
+      "name": "Catacamas",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-canaveral",
+      "name": "Cañaveral",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-cedros",
+      "name": "Cedros",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-ceguaca",
+      "name": "Ceguaca",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-cerro_blanco",
+      "name": "Cerro Blanco",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-cerro_grande",
+      "name": "Cerro Grande",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-chalmeca",
+      "name": "Chalmeca",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-chinacla",
+      "name": "Chinacla",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-chinda",
+      "name": "Chinda",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-chivana",
+      "name": "Chivana",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-choloma",
+      "name": "Choloma",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-choluteca",
+      "name": "Choluteca",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-chotepe",
+      "name": "Chotepe",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-ciudad_choluteca",
+      "name": "Ciudad Choluteca",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-cofradia",
+      "name": "Cofradía",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-cofradia",
+      "name": "Cofradía",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-cololaca",
+      "name": "Cololaca",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-colomoncagua",
+      "name": "Colomoncagua",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-comayagua",
+      "name": "Comayagua",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-concepcion",
+      "name": "Concepción",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-concepcion",
+      "name": "Concepción",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-concepcion",
+      "name": "Concepción",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-concepcion_de_guasistagua",
+      "name": "Concepción de Guasistagua",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-concepcion_de_la_barranca",
+      "name": "Concepción de la Barranca",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-concepcion_de_maria",
+      "name": "Concepción de María",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-concepcion_del_norte",
+      "name": "Concepción del Norte",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-concepcion_del_sur",
+      "name": "Concepción del Sur",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-concordia",
+      "name": "Concordia",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-copan",
+      "name": "Copán",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-copan_ruinas",
+      "name": "Copán Ruinas",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-corocito",
+      "name": "Corocito",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-corozal",
+      "name": "Corozal",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-corpus",
+      "name": "Corpus",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-corquin",
+      "name": "Corquín",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-correderos",
+      "name": "Correderos",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-coxen_hole",
+      "name": "Coxen Hole",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-coyoles_central",
+      "name": "Coyoles Central",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-cucuyagua",
+      "name": "Cucuyagua",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-curaren",
+      "name": "Curarén",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-cusuna",
+      "name": "Cusuna",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-cuyali",
+      "name": "Cuyalí",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-cuyamel",
+      "name": "Cuyamel",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-danli",
+      "name": "Danlí",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-distrito_central",
+      "name": "Distrito Central",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-dolores",
+      "name": "Dolores",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-dolores",
+      "name": "Dolores",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-dolores_merendon",
+      "name": "Dolores Merendón",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-dulce_nombre",
+      "name": "Dulce Nombre",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-dulce_nombre_de_culmi",
+      "name": "Dulce Nombre de Culmí",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-duyure",
+      "name": "Duyure",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-el_achiotal",
+      "name": "El Achiotal",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_agua_dulcita",
+      "name": "El Agua Dulcita",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-el_benque",
+      "name": "El Benque",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-el_balsamo",
+      "name": "El Bálsamo",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-el_chichicaste",
+      "name": "El Chichicaste",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_chimbo",
+      "name": "El Chimbo",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-el_ciruelo",
+      "name": "El Ciruelo",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-el_corozal",
+      "name": "El Corozal",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-el_corpus",
+      "name": "El Corpus",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-el_corpus",
+      "name": "El Corpus",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-el_cubolero",
+      "name": "El Cubolero",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_escanito",
+      "name": "El Escanito",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_escano_de_tepale",
+      "name": "El Escaño de Tepale",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_guante",
+      "name": "El Guante",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_guantillo",
+      "name": "El Guantillo",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_guapinol",
+      "name": "El Guapinol",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-el_guayabito",
+      "name": "El Guayabito",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-el_juncal",
+      "name": "El Juncal",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_llano",
+      "name": "El Llano",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_lolo",
+      "name": "El Lolo",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_maranon",
+      "name": "El Marañón",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_milagro",
+      "name": "El Milagro",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-el_mochito",
+      "name": "El Mochito",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-el_negrito",
+      "name": "El Negrito",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-el_nispero",
+      "name": "El Níspero",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-el_obraje",
+      "name": "El Obraje",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-el_obraje",
+      "name": "El Obraje",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-el_ocote",
+      "name": "El Ocote",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-el_ocoton",
+      "name": "El Ocotón",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_olivar",
+      "name": "El Olivar",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-el_paraiso",
+      "name": "El Paraíso",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-el_paraiso",
+      "name": "El Paraíso",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_pedernal",
+      "name": "El Pedernal",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_perico",
+      "name": "El Perico",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-el_pino",
+      "name": "El Pino",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_plan",
+      "name": "El Plan",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-el_porvenir",
+      "name": "El Porvenir",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_porvenir",
+      "name": "El Porvenir",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_porvenir",
+      "name": "El Porvenir",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_porvenir",
+      "name": "El Porvenir",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-el_progreso",
+      "name": "El Progreso",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-el_puente",
+      "name": "El Puente",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_rancho",
+      "name": "El Rancho",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_rancho",
+      "name": "El Rancho",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_rincon",
+      "name": "El Rincón",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_rosario",
+      "name": "El Rosario",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-el_rosario",
+      "name": "El Rosario",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-el_rusio",
+      "name": "El Rusio",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_sauce",
+      "name": "El Sauce",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-el_socorro",
+      "name": "El Socorro",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_suyatal",
+      "name": "El Suyatal",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_tablon",
+      "name": "El Tablón",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-el_terrero",
+      "name": "El Terrero",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_tigre",
+      "name": "El Tigre",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-el_triunfo",
+      "name": "El Triunfo",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-el_triunfo_de_la_cruz",
+      "name": "El Triunfo de la Cruz",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-el_transito",
+      "name": "El Tránsito",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-el_tular",
+      "name": "El Tular",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-el_zapotal_del_norte",
+      "name": "El Zapotal del Norte",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-elixir",
+      "name": "Elíxir",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-erandique",
+      "name": "Erandique",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-esparta",
+      "name": "Esparta",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-esquipulas_del_norte",
+      "name": "Esquipulas del Norte",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-esquias",
+      "name": "Esquías",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-flores",
+      "name": "Flores",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-florida",
+      "name": "Florida",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-francia",
+      "name": "Francia",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-fraternidad",
+      "name": "Fraternidad",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-french_harbor",
+      "name": "French Harbor",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-goascoran",
+      "name": "Goascorán",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-gracias",
+      "name": "Gracias",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-guacamaya",
+      "name": "Guacamaya",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-guaimaca",
+      "name": "Guaimaca",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-guaimitas",
+      "name": "Guaimitas",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-guajiquiro",
+      "name": "Guajiquiro",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-gualaco",
+      "name": "Gualaco",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-gualala",
+      "name": "Gualala",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-gualcince",
+      "name": "Gualcince",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-gualjoco",
+      "name": "Gualjoco",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-guanaja",
+      "name": "Guanaja",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-guarita",
+      "name": "Guarita",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-guarizama",
+      "name": "Guarizama",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-guata",
+      "name": "Guata",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-guayape",
+      "name": "Guayape",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-guinope",
+      "name": "Güinope",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-humuya",
+      "name": "Humuya",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-ilama",
+      "name": "Ilama",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-intibuca",
+      "name": "Intibucá",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-iralaya",
+      "name": "Iralaya",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-iriona",
+      "name": "Iriona",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-jacaleapa",
+      "name": "Jacaleapa",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-jamalteca",
+      "name": "Jamalteca",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-jano",
+      "name": "Jano",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-jerico",
+      "name": "Jericó",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-jesus_de_otoro",
+      "name": "Jesús de Otoro",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-jiquinlaca",
+      "name": "Jiquinlaca",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-joconal",
+      "name": "Joconal",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-jocon",
+      "name": "Jocón",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-jose_santos_guardiola",
+      "name": "José Santos Guardiola",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-juan_francisco_bulnes",
+      "name": "Juan Francisco Bulnes",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-jutiapa",
+      "name": "Jutiapa",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-jutiapa",
+      "name": "Jutiapa",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-juticalpa",
+      "name": "Juticalpa",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-jutiquile",
+      "name": "Jutiquile",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-jicaro_galan",
+      "name": "Jícaro Galán",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-la_alianza",
+      "name": "La Alianza",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-la_brea",
+      "name": "La Brea",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-la_campa",
+      "name": "La Campa",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-la_ceiba",
+      "name": "La Ceiba",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-la_concepcion",
+      "name": "La Concepción",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-la_criba",
+      "name": "La Criba",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-la_encarnacion",
+      "name": "La Encarnación",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-la_entrada",
+      "name": "La Entrada",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-la_ermita",
+      "name": "La Ermita",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-la_esperanza",
+      "name": "La Esperanza",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-la_esperanza",
+      "name": "La Esperanza",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-la_estancia",
+      "name": "La Estancia",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-la_estancia",
+      "name": "La Estancia",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-la_flecha",
+      "name": "La Flecha",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-la_guacamaya",
+      "name": "La Guacamaya",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-la_guama",
+      "name": "La Guama",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-la_guata",
+      "name": "La Guata",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-la_huesa",
+      "name": "La Huesa",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-la_iguala",
+      "name": "La Iguala",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-la_jigua",
+      "name": "La Jigua",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-la_jutosa",
+      "name": "La Jutosa",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-la_labor",
+      "name": "La Labor",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-la_lima",
+      "name": "La Lima",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-la_masica",
+      "name": "La Masica",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-la_mina",
+      "name": "La Mina",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-la_paz",
+      "name": "La Paz",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-la_playona",
+      "name": "La Playona",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-la_rosa",
+      "name": "La Rosa",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-la_sabana",
+      "name": "La Sabana",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-la_sarrosa",
+      "name": "La Sarrosa",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-la_trinidad",
+      "name": "La Trinidad",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-la_trinidad",
+      "name": "La Trinidad",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-la_union",
+      "name": "La Unión",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-la_union",
+      "name": "La Unión",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-la_union",
+      "name": "La Unión",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-la_union",
+      "name": "La Unión",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-la_venta",
+      "name": "La Venta",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-la_virtud",
+      "name": "La Virtud",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-la_zumbadora",
+      "name": "La Zumbadora",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-laguna_seca",
+      "name": "Laguna Seca",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-laguna_verde",
+      "name": "Laguna Verde",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-lamani",
+      "name": "Lamaní",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-langue",
+      "name": "Langue",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-las_flores",
+      "name": "Las Flores",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-las_lajas",
+      "name": "Las Lajas",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-las_tejeras",
+      "name": "Las Tejeras",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-las_trojes",
+      "name": "Las Trojes",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-las_vegas",
+      "name": "Las Vegas",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-las_vegas",
+      "name": "Las Vegas",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-las_vegas_santa_barbara",
+      "name": "Las Vegas, Santa Barbara",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-las_animas",
+      "name": "Las Ánimas",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-lauterique",
+      "name": "Lauterique",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-lejamani",
+      "name": "Lejamaní",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-lepaera",
+      "name": "Lepaera",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-lepaterique",
+      "name": "Lepaterique",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-limon",
+      "name": "Limón",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-liure",
+      "name": "Liure",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-loma_alta",
+      "name": "Loma Alta",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-lomitas",
+      "name": "Lomitas",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-los_caminos",
+      "name": "Los Caminos",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-los_llanitos",
+      "name": "Los Llanitos",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-los_naranjos",
+      "name": "Los Naranjos",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-los_planes",
+      "name": "Los Planes",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-los_tangos",
+      "name": "Los Tangos",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-lucerna",
+      "name": "Lucerna",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-macuelizo",
+      "name": "Macuelizo",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-magdalena",
+      "name": "Magdalena",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-mangulile",
+      "name": "Mangulile",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-manto",
+      "name": "Manto",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-mapulaca",
+      "name": "Mapulaca",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-maraita",
+      "name": "Maraita",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-marale",
+      "name": "Marale",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-marcala",
+      "name": "Marcala",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-marcovia",
+      "name": "Marcovia",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-masaguara",
+      "name": "Masaguara",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-mata_de_platano",
+      "name": "Mata de Plátano",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-mateo",
+      "name": "Mateo",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-mercedes",
+      "name": "Mercedes",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-mercedes_de_oriente",
+      "name": "Mercedes de Oriente",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-mezapa",
+      "name": "Mezapa",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-meambar",
+      "name": "Meámbar",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-minas_de_oro",
+      "name": "Minas de Oro",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-mojiman",
+      "name": "Mojimán",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-monjaras",
+      "name": "Monjarás",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-monterrey",
+      "name": "Monterrey",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-morazan",
+      "name": "Morazán",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-moroceli",
+      "name": "Morocelí",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-morolica",
+      "name": "Morolica",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-municipio_de_saba",
+      "name": "Municipio de Sabá",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-municipio_de_san_francisco_de_la_paz",
+      "name": "Municipio de San Francisco de La Paz",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-municipio_de_texiguat",
+      "name": "Municipio de Texiguat",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-nacaome",
+      "name": "Nacaome",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-naco",
+      "name": "Naco",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-namasigue",
+      "name": "Namasigüe",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-naranjito",
+      "name": "Naranjito",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-nombre_de_jesus",
+      "name": "Nombre de Jesús",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-nueva_arcadia",
+      "name": "Nueva Arcadia",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-nueva_armenia",
+      "name": "Nueva Armenia",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-nueva_armenia",
+      "name": "Nueva Armenia",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-nueva_esperanza",
+      "name": "Nueva Esperanza",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-nueva_frontera",
+      "name": "Nueva Frontera",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-nueva_jalapa",
+      "name": "Nueva Jalapa",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-nueva_ocotepeque",
+      "name": "Nueva Ocotepeque",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-nuevo_celilac",
+      "name": "Nuevo Celilac",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-nuevo_chamelecon",
+      "name": "Nuevo Chamelecón",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-ocote_paulino",
+      "name": "Ocote Paulino",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-ojo_de_agua",
+      "name": "Ojo de Agua",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-ojojona",
+      "name": "Ojojona",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-ojos_de_agua",
+      "name": "Ojos de Agua",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-ojos_de_agua",
+      "name": "Ojos de Agua",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-olanchito",
+      "name": "Olanchito",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-omoa",
+      "name": "Omoa",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-opatoro",
+      "name": "Opatoro",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-orica",
+      "name": "Orica",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-orocuina",
+      "name": "Orocuina",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-oropoli",
+      "name": "Oropolí",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-oropendolas",
+      "name": "Oropéndolas",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-paptalaya",
+      "name": "Paptalaya",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-patuca",
+      "name": "Patuca",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-paujiles",
+      "name": "Paujiles",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-pespire",
+      "name": "Pespire",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-petoa",
+      "name": "Petoa",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-pena_blanca",
+      "name": "Peña Blanca",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-pimienta",
+      "name": "Pimienta",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-pimienta_vieja",
+      "name": "Pimienta Vieja",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-pinalejo",
+      "name": "Pinalejo",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-piraera",
+      "name": "Piraera",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-potrerillos",
+      "name": "Potrerillos",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-potrerillos",
+      "name": "Potrerillos",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-potrerillos",
+      "name": "Potrerillos",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-prieta",
+      "name": "Prieta",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-proteccion",
+      "name": "Protección",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-puerto_alto",
+      "name": "Puerto Alto",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-puerto_castilla",
+      "name": "Puerto Castilla",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-puerto_cortez",
+      "name": "Puerto Cortez",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-puerto_cortes",
+      "name": "Puerto Cortés",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-puerto_lempira",
+      "name": "Puerto Lempira",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-punta_ocote",
+      "name": "Punta Ocote",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-punta_piedra",
+      "name": "Punta Piedra",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-punuare",
+      "name": "Punuare",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-quebrada_de_arena",
+      "name": "Quebrada de Arena",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-quebrada_larga",
+      "name": "Quebrada Larga",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-quebrada_seca",
+      "name": "Quebrada Seca",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-quebradas",
+      "name": "Quebradas",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-quezailica",
+      "name": "Quezailica",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-quimistan",
+      "name": "Quimistán",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-reitoca",
+      "name": "Reitoca",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-roatan",
+      "name": "Roatán",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-rio_abajo",
+      "name": "Río Abajo",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-rio_blanquito",
+      "name": "Río Blanquito",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-rio_bonito",
+      "name": "Río Bonito",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-rio_chiquito",
+      "name": "Río Chiquito",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-rio_esteban",
+      "name": "Río Esteban",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-rio_lindo",
+      "name": "Río Lindo",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-sabanagrande",
+      "name": "Sabanagrande",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-saba",
+      "name": "Sabá",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-salama",
+      "name": "Salamá",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-salama",
+      "name": "Salamá",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-sambo_creek",
+      "name": "Sambo Creek",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_agustin",
+      "name": "San Agustín",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_andres",
+      "name": "San Andrés",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-san_antonio_de_cortes",
+      "name": "San Antonio de Cortés",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-san_antonio_de_flores",
+      "name": "San Antonio de Flores",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-san_antonio_de_flores",
+      "name": "San Antonio de Flores",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-san_antonio_de_la_cuesta",
+      "name": "San Antonio de la Cuesta",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-san_antonio_de_oriente",
+      "name": "San Antonio de Oriente",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-san_antonio_del_norte",
+      "name": "San Antonio del Norte",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-san_buenaventura",
+      "name": "San Buenaventura",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-san_buenaventura",
+      "name": "San Buenaventura",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-san_diego",
+      "name": "San Diego",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-san_esteban",
+      "name": "San Esteban",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-san_fernando",
+      "name": "San Fernando",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-san_francisco_de_becerra",
+      "name": "San Francisco de Becerra",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-san_francisco_de_cones",
+      "name": "San Francisco de Cones",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-san_francisco_de_coray",
+      "name": "San Francisco de Coray",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-san_francisco_de_la_paz",
+      "name": "San Francisco de la Paz",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_francisco_de_ojuera",
+      "name": "San Francisco de Ojuera",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-san_francisco_de_opalaca",
+      "name": "San Francisco de Opalaca",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-san_francisco_de_yojoa",
+      "name": "San Francisco de Yojoa",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-san_francisco_del_valle",
+      "name": "San Francisco del Valle",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-san_ignacio",
+      "name": "San Ignacio",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-san_isidro",
+      "name": "San Isidro",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-san_isidro",
+      "name": "San Isidro",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-san_jeronimo",
+      "name": "San Jerónimo",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-san_jeronimo",
+      "name": "San Jerónimo",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_jeronimo",
+      "name": "San Jerónimo",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_joaquin",
+      "name": "San Joaquín",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-san_jorge",
+      "name": "San Jorge",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-san_jose",
+      "name": "San José",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_jose",
+      "name": "San José",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-san_jose",
+      "name": "San José",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-san_jose",
+      "name": "San José",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_jose_de_colinas",
+      "name": "San José de Colinas",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-san_jose_de_comayagua",
+      "name": "San José de Comayagua",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_jose_de_copan",
+      "name": "San José de Copán",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-san_jose_de_las_conchas",
+      "name": "San José de Las Conchas",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-san_jose_de_rio_tinto",
+      "name": "San José de Río Tinto",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_jose_de_tarros",
+      "name": "San José de Tarros",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-san_jose_del_boqueron",
+      "name": "San José del Boquerón",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-san_jose_del_potrero",
+      "name": "San José del Potrero",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-san_juan",
+      "name": "San Juan",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-san_juan",
+      "name": "San Juan",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-san_juan_de_flores",
+      "name": "San Juan de Flores",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_juan_de_opoa",
+      "name": "San Juan de Opoa",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_juan_de_planes",
+      "name": "San Juan de Planes",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_juan_guarita",
+      "name": "San Juan Guarita",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-san_juan_pueblo",
+      "name": "San Juan Pueblo",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-valle_department-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "HN",
+      "stateId": "HN-valle_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-san_lucas",
+      "name": "San Lucas",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-san_luis",
+      "name": "San Luis",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_luis",
+      "name": "San Luis",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_luis_de_planes",
+      "name": "San Luis de Planes",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-san_manuel",
+      "name": "San Manuel",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_manuel_colohete",
+      "name": "San Manuel Colohete",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-san_marcos",
+      "name": "San Marcos",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_marcos",
+      "name": "San Marcos",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_marcos_de_caiquin",
+      "name": "San Marcos de Caiquin",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-san_marcos_de_colon",
+      "name": "San Marcos de Colón",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-san_marcos_de_la_sierra",
+      "name": "San Marcos de la Sierra",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-san_matias",
+      "name": "San Matías",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-san_miguelito",
+      "name": "San Miguelito",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-san_miguelito",
+      "name": "San Miguelito",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_nicolas",
+      "name": "San Nicolás",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-san_nicolas",
+      "name": "San Nicolás",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_nicolas",
+      "name": "San Nicolás",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-san_pedro_de_copan",
+      "name": "San Pedro de Copán",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-san_pedro_de_tutule",
+      "name": "San Pedro de Tutule",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-san_pedro_sula",
+      "name": "San Pedro Sula",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_pedro_zacapa",
+      "name": "San Pedro Zacapa",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_rafael",
+      "name": "San Rafael",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-san_sebastian",
+      "name": "San Sebastián",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-san_sebastian",
+      "name": "San Sebastián",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-san_vicente_centenario",
+      "name": "San Vicente Centenario",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-sandy_bay",
+      "name": "Sandy Bay",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-santa_ana_de_yusguare",
+      "name": "Santa Ana de Yusguare",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-santa_barbara",
+      "name": "Santa Bárbara",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-choluteca_department-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "HN",
+      "stateId": "HN-choluteca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-santa_cruz_de_yojoa",
+      "name": "Santa Cruz de Yojoa",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-santa_elena",
+      "name": "Santa Elena",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-santa_elena",
+      "name": "Santa Elena",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-santa_fe",
+      "name": "Santa Fe",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-santa_fe",
+      "name": "Santa Fe",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-santa_maria",
+      "name": "Santa María",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-santa_maria_del_real",
+      "name": "Santa María del Real",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-santa_rita_copan",
+      "name": "Santa Rita, Copan",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-santa_rosa_de_aguan",
+      "name": "Santa Rosa de Aguán",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-santa_rosa_de_copan",
+      "name": "Santa Rosa de Copán",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-santiago_puringla",
+      "name": "Santiago Puringla",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-savannah_bight",
+      "name": "Savannah Bight",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-sensenti",
+      "name": "Sensenti",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-siguatepeque",
+      "name": "Siguatepeque",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-silca",
+      "name": "Silca",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-sinuapa",
+      "name": "Sinuapa",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-soledad",
+      "name": "Soledad",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-sonaguera",
+      "name": "Sonaguera",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-subirana",
+      "name": "Subirana",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-sula",
+      "name": "Sula",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-sulaco",
+      "name": "Sulaco",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-talanga",
+      "name": "Talanga",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-talgua",
+      "name": "Talgua",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-tambla",
+      "name": "Tambla",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-taragual",
+      "name": "Taragual",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-tatumbla",
+      "name": "Tatumbla",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-taujica",
+      "name": "Taujica",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-taulabe",
+      "name": "Taulabé",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-teguajinal",
+      "name": "Teguajinal",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-tegucigalpa",
+      "name": "Tegucigalpa",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-tela",
+      "name": "Tela",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-tepanguare",
+      "name": "Tepanguare",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-tepusteca",
+      "name": "Tepusteca",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-teupasenti",
+      "name": "Teupasenti",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-texiguat",
+      "name": "Texíguat",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-tocoa",
+      "name": "Tocoa",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-tomala",
+      "name": "Tomalá",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-atlantida_department-tornabe",
+      "name": "Tornabé",
+      "countryIso2": "HN",
+      "stateId": "HN-atlantida_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-toyos",
+      "name": "Toyós",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-tras_cerros",
+      "name": "Tras Cerros",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-travesia",
+      "name": "Travesía",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-santa_barbara_department-trinidad",
+      "name": "Trinidad",
+      "countryIso2": "HN",
+      "stateId": "HN-santa_barbara_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-trinidad_de_copan",
+      "name": "Trinidad de Copán",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-trojas",
+      "name": "Trojas",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-trojes",
+      "name": "Trojes",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-trujillo",
+      "name": "Trujillo",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-tamara",
+      "name": "Támara",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-bay_islands_department-utila",
+      "name": "Utila",
+      "countryIso2": "HN",
+      "stateId": "HN-bay_islands_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-vado_ancho",
+      "name": "Vado Ancho",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-valladolid",
+      "name": "Valladolid",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-valle_de_angeles",
+      "name": "Valle de Ángeles",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-valle_de_angeles",
+      "name": "Valle de Ángeles",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-vallecillo",
+      "name": "Vallecillo",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-copan_department-veracruz",
+      "name": "Veracruz",
+      "countryIso2": "HN",
+      "stateId": "HN-copan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-victoria",
+      "name": "Victoria",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-comayagua_department-villa_de_san_antonio",
+      "name": "Villa de San Antonio",
+      "countryIso2": "HN",
+      "stateId": "HN-comayagua_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-villa_de_san_francisco",
+      "name": "Villa de San Francisco",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-villa_nueva",
+      "name": "Villa Nueva",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-cortes_department-villanueva",
+      "name": "Villanueva",
+      "countryIso2": "HN",
+      "stateId": "HN-cortes_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-villeda_morales",
+      "name": "Villeda Morales",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-lempira_department-virginia",
+      "name": "Virginia",
+      "countryIso2": "HN",
+      "stateId": "HN-lempira_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-wampusirpi",
+      "name": "Wampusirpi",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-gracias_a_dios_department-wawina",
+      "name": "Wawina",
+      "countryIso2": "HN",
+      "stateId": "HN-gracias_a_dios_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-yaguacire",
+      "name": "Yaguacire",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-intibuca_department-yamaranguila",
+      "name": "Yamaranguila",
+      "countryIso2": "HN",
+      "stateId": "HN-intibuca_department",
+      "iata": null
+    },
+    {
+      "id": "HN-ocotepeque_department-yaruchel",
+      "name": "Yaruchel",
+      "countryIso2": "HN",
+      "stateId": "HN-ocotepeque_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-yarula",
+      "name": "Yarula",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-la_paz_department-yarumela",
+      "name": "Yarumela",
+      "countryIso2": "HN",
+      "stateId": "HN-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-yauyupe",
+      "name": "Yauyupe",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-yocon",
+      "name": "Yocón",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-yorito",
+      "name": "Yorito",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-yoro_department-yoro",
+      "name": "Yoro",
+      "countryIso2": "HN",
+      "stateId": "HN-yoro_department",
+      "iata": null
+    },
+    {
+      "id": "HN-el_paraiso_department-yuscaran",
+      "name": "Yuscarán",
+      "countryIso2": "HN",
+      "stateId": "HN-el_paraiso_department",
+      "iata": null
+    },
+    {
+      "id": "HN-francisco_morazan_department-zambrano",
+      "name": "Zambrano",
+      "countryIso2": "HN",
+      "stateId": "HN-francisco_morazan_department",
+      "iata": null
+    },
+    {
+      "id": "HN-colon_department-zamora",
+      "name": "Zamora",
+      "countryIso2": "HN",
+      "stateId": "HN-colon_department",
+      "iata": null
+    },
+    {
+      "id": "HN-olancho_department-zopilotepe",
+      "name": "Zopilotepe",
+      "countryIso2": "HN",
+      "stateId": "HN-olancho_department",
+      "iata": null
+    }
+  ]
+}

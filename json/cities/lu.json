@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LU",
+  "cities": [
+    {
+      "id": "LU-canton_of_luxembourg-alzingen",
+      "name": "Alzingen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-aspelt",
+      "name": "Aspelt",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-bascharage",
+      "name": "Bascharage",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-bavigne",
+      "name": "Bavigne",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-beaufort",
+      "name": "Beaufort",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-bech",
+      "name": "Bech",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-beckerich",
+      "name": "Beckerich",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-belvaux",
+      "name": "Belvaux",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-berdorf",
+      "name": "Berdorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-bergem",
+      "name": "Bergem",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-bertrange",
+      "name": "Bertrange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-bettborn",
+      "name": "Bettborn",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-bettembourg",
+      "name": "Bettembourg",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-bettendorf",
+      "name": "Bettendorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-betzdorf",
+      "name": "Betzdorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-bissen",
+      "name": "Bissen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-biwer",
+      "name": "Biwer",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-boevange_sur_attert",
+      "name": "Boevange-sur-Attert",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-boulaide",
+      "name": "Boulaide",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-bourscheid",
+      "name": "Bourscheid",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-bous",
+      "name": "Bous",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-bridel",
+      "name": "Bridel",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-bereldange",
+      "name": "Béreldange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-capellen",
+      "name": "Capellen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-clemency",
+      "name": "Clemency",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_clervaux-clervaux",
+      "name": "Clervaux",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_clervaux",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-colmar",
+      "name": "Colmar",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-commune_de_la_vallee_de_l_ernz",
+      "name": "Commune de la Vallée de l’Ernz",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-commune_de_preizerdaul",
+      "name": "Commune de Préizerdaul",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-consdorf",
+      "name": "Consdorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-contern",
+      "name": "Contern",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-crauthem",
+      "name": "Crauthem",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-dalheim",
+      "name": "Dalheim",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-diekirch",
+      "name": "Diekirch",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-differdange",
+      "name": "Differdange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-dippach",
+      "name": "Dippach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-dudelange",
+      "name": "Dudelange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-echternach",
+      "name": "Echternach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-eischen",
+      "name": "Eischen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-ell",
+      "name": "Ell",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-erpeldange",
+      "name": "Erpeldange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-esch_sur_alzette",
+      "name": "Esch-sur-Alzette",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-esch_sur_sure",
+      "name": "Esch-sur-Sûre",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-ettelbruck",
+      "name": "Ettelbruck",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-fentange",
+      "name": "Fentange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-feulen",
+      "name": "Feulen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-fischbach",
+      "name": "Fischbach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-flaxweiler",
+      "name": "Flaxweiler",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-frisange",
+      "name": "Frisange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-garnich",
+      "name": "Garnich",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-goesdorf",
+      "name": "Goesdorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-gonderange",
+      "name": "Gonderange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-grevenmacher",
+      "name": "Grevenmacher",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-grosbous",
+      "name": "Grosbous",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-hautcharage",
+      "name": "Hautcharage",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-heffingen",
+      "name": "Heffingen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-heisdorf",
+      "name": "Heisdorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-helmsange",
+      "name": "Helmsange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-hesperange",
+      "name": "Hesperange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-hobscheid",
+      "name": "Hobscheid",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_clervaux-hosingen",
+      "name": "Hosingen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_clervaux",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-itzig",
+      "name": "Itzig",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-junglinster",
+      "name": "Junglinster",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-kayl",
+      "name": "Kayl",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-kehlen",
+      "name": "Kehlen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-kiischpelt",
+      "name": "Kiischpelt",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-kirchberg",
+      "name": "Kirchberg",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-koerich",
+      "name": "Koerich",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-kopstal",
+      "name": "Kopstal",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-kaerjeng",
+      "name": "Käerjeng",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-lac_de_la_haute_sure",
+      "name": "Lac de la Haute-Sûre",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-lamadelaine",
+      "name": "Lamadelaine",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-larochette",
+      "name": "Larochette",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-lenningen",
+      "name": "Lenningen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-leudelange",
+      "name": "Leudelange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-lintgen",
+      "name": "Lintgen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-lorentzweiler",
+      "name": "Lorentzweiler",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-luxembourg",
+      "name": "Luxembourg",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-mamer",
+      "name": "Mamer",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-manternach",
+      "name": "Manternach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-medernach",
+      "name": "Medernach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-mersch",
+      "name": "Mersch",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-mertert",
+      "name": "Mertert",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-mertzig",
+      "name": "Mertzig",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-mompach",
+      "name": "Mompach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-mondercange",
+      "name": "Mondercange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-mondorf_les_bains",
+      "name": "Mondorf-les-Bains",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-moutfort",
+      "name": "Moutfort",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-mullendorf",
+      "name": "Müllendorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-niederanven",
+      "name": "Niederanven",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-niedercorn",
+      "name": "Niedercorn",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-niederfeulen",
+      "name": "Niederfeulen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-nommern",
+      "name": "Nommern",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-obercorn",
+      "name": "Obercorn",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-olm",
+      "name": "Olm",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_clervaux-parc_hosingen",
+      "name": "Parc Hosingen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_clervaux",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-pontpierre",
+      "name": "Pontpierre",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_vianden-putscheid",
+      "name": "Putscheid",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_vianden",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-petange",
+      "name": "Pétange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-rambrouch",
+      "name": "Rambrouch",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-reckange_sur_mess",
+      "name": "Reckange-sur-Mess",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-redange_sur_attert",
+      "name": "Redange-sur-Attert",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-reisdorf",
+      "name": "Reisdorf",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-remich",
+      "name": "Remich",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-rodange",
+      "name": "Rodange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-roeser",
+      "name": "Roeser",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-rollingen",
+      "name": "Rollingen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-rosport",
+      "name": "Rosport",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-rumelange",
+      "name": "Rumelange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-saeul",
+      "name": "Saeul",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-sandweiler",
+      "name": "Sandweiler",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-sanem",
+      "name": "Sanem",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-schengen",
+      "name": "Schengen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-schieren",
+      "name": "Schieren",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-schifflange",
+      "name": "Schifflange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-schouweiler",
+      "name": "Schouweiler",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-schrassig",
+      "name": "Schrassig",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-schuttrange",
+      "name": "Schuttrange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-septfontaines",
+      "name": "Septfontaines",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-soleuvre",
+      "name": "Soleuvre",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-stadtbredimus",
+      "name": "Stadtbredimus",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_capellen-steinfort",
+      "name": "Steinfort",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_capellen",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-steinsel",
+      "name": "Steinsel",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-strassen",
+      "name": "Strassen",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_vianden-tandel",
+      "name": "Tandel",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_vianden",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_clervaux-troisvierges",
+      "name": "Troisvierges",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_clervaux",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_mersch-tuntange",
+      "name": "Tuntange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_mersch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette-tetange",
+      "name": "Tétange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_esch_sur_alzette",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-useldange",
+      "name": "Useldange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_vianden-vianden",
+      "name": "Vianden",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_vianden",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-vichten",
+      "name": "Vichten",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_redange-wahl",
+      "name": "Wahl",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_redange",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_echternach-waldbillig",
+      "name": "Waldbillig",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_echternach",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_remich-waldbredimus",
+      "name": "Waldbredimus",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_remich",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-walferdange",
+      "name": "Walferdange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_diekirch-warken",
+      "name": "Warken",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_diekirch",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-wasserbillig",
+      "name": "Wasserbillig",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_luxembourg-weiler_la_tour",
+      "name": "Weiler-la-Tour",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_luxembourg",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_clervaux-weiswampach",
+      "name": "Weiswampach",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_clervaux",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-wiltz",
+      "name": "Wiltz",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-wilwerwiltz",
+      "name": "Wilwerwiltz",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_clervaux-wincrange",
+      "name": "Wincrange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_clervaux",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_wiltz-winseler",
+      "name": "Winseler",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_wiltz",
+      "iata": null
+    },
+    {
+      "id": "LU-canton_of_grevenmacher-wormeldange",
+      "name": "Wormeldange",
+      "countryIso2": "LU",
+      "stateId": "LU-canton_of_grevenmacher",
+      "iata": null
+    }
+  ]
+}

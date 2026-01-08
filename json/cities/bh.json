@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BH",
+  "cities": [
+    {
+      "id": "BH-muharraq_governorate-al_muharraq",
+      "name": "Al Muharraq",
+      "countryIso2": "BH",
+      "stateId": "BH-muharraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-muharraq_governorate-al_hadd",
+      "name": "Al Ḩadd",
+      "countryIso2": "BH",
+      "stateId": "BH-muharraq_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-southern_governorate-ar_rifa",
+      "name": "Ar Rifā‘",
+      "countryIso2": "BH",
+      "stateId": "BH-southern_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-southern_governorate-dar_kulayb",
+      "name": "Dār Kulayb",
+      "countryIso2": "BH",
+      "stateId": "BH-southern_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-capital_governorate-jidd_hafs",
+      "name": "Jidd Ḩafş",
+      "countryIso2": "BH",
+      "stateId": "BH-capital_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-central_governorate-madinat_hamad",
+      "name": "Madīnat Ḩamad",
+      "countryIso2": "BH",
+      "stateId": "BH-central_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-southern_governorate-madinat_isa",
+      "name": "Madīnat ‘Īsá",
+      "countryIso2": "BH",
+      "stateId": "BH-southern_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-capital_governorate-manama",
+      "name": "Manama",
+      "countryIso2": "BH",
+      "stateId": "BH-capital_governorate",
+      "iata": null
+    },
+    {
+      "id": "BH-capital_governorate-sitrah",
+      "name": "Sitrah",
+      "countryIso2": "BH",
+      "stateId": "BH-capital_governorate",
+      "iata": null
+    }
+  ]
+}

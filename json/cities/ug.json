@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "UG",
+  "cities": [
+    {
+      "id": "UG-northern_region-adjumani",
+      "name": "Adjumani",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-amudat",
+      "name": "Amudat",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-apac",
+      "name": "Apac",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-arua",
+      "name": "Arua",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-bugembe",
+      "name": "Bugembe",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-bugiri",
+      "name": "Bugiri",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-bukomansimbi_district",
+      "name": "Bukomansimbi District",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-bukwa_district",
+      "name": "Bukwa District",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-bulambuli_district",
+      "name": "Bulambuli District",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-bundibugyo",
+      "name": "Bundibugyo",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-busembatia",
+      "name": "Busembatia",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-busia",
+      "name": "Busia",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-buvuma_district",
+      "name": "Buvuma District",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-buwenge",
+      "name": "Buwenge",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-bweyogerere",
+      "name": "Bweyogerere",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-bwizibwera",
+      "name": "Bwizibwera",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-byakabanda",
+      "name": "Byakabanda",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-entebbe",
+      "name": "Entebbe",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-fort_portal",
+      "name": "Fort Portal",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-gomba_district",
+      "name": "Gomba District",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-gulu",
+      "name": "Gulu",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-hoima",
+      "name": "Hoima",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-ibanda",
+      "name": "Ibanda",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-ibanda_district",
+      "name": "Ibanda District",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-iganga",
+      "name": "Iganga",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-jinja",
+      "name": "Jinja",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kabale",
+      "name": "Kabale",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kagadi",
+      "name": "Kagadi",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kajansi",
+      "name": "Kajansi",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kampala",
+      "name": "Kampala",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kampala_district",
+      "name": "Kampala District",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-kamuli",
+      "name": "Kamuli",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kamwenge",
+      "name": "Kamwenge",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kanoni",
+      "name": "Kanoni",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kanungu",
+      "name": "Kanungu",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-kapchorwa",
+      "name": "Kapchorwa",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kasese",
+      "name": "Kasese",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kayunga",
+      "name": "Kayunga",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kibale",
+      "name": "Kibale",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kiboga",
+      "name": "Kiboga",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-kibuku_district",
+      "name": "Kibuku District",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kigorobya",
+      "name": "Kigorobya",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kilembe",
+      "name": "Kilembe",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kireka",
+      "name": "Kireka",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kiruhura",
+      "name": "Kiruhura",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kisoro",
+      "name": "Kisoro",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-kitgum",
+      "name": "Kitgum",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-kotido",
+      "name": "Kotido",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-kumi",
+      "name": "Kumi",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-kyenjojo",
+      "name": "Kyenjojo",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-kyotera",
+      "name": "Kyotera",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-lira",
+      "name": "Lira",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-lugazi",
+      "name": "Lugazi",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-luwero",
+      "name": "Luwero",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-lyantonde",
+      "name": "Lyantonde",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-margherita",
+      "name": "Margherita",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-masaka",
+      "name": "Masaka",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-masindi",
+      "name": "Masindi",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-masindi_port",
+      "name": "Masindi Port",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-mayuge",
+      "name": "Mayuge",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-mbale",
+      "name": "Mbale",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-mbarara",
+      "name": "Mbarara",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-mityana",
+      "name": "Mityana",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-moroto",
+      "name": "Moroto",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-moyo",
+      "name": "Moyo",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-mpigi",
+      "name": "Mpigi",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-mubende",
+      "name": "Mubende",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-mubende_district",
+      "name": "Mubende District",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-muhororo",
+      "name": "Muhororo",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-mukono",
+      "name": "Mukono",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-nakasongola",
+      "name": "Nakasongola",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-namasuba",
+      "name": "Namasuba",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-nebbi",
+      "name": "Nebbi",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-njeru",
+      "name": "Njeru",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-ntungamo",
+      "name": "Ntungamo",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-nyachera",
+      "name": "Nyachera",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-otuke_district",
+      "name": "Otuke District",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-oyam_district",
+      "name": "Oyam District",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-pader",
+      "name": "Pader",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-pader_palwo",
+      "name": "Pader Palwo",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-paidha",
+      "name": "Paidha",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-pallisa",
+      "name": "Pallisa",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-western_region-rukungiri",
+      "name": "Rukungiri",
+      "countryIso2": "UG",
+      "stateId": "UG-western_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-sembabule",
+      "name": "Sembabule",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-sironko",
+      "name": "Sironko",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-soroti",
+      "name": "Soroti",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-eastern_region-tororo",
+      "name": "Tororo",
+      "countryIso2": "UG",
+      "stateId": "UG-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-wakiso",
+      "name": "Wakiso",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-wakiso_district",
+      "name": "Wakiso District",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-central_region-wobulenzi",
+      "name": "Wobulenzi",
+      "countryIso2": "UG",
+      "stateId": "UG-central_region",
+      "iata": null
+    },
+    {
+      "id": "UG-northern_region-yumbe",
+      "name": "Yumbe",
+      "countryIso2": "UG",
+      "stateId": "UG-northern_region",
+      "iata": null
+    }
+  ]
+}

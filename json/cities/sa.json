@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SA",
+  "cities": [
+    {
+      "id": "SA-asir_region-abha",
+      "name": "Abha",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-abqaiq",
+      "name": "Abqaiq",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-abu_arish",
+      "name": "Abū ‘Arīsh",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-ad_darb",
+      "name": "Ad Darb",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-ad_dawadimi",
+      "name": "Ad Dawādimī",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-ad_dilam",
+      "name": "Ad Dilam",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-adh_dhibiyah",
+      "name": "Adh Dhibiyah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-afif",
+      "name": "Afif",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-ain_albaraha",
+      "name": "Ain AlBaraha",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-al_artawiyah",
+      "name": "Al Arţāwīyah",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_awjam",
+      "name": "Al Awjām",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-al_bahah_region-al_bahah",
+      "name": "Al Bahah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_bahah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_battaliyah",
+      "name": "Al Baţţālīyah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-al_bukayriyah",
+      "name": "Al Bukayrīyah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-al_fuwayliq",
+      "name": "Al Fuwayliq",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-al_hada",
+      "name": "Al Hadā",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_hufuf",
+      "name": "Al Hufūf",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_jafr",
+      "name": "Al Jafr",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-al_jaradiyah",
+      "name": "Al Jarādīyah",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_jubayl",
+      "name": "Al Jubayl",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-al_jumum",
+      "name": "Al Jumūm",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_khafji",
+      "name": "Al Khafjī",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-al_kharj",
+      "name": "Al Kharj",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-asir_region-al_majaridah",
+      "name": "Al Majāridah",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_markaz",
+      "name": "Al Markaz",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-al_bahah_region-al_mindak",
+      "name": "Al Mindak",
+      "countryIso2": "SA",
+      "stateId": "SA-al_bahah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-al_mithnab",
+      "name": "Al Mithnab",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_mubarraz",
+      "name": "Al Mubarraz",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_munayzilah",
+      "name": "Al Munayzilah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-al_muwayh",
+      "name": "Al Muwayh",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_mutayrifi",
+      "name": "Al Muţayrifī",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_qatif",
+      "name": "Al Qaţīf",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_qurayn",
+      "name": "Al Qurayn",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-al_qarah",
+      "name": "Al Qārah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-tabuk_region-al_wajh",
+      "name": "Al Wajh",
+      "countryIso2": "SA",
+      "stateId": "SA-tabuk_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_madinah_region-al_ula",
+      "name": "Al-`Ula",
+      "countryIso2": "SA",
+      "stateId": "SA-al_madinah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-asir_region-an_nimas",
+      "name": "An Nimāş",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-ar_rass",
+      "name": "Ar Rass",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-northern_borders_region-arar",
+      "name": "Arar",
+      "countryIso2": "SA",
+      "stateId": "SA-northern_borders_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-as_saffaniyah",
+      "name": "As Saffānīyah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-as_sulayyil",
+      "name": "As Sulayyil",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-ash_shafa",
+      "name": "Ash Shafā",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-at_tubi",
+      "name": "At Tūbī",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-az_zulfi",
+      "name": "Az Zulfī",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-at_taraf",
+      "name": "Aţ Ţaraf",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-al_madinah_region-badr_hunayn",
+      "name": "Badr Ḩunayn",
+      "countryIso2": "SA",
+      "stateId": "SA-al_madinah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-buraydah",
+      "name": "Buraydah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-dammam",
+      "name": "Dammam",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-dhahran",
+      "name": "Dhahran",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-tabuk_region-duba",
+      "name": "Duba",
+      "countryIso2": "SA",
+      "stateId": "SA-tabuk_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-farasan",
+      "name": "Farasān",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-ghran",
+      "name": "Ghran",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-ha_il_region-ha_il",
+      "name": "Ha'il",
+      "countryIso2": "SA",
+      "stateId": "SA-ha_il_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-hafar_al_batin",
+      "name": "Hafar Al-Batin",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-jeddah",
+      "name": "Jeddah",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-jizan",
+      "name": "Jizan",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-julayjilah",
+      "name": "Julayjilah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-asir_region-khamis_mushait",
+      "name": "Khamis Mushait",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-khobar",
+      "name": "Khobar",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-marat",
+      "name": "Marāt",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-mecca",
+      "name": "Mecca",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_madinah_region-medina",
+      "name": "Medina",
+      "countryIso2": "SA",
+      "stateId": "SA-al_madinah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-misliyah",
+      "name": "Mislīyah",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-mizhirah",
+      "name": "Mizhirah",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-mulayjah",
+      "name": "Mulayjah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-najran_region-najran",
+      "name": "Najrān",
+      "countryIso2": "SA",
+      "stateId": "SA-najran_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-qaisumah",
+      "name": "Qaisumah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-asir_region-qal_at_bishah",
+      "name": "Qal‘at Bīshah",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_jawf_region-qurayyat",
+      "name": "Qurayyat",
+      "countryIso2": "SA",
+      "stateId": "SA-al_jawf_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-rahimah",
+      "name": "Raḩīmah",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-riyadh",
+      "name": "Riyadh",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-rabigh",
+      "name": "Rābigh",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-asir_region-sabt_al_alayah",
+      "name": "Sabt Al Alayah",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_jawf_region-sakakah",
+      "name": "Sakakah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_jawf_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-sayhat",
+      "name": "Sayhāt",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-shokhaib",
+      "name": "shokhaibٍ",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_madinah_region-sultanah",
+      "name": "Sulţānah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_madinah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-sajir",
+      "name": "Sājir",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-tabuk_region-tabuk",
+      "name": "Tabuk",
+      "countryIso2": "SA",
+      "stateId": "SA-tabuk_region",
+      "iata": null
+    },
+    {
+      "id": "SA-asir_region-tabalah",
+      "name": "Tabālah",
+      "countryIso2": "SA",
+      "stateId": "SA-asir_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-tanumah",
+      "name": "Tanūmah",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-ta_if",
+      "name": "Ta’if",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-riyadh_region-tumayr",
+      "name": "Tumayr",
+      "countryIso2": "SA",
+      "stateId": "SA-riyadh_region",
+      "iata": null
+    },
+    {
+      "id": "SA-makkah_region-turabah",
+      "name": "Turabah",
+      "countryIso2": "SA",
+      "stateId": "SA-makkah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-northern_borders_region-turaif",
+      "name": "Turaif",
+      "countryIso2": "SA",
+      "stateId": "SA-northern_borders_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-tarut",
+      "name": "Tārūt",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-umm_as_sahik",
+      "name": "Umm as Sāhik",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-tabuk_region-umm_lajj",
+      "name": "Umm Lajj",
+      "countryIso2": "SA",
+      "stateId": "SA-tabuk_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_qassim_region-wed_alnkil",
+      "name": "Wed Alnkil",
+      "countryIso2": "SA",
+      "stateId": "SA-al_qassim_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_madinah_region-yanbu",
+      "name": "Yanbu",
+      "countryIso2": "SA",
+      "stateId": "SA-al_madinah_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-sabya",
+      "name": "Şabyā",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-eastern_province-safwa",
+      "name": "Şafwá",
+      "countryIso2": "SA",
+      "stateId": "SA-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SA-al_jawf_region-suwayr",
+      "name": "Şuwayr",
+      "countryIso2": "SA",
+      "stateId": "SA-al_jawf_region",
+      "iata": null
+    },
+    {
+      "id": "SA-jizan_region-samitah",
+      "name": "Şāmitah",
+      "countryIso2": "SA",
+      "stateId": "SA-jizan_region",
+      "iata": null
+    },
+    {
+      "id": "SA-al_jawf_region-tubarjal",
+      "name": "Ţubarjal",
+      "countryIso2": "SA",
+      "stateId": "SA-al_jawf_region",
+      "iata": null
+    }
+  ]
+}

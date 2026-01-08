@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "bucket": "K",
+  "states": [
+    {
+      "id": "KE-baringo_county",
+      "name": "Baringo County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-bomet_county",
+      "name": "Bomet County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-bungoma_county",
+      "name": "Bungoma County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-busia_county",
+      "name": "Busia County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-central_province",
+      "name": "Central Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-coast_province",
+      "name": "Coast Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-eastern_province",
+      "name": "Eastern Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-elgeyo_marakwet_county",
+      "name": "Elgeyo-Marakwet County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-embu_county",
+      "name": "Embu County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-garissa_county",
+      "name": "Garissa County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-homa_bay_county",
+      "name": "Homa Bay County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-isiolo_county",
+      "name": "Isiolo County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kajiado_county",
+      "name": "Kajiado County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kakamega_county",
+      "name": "Kakamega County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kericho_county",
+      "name": "Kericho County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kiambu_county",
+      "name": "Kiambu County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kilifi_county",
+      "name": "Kilifi County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kirinyaga_county",
+      "name": "Kirinyaga County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kisii_county",
+      "name": "Kisii County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kisumu_county",
+      "name": "Kisumu County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kitui_county",
+      "name": "Kitui County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-kwale_county",
+      "name": "Kwale County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-laikipia_county",
+      "name": "Laikipia County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-lamu_county",
+      "name": "Lamu County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-machakos_county",
+      "name": "Machakos County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-makueni_county",
+      "name": "Makueni County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-mandera_county",
+      "name": "Mandera County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-marsabit_county",
+      "name": "Marsabit County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-meru_county",
+      "name": "Meru County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-migori_county",
+      "name": "Migori County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-mombasa_county",
+      "name": "Mombasa County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-muranga_county",
+      "name": "Muranga County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nairobi",
+      "name": "Nairobi",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nakuru_district",
+      "name": "Nakuru District",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nandi_district",
+      "name": "Nandi District",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-narok_county",
+      "name": "Narok County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-north_eastern_province",
+      "name": "North Eastern Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nyamira_district",
+      "name": "Nyamira District",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nyandarua_county",
+      "name": "Nyandarua County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nyanza_province",
+      "name": "Nyanza Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-nyeri_county",
+      "name": "Nyeri County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-rift_valley_province",
+      "name": "Rift Valley Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-samburu_county",
+      "name": "Samburu County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-siaya_county",
+      "name": "Siaya County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-taita_taveta_county",
+      "name": "Taita–Taveta County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-tana_river_county",
+      "name": "Tana River County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-tharaka_nithi_county",
+      "name": "Tharaka Nithi County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-trans_nzoia_district",
+      "name": "Trans-Nzoia District",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-turkana_county",
+      "name": "Turkana County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-uasin_gishu_district",
+      "name": "Uasin Gishu District",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-vihiga_district",
+      "name": "Vihiga District",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-wajir_county",
+      "name": "Wajir County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-west_pokot_county",
+      "name": "West Pokot County",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KE-western_province",
+      "name": "Western Province",
+      "countryIso2": "KE"
+    },
+    {
+      "id": "KG-batken_region",
+      "name": "Batken Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-bishkek",
+      "name": "Bishkek",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-chuy_region",
+      "name": "Chuy Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-issyk_kul_region",
+      "name": "Issyk-Kul Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-jalal_abad_region",
+      "name": "Jalal-Abad Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-naryn_region",
+      "name": "Naryn Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-osh",
+      "name": "Osh",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-osh_region",
+      "name": "Osh Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KG-talas_region",
+      "name": "Talas Region",
+      "countryIso2": "KG"
+    },
+    {
+      "id": "KI-gilbert_islands",
+      "name": "Gilbert Islands",
+      "countryIso2": "KI"
+    },
+    {
+      "id": "KI-line_islands",
+      "name": "Line Islands",
+      "countryIso2": "KI"
+    },
+    {
+      "id": "KI-phoenix_islands",
+      "name": "Phoenix Islands",
+      "countryIso2": "KI"
+    },
+    {
+      "id": "KP-chagang_province",
+      "name": "Chagang Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-kangwon_province",
+      "name": "Kangwon Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-north_hamgyong_province",
+      "name": "North Hamgyong Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-north_hwanghae_province",
+      "name": "North Hwanghae Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-north_pyongan_province",
+      "name": "North Pyongan Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-pyongyang",
+      "name": "Pyongyang",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-rason",
+      "name": "Rason",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-ryanggang_province",
+      "name": "Ryanggang Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-south_hamgyong_province",
+      "name": "South Hamgyong Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-south_hwanghae_province",
+      "name": "South Hwanghae Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KP-south_pyongan_province",
+      "name": "South Pyongan Province",
+      "countryIso2": "KP"
+    },
+    {
+      "id": "KR-busan",
+      "name": "Busan",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-daegu",
+      "name": "Daegu",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-daejeon",
+      "name": "Daejeon",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-gangwon_province",
+      "name": "Gangwon Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-gwangju",
+      "name": "Gwangju",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-gyeonggi_province",
+      "name": "Gyeonggi Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-incheon",
+      "name": "Incheon",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-jeju",
+      "name": "Jeju",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-north_chungcheong_province",
+      "name": "North Chungcheong Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-north_gyeongsang_province",
+      "name": "North Gyeongsang Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-north_jeolla_province",
+      "name": "North Jeolla Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-sejong_city",
+      "name": "Sejong City",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-seoul",
+      "name": "Seoul",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-south_chungcheong_province",
+      "name": "South Chungcheong Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-south_gyeongsang_province",
+      "name": "South Gyeongsang Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-south_jeolla_province",
+      "name": "South Jeolla Province",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KR-ulsan",
+      "name": "Ulsan",
+      "countryIso2": "KR"
+    },
+    {
+      "id": "KW-al_ahmadi_governorate",
+      "name": "Al Ahmadi Governorate",
+      "countryIso2": "KW"
+    },
+    {
+      "id": "KW-al_farwaniyah_governorate",
+      "name": "Al Farwaniyah Governorate",
+      "countryIso2": "KW"
+    },
+    {
+      "id": "KW-al_jahra_governorate",
+      "name": "Al Jahra Governorate",
+      "countryIso2": "KW"
+    },
+    {
+      "id": "KW-capital_governorate",
+      "name": "Capital Governorate",
+      "countryIso2": "KW"
+    },
+    {
+      "id": "KW-hawalli_governorate",
+      "name": "Hawalli Governorate",
+      "countryIso2": "KW"
+    },
+    {
+      "id": "KW-mubarak_al_kabeer_governorate",
+      "name": "Mubarak Al-Kabeer Governorate",
+      "countryIso2": "KW"
+    },
+    {
+      "id": "KZ-akmola_region",
+      "name": "Akmola Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-aktobe_region",
+      "name": "Aktobe Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-almaty",
+      "name": "Almaty",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-almaty_region",
+      "name": "Almaty Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-atyrau_region",
+      "name": "Atyrau Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-baikonur",
+      "name": "Baikonur",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-east_kazakhstan_region",
+      "name": "East Kazakhstan Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-jambyl_region",
+      "name": "Jambyl Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-karaganda_region",
+      "name": "Karaganda Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-kostanay_region",
+      "name": "Kostanay Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-kyzylorda_region",
+      "name": "Kyzylorda Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-mangystau_region",
+      "name": "Mangystau Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-north_kazakhstan_region",
+      "name": "North Kazakhstan Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-nur_sultan",
+      "name": "Nur-Sultan",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-pavlodar_region",
+      "name": "Pavlodar Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-turkestan_region",
+      "name": "Turkestan Region",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "KZ-west_kazakhstan_province",
+      "name": "West Kazakhstan Province",
+      "countryIso2": "KZ"
+    },
+    {
+      "id": "XK-gjilan_district",
+      "name": "Gjilan District",
+      "countryIso2": "XK"
+    },
+    {
+      "id": "XK-kosovska_mitrovica_district",
+      "name": "Kosovska Mitrovica District",
+      "countryIso2": "XK"
+    },
+    {
+      "id": "XK-pec_district",
+      "name": "Peć District",
+      "countryIso2": "XK"
+    },
+    {
+      "id": "XK-pristina_pristine",
+      "name": "Pristina (Priştine)",
+      "countryIso2": "XK"
+    },
+    {
+      "id": "XK-prizren_district",
+      "name": "Prizren District",
+      "countryIso2": "XK"
+    },
+    {
+      "id": "XK-urosevac_district_ferizaj",
+      "name": "Uroševac District (Ferizaj)",
+      "countryIso2": "XK"
+    },
+    {
+      "id": "XK-akovica_district_gjakove",
+      "name": "Đakovica District (Gjakove)",
+      "countryIso2": "XK"
+    }
+  ]
+}

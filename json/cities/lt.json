@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LT",
+  "cities": [
+    {
+      "id": "LT-kaunas_city_municipality-akademija_kaunas",
+      "name": "Akademija (Kaunas)",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-akmene",
+      "name": "Akmenė",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-aleksotas",
+      "name": "Aleksotas",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-alytus",
+      "name": "Alytus",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-anyksciai",
+      "name": "Anyksciai",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-anyksciai",
+      "name": "Anykščiai",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-ariogala",
+      "name": "Ariogala",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-aukstadvaris",
+      "name": "Aukstadvaris",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-baltoji_voke",
+      "name": "Baltoji Vokė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-birzai",
+      "name": "Birzai",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-birstonas",
+      "name": "Birštonas",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-birzai",
+      "name": "Biržai",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-taurage_county-bugai",
+      "name": "Būgai",
+      "countryIso2": "LT",
+      "stateId": "LT-taurage_county",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-dainava_kaunas",
+      "name": "Dainava (Kaunas)",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-daugai",
+      "name": "Daugai",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-druskininkai",
+      "name": "Druskininkai",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-dukstas",
+      "name": "Dūkštas",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-eiguliai",
+      "name": "Eiguliai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-eisiskes",
+      "name": "Eišiškės",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-elektrenai",
+      "name": "Elektrėnai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-ezerelis",
+      "name": "Ežerėlis",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-fabijoniskes",
+      "name": "Fabijoniškės",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-gargzdai",
+      "name": "Gargždai",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-garliava",
+      "name": "Garliava",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-gelgaudiskis",
+      "name": "Gelgaudiškis",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-grigiskes",
+      "name": "Grigiškės",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-ignalina",
+      "name": "Ignalina",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-jieznas",
+      "name": "Jieznas",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-jonava",
+      "name": "Jonava",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-joniskis",
+      "name": "Joniškis",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-juodupe",
+      "name": "Juodupė",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-taurage_county-jurbarkas",
+      "name": "Jurbarkas",
+      "countryIso2": "LT",
+      "stateId": "LT-taurage_county",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-justiniskes",
+      "name": "Justiniškės",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-kaisiadorys",
+      "name": "Kaišiadorys",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-kalvarija",
+      "name": "Kalvarija",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-kalvarija_municipality",
+      "name": "Kalvarija Municipality",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-karmelava",
+      "name": "Karmėlava",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-kaunas",
+      "name": "Kaunas",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-kazlu_ruda",
+      "name": "Kazlų Rūda",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-kazlu_ruda_municipality",
+      "name": "Kazlų Rūda Municipality",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-kelme",
+      "name": "Kelmė",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-klaipeda",
+      "name": "Klaipėda",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-kretinga",
+      "name": "Kretinga",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-kudirkos_naumiestis",
+      "name": "Kudirkos Naumiestis",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-kulautuva",
+      "name": "Kulautuva",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-kupiskis",
+      "name": "Kupiskis",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-kupiskis",
+      "name": "Kupiškis",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-kursenai",
+      "name": "Kuršėnai",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-kybartai",
+      "name": "Kybartai",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-kedainiai",
+      "name": "Kėdainiai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-lazdijai",
+      "name": "Lazdijai",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-lazdynai",
+      "name": "Lazdynai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-lentvaris",
+      "name": "Lentvaris",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-linkuva",
+      "name": "Linkuva",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-marijampole",
+      "name": "Marijampolė",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-marijampole_municipality",
+      "name": "Marijampolė Municipality",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-mastaiciai",
+      "name": "Mastaiciai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-mazeikiai",
+      "name": "Mazeikiai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-mazeikiai",
+      "name": "Mažeikiai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-moletai",
+      "name": "Moletai",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-moletai",
+      "name": "Molėtai",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-naujamiestis",
+      "name": "Naujamiestis",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-naujoji_akmene",
+      "name": "Naujoji Akmene",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-nemencine",
+      "name": "Nemenčinė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-neringa",
+      "name": "Neringa",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-nida",
+      "name": "Nida",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-obeliai",
+      "name": "Obeliai",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-pabrade",
+      "name": "Pabradė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-taurage_county-pagegiai",
+      "name": "Pagėgiai",
+      "countryIso2": "LT",
+      "stateId": "LT-taurage_county",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-pakruojis",
+      "name": "Pakruojis",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-palanga",
+      "name": "Palanga",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-panevezys",
+      "name": "Panevėžys",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-panevezys_city",
+      "name": "Panevėžys City",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-panevezys_district_municipality",
+      "name": "Panevėžys District Municipality",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-pasvalys",
+      "name": "Pasvalys",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-pasilaiciai",
+      "name": "Pašilaičiai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-pilaite",
+      "name": "Pilaitė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-plateliai",
+      "name": "Plateliai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-plunge",
+      "name": "Plunge",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-plunge",
+      "name": "Plungė",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-priekule",
+      "name": "Priekulė",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-prienai",
+      "name": "Prienai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-radviliskis",
+      "name": "Radviliskis",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-radviliskis",
+      "name": "Radviliškis",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-ramuciai",
+      "name": "Ramučiai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-ramygala",
+      "name": "Ramygala",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-raseiniai",
+      "name": "Raseiniai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-rasos",
+      "name": "Rasos",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-rietavas",
+      "name": "Rietavas",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-rokiskis",
+      "name": "Rokiškis",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-rusne",
+      "name": "Rusnė",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-rudiskes",
+      "name": "Rūdiškės",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-sakiai",
+      "name": "Sakiai",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-salantai",
+      "name": "Salantai",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-sargenai",
+      "name": "Sargėnai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-seda",
+      "name": "Seda",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-senieji_trakai",
+      "name": "Senieji Trakai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-silute",
+      "name": "Silute",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-simnas",
+      "name": "Simnas",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-sirvintos",
+      "name": "Sirvintos",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-skaidiskes",
+      "name": "Skaidiškės",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-skuodas",
+      "name": "Skuodas",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-svencionys",
+      "name": "Svencionys",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-taurage_county-taurage",
+      "name": "Taurage",
+      "countryIso2": "LT",
+      "stateId": "LT-taurage_county",
+      "iata": null
+    },
+    {
+      "id": "LT-taurage_county-taurage",
+      "name": "Tauragė",
+      "countryIso2": "LT",
+      "stateId": "LT-taurage_county",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-telsiai",
+      "name": "Telsiai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-telsiai",
+      "name": "Telšiai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-trakai",
+      "name": "Trakai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-tytuveneliai",
+      "name": "Tytuvėnėliai",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-ukmerge",
+      "name": "Ukmerge",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-ukmerge",
+      "name": "Ukmergė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-utena",
+      "name": "Utena",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-panevezys_district_municipality-vabalninkas",
+      "name": "Vabalninkas",
+      "countryIso2": "LT",
+      "stateId": "LT-panevezys_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-varniai",
+      "name": "Varniai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-varena",
+      "name": "Varėna",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-alytus_city_municipality-veisiejai",
+      "name": "Veisiejai",
+      "countryIso2": "LT",
+      "stateId": "LT-alytus_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-venta",
+      "name": "Venta",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-telsiai_district_municipality-vieksniai",
+      "name": "Viekšniai",
+      "countryIso2": "LT",
+      "stateId": "LT-telsiai_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-vievis",
+      "name": "Vievis",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-vilkaviskis",
+      "name": "Vilkaviskis",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-vilkaviskis_district_municipality",
+      "name": "Vilkaviškis District Municipality",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-vilkija",
+      "name": "Vilkija",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-vilkpede",
+      "name": "Vilkpėdė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-vilnius",
+      "name": "Vilnius",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-vilnius_district_municipality",
+      "name": "Vilnius District Municipality",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-virbalis",
+      "name": "Virbalis",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-visaginas",
+      "name": "Visaginas",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-utena_county-zarasai",
+      "name": "Zarasai",
+      "countryIso2": "LT",
+      "stateId": "LT-utena_county",
+      "iata": null
+    },
+    {
+      "id": "LT-marijampole_municipality-sakiai",
+      "name": "Šakiai",
+      "countryIso2": "LT",
+      "stateId": "LT-marijampole_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-salcininkai",
+      "name": "Šalčininkai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-seduva",
+      "name": "Šeduva",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-seskine",
+      "name": "Šeškinė",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-siauliai",
+      "name": "Šiauliai",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-silainiai",
+      "name": "Šilainiai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-taurage_county-silale",
+      "name": "Šilalė",
+      "countryIso2": "LT",
+      "stateId": "LT-taurage_county",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-silute",
+      "name": "Šilutė",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-sirvintos",
+      "name": "Širvintos",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-sventoji",
+      "name": "Šventoji",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-svencionys",
+      "name": "Švenčionys",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-vilnius_city_municipality-svencioneliai",
+      "name": "Švenčionėliai",
+      "countryIso2": "LT",
+      "stateId": "LT-vilnius_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-siauliai_city_municipality-zagare",
+      "name": "Žagarė",
+      "countryIso2": "LT",
+      "stateId": "LT-siauliai_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-klaipeda_district_municipality-zemaiciu_naumiestis",
+      "name": "Žemaičių Naumiestis",
+      "countryIso2": "LT",
+      "stateId": "LT-klaipeda_district_municipality",
+      "iata": null
+    },
+    {
+      "id": "LT-kaunas_city_municipality-ziezmariai",
+      "name": "Žiežmariai",
+      "countryIso2": "LT",
+      "stateId": "LT-kaunas_city_municipality",
+      "iata": null
+    }
+  ]
+}

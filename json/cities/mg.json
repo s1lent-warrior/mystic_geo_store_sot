@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MG",
+  "cities": [
+    {
+      "id": "MG-antsiranana_province-ampasimanolotra",
+      "name": "Ampasimanolotra",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-andovoranto",
+      "name": "Andovoranto",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-mahanoro",
+      "name": "Mahanoro",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-mahavelona",
+      "name": "Mahavelona",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-marolambo",
+      "name": "Marolambo",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-toamasina",
+      "name": "Toamasina",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-toamasina_i",
+      "name": "Toamasina I",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-toamasina_ii",
+      "name": "Toamasina II",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    },
+    {
+      "id": "MG-antsiranana_province-vohibinany",
+      "name": "Vohibinany",
+      "countryIso2": "MG",
+      "stateId": "MG-antsiranana_province",
+      "iata": null
+    }
+  ]
+}

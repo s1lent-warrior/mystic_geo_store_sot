@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "bucket": "N",
+  "states": [
+    {
+      "id": "NA-erongo_region",
+      "name": "Erongo Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-hardap_region",
+      "name": "Hardap Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-karas_region",
+      "name": "Karas Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-kavango_east_region",
+      "name": "Kavango East Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-kavango_west_region",
+      "name": "Kavango West Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-khomas_region",
+      "name": "Khomas Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-kunene_region",
+      "name": "Kunene Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-ohangwena_region",
+      "name": "Ohangwena Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-omaheke_region",
+      "name": "Omaheke Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-omusati_region",
+      "name": "Omusati Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-oshana_region",
+      "name": "Oshana Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-oshikoto_region",
+      "name": "Oshikoto Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-otjozondjupa_region",
+      "name": "Otjozondjupa Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NA-zambezi_region",
+      "name": "Zambezi Region",
+      "countryIso2": "NA"
+    },
+    {
+      "id": "NE-agadez_region",
+      "name": "Agadez Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NE-diffa_region",
+      "name": "Diffa Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NE-dosso_region",
+      "name": "Dosso Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NE-maradi_region",
+      "name": "Maradi Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NE-tahoua_region",
+      "name": "Tahoua Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NE-tillaberi_region",
+      "name": "Tillabéri Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NE-zinder_region",
+      "name": "Zinder Region",
+      "countryIso2": "NE"
+    },
+    {
+      "id": "NG-abia_state",
+      "name": "Abia State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-adamawa_state",
+      "name": "Adamawa State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-akwa_ibom_state",
+      "name": "Akwa Ibom State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-anambra_state",
+      "name": "Anambra State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-bauchi_state",
+      "name": "Bauchi State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-bayelsa_state",
+      "name": "Bayelsa State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-benue_state",
+      "name": "Benue State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-borno_state",
+      "name": "Borno State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-cross_river_state",
+      "name": "Cross River State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-delta_state",
+      "name": "Delta State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-ebonyi_state",
+      "name": "Ebonyi State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-edo_state",
+      "name": "Edo State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-ekiti_state",
+      "name": "Ekiti State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-enugu_state",
+      "name": "Enugu State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-federal_capital_territory",
+      "name": "Federal Capital Territory",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-gombe_state",
+      "name": "Gombe State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-imo_state",
+      "name": "Imo State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-jigawa_state",
+      "name": "Jigawa State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-kaduna_state",
+      "name": "Kaduna State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-kano_state",
+      "name": "Kano State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-katsina_state",
+      "name": "Katsina State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-kebbi_state",
+      "name": "Kebbi State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-kogi_state",
+      "name": "Kogi State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-kwara_state",
+      "name": "Kwara State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-lagos",
+      "name": "Lagos",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-nasarawa_state",
+      "name": "Nasarawa State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-niger_state",
+      "name": "Niger State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-ogun_state",
+      "name": "Ogun State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-ondo_state",
+      "name": "Ondo State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-osun_state",
+      "name": "Osun State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-oyo_state",
+      "name": "Oyo State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-plateau_state",
+      "name": "Plateau State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-rivers_state",
+      "name": "Rivers State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-sokoto_state",
+      "name": "Sokoto State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-taraba_state",
+      "name": "Taraba State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-yobe_state",
+      "name": "Yobe State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NG-zamfara_state",
+      "name": "Zamfara State",
+      "countryIso2": "NG"
+    },
+    {
+      "id": "NI-boaco_department",
+      "name": "Boaco Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-carazo_department",
+      "name": "Carazo Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-chinandega_department",
+      "name": "Chinandega Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-chontales_department",
+      "name": "Chontales Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-esteli_department",
+      "name": "Estelí Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-granada_department",
+      "name": "Granada Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-jinotega_department",
+      "name": "Jinotega Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-leon_department",
+      "name": "León Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-madriz_department",
+      "name": "Madriz Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-managua_department",
+      "name": "Managua Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-masaya_department",
+      "name": "Masaya Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-matagalpa_department",
+      "name": "Matagalpa Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-north_caribbean_coast_autonomous_region",
+      "name": "North Caribbean Coast Autonomous Region",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-rivas_department",
+      "name": "Rivas Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-rio_san_juan_department",
+      "name": "Río San Juan Department",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NI-south_caribbean_coast_autonomous_region",
+      "name": "South Caribbean Coast Autonomous Region",
+      "countryIso2": "NI"
+    },
+    {
+      "id": "NL-bonaire",
+      "name": "Bonaire",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-drenthe",
+      "name": "Drenthe",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-flevoland",
+      "name": "Flevoland",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-friesland",
+      "name": "Friesland",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-gelderland",
+      "name": "Gelderland",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-groningen",
+      "name": "Groningen",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-limburg",
+      "name": "Limburg",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-north_brabant",
+      "name": "North Brabant",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-north_holland",
+      "name": "North Holland",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-overijssel",
+      "name": "Overijssel",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-saba",
+      "name": "Saba",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-sint_eustatius",
+      "name": "Sint Eustatius",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-south_holland",
+      "name": "South Holland",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-utrecht",
+      "name": "Utrecht",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NL-zeeland",
+      "name": "Zeeland",
+      "countryIso2": "NL"
+    },
+    {
+      "id": "NO-akershus",
+      "name": "Akershus",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-buskerud",
+      "name": "Buskerud",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-finnmark",
+      "name": "Finnmark",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-hedmark",
+      "name": "Hedmark",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-hordaland",
+      "name": "Hordaland",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-jan_mayen",
+      "name": "Jan Mayen",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-m_re_og_romsdal",
+      "name": "Møre og Romsdal",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-nord_tr_ndelag",
+      "name": "Nord-Trøndelag",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-nordland",
+      "name": "Nordland",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-oppland",
+      "name": "Oppland",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-oslo",
+      "name": "Oslo",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-rogaland",
+      "name": "Rogaland",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-sogn_og_fjordane",
+      "name": "Sogn og Fjordane",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-svalbard",
+      "name": "Svalbard",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-s_r_tr_ndelag",
+      "name": "Sør-Trøndelag",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-telemark",
+      "name": "Telemark",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-troms",
+      "name": "Troms",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-tr_ndelag",
+      "name": "Trøndelag",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-vest_agder",
+      "name": "Vest-Agder",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-vestfold",
+      "name": "Vestfold",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NO-stfold",
+      "name": "Østfold",
+      "countryIso2": "NO"
+    },
+    {
+      "id": "NP-bagmati_zone",
+      "name": "Bagmati Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-bheri_zone",
+      "name": "Bheri Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-central_region",
+      "name": "Central Region",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-dhaulagiri_zone",
+      "name": "Dhaulagiri Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-eastern_development_region",
+      "name": "Eastern Development Region",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-far_western_development_region",
+      "name": "Far-Western Development Region",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-gandaki_zone",
+      "name": "Gandaki Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-janakpur_zone",
+      "name": "Janakpur Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-karnali_zone",
+      "name": "Karnali Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-kosi_zone",
+      "name": "Kosi Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-lumbini_zone",
+      "name": "Lumbini Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-mahakali_zone",
+      "name": "Mahakali Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-mechi_zone",
+      "name": "Mechi Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-mid_western_region",
+      "name": "Mid-Western Region",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-narayani_zone",
+      "name": "Narayani Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-rapti_zone",
+      "name": "Rapti Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-sagarmatha_zone",
+      "name": "Sagarmatha Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-seti_zone",
+      "name": "Seti Zone",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NP-western_region",
+      "name": "Western Region",
+      "countryIso2": "NP"
+    },
+    {
+      "id": "NR-aiwo_district",
+      "name": "Aiwo District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-anabar_district",
+      "name": "Anabar District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-anetan_district",
+      "name": "Anetan District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-anibare_district",
+      "name": "Anibare District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-baiti_district",
+      "name": "Baiti District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-boe_district",
+      "name": "Boe District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-buada_district",
+      "name": "Buada District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-denigomodu_district",
+      "name": "Denigomodu District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-ewa_district",
+      "name": "Ewa District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-ijuw_district",
+      "name": "Ijuw District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-meneng_district",
+      "name": "Meneng District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-nibok_district",
+      "name": "Nibok District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-uaboe_district",
+      "name": "Uaboe District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NR-yaren_district",
+      "name": "Yaren District",
+      "countryIso2": "NR"
+    },
+    {
+      "id": "NZ-auckland_region",
+      "name": "Auckland Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-bay_of_plenty_region",
+      "name": "Bay of Plenty Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-canterbury_region",
+      "name": "Canterbury Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-chatham_islands",
+      "name": "Chatham Islands",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-gisborne_district",
+      "name": "Gisborne District",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-hawke_s_bay_region",
+      "name": "Hawke's Bay Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region",
+      "name": "Manawatu-Wanganui Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-marlborough_region",
+      "name": "Marlborough Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-nelson_region",
+      "name": "Nelson Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-northland_region",
+      "name": "Northland Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-otago_region",
+      "name": "Otago Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-southland_region",
+      "name": "Southland Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-taranaki_region",
+      "name": "Taranaki Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-tasman_district",
+      "name": "Tasman District",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-waikato_region",
+      "name": "Waikato Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-wellington_region",
+      "name": "Wellington Region",
+      "countryIso2": "NZ"
+    },
+    {
+      "id": "NZ-west_coast_region",
+      "name": "West Coast Region",
+      "countryIso2": "NZ"
+    }
+  ]
+}

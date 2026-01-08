@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BD",
+  "cities": [
+    {
+      "id": "BD-dhaka_district-azimpur",
+      "name": "Azimpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-badarganj",
+      "name": "Badarganj",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-bagerhat",
+      "name": "Bagerhat",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-bandarban",
+      "name": "Bandarban",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-baniachang",
+      "name": "Baniachang",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-barguna",
+      "name": "Barguna",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-barisal",
+      "name": "Barisal",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-barisal",
+      "name": "Barisāl",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-bera",
+      "name": "Bera",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-bhairab_bazar",
+      "name": "Bhairab Bāzār",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-bheramara",
+      "name": "Bherāmāra",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-bhola",
+      "name": "Bhola",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-bhandaria",
+      "name": "Bhāndāria",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-bhatpara_abhaynagar",
+      "name": "Bhātpāra Abhaynagar",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-bibir_hat",
+      "name": "Bibir Hat",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-bogra",
+      "name": "Bogra",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-brahmanbaria",
+      "name": "Brahmanbaria",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-burhanuddin",
+      "name": "Burhānuddin",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-bajitpur",
+      "name": "Bājitpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-bandarban",
+      "name": "Bāndarban",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-chandpur",
+      "name": "Chandpur",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-chapai_nababganj",
+      "name": "Chapai Nababganj",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-char_bhadrasan",
+      "name": "Char Bhadrāsan",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-char_golora",
+      "name": "Char Golora",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-chhagalnaiya",
+      "name": "Chhāgalnāiya",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-chhatak",
+      "name": "Chhātak",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-chilmari",
+      "name": "Chilmāri",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-chittagong",
+      "name": "Chittagong",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-chuadanga",
+      "name": "Chuadanga",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-comilla",
+      "name": "Comilla",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-cox_s_bazar",
+      "name": "Cox's Bazar",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-cox_s_bazar",
+      "name": "Cox’s Bāzār",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-dhaka",
+      "name": "Dhaka",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-dinajpur",
+      "name": "Dinajpur",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-dinajpur",
+      "name": "Dinājpur",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-dohar",
+      "name": "Dohār",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-faridpur",
+      "name": "Faridpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-faridpur",
+      "name": "Farīdpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-feni",
+      "name": "Feni",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-gafargaon",
+      "name": "Gafargaon",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-gaibandha",
+      "name": "Gaibandha",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-gaurnadi",
+      "name": "Gaurnadi",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-gazipur",
+      "name": "Gazipur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-gopalganj",
+      "name": "Gopalganj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-habiganj",
+      "name": "Habiganj",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-hajiganj",
+      "name": "Hājīganj",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-ishurdi",
+      "name": "Ishurdi",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-jahedpur",
+      "name": "Jahedpur",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-jamalpur",
+      "name": "Jamalpur",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-jamalpur",
+      "name": "Jamālpur",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-jessore",
+      "name": "Jessore",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-jhalokati",
+      "name": "Jhalokati",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-jhenaidah",
+      "name": "Jhenaidah",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-jhingergacha",
+      "name": "Jhingergācha",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-joymontop",
+      "name": "Joymontop",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-joypur_hat",
+      "name": "Joypur Hāt",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-joypurhat",
+      "name": "Joypurhat",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-kesabpur",
+      "name": "Kesabpur",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-khagrachhari",
+      "name": "Khagrachhari",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-khanbaniara",
+      "name": "Khanbaniara",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-khulna",
+      "name": "Khulna",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-kishoregonj",
+      "name": "Kishoregonj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-kishorganj",
+      "name": "Kishorganj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-kurigram",
+      "name": "Kurigram",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-kushtia",
+      "name": "Kushtia",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-kalia",
+      "name": "Kālia",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-kaliganj",
+      "name": "Kālīganj",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-lakshmipur",
+      "name": "Lakshmipur",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-lakshmipur",
+      "name": "Lakshmīpur",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-lalmonirhat",
+      "name": "Lalmonirhat",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-lalmonirhat_district",
+      "name": "Lalmonirhat District",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-laksham",
+      "name": "Lākshām",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-lalmohan",
+      "name": "Lālmohan",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-madaripur",
+      "name": "Madaripur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-magura",
+      "name": "Magura",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-mahasthangarh",
+      "name": "Mahasthangarh",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-manikchari",
+      "name": "Manikchari",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-manikganj",
+      "name": "Manikganj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-mathba",
+      "name": "Mathba",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-maulavi_bazar",
+      "name": "Maulavi Bāzār",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-maulvibazar",
+      "name": "Maulvibazar",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-mehendiganj",
+      "name": "Mehendiganj",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-meherpur",
+      "name": "Meherpur",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-mirzapur",
+      "name": "Mirzāpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-morrelgonj",
+      "name": "Morrelgonj",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-muktagacha",
+      "name": "Muktāgācha",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-munshiganj",
+      "name": "Munshiganj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-mymensingh",
+      "name": "Mymensingh",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-madaripur",
+      "name": "Mādārīpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-nabinagar",
+      "name": "Nabīnagar",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-nageswari",
+      "name": "Nageswari",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-naogaon",
+      "name": "Naogaon",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-narail",
+      "name": "Narail",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-narayanganj",
+      "name": "Narayanganj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-narsingdi",
+      "name": "Narsingdi",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-natore",
+      "name": "Natore",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-nawabganj",
+      "name": "Nawābganj",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-netrakona",
+      "name": "Netrakona",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-nilphamari_zila",
+      "name": "Nilphamari Zila",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-noakhali",
+      "name": "Noakhali",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-nowlamary",
+      "name": "Nowlamary",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-nagarpur",
+      "name": "Nāgarpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-nalchiti",
+      "name": "Nālchiti",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-narayanganj",
+      "name": "Nārāyanganj",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-pabna",
+      "name": "Pabna",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-paltan",
+      "name": "Paltan",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-panchagarh",
+      "name": "Panchagarh",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-parbatipur",
+      "name": "Parbatipur",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-parvez_ali",
+      "name": "Parvez Ali",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-parvez_ali_hossain",
+      "name": "Parvez Ali Hossain",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-patiya",
+      "name": "Patiya",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-patuakhali",
+      "name": "Patuakhali",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-phultala",
+      "name": "Phultala",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-barisal_district-pirojpur",
+      "name": "Pirojpur",
+      "countryIso2": "BD",
+      "stateId": "BD-barisal_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-puthia",
+      "name": "Puthia",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-pabna",
+      "name": "Pābna",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-palang",
+      "name": "Pālang",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-par_naogaon",
+      "name": "Pār Naogaon",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-pirgaaj",
+      "name": "Pīrgaaj",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-rajbari",
+      "name": "Rajbari",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-rajshahi",
+      "name": "Rajshahi",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-ramnagar",
+      "name": "Ramnagar",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-rangamati",
+      "name": "Rangamati",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-rangpur",
+      "name": "Rangpur",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-raojan",
+      "name": "Raojān",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-raipur",
+      "name": "Rāipur",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-rajshahi",
+      "name": "Rājshāhi",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-ramganj",
+      "name": "Rāmganj",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-saidpur",
+      "name": "Saidpur",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-sakhipur",
+      "name": "Sakhipur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-sandwip",
+      "name": "Sandwīp",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-sarankhola",
+      "name": "Sarankhola",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-sarishabari",
+      "name": "Sarishābāri",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-satkhira",
+      "name": "Satkhira",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-sayani",
+      "name": "Sayani",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-shariatpur",
+      "name": "Shariatpur",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-mymensingh_district-sherpur",
+      "name": "Sherpur",
+      "countryIso2": "BD",
+      "stateId": "BD-mymensingh_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-shibganj",
+      "name": "Shibganj",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-shahzadpur",
+      "name": "Shāhzādpur",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rajshahi_district-sirajganj",
+      "name": "Sirajganj",
+      "countryIso2": "BD",
+      "stateId": "BD-rajshahi_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-sonargaon",
+      "name": "Sonārgaon",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-sunamganj",
+      "name": "Sunamganj",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-sylhet_district-sylhet",
+      "name": "Sylhet",
+      "countryIso2": "BD",
+      "stateId": "BD-sylhet_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-satkania",
+      "name": "Sātkania",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-satkhira",
+      "name": "Sātkhira",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-tangail",
+      "name": "Tangail",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-chittagong_division-teknaf",
+      "name": "Teknāf",
+      "countryIso2": "BD",
+      "stateId": "BD-chittagong_division",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-thakurgaon",
+      "name": "Thakurgaon",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-rangpur_district-thakurgaon",
+      "name": "Thākurgaon",
+      "countryIso2": "BD",
+      "stateId": "BD-rangpur_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-tungi",
+      "name": "Tungi",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-tungipara",
+      "name": "Tungipāra",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-dhaka_district-tangail",
+      "name": "Tāngāil",
+      "countryIso2": "BD",
+      "stateId": "BD-dhaka_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-ujalpur",
+      "name": "Ujalpur",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    },
+    {
+      "id": "BD-khulna_district-uttar_char_fasson",
+      "name": "Uttar Char Fasson",
+      "countryIso2": "BD",
+      "stateId": "BD-khulna_district",
+      "iata": null
+    }
+  ]
+}

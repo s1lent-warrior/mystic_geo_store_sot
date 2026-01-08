@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ER",
+  "cities": [
+    {
+      "id": "ER-debub_region-adi_keyh",
+      "name": "Adi Keyh",
+      "countryIso2": "ER",
+      "stateId": "ER-debub_region",
+      "iata": null
+    },
+    {
+      "id": "ER-gash_barka_region-ak_ordat",
+      "name": "Ak’ordat",
+      "countryIso2": "ER",
+      "stateId": "ER-gash_barka_region",
+      "iata": null
+    },
+    {
+      "id": "ER-maekel_region-asmara",
+      "name": "Asmara",
+      "countryIso2": "ER",
+      "stateId": "ER-maekel_region",
+      "iata": null
+    },
+    {
+      "id": "ER-southern_red_sea_region-assab",
+      "name": "Assab",
+      "countryIso2": "ER",
+      "stateId": "ER-southern_red_sea_region",
+      "iata": null
+    },
+    {
+      "id": "ER-gash_barka_region-barentu",
+      "name": "Barentu",
+      "countryIso2": "ER",
+      "stateId": "ER-gash_barka_region",
+      "iata": null
+    },
+    {
+      "id": "ER-debub_region-dek_emhare",
+      "name": "Dek’emhāre",
+      "countryIso2": "ER",
+      "stateId": "ER-debub_region",
+      "iata": null
+    },
+    {
+      "id": "ER-southern_red_sea_region-edd",
+      "name": "Edd",
+      "countryIso2": "ER",
+      "stateId": "ER-southern_red_sea_region",
+      "iata": null
+    },
+    {
+      "id": "ER-anseba_region-keren",
+      "name": "Keren",
+      "countryIso2": "ER",
+      "stateId": "ER-anseba_region",
+      "iata": null
+    },
+    {
+      "id": "ER-northern_red_sea_region-massawa",
+      "name": "Massawa",
+      "countryIso2": "ER",
+      "stateId": "ER-northern_red_sea_region",
+      "iata": null
+    },
+    {
+      "id": "ER-debub_region-mendefera",
+      "name": "Mendefera",
+      "countryIso2": "ER",
+      "stateId": "ER-debub_region",
+      "iata": null
+    },
+    {
+      "id": "ER-gash_barka_region-teseney",
+      "name": "Teseney",
+      "countryIso2": "ER",
+      "stateId": "ER-gash_barka_region",
+      "iata": null
+    }
+  ]
+}

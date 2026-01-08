@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "IS",
+  "cities": [
+    {
+      "id": "IS-northwestern_region-akrahreppur",
+      "name": "Akrahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-northwestern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-akranes",
+      "name": "Akranes",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-akureyri",
+      "name": "Akureyri",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-blaskogabygg",
+      "name": "Bláskógabyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-borgarbygg",
+      "name": "Borgarbyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-borgarfjar_arhreppur",
+      "name": "Borgarfjarðarhreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-borgarnes",
+      "name": "Borgarnes",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-brei_dalshreppur",
+      "name": "Breiðdalshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-dalabygg",
+      "name": "Dalabyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-dalvik",
+      "name": "Dalvík",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-dalvikurbygg",
+      "name": "Dalvíkurbyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-egilssta_ir",
+      "name": "Egilsstaðir",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-eskifjor_ur",
+      "name": "Eskifjörður",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-eyja_og_miklaholtshreppur",
+      "name": "Eyja- og Miklaholtshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-eyjafjar_arsveit",
+      "name": "Eyjafjarðarsveit",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-fjallabygg",
+      "name": "Fjallabyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-fjar_abygg",
+      "name": "Fjarðabyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-fljotsdalshreppur",
+      "name": "Fljótsdalshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-fljotsdalshera",
+      "name": "Fljótsdalshérað",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-floahreppur",
+      "name": "Flóahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-gar_ab_r",
+      "name": "Garðabær",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_peninsula_region-gar_ur",
+      "name": "Garður",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_peninsula_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_peninsula_region-grindavik",
+      "name": "Grindavík",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_peninsula_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-grimsnes_og_grafningshreppur",
+      "name": "Grímsnes- og Grafningshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-grytubakkahreppur",
+      "name": "Grýtubakkahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-hafnarfjor_ur",
+      "name": "Hafnarfjörður",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-helgafellssveit",
+      "name": "Helgafellssveit",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-hrunamannahreppur",
+      "name": "Hrunamannahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-hvalfjar_arsveit",
+      "name": "Hvalfjarðarsveit",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-hverager_i",
+      "name": "Hveragerði",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-hofn",
+      "name": "Höfn",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-horgarsveit",
+      "name": "Hörgársveit",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northwestern_region-huna_ing_vestra",
+      "name": "Húnaþing Vestra",
+      "countryIso2": "IS",
+      "stateId": "IS-northwestern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-husavik",
+      "name": "Húsavík",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_peninsula_region-keflavik",
+      "name": "Keflavík",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_peninsula_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-kjosarhreppur",
+      "name": "Kjósarhreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-kopavogur",
+      "name": "Kópavogur",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-langanesbygg",
+      "name": "Langanesbyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-laugar",
+      "name": "Laugar",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-mosfellsbaer",
+      "name": "Mosfellsbaer",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-mosfellsb_r",
+      "name": "Mosfellsbær",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-myrdalshreppur",
+      "name": "Mýrdalshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-neskaupsta_ur",
+      "name": "Neskaupstaður",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-westfjords-reykholahreppur",
+      "name": "Reykhólahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-westfjords",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_peninsula_region-reykjanesb_r",
+      "name": "Reykjanesbær",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_peninsula_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-reykjavik",
+      "name": "Reykjavík",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-eastern_region-rey_arfjor_ur",
+      "name": "Reyðarfjörður",
+      "countryIso2": "IS",
+      "stateId": "IS-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_peninsula_region-sandger_i",
+      "name": "Sandgerði",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_peninsula_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northwestern_region-sau_arkrokur",
+      "name": "Sauðárkrókur",
+      "countryIso2": "IS",
+      "stateId": "IS-northwestern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-selfoss",
+      "name": "Selfoss",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-seltjarnarnes",
+      "name": "Seltjarnarnes",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-siglufjor_ur",
+      "name": "Siglufjörður",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-skaftarhreppur",
+      "name": "Skaftárhreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northwestern_region-skagabygg",
+      "name": "Skagabyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-northwestern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-skei_a_og_gnupverjahreppur",
+      "name": "Skeiða- og Gnúpverjahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-skorradalshreppur",
+      "name": "Skorradalshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-skutusta_ahreppur",
+      "name": "Skútustaðahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-sn_fellsb_r",
+      "name": "Snæfellsbær",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-westfjords-strandabygg",
+      "name": "Strandabyggð",
+      "countryIso2": "IS",
+      "stateId": "IS-westfjords",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-stykkisholmur",
+      "name": "Stykkishólmur",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-svalbar_sstrandarhreppur",
+      "name": "Svalbarðsstrandarhreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northwestern_region-sveitarfelagi_skagafjor_ur",
+      "name": "Sveitarfélagið Skagafjörður",
+      "countryIso2": "IS",
+      "stateId": "IS-northwestern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-tjorneshreppur",
+      "name": "Tjörneshreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-westfjords-talknafjar_arhreppur",
+      "name": "Tálknafjarðarhreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-westfjords",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-vestmannaeyjab_r",
+      "name": "Vestmannaeyjabær",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-vestmannaeyjar",
+      "name": "Vestmannaeyjar",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_peninsula_region-vogar",
+      "name": "Vogar",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_peninsula_region",
+      "iata": null
+    },
+    {
+      "id": "IS-capital_region-alftanes",
+      "name": "Álftanes",
+      "countryIso2": "IS",
+      "stateId": "IS-capital_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-asahreppur",
+      "name": "Ásahreppur",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-westfjords-isafjar_arb_r",
+      "name": "Ísafjarðarbær",
+      "countryIso2": "IS",
+      "stateId": "IS-westfjords",
+      "iata": null
+    },
+    {
+      "id": "IS-westfjords-isafjor_ur",
+      "name": "Ísafjörður",
+      "countryIso2": "IS",
+      "stateId": "IS-westfjords",
+      "iata": null
+    },
+    {
+      "id": "IS-western_region-olafsvik",
+      "name": "Ólafsvík",
+      "countryIso2": "IS",
+      "stateId": "IS-western_region",
+      "iata": null
+    },
+    {
+      "id": "IS-northeastern_region-ingeyjarsveit",
+      "name": "Þingeyjarsveit",
+      "countryIso2": "IS",
+      "stateId": "IS-northeastern_region",
+      "iata": null
+    },
+    {
+      "id": "IS-southern_region-orlakshofn",
+      "name": "Þorlákshöfn",
+      "countryIso2": "IS",
+      "stateId": "IS-southern_region",
+      "iata": null
+    }
+  ]
+}

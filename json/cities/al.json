@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AL",
+  "cities": [
+    {
+      "id": "AL-kukes_district-bajram_curri",
+      "name": "Bajram Curri",
+      "countryIso2": "AL",
+      "stateId": "AL-kukes_district",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-ballsh",
+      "name": "Ballsh",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-banaj",
+      "name": "Banaj",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-bashkia_berat",
+      "name": "Bashkia Berat",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-bashkia_bulqize",
+      "name": "Bashkia Bulqizë",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-bashkia_devoll",
+      "name": "Bashkia Devoll",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-bashkia_divjake",
+      "name": "Bashkia Divjakë",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-bashkia_dropull",
+      "name": "Bashkia Dropull",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-bashkia_durres",
+      "name": "Bashkia Durrës",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-bashkia_fier",
+      "name": "Bashkia Fier",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-bashkia_finiq",
+      "name": "Bashkia Finiq",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-bashkia_himare",
+      "name": "Bashkia Himarë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-bashkia_kavaje",
+      "name": "Bashkia Kavajë",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-bashkia_kelcyre",
+      "name": "Bashkia Kelcyrë",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-bashkia_klos",
+      "name": "Bashkia Klos",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-bashkia_kolonje",
+      "name": "Bashkia Kolonjë",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-bashkia_konispol",
+      "name": "Bashkia Konispol",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-bashkia_kruje",
+      "name": "Bashkia Krujë",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-bashkia_kurbin",
+      "name": "Bashkia Kurbin",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-bashkia_kucove",
+      "name": "Bashkia Kuçovë",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-bashkia_lezhe",
+      "name": "Bashkia Lezhë",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-bashkia_libohove",
+      "name": "Bashkia Libohovë",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-bashkia_maliq",
+      "name": "Bashkia Maliq",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-bashkia_mallakaster",
+      "name": "Bashkia Mallakastër",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-bashkia_malesi_e_madhe",
+      "name": "Bashkia Malësi e Madhe",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-bashkia_mat",
+      "name": "Bashkia Mat",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-bashkia_memaliaj",
+      "name": "Bashkia Memaliaj",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-bashkia_mirdite",
+      "name": "Bashkia Mirditë",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-bashkia_patos",
+      "name": "Bashkia Patos",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-bashkia_polican",
+      "name": "Bashkia Poliçan",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-bashkia_puke",
+      "name": "Bashkia Pukë",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-bashkia_pustec",
+      "name": "Bashkia Pustec",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-bashkia_permet",
+      "name": "Bashkia Përmet",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-bashkia_selenice",
+      "name": "Bashkia Selenicë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-bashkia_shijak",
+      "name": "Bashkia Shijak",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-bashkia_skrapar",
+      "name": "Bashkia Skrapar",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-bashkia_tepelene",
+      "name": "Bashkia Tepelenë",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-bashkia_vau_i_dejes",
+      "name": "Bashkia Vau i Dejës",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-bashkia_vlore",
+      "name": "Bashkia Vlorë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-bashkia_vore",
+      "name": "Bashkia Vorë",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-berat",
+      "name": "Berat",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-bilisht",
+      "name": "Bilisht",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-bulqize",
+      "name": "Bulqizë",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-burrel",
+      "name": "Burrel",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-delvine",
+      "name": "Delvinë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-divjake",
+      "name": "Divjakë",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-durres",
+      "name": "Durrës",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-durres_district",
+      "name": "Durrës District",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-erseke",
+      "name": "Ersekë",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-fier",
+      "name": "Fier",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-fier_cifci",
+      "name": "Fier-Çifçi",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-fushe_arrez",
+      "name": "Fushë-Arrëz",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-fushe_kruje",
+      "name": "Fushë-Krujë",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-gjinkar",
+      "name": "Gjinkar",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-gjirokaster",
+      "name": "Gjirokastër",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-himare",
+      "name": "Himarë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-kamez",
+      "name": "Kamëz",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-kavaje",
+      "name": "Kavajë",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-klos",
+      "name": "Klos",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-konispol",
+      "name": "Konispol",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-koplik",
+      "name": "Koplik",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-korce",
+      "name": "Korçë",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-krrabe",
+      "name": "Krrabë",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-kruje",
+      "name": "Krujë",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-kukes_district-krume",
+      "name": "Krumë",
+      "countryIso2": "AL",
+      "stateId": "AL-kukes_district",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-ksamil",
+      "name": "Ksamil",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-kukes_district-kukes",
+      "name": "Kukës",
+      "countryIso2": "AL",
+      "stateId": "AL-kukes_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-kurbnesh",
+      "name": "Kurbnesh",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-kucove",
+      "name": "Kuçovë",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-kelcyre",
+      "name": "Këlcyrë",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-lazarat",
+      "name": "Lazarat",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-lac",
+      "name": "Laç",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-leskovik",
+      "name": "Leskovik",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-lezhe",
+      "name": "Lezhë",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-libohove",
+      "name": "Libohovë",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-libonik",
+      "name": "Libonik",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-lushnje",
+      "name": "Lushnjë",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-maliq",
+      "name": "Maliq",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-mamurras",
+      "name": "Mamurras",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-mborje",
+      "name": "Mborje",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-memaliaj",
+      "name": "Memaliaj",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-milot",
+      "name": "Milot",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-orikum",
+      "name": "Orikum",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-patos",
+      "name": "Patos",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-patos_fshat",
+      "name": "Patos Fshat",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-peshkopi",
+      "name": "Peshkopi",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-pogradec",
+      "name": "Pogradec",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-polican",
+      "name": "Poliçan",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-puke",
+      "name": "Pukë",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-permet",
+      "name": "Përmet",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-roskovec",
+      "name": "Roskovec",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-rrethi_i_beratit",
+      "name": "Rrethi i Beratit",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-rrethi_i_bulqizes",
+      "name": "Rrethi i Bulqizës",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-rrethi_i_delvines",
+      "name": "Rrethi i Delvinës",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-rrethi_i_devollit",
+      "name": "Rrethi i Devollit",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-rrethi_i_dibres",
+      "name": "Rrethi i Dibrës",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-kukes_district-rrethi_i_hasit",
+      "name": "Rrethi i Hasit",
+      "countryIso2": "AL",
+      "stateId": "AL-kukes_district",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-rrethi_i_kavajes",
+      "name": "Rrethi i Kavajës",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-rrethi_i_kolonjes",
+      "name": "Rrethi i Kolonjës",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-rrethi_i_krujes",
+      "name": "Rrethi i Krujës",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-kukes_district-rrethi_i_kukesit",
+      "name": "Rrethi i Kukësit",
+      "countryIso2": "AL",
+      "stateId": "AL-kukes_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-rrethi_i_kurbinit",
+      "name": "Rrethi i Kurbinit",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-rrethi_i_kucoves",
+      "name": "Rrethi i Kuçovës",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-fier_county-rrethi_i_mallakastres",
+      "name": "Rrethi i Mallakastrës",
+      "countryIso2": "AL",
+      "stateId": "AL-fier_county",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-rrethi_i_malesia_e_madhe",
+      "name": "Rrethi i Malësia e Madhe",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-rrethi_i_matit",
+      "name": "Rrethi i Matit",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-rrethi_i_shkodres",
+      "name": "Rrethi i Shkodrës",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-rrethi_i_skraparit",
+      "name": "Rrethi i Skraparit",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-rrethi_i_tiranes",
+      "name": "Rrethi i Tiranës",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-rrogozhine",
+      "name": "Rrogozhinë",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-rreshen",
+      "name": "Rrëshen",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-rubik",
+      "name": "Rubik",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-sarande",
+      "name": "Sarandë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-selenice",
+      "name": "Selenicë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-shijak",
+      "name": "Shijak",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-shkoder",
+      "name": "Shkodër",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-lezhe_county-shengjin",
+      "name": "Shëngjin",
+      "countryIso2": "AL",
+      "stateId": "AL-lezhe_county",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-sinaballaj",
+      "name": "Sinaballaj",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-durres_district-sukth",
+      "name": "Sukth",
+      "countryIso2": "AL",
+      "stateId": "AL-durres_district",
+      "iata": null
+    },
+    {
+      "id": "AL-gjirokaster_district-tepelene",
+      "name": "Tepelenë",
+      "countryIso2": "AL",
+      "stateId": "AL-gjirokaster_district",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-tirana",
+      "name": "Tirana",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-diber_county-ulez",
+      "name": "Ulëz",
+      "countryIso2": "AL",
+      "stateId": "AL-diber_county",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-ura_vajgurore",
+      "name": "Ura Vajgurore",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-vau_i_dejes",
+      "name": "Vau i Dejës",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-velcan",
+      "name": "Velçan",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-vlore_county-vlore",
+      "name": "Vlorë",
+      "countryIso2": "AL",
+      "stateId": "AL-vlore_county",
+      "iata": null
+    },
+    {
+      "id": "AL-tirana_district-vore",
+      "name": "Vorë",
+      "countryIso2": "AL",
+      "stateId": "AL-tirana_district",
+      "iata": null
+    },
+    {
+      "id": "AL-korce_county-voskopoje",
+      "name": "Voskopojë",
+      "countryIso2": "AL",
+      "stateId": "AL-korce_county",
+      "iata": null
+    },
+    {
+      "id": "AL-shkoder_district-vukatane",
+      "name": "Vukatanë",
+      "countryIso2": "AL",
+      "stateId": "AL-shkoder_district",
+      "iata": null
+    },
+    {
+      "id": "AL-berat_district-corovode",
+      "name": "Çorovodë",
+      "countryIso2": "AL",
+      "stateId": "AL-berat_district",
+      "iata": null
+    }
+  ]
+}

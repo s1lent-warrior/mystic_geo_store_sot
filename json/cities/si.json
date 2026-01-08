@@ -1,0 +1,2184 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SI",
+  "cities": [
+    {
+      "id": "SI-ajdovscina_municipality-ajdovscina",
+      "name": "Ajdovščina",
+      "countryIso2": "SI",
+      "stateId": "SI-ajdovscina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ankaran_municipality-ankaran",
+      "name": "Ankaran",
+      "countryIso2": "SI",
+      "stateId": "SI-ankaran_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_apace-apace",
+      "name": "Apače",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_apace",
+      "iata": null
+    },
+    {
+      "id": "SI-murska_sobota_city_municipality-bakovci",
+      "name": "Bakovci",
+      "countryIso2": "SI",
+      "stateId": "SI-murska_sobota_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-beltinci_municipality-beltinci",
+      "name": "Beltinci",
+      "countryIso2": "SI",
+      "stateId": "SI-beltinci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-benedikt_municipality-benedikt",
+      "name": "Benedikt",
+      "countryIso2": "SI",
+      "stateId": "SI-benedikt_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-miren_kostanjevica_municipality-bilje",
+      "name": "Bilje",
+      "countryIso2": "SI",
+      "stateId": "SI-miren_kostanjevica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ruse_municipality-bistrica_ob_dravi",
+      "name": "Bistrica ob Dravi",
+      "countryIso2": "SI",
+      "stateId": "SI-ruse_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bistrica_ob_sotli_municipality-bistrica_ob_sotli",
+      "name": "Bistrica ob Sotli",
+      "countryIso2": "SI",
+      "stateId": "SI-bistrica_ob_sotli_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trzic_municipality-bistrica_pri_trzicu",
+      "name": "Bistrica pri Tržiču",
+      "countryIso2": "SI",
+      "stateId": "SI-trzic_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bled_municipality-bled",
+      "name": "Bled",
+      "countryIso2": "SI",
+      "stateId": "SI-bled_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bohinj_municipality-bohinjska_bistrica",
+      "name": "Bohinjska Bistrica",
+      "countryIso2": "SI",
+      "stateId": "SI-bohinj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-borovnica_municipality-borovnica",
+      "name": "Borovnica",
+      "countryIso2": "SI",
+      "stateId": "SI-borovnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bovec_municipality-bovec",
+      "name": "Bovec",
+      "countryIso2": "SI",
+      "stateId": "SI-bovec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-braslovce_municipality-braslovce",
+      "name": "Braslovče",
+      "countryIso2": "SI",
+      "stateId": "SI-braslovce_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-maribor_city_municipality-bresternica",
+      "name": "Bresternica",
+      "countryIso2": "SI",
+      "stateId": "SI-maribor_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezovica_municipality-brezovica_pri_ljubljani",
+      "name": "Brezovica pri Ljubljani",
+      "countryIso2": "SI",
+      "stateId": "SI-brezovica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezice_municipality-brezice",
+      "name": "Brežice",
+      "countryIso2": "SI",
+      "stateId": "SI-brezice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranj_city_municipality-britof",
+      "name": "Britof",
+      "countryIso2": "SI",
+      "stateId": "SI-kranj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-cankova_municipality-cankova",
+      "name": "Cankova",
+      "countryIso2": "SI",
+      "stateId": "SI-cankova_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-city_municipality_of_celje-celje",
+      "name": "Celje",
+      "countryIso2": "SI",
+      "stateId": "SI-city_municipality_of_celje",
+      "iata": null
+    },
+    {
+      "id": "SI-cerklje_na_gorenjskem_municipality-cerklje_na_gorenjskem",
+      "name": "Cerklje na Gorenjskem",
+      "countryIso2": "SI",
+      "stateId": "SI-cerklje_na_gorenjskem_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-cerknica_municipality-cerknica",
+      "name": "Cerknica",
+      "countryIso2": "SI",
+      "stateId": "SI-cerknica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-cerkno_municipality-cerkno",
+      "name": "Cerkno",
+      "countryIso2": "SI",
+      "stateId": "SI-cerkno_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-cerkvenjak_municipality-cerkvenjak",
+      "name": "Cerkvenjak",
+      "countryIso2": "SI",
+      "stateId": "SI-cerkvenjak_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ajdovscina_municipality-cirkulane",
+      "name": "Cirkulane",
+      "countryIso2": "SI",
+      "stateId": "SI-ajdovscina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-dekani",
+      "name": "Dekani",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kanal_ob_soci_municipality-deskle",
+      "name": "Deskle",
+      "countryIso2": "SI",
+      "stateId": "SI-kanal_ob_soci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-destrnik_municipality-destrnik",
+      "name": "Destrnik",
+      "countryIso2": "SI",
+      "stateId": "SI-destrnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-divaca_municipality-divaca",
+      "name": "Divača",
+      "countryIso2": "SI",
+      "stateId": "SI-divaca_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-domzale_municipality-dob",
+      "name": "Dob",
+      "countryIso2": "SI",
+      "stateId": "SI-domzale_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dobje_municipality-dobje_pri_planini",
+      "name": "Dobje pri Planini",
+      "countryIso2": "SI",
+      "stateId": "SI-dobje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dobrna_municipality-dobrna",
+      "name": "Dobrna",
+      "countryIso2": "SI",
+      "stateId": "SI-dobrna_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dobrova_polhov_gradec_municipality-dobrova",
+      "name": "Dobrova",
+      "countryIso2": "SI",
+      "stateId": "SI-dobrova_polhov_gradec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dobrovnik_municipality-dobrovnik",
+      "name": "Dobrovnik",
+      "countryIso2": "SI",
+      "stateId": "SI-dobrovnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brda_municipality-dobrovo",
+      "name": "Dobrovo",
+      "countryIso2": "SI",
+      "stateId": "SI-brda_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hrastnik_municipality-dol_pri_hrastniku",
+      "name": "Dol pri Hrastniku",
+      "countryIso2": "SI",
+      "stateId": "SI-hrastnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dol_pri_ljubljani_municipality-dol_pri_ljubljani",
+      "name": "Dol pri Ljubljani",
+      "countryIso2": "SI",
+      "stateId": "SI-dol_pri_ljubljani_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dolenjske_toplice_municipality-dolenjske_toplice",
+      "name": "Dolenjske Toplice",
+      "countryIso2": "SI",
+      "stateId": "SI-dolenjske_toplice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-domzale_municipality-domzale",
+      "name": "Domžale",
+      "countryIso2": "SI",
+      "stateId": "SI-domzale_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dornava_municipality-dornava",
+      "name": "Dornava",
+      "countryIso2": "SI",
+      "stateId": "SI-dornava_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bohinj_municipality-dragomer",
+      "name": "Dragomer",
+      "countryIso2": "SI",
+      "stateId": "SI-bohinj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-dravlje_district",
+      "name": "Dravlje District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dravograd_municipality-dravograd",
+      "name": "Dravograd",
+      "countryIso2": "SI",
+      "stateId": "SI-dravograd_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-race_fram_municipality-fram",
+      "name": "Fram",
+      "countryIso2": "SI",
+      "stateId": "SI-race_fram_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-beltinci_municipality-gancani",
+      "name": "Gančani",
+      "countryIso2": "SI",
+      "stateId": "SI-beltinci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranj_city_municipality-golnik",
+      "name": "Golnik",
+      "countryIso2": "SI",
+      "stateId": "SI-kranj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-gorenja_vas_poljane_municipality-gorenja_vas",
+      "name": "Gorenja Vas",
+      "countryIso2": "SI",
+      "stateId": "SI-gorenja_vas_poljane_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-gorisnica_municipality-gorisnica",
+      "name": "Gorišnica",
+      "countryIso2": "SI",
+      "stateId": "SI-gorisnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-gornja_radgona_municipality-gornja_radgona",
+      "name": "Gornja Radgona",
+      "countryIso2": "SI",
+      "stateId": "SI-gornja_radgona_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-gornji_grad_municipality-gornji_grad",
+      "name": "Gornji Grad",
+      "countryIso2": "SI",
+      "stateId": "SI-gornji_grad_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-gornji_petrovci_municipality-gornji_petrovci",
+      "name": "Gornji Petrovci",
+      "countryIso2": "SI",
+      "stateId": "SI-gornji_petrovci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zalec_municipality-gotovlje",
+      "name": "Gotovlje",
+      "countryIso2": "SI",
+      "stateId": "SI-zalec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-grad_municipality-grad",
+      "name": "Grad",
+      "countryIso2": "SI",
+      "stateId": "SI-grad_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-grosuplje_municipality-grosuplje",
+      "name": "Grosuplje",
+      "countryIso2": "SI",
+      "stateId": "SI-grosuplje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hodos_municipality-hodos",
+      "name": "Hodoš",
+      "countryIso2": "SI",
+      "stateId": "SI-hodos_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-horjul_municipality-horjul",
+      "name": "Horjul",
+      "countryIso2": "SI",
+      "stateId": "SI-horjul_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hoce_slivnica_municipality-hotinja_vas",
+      "name": "Hotinja Vas",
+      "countryIso2": "SI",
+      "stateId": "SI-hoce_slivnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sencur_municipality-hrastje",
+      "name": "Hrastje",
+      "countryIso2": "SI",
+      "stateId": "SI-sencur_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hrastnik_municipality-hrastnik",
+      "name": "Hrastnik",
+      "countryIso2": "SI",
+      "stateId": "SI-hrastnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-loski_potok_municipality-hrib_loski_potok",
+      "name": "Hrib-Loški Potok",
+      "countryIso2": "SI",
+      "stateId": "SI-loski_potok_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-jesenice_municipality-hrusica",
+      "name": "Hrušica",
+      "countryIso2": "SI",
+      "stateId": "SI-jesenice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-hrvatini",
+      "name": "Hrvatini",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-idrija_municipality-idrija",
+      "name": "Idrija",
+      "countryIso2": "SI",
+      "stateId": "SI-idrija_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ig_municipality-ig",
+      "name": "Ig",
+      "countryIso2": "SI",
+      "stateId": "SI-ig_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_ilirska_bistrica-ilirska_bistrica",
+      "name": "Ilirska Bistrica",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_ilirska_bistrica",
+      "iata": null
+    },
+    {
+      "id": "SI-ivancna_gorica_municipality-ivancna_gorica",
+      "name": "Ivančna Gorica",
+      "countryIso2": "SI",
+      "stateId": "SI-ivancna_gorica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zagorje_ob_savi_municipality-izlake",
+      "name": "Izlake",
+      "countryIso2": "SI",
+      "stateId": "SI-zagorje_ob_savi_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-izola_municipality-izola",
+      "name": "Izola",
+      "countryIso2": "SI",
+      "stateId": "SI-izola_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-izola_municipality-jagodje",
+      "name": "Jagodje",
+      "countryIso2": "SI",
+      "stateId": "SI-izola_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-jarse_district",
+      "name": "Jarše District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-jesenice_municipality-jesenice",
+      "name": "Jesenice",
+      "countryIso2": "SI",
+      "stateId": "SI-jesenice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-jursinci_municipality-jursinci",
+      "name": "Juršinci",
+      "countryIso2": "SI",
+      "stateId": "SI-jursinci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-maribor_city_municipality-kamnica",
+      "name": "Kamnica",
+      "countryIso2": "SI",
+      "stateId": "SI-maribor_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kamnik_municipality-kamnik",
+      "name": "Kamnik",
+      "countryIso2": "SI",
+      "stateId": "SI-kamnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kanal_ob_soci_municipality-kanal",
+      "name": "Kanal",
+      "countryIso2": "SI",
+      "stateId": "SI-kanal_ob_soci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kidricevo_municipality-kidricevo",
+      "name": "Kidričevo",
+      "countryIso2": "SI",
+      "stateId": "SI-kidricevo_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zagorje_ob_savi_municipality-kisovec",
+      "name": "Kisovec",
+      "countryIso2": "SI",
+      "stateId": "SI-zagorje_ob_savi_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kobarid_municipality-kobarid",
+      "name": "Kobarid",
+      "countryIso2": "SI",
+      "stateId": "SI-kobarid_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kobilje_municipality-kobilje",
+      "name": "Kobilje",
+      "countryIso2": "SI",
+      "stateId": "SI-kobilje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranj_city_municipality-kokrica",
+      "name": "Kokrica",
+      "countryIso2": "SI",
+      "stateId": "SI-kranj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-komen_municipality-komen",
+      "name": "Komen",
+      "countryIso2": "SI",
+      "stateId": "SI-komen_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-komenda_municipality-komenda",
+      "name": "Komenda",
+      "countryIso2": "SI",
+      "stateId": "SI-komenda_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-koper",
+      "name": "Koper",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-jesenice_municipality-koroska_bela",
+      "name": "Koroška Bela",
+      "countryIso2": "SI",
+      "stateId": "SI-jesenice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bled_municipality-kostanjevica_na_krki",
+      "name": "Kostanjevica na Krki",
+      "countryIso2": "SI",
+      "stateId": "SI-bled_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kostel_municipality-kostel",
+      "name": "Kostel",
+      "countryIso2": "SI",
+      "stateId": "SI-kostel_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ravne_na_koroskem_municipality-kotlje",
+      "name": "Kotlje",
+      "countryIso2": "SI",
+      "stateId": "SI-ravne_na_koroskem_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hrpelje_kozina_municipality-kozina",
+      "name": "Kozina",
+      "countryIso2": "SI",
+      "stateId": "SI-hrpelje_kozina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kozje_municipality-kozje",
+      "name": "Kozje",
+      "countryIso2": "SI",
+      "stateId": "SI-kozje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kocevje_municipality-kocevje",
+      "name": "Kočevje",
+      "countryIso2": "SI",
+      "stateId": "SI-kocevje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranj_city_municipality-kranj",
+      "name": "Kranj",
+      "countryIso2": "SI",
+      "stateId": "SI-kranj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranjska_gora_municipality-kranjska_gora",
+      "name": "Kranjska Gora",
+      "countryIso2": "SI",
+      "stateId": "SI-kranjska_gora_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-krizevci_municipality-krizevci_pri_ljutomeru",
+      "name": "Križevci pri Ljutomeru",
+      "countryIso2": "SI",
+      "stateId": "SI-krizevci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-murska_sobota_city_municipality-krog",
+      "name": "Krog",
+      "countryIso2": "SI",
+      "stateId": "SI-murska_sobota_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-nova_gorica_city_municipality-kromberk",
+      "name": "Kromberk",
+      "countryIso2": "SI",
+      "stateId": "SI-nova_gorica_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_krsko-krsko",
+      "name": "Krško",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_krsko",
+      "iata": null
+    },
+    {
+      "id": "SI-kuzma_municipality-kuzma",
+      "name": "Kuzma",
+      "countryIso2": "SI",
+      "stateId": "SI-kuzma_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_skofljica-lavrica",
+      "name": "Lavrica",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_skofljica",
+      "iata": null
+    },
+    {
+      "id": "SI-lasko_municipality-lasko",
+      "name": "Laško",
+      "countryIso2": "SI",
+      "stateId": "SI-lasko_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenj_gradec_city_municipality-legen",
+      "name": "Legen",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenj_gradec_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-lenart_municipality-lenart_v_slov_goricah",
+      "name": "Lenart v Slov. Goricah",
+      "countryIso2": "SI",
+      "stateId": "SI-lenart_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-lendava_municipality-lendava",
+      "name": "Lendava",
+      "countryIso2": "SI",
+      "stateId": "SI-lendava_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-radovljica_municipality-lesce",
+      "name": "Lesce",
+      "countryIso2": "SI",
+      "stateId": "SI-radovljica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-loska_dolina_municipality-leskova_dolina",
+      "name": "Leskova Dolina",
+      "countryIso2": "SI",
+      "stateId": "SI-loska_dolina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_krsko-leskovec_pri_krskem",
+      "name": "Leskovec pri Krškem",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_krsko",
+      "iata": null
+    },
+    {
+      "id": "SI-maribor_city_municipality-limbus",
+      "name": "Limbuš",
+      "countryIso2": "SI",
+      "stateId": "SI-maribor_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-beltinci_municipality-lipovci",
+      "name": "Lipovci",
+      "countryIso2": "SI",
+      "stateId": "SI-beltinci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-litija_municipality-litija",
+      "name": "Litija",
+      "countryIso2": "SI",
+      "stateId": "SI-litija_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-city_municipality_of_celje-ljubecna",
+      "name": "Ljubečna",
+      "countryIso2": "SI",
+      "stateId": "SI-city_municipality_of_celje",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-ljubljana",
+      "name": "Ljubljana",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubno_municipality-ljubno_ob_savinji",
+      "name": "Ljubno ob Savinji",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubno_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljutomer_municipality-ljutomer",
+      "name": "Ljutomer",
+      "countryIso2": "SI",
+      "stateId": "SI-ljutomer_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bohinj_municipality-log_pri_brezovici",
+      "name": "Log pri Brezovici",
+      "countryIso2": "SI",
+      "stateId": "SI-bohinj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-logatec_municipality-logatec",
+      "name": "Logatec",
+      "countryIso2": "SI",
+      "stateId": "SI-logatec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ajdovscina_municipality-lokavec",
+      "name": "Lokavec",
+      "countryIso2": "SI",
+      "stateId": "SI-ajdovscina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-lovrenc_na_pohorju_municipality-lovrenc_na_pohorju",
+      "name": "Lovrenc na Pohorju",
+      "countryIso2": "SI",
+      "stateId": "SI-lovrenc_na_pohorju_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-piran_municipality-lucija",
+      "name": "Lucija",
+      "countryIso2": "SI",
+      "stateId": "SI-piran_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-lukovica_municipality-lukovica_pri_domzalah",
+      "name": "Lukovica pri Domžalah",
+      "countryIso2": "SI",
+      "stateId": "SI-lukovica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-luce_municipality-luce",
+      "name": "Luče",
+      "countryIso2": "SI",
+      "stateId": "SI-luce_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-majsperk_municipality-majsperk",
+      "name": "Majšperk",
+      "countryIso2": "SI",
+      "stateId": "SI-majsperk_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-borovnica_municipality-makole",
+      "name": "Makole",
+      "countryIso2": "SI",
+      "stateId": "SI-borovnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-maribor_city_municipality-maribor",
+      "name": "Maribor",
+      "countryIso2": "SI",
+      "stateId": "SI-maribor_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-markovci_municipality-markovci",
+      "name": "Markovci",
+      "countryIso2": "SI",
+      "stateId": "SI-markovci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-medvode_municipality-medvode",
+      "name": "Medvode",
+      "countryIso2": "SI",
+      "stateId": "SI-medvode_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kamnik_municipality-mekinje",
+      "name": "Mekinje",
+      "countryIso2": "SI",
+      "stateId": "SI-kamnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-menges_municipality-menges",
+      "name": "Mengeš",
+      "countryIso2": "SI",
+      "stateId": "SI-menges_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-metlika_municipality-metlika",
+      "name": "Metlika",
+      "countryIso2": "SI",
+      "stateId": "SI-metlika_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-mezica_municipality-mezica",
+      "name": "Mežica",
+      "countryIso2": "SI",
+      "stateId": "SI-mezica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-miklavz_na_dravskem_polju_municipality-miklavz_na_dravskem_polju",
+      "name": "Miklavž na Dravskem Polju",
+      "countryIso2": "SI",
+      "stateId": "SI-miklavz_na_dravskem_polju_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-miren_kostanjevica_municipality-miren",
+      "name": "Miren",
+      "countryIso2": "SI",
+      "stateId": "SI-miren_kostanjevica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bovec_municipality-mirna",
+      "name": "Mirna",
+      "countryIso2": "SI",
+      "stateId": "SI-bovec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-mirna_pec_municipality-mirna_pec",
+      "name": "Mirna Peč",
+      "countryIso2": "SI",
+      "stateId": "SI-mirna_pec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-mislinja_municipality-mislinja",
+      "name": "Mislinja",
+      "countryIso2": "SI",
+      "stateId": "SI-mislinja_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranj_city_municipality-mlaka_pri_kranju",
+      "name": "Mlaka pri Kranju",
+      "countryIso2": "SI",
+      "stateId": "SI-kranj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranjska_gora_municipality-mojstrana",
+      "name": "Mojstrana",
+      "countryIso2": "SI",
+      "stateId": "SI-kranjska_gora_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brda_municipality-mokronog",
+      "name": "Mokronog",
+      "countryIso2": "SI",
+      "stateId": "SI-brda_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-moravske_toplice_municipality-moravske_toplice",
+      "name": "Moravske Toplice",
+      "countryIso2": "SI",
+      "stateId": "SI-moravske_toplice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-moravce_municipality-moravce",
+      "name": "Moravče",
+      "countryIso2": "SI",
+      "stateId": "SI-moravce_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-race_fram_municipality-morje",
+      "name": "Morje",
+      "countryIso2": "SI",
+      "stateId": "SI-race_fram_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-komenda_municipality-moste",
+      "name": "Moste",
+      "countryIso2": "SI",
+      "stateId": "SI-komenda_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-mozirje_municipality-mozirje",
+      "name": "Mozirje",
+      "countryIso2": "SI",
+      "stateId": "SI-mozirje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-murska_sobota_city_municipality-murska_sobota",
+      "name": "Murska Sobota",
+      "countryIso2": "SI",
+      "stateId": "SI-murska_sobota_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-muta_municipality-muta",
+      "name": "Muta",
+      "countryIso2": "SI",
+      "stateId": "SI-muta_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-naklo_municipality-naklo",
+      "name": "Naklo",
+      "countryIso2": "SI",
+      "stateId": "SI-naklo_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-nazarje_municipality-nazarje",
+      "name": "Nazarje",
+      "countryIso2": "SI",
+      "stateId": "SI-nazarje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezovica_municipality-notranje_gorice",
+      "name": "Notranje Gorice",
+      "countryIso2": "SI",
+      "stateId": "SI-brezovica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-nova_gorica_city_municipality-nova_gorica",
+      "name": "Nova Gorica",
+      "countryIso2": "SI",
+      "stateId": "SI-nova_gorica_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bloke_municipality-nova_vas",
+      "name": "Nova Vas",
+      "countryIso2": "SI",
+      "stateId": "SI-bloke_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-city_municipality_of_novo_mesto-novo_mesto",
+      "name": "Novo Mesto",
+      "countryIso2": "SI",
+      "stateId": "SI-city_municipality_of_novo_mesto",
+      "iata": null
+    },
+    {
+      "id": "SI-odranci_municipality-odranci",
+      "name": "Odranci",
+      "countryIso2": "SI",
+      "stateId": "SI-odranci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-oplotnica-oplotnica",
+      "name": "Oplotnica",
+      "countryIso2": "SI",
+      "stateId": "SI-oplotnica",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-opcina_ljubljana_bezigrad",
+      "name": "Opčina Ljubljana-Bežigrad",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-medvode_municipality-opstina_historical_ljubljana_siska",
+      "name": "Opština [historical] Ljubljana-Šiška",
+      "countryIso2": "SI",
+      "stateId": "SI-medvode_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-opstina_ljubljana_center",
+      "name": "Opština Ljubljana-Center",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-opstina_ljubljana_moste_polje",
+      "name": "Opština Ljubljana-Moste-Polje",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezovica_municipality-opstina_ljubljana_vic_rudnik",
+      "name": "Opština Ljubljana-Vič-Rudnik",
+      "countryIso2": "SI",
+      "stateId": "SI-brezovica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ormoz_municipality-ormoz",
+      "name": "Ormož",
+      "countryIso2": "SI",
+      "stateId": "SI-ormoz_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-osilnica_municipality-osilnica",
+      "name": "Osilnica",
+      "countryIso2": "SI",
+      "stateId": "SI-osilnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenj_gradec_city_municipality-pamece",
+      "name": "Pameče",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenj_gradec_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-maribor_city_municipality-pekre",
+      "name": "Pekre",
+      "countryIso2": "SI",
+      "stateId": "SI-maribor_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-pesnica_municipality-pesnica_pri_mariboru",
+      "name": "Pesnica pri Mariboru",
+      "countryIso2": "SI",
+      "stateId": "SI-pesnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-piran_municipality-piran",
+      "name": "Piran",
+      "countryIso2": "SI",
+      "stateId": "SI-piran_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-pivka_municipality-pivka",
+      "name": "Pivka",
+      "countryIso2": "SI",
+      "stateId": "SI-pivka_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-pobegi",
+      "name": "Pobegi",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-podlehnik_municipality-podlehnik",
+      "name": "Podlehnik",
+      "countryIso2": "SI",
+      "stateId": "SI-podlehnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-podvelka_municipality-podvelka",
+      "name": "Podvelka",
+      "countryIso2": "SI",
+      "stateId": "SI-podvelka_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-podcetrtek_municipality-podcetrtek",
+      "name": "Podčetrtek",
+      "countryIso2": "SI",
+      "stateId": "SI-podcetrtek_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezice_municipality-poljcane",
+      "name": "Poljčane",
+      "countryIso2": "SI",
+      "stateId": "SI-brezice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-polzela_municipality-polzela",
+      "name": "Polzela",
+      "countryIso2": "SI",
+      "stateId": "SI-polzela_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-piran_municipality-portoroz",
+      "name": "Portorož",
+      "countryIso2": "SI",
+      "stateId": "SI-piran_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-postojna_municipality-postojna",
+      "name": "Postojna",
+      "countryIso2": "SI",
+      "stateId": "SI-postojna_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-prade",
+      "name": "Prade",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenska_bistrica_municipality-pragersko",
+      "name": "Pragersko",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenska_bistrica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-prebold_municipality-prebold",
+      "name": "Prebold",
+      "countryIso2": "SI",
+      "stateId": "SI-prebold_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-preddvor_municipality-preddvor",
+      "name": "Preddvor",
+      "countryIso2": "SI",
+      "stateId": "SI-preddvor_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-menges_municipality-preserje_pri_radomljah",
+      "name": "Preserje pri Radomljah",
+      "countryIso2": "SI",
+      "stateId": "SI-menges_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-prevalje_municipality-prevalje",
+      "name": "Prevalje",
+      "countryIso2": "SI",
+      "stateId": "SI-prevalje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-nova_gorica_city_municipality-prvacina",
+      "name": "Prvačina",
+      "countryIso2": "SI",
+      "stateId": "SI-nova_gorica_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ptuj_city_municipality-ptuj",
+      "name": "Ptuj",
+      "countryIso2": "SI",
+      "stateId": "SI-ptuj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-puconci_municipality-puconci",
+      "name": "Puconci",
+      "countryIso2": "SI",
+      "stateId": "SI-puconci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-radenci_municipality-radenci",
+      "name": "Radenci",
+      "countryIso2": "SI",
+      "stateId": "SI-radenci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-radece_municipality-radece",
+      "name": "Radeče",
+      "countryIso2": "SI",
+      "stateId": "SI-radece_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hoce_slivnica_municipality-radizel",
+      "name": "Radizel",
+      "countryIso2": "SI",
+      "stateId": "SI-hoce_slivnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-radlje_ob_dravi_municipality-radlje_ob_dravi",
+      "name": "Radlje ob Dravi",
+      "countryIso2": "SI",
+      "stateId": "SI-radlje_ob_dravi_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-domzale_municipality-radomlje",
+      "name": "Radomlje",
+      "countryIso2": "SI",
+      "stateId": "SI-domzale_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-radovljica_municipality-radovljica",
+      "name": "Radovljica",
+      "countryIso2": "SI",
+      "stateId": "SI-radovljica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-cerknica_municipality-rakek",
+      "name": "Rakek",
+      "countryIso2": "SI",
+      "stateId": "SI-cerknica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-murska_sobota_city_municipality-rakican",
+      "name": "Rakičan",
+      "countryIso2": "SI",
+      "stateId": "SI-murska_sobota_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sostanj_municipality-ravne",
+      "name": "Ravne",
+      "countryIso2": "SI",
+      "stateId": "SI-sostanj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ravne_na_koroskem_municipality-ravne_na_koroskem",
+      "name": "Ravne na Koroškem",
+      "countryIso2": "SI",
+      "stateId": "SI-ravne_na_koroskem_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-razkrizje_municipality-razkrizje",
+      "name": "Razkrižje",
+      "countryIso2": "SI",
+      "stateId": "SI-razkrizje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-maribor_city_municipality-razvanje",
+      "name": "Razvanje",
+      "countryIso2": "SI",
+      "stateId": "SI-maribor_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-race_fram_municipality-race",
+      "name": "Rače",
+      "countryIso2": "SI",
+      "stateId": "SI-race_fram_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-rence_vogrsko_municipality-rence",
+      "name": "Renče",
+      "countryIso2": "SI",
+      "stateId": "SI-rence_vogrsko_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezovica_municipality-recica_ob_savinji",
+      "name": "Rečica ob Savinji",
+      "countryIso2": "SI",
+      "stateId": "SI-brezovica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ribnica_municipality-ribnica",
+      "name": "Ribnica",
+      "countryIso2": "SI",
+      "stateId": "SI-ribnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ribnica_na_pohorju_municipality-ribnica_na_pohorju",
+      "name": "Ribnica na Pohorju",
+      "countryIso2": "SI",
+      "stateId": "SI-ribnica_na_pohorju_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-rogatec_municipality-rogatec",
+      "name": "Rogatec",
+      "countryIso2": "SI",
+      "stateId": "SI-rogatec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-rogaska_slatina_municipality-rogaska_slatina",
+      "name": "Rogaška Slatina",
+      "countryIso2": "SI",
+      "stateId": "SI-rogaska_slatina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-rogasovci_municipality-rogasovci",
+      "name": "Rogašovci",
+      "countryIso2": "SI",
+      "stateId": "SI-rogasovci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hoce_slivnica_municipality-rogoza",
+      "name": "Rogoza",
+      "countryIso2": "SI",
+      "stateId": "SI-hoce_slivnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sempeter_vrtojba_municipality-rozna_dolina",
+      "name": "Rožna Dolina",
+      "countryIso2": "SI",
+      "stateId": "SI-sempeter_vrtojba_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-roznik_district",
+      "name": "Rožnik District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ruse_municipality-ruse",
+      "name": "Ruše",
+      "countryIso2": "SI",
+      "stateId": "SI-ruse_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-selnica_ob_dravi_municipality-selnica_ob_dravi",
+      "name": "Selnica ob Dravi",
+      "countryIso2": "SI",
+      "stateId": "SI-selnica_ob_dravi_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sentilj_municipality-selnica_ob_muri",
+      "name": "Selnica ob Muri",
+      "countryIso2": "SI",
+      "stateId": "SI-sentilj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-semic_municipality-semic",
+      "name": "Semič",
+      "countryIso2": "SI",
+      "stateId": "SI-semic_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_krsko-senovo",
+      "name": "Senovo",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_krsko",
+      "iata": null
+    },
+    {
+      "id": "SI-sevnica_municipality-sevnica",
+      "name": "Sevnica",
+      "countryIso2": "SI",
+      "stateId": "SI-sevnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-piran_municipality-seca",
+      "name": "Seča",
+      "countryIso2": "SI",
+      "stateId": "SI-piran_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sezana_municipality-sezana",
+      "name": "Sežana",
+      "countryIso2": "SI",
+      "stateId": "SI-sezana_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenj_gradec_city_municipality-slovenj_gradec",
+      "name": "Slovenj Gradec",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenj_gradec_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenska_bistrica_municipality-slovenska_bistrica",
+      "name": "Slovenska Bistrica",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenska_bistrica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenske_konjice_municipality-slovenske_konjice",
+      "name": "Slovenske Konjice",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenske_konjice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-jesenice_municipality-slovenski_javornik",
+      "name": "Slovenski Javornik",
+      "countryIso2": "SI",
+      "stateId": "SI-jesenice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sodrazica_municipality-sodrazica",
+      "name": "Sodražica",
+      "countryIso2": "SI",
+      "stateId": "SI-sodrazica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-nova_gorica_city_municipality-solkan",
+      "name": "Solkan",
+      "countryIso2": "SI",
+      "stateId": "SI-nova_gorica_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-solcava_municipality-solcava",
+      "name": "Solčava",
+      "countryIso2": "SI",
+      "stateId": "SI-solcava_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-sostro_district",
+      "name": "Sostro District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hajdina_municipality-spodnja_hajdina",
+      "name": "Spodnja Hajdina",
+      "countryIso2": "SI",
+      "stateId": "SI-hajdina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-idrija_municipality-spodnja_idrija",
+      "name": "Spodnja Idrija",
+      "countryIso2": "SI",
+      "stateId": "SI-idrija_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-hoce_slivnica_municipality-spodnje_hoce",
+      "name": "Spodnje Hoče",
+      "countryIso2": "SI",
+      "stateId": "SI-hoce_slivnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-spodnje_skofije",
+      "name": "Spodnje Škofije",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-duplek_municipality-spodnji_duplek",
+      "name": "Spodnji Duplek",
+      "countryIso2": "SI",
+      "stateId": "SI-duplek_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sredisce_ob_dravi-sredisce_ob_dravi",
+      "name": "Središče ob Dravi",
+      "countryIso2": "SI",
+      "stateId": "SI-sredisce_ob_dravi",
+      "iata": null
+    },
+    {
+      "id": "SI-starse_municipality-starse",
+      "name": "Starše",
+      "countryIso2": "SI",
+      "stateId": "SI-starse_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-straza_municipality-straza",
+      "name": "Straža",
+      "countryIso2": "SI",
+      "stateId": "SI-straza_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sveta_ana_municipality-sv_ana_v_slov_goricah",
+      "name": "Sv. Ana v Slov. Goricah",
+      "countryIso2": "SI",
+      "stateId": "SI-sveta_ana_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-koper_city_municipality-sv_anton",
+      "name": "Sv. Anton",
+      "countryIso2": "SI",
+      "stateId": "SI-koper_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-skofja_loka_municipality-sv_duh",
+      "name": "Sv. Duh",
+      "countryIso2": "SI",
+      "stateId": "SI-skofja_loka_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sveta_trojica_v_slovenskih_goricah_municipality-sv_trojica_v_slov_goricah",
+      "name": "Sv. Trojica v Slov. Goricah",
+      "countryIso2": "SI",
+      "stateId": "SI-sveta_trojica_v_slovenskih_goricah_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sveti_jurij_v_slovenskih_goricah_municipality-sveti_jurij_ob_scavnici",
+      "name": "Sveti Jurij ob Ščavnici",
+      "countryIso2": "SI",
+      "stateId": "SI-sveti_jurij_v_slovenskih_goricah_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sveti_tomaz_municipality-sveti_tomaz",
+      "name": "Sveti Tomaž",
+      "countryIso2": "SI",
+      "stateId": "SI-sveti_tomaz_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-tabor_municipality-tabor",
+      "name": "Tabor",
+      "countryIso2": "SI",
+      "stateId": "SI-tabor_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-tisina_municipality-tisina",
+      "name": "Tišina",
+      "countryIso2": "SI",
+      "stateId": "SI-tisina_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-tolmin_municipality-tolmin",
+      "name": "Tolmin",
+      "countryIso2": "SI",
+      "stateId": "SI-tolmin_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sostanj_municipality-topolsica",
+      "name": "Topolšica",
+      "countryIso2": "SI",
+      "stateId": "SI-sostanj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trbovlje_municipality-trbovlje",
+      "name": "Trbovlje",
+      "countryIso2": "SI",
+      "stateId": "SI-trbovlje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trebnje_municipality-trebnje",
+      "name": "Trebnje",
+      "countryIso2": "SI",
+      "stateId": "SI-trebnje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-city_municipality_of_celje-trnovlje_pri_celju",
+      "name": "Trnovlje pri Celju",
+      "countryIso2": "SI",
+      "stateId": "SI-city_municipality_of_celje",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-trnovo_district",
+      "name": "Trnovo District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trnovska_vas_municipality-trnovska_vas",
+      "name": "Trnovska Vas",
+      "countryIso2": "SI",
+      "stateId": "SI-trnovska_vas_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trzin_municipality-trzin",
+      "name": "Trzin",
+      "countryIso2": "SI",
+      "stateId": "SI-trzin_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trzic_municipality-trzic",
+      "name": "Tržič",
+      "countryIso2": "SI",
+      "stateId": "SI-trzic_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-turnisce_municipality-turnisce",
+      "name": "Turnišče",
+      "countryIso2": "SI",
+      "stateId": "SI-turnisce_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-velika_polana_municipality-velika_polana",
+      "name": "Velika Polana",
+      "countryIso2": "SI",
+      "stateId": "SI-velika_polana_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-velike_lasce_municipality-velike_lasce",
+      "name": "Velike Lašče",
+      "countryIso2": "SI",
+      "stateId": "SI-velike_lasce_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vrhnika_municipality-verd",
+      "name": "Verd",
+      "countryIso2": "SI",
+      "stateId": "SI-vrhnika_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-verzej_municipality-verzej",
+      "name": "Veržej",
+      "countryIso2": "SI",
+      "stateId": "SI-verzej_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-dobrepolje_municipality-videm",
+      "name": "Videm",
+      "countryIso2": "SI",
+      "stateId": "SI-dobrepolje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-videm_municipality-videm_pri_ptuju",
+      "name": "Videm pri Ptuju",
+      "countryIso2": "SI",
+      "stateId": "SI-videm_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vipava_municipality-vipava",
+      "name": "Vipava",
+      "countryIso2": "SI",
+      "stateId": "SI-vipava_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-domzale_municipality-vir",
+      "name": "Vir",
+      "countryIso2": "SI",
+      "stateId": "SI-domzale_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vitanje_municipality-vitanje",
+      "name": "Vitanje",
+      "countryIso2": "SI",
+      "stateId": "SI-vitanje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sveti_andraz_v_slovenskih_goricah_municipality-vitomarci",
+      "name": "Vitomarci",
+      "countryIso2": "SI",
+      "stateId": "SI-sveti_andraz_v_slovenskih_goricah_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-vic_district",
+      "name": "Vič District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-brezovica_municipality-vnanje_gorice",
+      "name": "Vnanje Gorice",
+      "countryIso2": "SI",
+      "stateId": "SI-brezovica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vodice_municipality-vodice",
+      "name": "Vodice",
+      "countryIso2": "SI",
+      "stateId": "SI-vodice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vojnik_municipality-vojnik",
+      "name": "Vojnik",
+      "countryIso2": "SI",
+      "stateId": "SI-vojnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-rence_vogrsko_municipality-volcja_draga",
+      "name": "Volčja Draga",
+      "countryIso2": "SI",
+      "stateId": "SI-rence_vogrsko_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vransko_municipality-vransko",
+      "name": "Vransko",
+      "countryIso2": "SI",
+      "stateId": "SI-vransko_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vrhnika_municipality-vrhnika",
+      "name": "Vrhnika",
+      "countryIso2": "SI",
+      "stateId": "SI-vrhnika_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sempeter_vrtojba_municipality-vrtojba",
+      "name": "Vrtojba",
+      "countryIso2": "SI",
+      "stateId": "SI-sempeter_vrtojba_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-vuzenica_municipality-vuzenica",
+      "name": "Vuzenica",
+      "countryIso2": "SI",
+      "stateId": "SI-vuzenica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zalec_municipality-zabukovica",
+      "name": "Zabukovica",
+      "countryIso2": "SI",
+      "stateId": "SI-zalec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zagorje_ob_savi_municipality-zagorje_ob_savi",
+      "name": "Zagorje ob Savi",
+      "countryIso2": "SI",
+      "stateId": "SI-zagorje_ob_savi_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-bled_municipality-zasip",
+      "name": "Zasip",
+      "countryIso2": "SI",
+      "stateId": "SI-bled_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zavrc_municipality-zavrc",
+      "name": "Zavrč",
+      "countryIso2": "SI",
+      "stateId": "SI-zavrc_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kungota-zgornja_kungota",
+      "name": "Zgornja Kungota",
+      "countryIso2": "SI",
+      "stateId": "SI-kungota",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenska_bistrica_municipality-zgornja_polskava",
+      "name": "Zgornja Polskava",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenska_bistrica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-kranj_city_municipality-zgornje_bitnje",
+      "name": "Zgornje Bitnje",
+      "countryIso2": "SI",
+      "stateId": "SI-kranj_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-beltinci_municipality-zgornje_gorje",
+      "name": "Zgornje Gorje",
+      "countryIso2": "SI",
+      "stateId": "SI-beltinci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-jezersko_municipality-zgornje_jezersko",
+      "name": "Zgornje Jezersko",
+      "countryIso2": "SI",
+      "stateId": "SI-jezersko_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-medvode_municipality-zgornje_pirnice",
+      "name": "Zgornje Pirniče",
+      "countryIso2": "SI",
+      "stateId": "SI-medvode_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-duplek_municipality-zgornji_duplek",
+      "name": "Zgornji Duplek",
+      "countryIso2": "SI",
+      "stateId": "SI-duplek_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zrece_municipality-zrece",
+      "name": "Zreče",
+      "countryIso2": "SI",
+      "stateId": "SI-zrece_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-murska_sobota_city_municipality-cernelavci",
+      "name": "Černelavci",
+      "countryIso2": "SI",
+      "stateId": "SI-murska_sobota_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-crensovci_municipality-crensovci",
+      "name": "Črenšovci",
+      "countryIso2": "SI",
+      "stateId": "SI-crensovci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-crna_na_koroskem_municipality-crna_na_koroskem",
+      "name": "Črna na Koroškem",
+      "countryIso2": "SI",
+      "stateId": "SI-crna_na_koroskem_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-crnomelj_municipality-crnomelj",
+      "name": "Črnomelj",
+      "countryIso2": "SI",
+      "stateId": "SI-crnomelj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-trzin_municipality-crnuce_district",
+      "name": "Črnuče District",
+      "countryIso2": "SI",
+      "stateId": "SI-trzin_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-salovci_municipality-salovci",
+      "name": "Šalovci",
+      "countryIso2": "SI",
+      "stateId": "SI-salovci_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-nova_gorica_city_municipality-sempas",
+      "name": "Šempas",
+      "countryIso2": "SI",
+      "stateId": "SI-nova_gorica_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sempeter_vrtojba_municipality-sempeter_pri_gorici",
+      "name": "Šempeter pri Gorici",
+      "countryIso2": "SI",
+      "stateId": "SI-sempeter_vrtojba_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zalec_municipality-sempeter_v_savinj_dolini",
+      "name": "Šempeter v Savinj. Dolini",
+      "countryIso2": "SI",
+      "stateId": "SI-zalec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sentilj_municipality-sentilj_v_slov_goricah",
+      "name": "Šentilj v Slov. Goricah",
+      "countryIso2": "SI",
+      "stateId": "SI-sentilj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sentjernej_municipality-sentjernej",
+      "name": "Šentjernej",
+      "countryIso2": "SI",
+      "stateId": "SI-sentjernej_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sentjur_municipality-sentjur",
+      "name": "Šentjur",
+      "countryIso2": "SI",
+      "stateId": "SI-sentjur_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sentrupert_municipality-sentrupert",
+      "name": "Šentrupert",
+      "countryIso2": "SI",
+      "stateId": "SI-sentrupert_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ljubljana_city_municipality-sentvid_district",
+      "name": "Šentvid District",
+      "countryIso2": "SI",
+      "stateId": "SI-ljubljana_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ivancna_gorica_municipality-sentvid_pri_sticni",
+      "name": "Šentvid pri Stični",
+      "countryIso2": "SI",
+      "stateId": "SI-ivancna_gorica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sencur_municipality-sencur",
+      "name": "Šenčur",
+      "countryIso2": "SI",
+      "stateId": "SI-sencur_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-skocjan_municipality-skocjan",
+      "name": "Škocjan",
+      "countryIso2": "SI",
+      "stateId": "SI-skocjan_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-skofja_loka_municipality-skofja_loka",
+      "name": "Škofja Loka",
+      "countryIso2": "SI",
+      "stateId": "SI-skofja_loka_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-municipality_of_skofljica-skofljica",
+      "name": "Škofljica",
+      "countryIso2": "SI",
+      "stateId": "SI-municipality_of_skofljica",
+      "iata": null
+    },
+    {
+      "id": "SI-kamnik_municipality-smarca",
+      "name": "Šmarca",
+      "countryIso2": "SI",
+      "stateId": "SI-kamnik_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-smarje_pri_jelsah_municipality-smarje_pri_jelsah",
+      "name": "Šmarje pri Jelšah",
+      "countryIso2": "SI",
+      "stateId": "SI-smarje_pri_jelsah_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-grosuplje_municipality-smarje_sap",
+      "name": "Šmarje-Sap",
+      "countryIso2": "SI",
+      "stateId": "SI-grosuplje_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-smarjeske_toplice_municipality-smarjeta",
+      "name": "Šmarjeta",
+      "countryIso2": "SI",
+      "stateId": "SI-smarjeske_toplice_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-smartno_ob_paki_municipality-smartno_ob_paki",
+      "name": "Šmartno ob Paki",
+      "countryIso2": "SI",
+      "stateId": "SI-smartno_ob_paki_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-smartno_pri_litiji_municipality-smartno_pri_litiji",
+      "name": "Šmartno pri Litiji",
+      "countryIso2": "SI",
+      "stateId": "SI-smartno_pri_litiji_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-slovenj_gradec_city_municipality-smartno_pri_slovenj_gradcu",
+      "name": "Šmartno pri Slovenj Gradcu",
+      "countryIso2": "SI",
+      "stateId": "SI-slovenj_gradec_city_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-sostanj_municipality-sostanj",
+      "name": "Šoštanj",
+      "countryIso2": "SI",
+      "stateId": "SI-sostanj_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-store_municipality-store",
+      "name": "Štore",
+      "countryIso2": "SI",
+      "stateId": "SI-store_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zalec_municipality-zalec",
+      "name": "Žalec",
+      "countryIso2": "SI",
+      "stateId": "SI-zalec_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zelezniki_municipality-zelezniki",
+      "name": "Železniki",
+      "countryIso2": "SI",
+      "stateId": "SI-zelezniki_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zetale_municipality-zetale",
+      "name": "Žetale",
+      "countryIso2": "SI",
+      "stateId": "SI-zetale_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-ziri_municipality-ziri",
+      "name": "Žiri",
+      "countryIso2": "SI",
+      "stateId": "SI-ziri_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zirovnica_municipality-zirovnica",
+      "name": "Žirovnica",
+      "countryIso2": "SI",
+      "stateId": "SI-zirovnica_municipality",
+      "iata": null
+    },
+    {
+      "id": "SI-zuzemberk_municipality-zuzemberk",
+      "name": "Žužemberk",
+      "countryIso2": "SI",
+      "stateId": "SI-zuzemberk_municipality",
+      "iata": null
+    }
+  ]
+}

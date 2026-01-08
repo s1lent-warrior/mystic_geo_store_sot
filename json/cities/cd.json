@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CD",
+  "cities": [
+    {
+      "id": "CD-bas_uele-aketi",
+      "name": "Aketi",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_uele",
+      "iata": null
+    },
+    {
+      "id": "CD-kwilu_district-bandundu",
+      "name": "Bandundu",
+      "countryIso2": "CD",
+      "stateId": "CD-kwilu_district",
+      "iata": null
+    },
+    {
+      "id": "CD-tshopo_district-basoko",
+      "name": "Basoko",
+      "countryIso2": "CD",
+      "stateId": "CD-tshopo_district",
+      "iata": null
+    },
+    {
+      "id": "CD-north_kivu-beni",
+      "name": "Beni",
+      "countryIso2": "CD",
+      "stateId": "CD-north_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-tshuapa_district-boende",
+      "name": "Boende",
+      "countryIso2": "CD",
+      "stateId": "CD-tshuapa_district",
+      "iata": null
+    },
+    {
+      "id": "CD-mai_ndombe_province-bolobo",
+      "name": "Bolobo",
+      "countryIso2": "CD",
+      "stateId": "CD-mai_ndombe_province",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_congo_province-boma",
+      "name": "Boma",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_congo_province",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_uele-bondo",
+      "name": "Bondo",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_uele",
+      "iata": null
+    },
+    {
+      "id": "CD-sud_ubangi-bongandanga",
+      "name": "Bongandanga",
+      "countryIso2": "CD",
+      "stateId": "CD-sud_ubangi",
+      "iata": null
+    },
+    {
+      "id": "CD-nord_ubangi_district-bosobolo",
+      "name": "Bosobolo",
+      "countryIso2": "CD",
+      "stateId": "CD-nord_ubangi_district",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_lomami_district-bukama",
+      "name": "Bukama",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_lomami_district",
+      "iata": null
+    },
+    {
+      "id": "CD-south_kivu-bukavu",
+      "name": "Bukavu",
+      "countryIso2": "CD",
+      "stateId": "CD-south_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-kwilu_district-bulungu",
+      "name": "Bulungu",
+      "countryIso2": "CD",
+      "stateId": "CD-kwilu_district",
+      "iata": null
+    },
+    {
+      "id": "CD-mongala_district-bumba",
+      "name": "Bumba",
+      "countryIso2": "CD",
+      "stateId": "CD-mongala_district",
+      "iata": null
+    },
+    {
+      "id": "CD-ituri_interim_administration-bunia",
+      "name": "Bunia",
+      "countryIso2": "CD",
+      "stateId": "CD-ituri_interim_administration",
+      "iata": null
+    },
+    {
+      "id": "CD-nord_ubangi_district-businga",
+      "name": "Businga",
+      "countryIso2": "CD",
+      "stateId": "CD-nord_ubangi_district",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_uele-buta",
+      "name": "Buta",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_uele",
+      "iata": null
+    },
+    {
+      "id": "CD-north_kivu-butembo",
+      "name": "Butembo",
+      "countryIso2": "CD",
+      "stateId": "CD-north_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_oriental-gandajika",
+      "name": "Gandajika",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_oriental",
+      "iata": null
+    },
+    {
+      "id": "CD-nord_ubangi_district-gbadolite",
+      "name": "Gbadolite",
+      "countryIso2": "CD",
+      "stateId": "CD-nord_ubangi_district",
+      "iata": null
+    },
+    {
+      "id": "CD-equateur-gemena",
+      "name": "Gemena",
+      "countryIso2": "CD",
+      "stateId": "CD-equateur",
+      "iata": null
+    },
+    {
+      "id": "CD-north_kivu-goma",
+      "name": "Goma",
+      "countryIso2": "CD",
+      "stateId": "CD-north_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_katanga_province-haut_katanga",
+      "name": "Haut Katanga",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_katanga_province",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_district-ilebo",
+      "name": "Ilebo",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_district",
+      "iata": null
+    },
+    {
+      "id": "CD-mai_ndombe_province-inongo",
+      "name": "Inongo",
+      "countryIso2": "CD",
+      "stateId": "CD-mai_ndombe_province",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_uele-isiro",
+      "name": "Isiro",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_uele",
+      "iata": null
+    },
+    {
+      "id": "CD-tanganyika_province-kabalo",
+      "name": "Kabalo",
+      "countryIso2": "CD",
+      "stateId": "CD-tanganyika_province",
+      "iata": null
+    },
+    {
+      "id": "CD-south_kivu-kabare",
+      "name": "Kabare",
+      "countryIso2": "CD",
+      "stateId": "CD-south_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_oriental-kabinda",
+      "name": "Kabinda",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_oriental",
+      "iata": null
+    },
+    {
+      "id": "CD-tanganyika_province-kalemie",
+      "name": "Kalemie",
+      "countryIso2": "CD",
+      "stateId": "CD-tanganyika_province",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_katanga_province-kambove",
+      "name": "Kambove",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_katanga_province",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_lomami_district-kamina",
+      "name": "Kamina",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_lomami_district",
+      "iata": null
+    },
+    {
+      "id": "CD-maniema-kampene",
+      "name": "Kampene",
+      "countryIso2": "CD",
+      "stateId": "CD-maniema",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_congo_province-kasangulu",
+      "name": "Kasangulu",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_congo_province",
+      "iata": null
+    },
+    {
+      "id": "CD-maniema-kasongo",
+      "name": "Kasongo",
+      "countryIso2": "CD",
+      "stateId": "CD-maniema",
+      "iata": null
+    },
+    {
+      "id": "CD-kwango_district-kasongo_lunda",
+      "name": "Kasongo-Lunda",
+      "countryIso2": "CD",
+      "stateId": "CD-kwango_district",
+      "iata": null
+    },
+    {
+      "id": "CD-kwilu_district-kikwit",
+      "name": "Kikwit",
+      "countryIso2": "CD",
+      "stateId": "CD-kwilu_district",
+      "iata": null
+    },
+    {
+      "id": "CD-maniema-kindu",
+      "name": "Kindu",
+      "countryIso2": "CD",
+      "stateId": "CD-maniema",
+      "iata": null
+    },
+    {
+      "id": "CD-kinshasa-kinshasa",
+      "name": "Kinshasa",
+      "countryIso2": "CD",
+      "stateId": "CD-kinshasa",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_katanga_province-kipushi",
+      "name": "Kipushi",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_katanga_province",
+      "iata": null
+    },
+    {
+      "id": "CD-tshopo_district-kisangani",
+      "name": "Kisangani",
+      "countryIso2": "CD",
+      "stateId": "CD-tshopo_district",
+      "iata": null
+    },
+    {
+      "id": "CD-tanganyika_province-kongolo",
+      "name": "Kongolo",
+      "countryIso2": "CD",
+      "stateId": "CD-tanganyika_province",
+      "iata": null
+    },
+    {
+      "id": "CD-sud_ubangi-libenge",
+      "name": "Libenge",
+      "countryIso2": "CD",
+      "stateId": "CD-sud_ubangi",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_katanga_province-likasi",
+      "name": "Likasi",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_katanga_province",
+      "iata": null
+    },
+    {
+      "id": "CD-equateur-lisala",
+      "name": "Lisala",
+      "countryIso2": "CD",
+      "stateId": "CD-equateur",
+      "iata": null
+    },
+    {
+      "id": "CD-sankuru_district-lodja",
+      "name": "Lodja",
+      "countryIso2": "CD",
+      "stateId": "CD-sankuru_district",
+      "iata": null
+    },
+    {
+      "id": "CD-lomami_province-lubao",
+      "name": "Lubao",
+      "countryIso2": "CD",
+      "stateId": "CD-lomami_province",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_katanga_province-lubumbashi",
+      "name": "Lubumbashi",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_katanga_province",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_district-luebo",
+      "name": "Luebo",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_district",
+      "iata": null
+    },
+    {
+      "id": "CD-equateur-lukolela",
+      "name": "Lukolela",
+      "countryIso2": "CD",
+      "stateId": "CD-equateur",
+      "iata": null
+    },
+    {
+      "id": "CD-sankuru_district-lusambo",
+      "name": "Lusambo",
+      "countryIso2": "CD",
+      "stateId": "CD-sankuru_district",
+      "iata": null
+    },
+    {
+      "id": "CD-kwilu_district-mangai",
+      "name": "Mangai",
+      "countryIso2": "CD",
+      "stateId": "CD-kwilu_district",
+      "iata": null
+    },
+    {
+      "id": "CD-kinshasa-masina",
+      "name": "Masina",
+      "countryIso2": "CD",
+      "stateId": "CD-kinshasa",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_congo_province-matadi",
+      "name": "Matadi",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_congo_province",
+      "iata": null
+    },
+    {
+      "id": "CD-equateur-mbandaka",
+      "name": "Mbandaka",
+      "countryIso2": "CD",
+      "stateId": "CD-equateur",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_congo_province-mbanza_ngungu",
+      "name": "Mbanza-Ngungu",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_congo_province",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_oriental-mbuji_mayi",
+      "name": "Mbuji-Mayi",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_oriental",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_congo_province-moanda",
+      "name": "Moanda",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_congo_province",
+      "iata": null
+    },
+    {
+      "id": "CD-mai_ndombe_province-mushie",
+      "name": "Mushie",
+      "countryIso2": "CD",
+      "stateId": "CD-mai_ndombe_province",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_district-mweka",
+      "name": "Mweka",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_district",
+      "iata": null
+    },
+    {
+      "id": "CD-lomami_province-mwene_ditu",
+      "name": "Mwene-Ditu",
+      "countryIso2": "CD",
+      "stateId": "CD-lomami_province",
+      "iata": null
+    },
+    {
+      "id": "CD-mai_ndombe_province-nioki",
+      "name": "Nioki",
+      "countryIso2": "CD",
+      "stateId": "CD-mai_ndombe_province",
+      "iata": null
+    },
+    {
+      "id": "CD-north_kivu-sake",
+      "name": "Sake",
+      "countryIso2": "CD",
+      "stateId": "CD-north_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-bas_congo_province-tshela",
+      "name": "Tshela",
+      "countryIso2": "CD",
+      "stateId": "CD-bas_congo_province",
+      "iata": null
+    },
+    {
+      "id": "CD-kasai_district-tshikapa",
+      "name": "Tshikapa",
+      "countryIso2": "CD",
+      "stateId": "CD-kasai_district",
+      "iata": null
+    },
+    {
+      "id": "CD-south_kivu-uvira",
+      "name": "Uvira",
+      "countryIso2": "CD",
+      "stateId": "CD-south_kivu",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_uele-wamba",
+      "name": "Wamba",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_uele",
+      "iata": null
+    },
+    {
+      "id": "CD-haut_uele-watsa",
+      "name": "Watsa",
+      "countryIso2": "CD",
+      "stateId": "CD-haut_uele",
+      "iata": null
+    },
+    {
+      "id": "CD-tshopo_district-yangambi",
+      "name": "Yangambi",
+      "countryIso2": "CD",
+      "stateId": "CD-tshopo_district",
+      "iata": null
+    }
+  ]
+}

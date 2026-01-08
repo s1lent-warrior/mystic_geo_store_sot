@@ -1,0 +1,1631 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BA",
+  "cities": [
+    {
+      "id": "BA-republika_srpska-balatun",
+      "name": "Balatun",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-banja_luka",
+      "name": "Banja Luka",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-banovici",
+      "name": "Banovići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-barice",
+      "name": "Barice",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bihac",
+      "name": "Bihać",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bijela",
+      "name": "Bijela",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-bijeljina",
+      "name": "Bijeljina",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bila",
+      "name": "Bila",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-bileca",
+      "name": "Bileća",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-blagaj",
+      "name": "Blagaj",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-blatnica",
+      "name": "Blatnica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bosanska_krupa",
+      "name": "Bosanska Krupa",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bosanski_petrovac",
+      "name": "Bosanski Petrovac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bosansko_grahovo",
+      "name": "Bosansko Grahovo",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-breza",
+      "name": "Breza",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-brcko_district-brka",
+      "name": "Brka",
+      "countryIso2": "BA",
+      "stateId": "BA-brcko_district",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-brod",
+      "name": "Brod",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-bronzani_majdan",
+      "name": "Bronzani Majdan",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-brcko_district-brcko",
+      "name": "Brčko",
+      "countryIso2": "BA",
+      "stateId": "BA-brcko_district",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-bugojno",
+      "name": "Bugojno",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-busovaca",
+      "name": "Busovača",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-buzim",
+      "name": "Bužim",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-cazin",
+      "name": "Cazin",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-cim",
+      "name": "Cim",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-crnici",
+      "name": "Crnići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-derventa",
+      "name": "Derventa",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-divicani",
+      "name": "Divičani",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-doboj",
+      "name": "Doboj",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-dobrinje",
+      "name": "Dobrinje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-dobrljin",
+      "name": "Dobrljin",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-domaljevac",
+      "name": "Domaljevac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-donja_dubica",
+      "name": "Donja Dubica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-donja_mahala",
+      "name": "Donja Mahala",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-donja_me_i_a",
+      "name": "Donja Međiđa",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-donji_vakuf",
+      "name": "Donji Vakuf",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-dreznica",
+      "name": "Drežnica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-drinovci",
+      "name": "Drinovci",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-drvar",
+      "name": "Drvar",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-dubrave_donje",
+      "name": "Dubrave Donje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-dubrave_gornje",
+      "name": "Dubrave Gornje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-dubravica",
+      "name": "Dubravica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-dvorovi",
+      "name": "Dvorovi",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-fojnica",
+      "name": "Fojnica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-foca",
+      "name": "Foča",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-gacko",
+      "name": "Gacko",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-glamoc",
+      "name": "Glamoč",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gnojnica",
+      "name": "Gnojnica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gorazde",
+      "name": "Goražde",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gorica",
+      "name": "Gorica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gornja_breza",
+      "name": "Gornja Breza",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gornja_koprivna",
+      "name": "Gornja Koprivna",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gornja_tuzla",
+      "name": "Gornja Tuzla",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gornje_mostre",
+      "name": "Gornje Moštre",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gornje_zivinice",
+      "name": "Gornje Živinice",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gornji_vakuf",
+      "name": "Gornji Vakuf",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gostovici",
+      "name": "Gostovići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gradacac",
+      "name": "Gradačac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-gradiska",
+      "name": "Gradiška",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gracanica",
+      "name": "Gračanica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-gromiljak",
+      "name": "Gromiljak",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-grude",
+      "name": "Grude",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-hadzici",
+      "name": "Hadžići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-hercegovacko_neretvanski_kanton",
+      "name": "Hercegovačko-Neretvanski Kanton",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-hiseti",
+      "name": "Hiseti",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-hotonj",
+      "name": "Hotonj",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-ilijas",
+      "name": "Ilijaš",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-ilici",
+      "name": "Ilići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-istocni_mostar",
+      "name": "Istočni Mostar",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-izacic",
+      "name": "Izačić",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-jablanica",
+      "name": "Jablanica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-jajce",
+      "name": "Jajce",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-janja",
+      "name": "Janja",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-jelah",
+      "name": "Jelah",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-jezerski",
+      "name": "Jezerski",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kakanj",
+      "name": "Kakanj",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-kalenderovci_donji",
+      "name": "Kalenderovci Donji",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kanton_sarajevo",
+      "name": "Kanton Sarajevo",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-karadaglije",
+      "name": "Karadaglije",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kacuni",
+      "name": "Kačuni",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kiseljak",
+      "name": "Kiseljak",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kladanj",
+      "name": "Kladanj",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kljuc",
+      "name": "Ključ",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-knezevo",
+      "name": "Kneževo",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-knezica",
+      "name": "Knežica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kobilja_glava",
+      "name": "Kobilja Glava",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-konjic",
+      "name": "Konjic",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-koran",
+      "name": "Koran",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-kostajnica",
+      "name": "Kostajnica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-kotor_varos",
+      "name": "Kotor Varoš",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kovaci",
+      "name": "Kovači",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-kozarska_dubica",
+      "name": "Kozarska Dubica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-kocerin",
+      "name": "Kočerin",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-krupa_na_vrbasu",
+      "name": "Krupa na Vrbasu",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-laktasi",
+      "name": "Laktaši",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-lamovita",
+      "name": "Lamovita",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-lijesnica",
+      "name": "Liješnica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-livno",
+      "name": "Livno",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-ljubinje",
+      "name": "Ljubinje",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-ljubuski",
+      "name": "Ljubuški",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-lokvine",
+      "name": "Lokvine",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-lopare",
+      "name": "Lopare",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-lukavac",
+      "name": "Lukavac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-lukavica",
+      "name": "Lukavica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-maglaj",
+      "name": "Maglaj",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-maglajani",
+      "name": "Maglajani",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-mahala",
+      "name": "Mahala",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-mala_kladusa",
+      "name": "Mala Kladuša",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-malesici",
+      "name": "Malešići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-maricka",
+      "name": "Marićka",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-maslovare",
+      "name": "Maslovare",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-mejdan_obilicevo",
+      "name": "Mejdan - Obilićevo",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-milici",
+      "name": "Milići",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-mionica",
+      "name": "Mionica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-modrica",
+      "name": "Modriča",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-mostar",
+      "name": "Mostar",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-mramor",
+      "name": "Mramor",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-mrkonjic_grad",
+      "name": "Mrkonjić Grad",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-neum",
+      "name": "Neum",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-nevesinje",
+      "name": "Nevesinje",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-novi_grad",
+      "name": "Novi Grad",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-novi_travnik",
+      "name": "Novi Travnik",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-novi_seher",
+      "name": "Novi Šeher",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-obudovac",
+      "name": "Obudovac",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-odzak",
+      "name": "Odžak",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-olovo",
+      "name": "Olovo",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-omanjska",
+      "name": "Omanjska",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-omarska",
+      "name": "Omarska",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-opstina_ostra_luka",
+      "name": "Opština Oštra Luka",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-opstina_visegrad",
+      "name": "Opština Višegrad",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-orahovica_donja",
+      "name": "Orahovica Donja",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-orasac",
+      "name": "Orašac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-orasje",
+      "name": "Orašje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-orguz",
+      "name": "Orguz",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-ostrozac",
+      "name": "Ostrožac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-otoka",
+      "name": "Otoka",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-ostra_luka",
+      "name": "Oštra Luka",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-pajic_polje",
+      "name": "Pajić Polje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-pale",
+      "name": "Pale",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-pazaric",
+      "name": "Pazarić",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-pelagicevo",
+      "name": "Pelagićevo",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-petkovci",
+      "name": "Petkovci",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-peci",
+      "name": "Peći",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-pecigrad",
+      "name": "Pećigrad",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-piskavica",
+      "name": "Piskavica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-pjanici",
+      "name": "Pjanići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-podbrdo",
+      "name": "Podbrdo",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-podhum",
+      "name": "Podhum",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-podzvizd",
+      "name": "Podzvizd",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-polje",
+      "name": "Polje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-polje_bijela",
+      "name": "Polje-Bijela",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-popovi",
+      "name": "Popovi",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-potoci",
+      "name": "Potoci",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-pribinic",
+      "name": "Pribinić",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-priboj",
+      "name": "Priboj",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-prijedor",
+      "name": "Prijedor",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-prozor",
+      "name": "Prozor",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-puracic",
+      "name": "Puračić",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-radisici",
+      "name": "Radišići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-rodoc",
+      "name": "Rodoč",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-rogatica",
+      "name": "Rogatica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-rudo",
+      "name": "Rudo",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-rumboci",
+      "name": "Rumboci",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sanica",
+      "name": "Sanica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sanski_most",
+      "name": "Sanski Most",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sapna",
+      "name": "Sapna",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sarajevo",
+      "name": "Sarajevo",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-skokovi",
+      "name": "Skokovi",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sladna",
+      "name": "Sladna",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-sokolac",
+      "name": "Sokolac",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-solina",
+      "name": "Solina",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-srbac",
+      "name": "Srbac",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-srebrenica",
+      "name": "Srebrenica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-srebrenik",
+      "name": "Srebrenik",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-stanari",
+      "name": "Stanari",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-starcevica",
+      "name": "Starcevica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-stijena",
+      "name": "Stijena",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-stjepan_polje",
+      "name": "Stjepan-Polje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-stolac",
+      "name": "Stolac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-svodna",
+      "name": "Svodna",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-tasovcici",
+      "name": "Tasovčići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-teslic",
+      "name": "Teslić",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-tesanj",
+      "name": "Tešanj",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-tesanjka",
+      "name": "Tešanjka",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-todorovo",
+      "name": "Todorovo",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-tojsici",
+      "name": "Tojšići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-tomislavgrad",
+      "name": "Tomislavgrad",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-travnik",
+      "name": "Travnik",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-trebinje",
+      "name": "Trebinje",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-trn",
+      "name": "Trn",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-trzacka_rastela",
+      "name": "Tržačka Raštela",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-turbe",
+      "name": "Turbe",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-tuzla",
+      "name": "Tuzla",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-ugljevik",
+      "name": "Ugljevik",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-ustikolina",
+      "name": "Ustikolina",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vares",
+      "name": "Vareš",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-varoska_rijeka",
+      "name": "Varoška Rijeka",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-velagici",
+      "name": "Velagići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-velika_kladusa",
+      "name": "Velika Kladuša",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-velika_obarska",
+      "name": "Velika Obarska",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vidosi",
+      "name": "Vidoši",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-visoko",
+      "name": "Visoko",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vitez",
+      "name": "Vitez",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vitina",
+      "name": "Vitina",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-visegrad",
+      "name": "Višegrad",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-vlasenica",
+      "name": "Vlasenica",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vogosca",
+      "name": "Vogošća",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-voljevac",
+      "name": "Voljevac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vrnograc",
+      "name": "Vrnograč",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-vukovije_donje",
+      "name": "Vukovije Donje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zabrisce",
+      "name": "Zabrišće",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zavidovici",
+      "name": "Zavidovići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zboriste",
+      "name": "Zborište",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zenica",
+      "name": "Zenica",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-zvornik",
+      "name": "Zvornik",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-coralici",
+      "name": "Ćoralići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-cajnice",
+      "name": "Čajniče",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-capljina",
+      "name": "Čapljina",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-celinac",
+      "name": "Čelinac",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-celic",
+      "name": "Čelić",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-cecava",
+      "name": "Čečava",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-citluk",
+      "name": "Čitluk",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-samac",
+      "name": "Šamac",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-sekovici",
+      "name": "Šekovići",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-serici",
+      "name": "Šerići",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-sipovo",
+      "name": "Šipovo",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-siroki_brijeg",
+      "name": "Široki Brijeg",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sturlic",
+      "name": "Šturlić",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-sumatac",
+      "name": "Šumatac",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zeljezno_polje",
+      "name": "Željezno Polje",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zepce",
+      "name": "Žepče",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-federation_of_bosnia_and_herzegovina-zivinice",
+      "name": "Živinice",
+      "countryIso2": "BA",
+      "stateId": "BA-federation_of_bosnia_and_herzegovina",
+      "iata": null
+    },
+    {
+      "id": "BA-republika_srpska-zivinice",
+      "name": "Živinice",
+      "countryIso2": "BA",
+      "stateId": "BA-republika_srpska",
+      "iata": null
+    }
+  ]
+}

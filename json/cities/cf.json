@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CF",
+  "cities": [
+    {
+      "id": "CF-basse_kotto_prefecture-alindao",
+      "name": "Alindao",
+      "countryIso2": "CF",
+      "stateId": "CF-basse_kotto_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouaka_prefecture-bambari",
+      "name": "Bambari",
+      "countryIso2": "CF",
+      "stateId": "CF-ouaka_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-bamingui_bangoran_prefecture-bamingui",
+      "name": "Bamingui",
+      "countryIso2": "CF",
+      "stateId": "CF-bamingui_bangoran_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mbomou_prefecture-bangassou",
+      "name": "Bangassou",
+      "countryIso2": "CF",
+      "stateId": "CF-mbomou_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-bangui-bangui",
+      "name": "Bangui",
+      "countryIso2": "CF",
+      "stateId": "CF-bangui",
+      "iata": null
+    },
+    {
+      "id": "CF-nana_mambere_prefecture-baoro",
+      "name": "Baoro",
+      "countryIso2": "CF",
+      "stateId": "CF-nana_mambere_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_prefecture-batangafo",
+      "name": "Batangafo",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mambere_kadei-berberati",
+      "name": "Berberati",
+      "countryIso2": "CF",
+      "stateId": "CF-mambere_kadei",
+      "iata": null
+    },
+    {
+      "id": "CF-mambere_kadei-berberati",
+      "name": "Berbérati",
+      "countryIso2": "CF",
+      "stateId": "CF-mambere_kadei",
+      "iata": null
+    },
+    {
+      "id": "CF-ombella_m_poko_prefecture-bimbo",
+      "name": "Bimbo",
+      "countryIso2": "CF",
+      "stateId": "CF-ombella_m_poko_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-vakaga_prefecture-birao",
+      "name": "Birao",
+      "countryIso2": "CF",
+      "stateId": "CF-vakaga_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ombella_m_poko_prefecture-boali",
+      "name": "Boali",
+      "countryIso2": "CF",
+      "stateId": "CF-ombella_m_poko_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_pende_prefecture-bocaranga",
+      "name": "Bocaranga",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_pende_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-lobaye_prefecture-boda",
+      "name": "Boda",
+      "countryIso2": "CF",
+      "stateId": "CF-lobaye_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-lobaye_prefecture-boganangone",
+      "name": "Boganangone",
+      "countryIso2": "CF",
+      "stateId": "CF-lobaye_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_prefecture-bossangoa",
+      "name": "Bossangoa",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-nana_mambere_prefecture-bouar",
+      "name": "Bouar",
+      "countryIso2": "CF",
+      "stateId": "CF-nana_mambere_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_prefecture-bouca",
+      "name": "Bouca",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_pende_prefecture-bozoum",
+      "name": "Bozoum",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_pende_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-haute_kotto_prefecture-bria",
+      "name": "Bria",
+      "countryIso2": "CF",
+      "stateId": "CF-haute_kotto_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mambere_kadei-carnot",
+      "name": "Carnot",
+      "countryIso2": "CF",
+      "stateId": "CF-mambere_kadei",
+      "iata": null
+    },
+    {
+      "id": "CF-ombella_m_poko_prefecture-damara",
+      "name": "Damara",
+      "countryIso2": "CF",
+      "stateId": "CF-ombella_m_poko_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mbomou_prefecture-gambo",
+      "name": "Gambo",
+      "countryIso2": "CF",
+      "stateId": "CF-mbomou_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mambere_kadei-gamboula",
+      "name": "Gamboula",
+      "countryIso2": "CF",
+      "stateId": "CF-mambere_kadei",
+      "iata": null
+    },
+    {
+      "id": "CF-ouaka_prefecture-grimari",
+      "name": "Grimari",
+      "countryIso2": "CF",
+      "stateId": "CF-ouaka_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouaka_prefecture-ippy",
+      "name": "Ippy",
+      "countryIso2": "CF",
+      "stateId": "CF-ouaka_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_prefecture-kabo",
+      "name": "Kabo",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-nana_grebizi_economic_prefecture-kaga_bandoro",
+      "name": "Kaga Bandoro",
+      "countryIso2": "CF",
+      "stateId": "CF-nana_grebizi_economic_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-nana_grebizi_economic_prefecture-kaga_bandoro",
+      "name": "Kaga-Bandoro",
+      "countryIso2": "CF",
+      "stateId": "CF-nana_grebizi_economic_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-basse_kotto_prefecture-kembe",
+      "name": "Kembé",
+      "countryIso2": "CF",
+      "stateId": "CF-basse_kotto_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouaka_prefecture-kouango",
+      "name": "Kouango",
+      "countryIso2": "CF",
+      "stateId": "CF-ouaka_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-lobaye_prefecture-mbaiki",
+      "name": "Mbaiki",
+      "countryIso2": "CF",
+      "stateId": "CF-lobaye_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-lobaye_prefecture-mbaiki",
+      "name": "Mbaïki",
+      "countryIso2": "CF",
+      "stateId": "CF-lobaye_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-basse_kotto_prefecture-mobaye",
+      "name": "Mobaye",
+      "countryIso2": "CF",
+      "stateId": "CF-basse_kotto_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-lobaye_prefecture-mongoumba",
+      "name": "Mongoumba",
+      "countryIso2": "CF",
+      "stateId": "CF-lobaye_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-bamingui_bangoran_prefecture-ndele",
+      "name": "Ndélé",
+      "countryIso2": "CF",
+      "stateId": "CF-bamingui_bangoran_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-sangha_mbaere-nola",
+      "name": "Nola",
+      "countryIso2": "CF",
+      "stateId": "CF-sangha_mbaere",
+      "iata": null
+    },
+    {
+      "id": "CF-haut_mbomou_prefecture-obo",
+      "name": "Obo",
+      "countryIso2": "CF",
+      "stateId": "CF-haut_mbomou_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-haute_kotto_prefecture-ouadda",
+      "name": "Ouadda",
+      "countryIso2": "CF",
+      "stateId": "CF-haute_kotto_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-vakaga_prefecture-ouanda_djalle",
+      "name": "Ouanda-Djallé",
+      "countryIso2": "CF",
+      "stateId": "CF-vakaga_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mbomou_prefecture-ouango",
+      "name": "Ouango",
+      "countryIso2": "CF",
+      "stateId": "CF-mbomou_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-ouham_pende_prefecture-paoua",
+      "name": "Paoua",
+      "countryIso2": "CF",
+      "stateId": "CF-ouham_pende_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-mbomou_prefecture-rafai",
+      "name": "Rafai",
+      "countryIso2": "CF",
+      "stateId": "CF-mbomou_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-kemo_prefecture-sibut",
+      "name": "Sibut",
+      "countryIso2": "CF",
+      "stateId": "CF-kemo_prefecture",
+      "iata": null
+    },
+    {
+      "id": "CF-haut_mbomou_prefecture-zemio",
+      "name": "Zemio",
+      "countryIso2": "CF",
+      "stateId": "CF-haut_mbomou_prefecture",
+      "iata": null
+    }
+  ]
+}

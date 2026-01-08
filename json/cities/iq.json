@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "IQ",
+  "cities": [
+    {
+      "id": "IQ-baghdad_governorate-abu_ghraib_district",
+      "name": "Abu Ghraib District",
+      "countryIso2": "IQ",
+      "stateId": "IQ-baghdad_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-baghdad_governorate-abu_ghurayb",
+      "name": "Abū Ghurayb",
+      "countryIso2": "IQ",
+      "stateId": "IQ-baghdad_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-saladin_governorate-ad_dujayl",
+      "name": "Ad Dujayl",
+      "countryIso2": "IQ",
+      "stateId": "IQ-saladin_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_qadisiyyah_governorate-ad_diwaniyah",
+      "name": "Ad Dīwānīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_qadisiyyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-basra_governorate-al_basrah_al_qadimah",
+      "name": "Al Başrah al Qadīmah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-basra_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-al_fallujah",
+      "name": "Al Fallūjah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-basra_governorate-al_faw",
+      "name": "Al Fāw",
+      "countryIso2": "IQ",
+      "stateId": "IQ-basra_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-karbala_governorate-al_hindiyah",
+      "name": "Al Hindīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-karbala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-basra_governorate-al_harithah",
+      "name": "Al Hārithah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-basra_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-wasit_governorate-al_kut",
+      "name": "Al Kūt",
+      "countryIso2": "IQ",
+      "stateId": "IQ-wasit_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-al_mawsil_al_jadidah",
+      "name": "Al Mawşil al Jadīdah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-al_miqdadiyah",
+      "name": "Al Miqdādīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-najaf_governorate-al_mishkhab",
+      "name": "Al Mishkhāb",
+      "countryIso2": "IQ",
+      "stateId": "IQ-najaf_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-babylon_governorate-al_musayyib",
+      "name": "Al Musayyib",
+      "countryIso2": "IQ",
+      "stateId": "IQ-babylon_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-wasit_governorate-al_hayy",
+      "name": "Al Ḩayy",
+      "countryIso2": "IQ",
+      "stateId": "IQ-wasit_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-babylon_governorate-al_hillah",
+      "name": "Al Ḩillah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-babylon_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dohuk_governorate-al_amadiyah",
+      "name": "Al ‘Amādīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dohuk_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-maysan_governorate-al_amarah",
+      "name": "Al ‘Amārah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-maysan_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-wasit_governorate-al_aziziyah",
+      "name": "Al ‘Azīzīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-wasit_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-al_hamdaniya",
+      "name": "Al-Hamdaniya",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-maysan_governorate-al_mejar_al_kabi_district",
+      "name": "Al-Mejar Al-Kabi District",
+      "countryIso2": "IQ",
+      "stateId": "IQ-maysan_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_muthanna_governorate-ar_rumaythah",
+      "name": "Ar Rumaythah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_muthanna_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-ar_rutbah",
+      "name": "Ar Ruţbah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-erbil_governorate-arbil",
+      "name": "Arbil",
+      "countryIso2": "IQ",
+      "stateId": "IQ-erbil_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_muthanna_governorate-as_samawah",
+      "name": "As Samawah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_muthanna_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-sulaymaniyah_governorate-as_sulaymaniyah",
+      "name": "As Sulaymānīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-sulaymaniyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-ash_shaykhan",
+      "name": "Ash Shaykhān",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dhi_qar_governorate-ash_shatrah",
+      "name": "Ash Shaţrah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dhi_qar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_qadisiyyah_governorate-ash_shamiyah",
+      "name": "Ash Shāmīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_qadisiyyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-basra_governorate-az_zubayr",
+      "name": "Az Zubayr",
+      "countryIso2": "IQ",
+      "stateId": "IQ-basra_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-wasit_governorate-as_suwayrah",
+      "name": "Aş Şuwayrah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-wasit_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-baghdad_governorate-baghdad",
+      "name": "Baghdad",
+      "countryIso2": "IQ",
+      "stateId": "IQ-baghdad_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-saladin_governorate-balad",
+      "name": "Balad",
+      "countryIso2": "IQ",
+      "stateId": "IQ-saladin_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-baladruz",
+      "name": "Baladrūz",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-baqubah",
+      "name": "Baqubah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-basra_governorate-basrah",
+      "name": "Basrah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-basra_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dohuk_governorate-batifa",
+      "name": "Batifa",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dohuk_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-saladin_governorate-bayji",
+      "name": "Bayjī",
+      "countryIso2": "IQ",
+      "stateId": "IQ-saladin_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-sulaymaniyah_governorate-baynjiwayn",
+      "name": "Baynjiwayn",
+      "countryIso2": "IQ",
+      "stateId": "IQ-sulaymaniyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dohuk_governorate-dihok",
+      "name": "Dihok",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dohuk_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-erbil_governorate-erbil",
+      "name": "Erbil",
+      "countryIso2": "IQ",
+      "stateId": "IQ-erbil_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-hit",
+      "name": "Hīt",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-hit_district",
+      "name": "Hīt District",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-babylon_governorate-imam_qasim",
+      "name": "Imam Qasim",
+      "countryIso2": "IQ",
+      "stateId": "IQ-babylon_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-sulaymaniyah_governorate-jamjamal",
+      "name": "Jamjamāl",
+      "countryIso2": "IQ",
+      "stateId": "IQ-sulaymaniyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-karbala_governorate-karbala",
+      "name": "Karbala",
+      "countryIso2": "IQ",
+      "stateId": "IQ-karbala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-khalis",
+      "name": "Khāliş",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-kifri",
+      "name": "Kifrī",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-kirkuk_governorate-kirkuk",
+      "name": "Kirkuk",
+      "countryIso2": "IQ",
+      "stateId": "IQ-kirkuk_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-erbil_governorate-koysinceq",
+      "name": "Koysinceq",
+      "countryIso2": "IQ",
+      "stateId": "IQ-erbil_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-najaf_governorate-kufa",
+      "name": "Kufa",
+      "countryIso2": "IQ",
+      "stateId": "IQ-najaf_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-mandali",
+      "name": "Mandalī",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-mosul",
+      "name": "Mosul",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_qadisiyyah_governorate-nahiyat_ghammas",
+      "name": "Nahiyat Ghammas",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_qadisiyyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-najaf_governorate-najaf",
+      "name": "Najaf",
+      "countryIso2": "IQ",
+      "stateId": "IQ-najaf_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dhi_qar_governorate-nasiriyah",
+      "name": "Nasiriyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dhi_qar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dhi_qar_governorate-nahiyat_al_fuhud",
+      "name": "Nāḩiyat al Fuhūd",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dhi_qar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_qadisiyyah_governorate-nahiyat_ash_shinafiyah",
+      "name": "Nāḩiyat ash Shināfīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_qadisiyyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-babylon_governorate-nahiyat_saddat_al_hindiyah",
+      "name": "Nāḩīyat Saddat al Hindīyah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-babylon_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-diyala_governorate-qada_kifri",
+      "name": "Qaḑā’ Kifrī",
+      "countryIso2": "IQ",
+      "stateId": "IQ-diyala_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-ramadi",
+      "name": "Ramadi",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-erbil_governorate-ruwandiz",
+      "name": "Ruwāndiz",
+      "countryIso2": "IQ",
+      "stateId": "IQ-erbil_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-rawah",
+      "name": "Rāwah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-erbil_governorate-shaqlawah",
+      "name": "Shaqlāwah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-erbil_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-sinjar",
+      "name": "Sinjar",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-sinjar",
+      "name": "Sinjār",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-erbil_governorate-soran",
+      "name": "Soran",
+      "countryIso2": "IQ",
+      "stateId": "IQ-erbil_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-saladin_governorate-samarra",
+      "name": "Sāmarrā’",
+      "countryIso2": "IQ",
+      "stateId": "IQ-saladin_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dohuk_governorate-sinah",
+      "name": "Sīnah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dohuk_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-tall_afar",
+      "name": "Tall ‘Afar",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-tallkayf",
+      "name": "Tallkayf",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-saladin_governorate-tikrit",
+      "name": "Tikrīt",
+      "countryIso2": "IQ",
+      "stateId": "IQ-saladin_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-saladin_governorate-tozkhurmato",
+      "name": "Tozkhurmato",
+      "countryIso2": "IQ",
+      "stateId": "IQ-saladin_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-basra_governorate-umm_qasr",
+      "name": "Umm Qaşr",
+      "countryIso2": "IQ",
+      "stateId": "IQ-basra_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-dohuk_governorate-zaxo",
+      "name": "Zaxo",
+      "countryIso2": "IQ",
+      "stateId": "IQ-dohuk_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-hadithah",
+      "name": "Ḩadīthah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-sulaymaniyah_governorate-halabjah",
+      "name": "Ḩalabjah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-sulaymaniyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_qadisiyyah_governorate-afak",
+      "name": "‘Afak",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_qadisiyyah_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-maysan_governorate-ali_al_gharbi",
+      "name": "‘Alī al Gharbī",
+      "countryIso2": "IQ",
+      "stateId": "IQ-maysan_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-anah",
+      "name": "‘Anah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-al_anbar_governorate-anat_al_qadimah",
+      "name": "‘Anat al Qadīmah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-al_anbar_governorate",
+      "iata": null
+    },
+    {
+      "id": "IQ-nineveh_governorate-aqrah",
+      "name": "‘Aqrah",
+      "countryIso2": "IQ",
+      "stateId": "IQ-nineveh_governorate",
+      "iata": null
+    }
+  ]
+}

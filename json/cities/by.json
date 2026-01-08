@@ -1,0 +1,2310 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BY",
+  "cities": [
+    {
+      "id": "BY-gomel_region-aktsyabrski",
+      "name": "Aktsyabrski",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-antopal",
+      "name": "Antopal’",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-ashmyanski_rayon",
+      "name": "Ashmyanski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-ashmyany",
+      "name": "Ashmyany",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-asipovichy",
+      "name": "Asipovichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-asipovitski_rayon",
+      "name": "Asipovitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-asnyezhytsy",
+      "name": "Asnyezhytsy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-astrashytski_haradok",
+      "name": "Astrashytski Haradok",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-astravyets",
+      "name": "Astravyets",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-astravyetski_rayon",
+      "name": "Astravyetski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-atolina",
+      "name": "Atolina",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-azyartso",
+      "name": "Azyartso",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-babruysk",
+      "name": "Babruysk",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-babruyski_rayon",
+      "name": "Babruyski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-balbasava",
+      "name": "Balbasava",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-bal_shavik",
+      "name": "Bal’shavik",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-baranovichi",
+      "name": "Baranovichi",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-baranovichskiy_rayon",
+      "name": "Baranovichskiy Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-baran",
+      "name": "Baran’",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-baruny",
+      "name": "Baruny",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-barysaw",
+      "name": "Barysaw",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-barysawski_rayon",
+      "name": "Barysawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-blon",
+      "name": "Blon’",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-bobr",
+      "name": "Bobr",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-borovlyany",
+      "name": "Borovlyany",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-brahin",
+      "name": "Brahin",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-brahinski_rayon",
+      "name": "Brahinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-braslaw",
+      "name": "Braslaw",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-braslawski_rayon",
+      "name": "Braslawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-brest",
+      "name": "Brest",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-brestski_rayon",
+      "name": "Brestski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-buda_kashalyova",
+      "name": "Buda-Kashalyova",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-buynichy",
+      "name": "Buynichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-byahoml",
+      "name": "Byahoml’",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-byalynichy",
+      "name": "Byalynichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-byalynitski_rayon",
+      "name": "Byalynitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-byarezinski_rayon",
+      "name": "Byarezinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-byaroza",
+      "name": "Byaroza",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-byarozawka",
+      "name": "Byarozawka",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-byarozawski_rayon",
+      "name": "Byarozawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-byelaazyorsk",
+      "name": "Byelaazyorsk",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-byerazino",
+      "name": "Byerazino",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-byeshankovitski_rayon",
+      "name": "Byeshankovitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-bykhaw",
+      "name": "Bykhaw",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-chachersk",
+      "name": "Chachersk",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-chacherski_rayon",
+      "name": "Chacherski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-charnawchytsy",
+      "name": "Charnawchytsy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-chashniki",
+      "name": "Chashniki",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-chashnitski_rayon",
+      "name": "Chashnitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-chavuski_rayon",
+      "name": "Chavuski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-chavusy",
+      "name": "Chavusy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-chervyen",
+      "name": "Chervyen’",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-chervyen_ski_rayon",
+      "name": "Chervyen’ski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-cherykaw",
+      "name": "Cherykaw",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-cherykawski_rayon",
+      "name": "Cherykawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-chyrvonaya_slabada",
+      "name": "Chyrvonaya Slabada",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-chyst",
+      "name": "Chyst’",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-damachava",
+      "name": "Damachava",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-dashkawka",
+      "name": "Dashkawka",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-davyd_haradok",
+      "name": "Davyd-Haradok",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-dobrush",
+      "name": "Dobrush",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-dokshytski_rayon",
+      "name": "Dokshytski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-dokshytsy",
+      "name": "Dokshytsy",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-dowsk",
+      "name": "Dowsk",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-drahichyn",
+      "name": "Drahichyn",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-drahichynski_rayon",
+      "name": "Drahichynski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-druya",
+      "name": "Druya",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-druzhny",
+      "name": "Druzhny",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-drybin",
+      "name": "Drybin",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-drybinski_rayon",
+      "name": "Drybinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-dubrowna",
+      "name": "Dubrowna",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-dukora",
+      "name": "Dukora",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-dyatlovo",
+      "name": "Dyatlovo",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-dzisna",
+      "name": "Dzisna",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-dzyarzhynsk",
+      "name": "Dzyarzhynsk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-enyerhyetykaw",
+      "name": "Enyerhyetykaw",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-fanipol",
+      "name": "Fanipol",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-frunzyenski_rayon",
+      "name": "Frunzyenski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-grodnenskiy_rayon",
+      "name": "Grodnenskiy Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-hal_shany",
+      "name": "Hal’shany",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-hantsavichy",
+      "name": "Hantsavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-hantsavitski_rayon",
+      "name": "Hantsavitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-haradok",
+      "name": "Haradok",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-haradotski_rayon",
+      "name": "Haradotski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-haradzishcha",
+      "name": "Haradzishcha",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-haradzyeya",
+      "name": "Haradzyeya",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-hatava",
+      "name": "Hatava",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-hlusha",
+      "name": "Hlusha",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-hlusk",
+      "name": "Hlusk",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-hlybokaye",
+      "name": "Hlybokaye",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-hlybotski_rayon",
+      "name": "Hlybotski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-homyel",
+      "name": "Homyel'",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-homyel_ski_rayon",
+      "name": "Homyel’ski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-horad_baranavichy",
+      "name": "Horad Baranavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-horad_brest",
+      "name": "Horad Brest",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-horad_hrodna",
+      "name": "Horad Hrodna",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-horad_smalyavichy",
+      "name": "Horad Smalyavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-horad_zhodzina",
+      "name": "Horad Zhodzina",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-horatski_rayon",
+      "name": "Horatski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-horki",
+      "name": "Horki",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-hotsk",
+      "name": "Hotsk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-hrodna",
+      "name": "Hrodna",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-hyeranyony",
+      "name": "Hyeranyony",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-il_ya",
+      "name": "Il’ya",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-indura",
+      "name": "Indura",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-ivanava",
+      "name": "Ivanava",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-ivanawski_rayon",
+      "name": "Ivanawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-ivatsevichy",
+      "name": "Ivatsevichy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-ivyanyets",
+      "name": "Ivyanyets",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-iwye",
+      "name": "Iwye",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-kadino",
+      "name": "Kadino",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-kalinkavichy",
+      "name": "Kalinkavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-kalodzishchy",
+      "name": "Kalodzishchy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-kamyanyets",
+      "name": "Kamyanyets",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-kamyanyetski_rayon",
+      "name": "Kamyanyetski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-kamyanyuki",
+      "name": "Kamyanyuki",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-kamyennyya_lavy",
+      "name": "Kamyennyya Lavy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-kapyl",
+      "name": "Kapyl’",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-kapyl_ski_rayon",
+      "name": "Kapyl’ski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-karanyowka",
+      "name": "Karanyowka",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-karelichy",
+      "name": "Karelichy",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-karelitski_rayon",
+      "name": "Karelitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-karma",
+      "name": "Karma",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-kastrychnitski_rayon",
+      "name": "Kastrychnitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-kastsyukovichy",
+      "name": "Kastsyukovichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-kastsyukowka",
+      "name": "Kastsyukowka",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-khal_ch",
+      "name": "Khal’ch",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-khatsyezhyna",
+      "name": "Khatsyezhyna",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-khodasy",
+      "name": "Khodasy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-kholopenichi",
+      "name": "Kholopenichi",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-khotsimsk",
+      "name": "Khotsimsk",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-khotsimski_rayon",
+      "name": "Khotsimski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-khoyniki",
+      "name": "Khoyniki",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-kirawsk",
+      "name": "Kirawsk",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-klichaw",
+      "name": "Klichaw",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-klimavichy",
+      "name": "Klimavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-klyetsk",
+      "name": "Klyetsk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-klyetski_rayon",
+      "name": "Klyetski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-kobryn",
+      "name": "Kobryn",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-kokhanava",
+      "name": "Kokhanava",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-konstantinovo",
+      "name": "Konstantinovo",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-korolev_stan",
+      "name": "Korolëv Stan",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-kosava",
+      "name": "Kosava",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-krasnapollye",
+      "name": "Krasnapollye",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-krasnapol_ski_rayon",
+      "name": "Krasnapol’ski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-krasnaye",
+      "name": "Krasnaye",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-krasnosel_skiy",
+      "name": "Krasnosel’skiy",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-krasnyy_bereg",
+      "name": "Krasnyy Bereg",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-kreva",
+      "name": "Kreva",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-kruhlaye",
+      "name": "Kruhlaye",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-krupki",
+      "name": "Krupki",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-krychaw",
+      "name": "Krychaw",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-kryvichy",
+      "name": "Kryvichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-lahishyn",
+      "name": "Lahishyn",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-lahoysk",
+      "name": "Lahoysk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-lida",
+      "name": "Lida",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-lidski_rayon",
+      "name": "Lidski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-loshnitsa",
+      "name": "Loshnitsa",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-loyew",
+      "name": "Loyew",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-luhavaya_slabada",
+      "name": "Luhavaya Slabada",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-luninyets",
+      "name": "Luninyets",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-lyakhavichy",
+      "name": "Lyakhavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-lyasny",
+      "name": "Lyasny",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-lyel_chytski_rayon",
+      "name": "Lyel’chytski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-lyel_chytsy",
+      "name": "Lyel’chytsy",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-lyeninski_rayon",
+      "name": "Lyeninski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-lyepyel",
+      "name": "Lyepyel’",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-lyepyel_ski_rayon",
+      "name": "Lyepyel’ski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-lyeskawka",
+      "name": "Lyeskawka",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-lyntupy",
+      "name": "Lyntupy",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-lyozna",
+      "name": "Lyozna",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-lyoznyenski_rayon",
+      "name": "Lyoznyenski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-lyuban",
+      "name": "Lyuban’",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-lyubcha",
+      "name": "Lyubcha",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-machulishchy",
+      "name": "Machulishchy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-mahilyow",
+      "name": "Mahilyow",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-mahilyowski_rayon",
+      "name": "Mahilyowski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-maladzyechna",
+      "name": "Maladzyechna",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-malaryta",
+      "name": "Malaryta",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-mar_ina_horka",
+      "name": "Mar’’ina Horka",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-maskowski_rayon",
+      "name": "Maskowski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-mazyr",
+      "name": "Mazyr",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-mazyrski_rayon",
+      "name": "Mazyrski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-michanovichi",
+      "name": "Michanovichi",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-mikashevichy",
+      "name": "Mikashevichy",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-minsk",
+      "name": "Minsk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-mir",
+      "name": "Mir",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-mosar",
+      "name": "Mosar",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-mosty",
+      "name": "Mosty",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-motal",
+      "name": "Motal’",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-mstsislaw",
+      "name": "Mstsislaw",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-myadzyel",
+      "name": "Myadzyel",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-myadzyel_ski_rayon",
+      "name": "Myadzyel’ski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-myazhysyatki",
+      "name": "Myazhysyatki",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-myorski_rayon",
+      "name": "Myorski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-myory",
+      "name": "Myory",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-myshkavichy",
+      "name": "Myshkavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-narach",
+      "name": "Narach",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-narowlya",
+      "name": "Narowlya",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-nasilava",
+      "name": "Nasilava",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-navapolatsk",
+      "name": "Navapolatsk",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-novaya_huta",
+      "name": "Novaya Huta",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-novogrudok",
+      "name": "Novogrudok",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-novolukoml",
+      "name": "Novolukoml’",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-novosel_ye",
+      "name": "Novosel’ye",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-novy_svyerzhan",
+      "name": "Novy Svyerzhan’",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-nyakhachava",
+      "name": "Nyakhachava",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-nyasvizh",
+      "name": "Nyasvizh",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-nyasvizhski_rayon",
+      "name": "Nyasvizhski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-orsha",
+      "name": "Orsha",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-osveya",
+      "name": "Osveya",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-palykavichy_pyershyya",
+      "name": "Palykavichy Pyershyya",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-partyzanski_rayon",
+      "name": "Partyzanski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-parychy",
+      "name": "Parychy",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-pastavy",
+      "name": "Pastavy",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-pastawski_rayon",
+      "name": "Pastawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-peramoga",
+      "name": "Peramoga",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-pinsk",
+      "name": "Pinsk",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-plyeshchanitsy",
+      "name": "Plyeshchanitsy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-polatsk",
+      "name": "Polatsk",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-polatski_rayon",
+      "name": "Polatski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-poselok_voskhod",
+      "name": "Posëlok Voskhod",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-prawdzinski",
+      "name": "Prawdzinski",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-pruzhanski_rayon",
+      "name": "Pruzhanski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-pruzhany",
+      "name": "Pruzhany",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-pryvol_ny",
+      "name": "Pryvol’ny",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-pukhavichy",
+      "name": "Pukhavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-pukhavichy_raion",
+      "name": "Pukhavichy Raion",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-pyatryshki",
+      "name": "Pyatryshki",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-pyetrykaw",
+      "name": "Pyetrykaw",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-radashkovichy",
+      "name": "Radashkovichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-rahachow",
+      "name": "Rahachow",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-rahachowski_rayon",
+      "name": "Rahachowski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-rakaw",
+      "name": "Rakaw",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-ramanavichy",
+      "name": "Ramanavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-rasonski_rayon",
+      "name": "Rasonski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-rasony",
+      "name": "Rasony",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-rechytsa",
+      "name": "Rechytsa",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-ross",
+      "name": "Ross’",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-rudzyensk",
+      "name": "Rudzyensk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-ruzhany",
+      "name": "Ruzhany",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-salihorsk",
+      "name": "Salihorsk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-samakhvalavichy",
+      "name": "Samakhvalavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-sapotskin",
+      "name": "Sapotskin",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-sarachy",
+      "name": "Sarachy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-sasnovy_bor",
+      "name": "Sasnovy Bor",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-savyetski_rayon",
+      "name": "Savyetski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-schomyslitsa",
+      "name": "Schomyslitsa",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-sharkawshchyna",
+      "name": "Sharkawshchyna",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-sharkawshchynski_rayon",
+      "name": "Sharkawshchynski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-shchuchyn",
+      "name": "Shchuchyn",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-shchuchynski_rayon",
+      "name": "Shchuchynski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-shklow",
+      "name": "Shklow",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-shklowski_rayon",
+      "name": "Shklowski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-shumilinski_rayon",
+      "name": "Shumilinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-skidel",
+      "name": "Skidel’",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-slabada",
+      "name": "Slabada",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-slawharad",
+      "name": "Slawharad",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-slonim",
+      "name": "Slonim",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-slutsk",
+      "name": "Slutsk",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-slutski_rayon",
+      "name": "Slutski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-smalyavitski_rayon",
+      "name": "Smalyavitski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-smarhon",
+      "name": "Smarhon’",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-smilavichy",
+      "name": "Smilavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-snow",
+      "name": "Snow",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-soly",
+      "name": "Soly",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-stan_kava",
+      "name": "Stan’kava",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-staradarozhski_rayon",
+      "name": "Staradarozhski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-starobin",
+      "name": "Starobin",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-staryya_darohi",
+      "name": "Staryya Darohi",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-stawbtsowski_rayon",
+      "name": "Stawbtsowski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-stolin",
+      "name": "Stolin",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-stolinski_rayon",
+      "name": "Stolinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-stowbtsy",
+      "name": "Stowbtsy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-svir",
+      "name": "Svir",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-svislach",
+      "name": "Svislach",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-svislach",
+      "name": "Svislach",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-svyetlahorsk",
+      "name": "Svyetlahorsk",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-syanno",
+      "name": "Syanno",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-syenitsa",
+      "name": "Syenitsa",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-syennyenski_rayon",
+      "name": "Syennyenski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-syomkava",
+      "name": "Syomkava",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-talachyn",
+      "name": "Talachyn",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-tsentral_ny_rayon",
+      "name": "Tsentral’ny Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-tsimkavichy",
+      "name": "Tsimkavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-tsyelyakhany",
+      "name": "Tsyelyakhany",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-turaw",
+      "name": "Turaw",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-turets_bayary",
+      "name": "Turets-Bayary",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-urechcha",
+      "name": "Urechcha",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-ushachy",
+      "name": "Ushachy",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-usiazh",
+      "name": "Usiazh",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-uzda",
+      "name": "Uzda",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-uzdzyenski_rayon",
+      "name": "Uzdzyenski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-valozhyn",
+      "name": "Valozhyn",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-vasilyevichy",
+      "name": "Vasilyevichy",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-veyno",
+      "name": "Veyno",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-vidzy",
+      "name": "Vidzy",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-vilyeyka",
+      "name": "Vilyeyka",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-vilyeyski_rayon",
+      "name": "Vilyeyski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-vishnyeva",
+      "name": "Vishnyeva",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-vishow",
+      "name": "Vishow",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-vitebsk",
+      "name": "Vitebsk",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-volkovysk",
+      "name": "Volkovysk",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-voranava",
+      "name": "Voranava",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-vyalikaya_byerastavitsa",
+      "name": "Vyalikaya Byerastavitsa",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-vyaliki_trastsyanets",
+      "name": "Vyaliki Trastsyanets",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-vyerkhnyadzvinsk",
+      "name": "Vyerkhnyadzvinsk",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-vitebsk_region-vyerkhnyadzvinski_rayon",
+      "name": "Vyerkhnyadzvinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-vitebsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-vyetka",
+      "name": "Vyetka",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-vyetkawski_rayon",
+      "name": "Vyetkawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-vysokaye",
+      "name": "Vysokaye",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-mogilev_region-yalizava",
+      "name": "Yalizava",
+      "countryIso2": "BY",
+      "stateId": "BY-mogilev_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-yel_sk",
+      "name": "Yel’sk",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-yubilyeyny",
+      "name": "Yubilyeyny",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-zamostochye",
+      "name": "Zamostochye",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-zaslawye",
+      "name": "Zaslawye",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk-zavodski_rayon",
+      "name": "Zavodski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-zel_va",
+      "name": "Zel’va",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-zhabinka",
+      "name": "Zhabinka",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-zhabinkawski_rayon",
+      "name": "Zhabinkawski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-zhaludok",
+      "name": "Zhaludok",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-zhdanovichy",
+      "name": "Zhdanovichy",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-grodno_region-zhirovichi",
+      "name": "Zhirovichi",
+      "countryIso2": "BY",
+      "stateId": "BY-grodno_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-zhlobin",
+      "name": "Zhlobin",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-zhlobinski_rayon",
+      "name": "Zhlobinski Rayon",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-gomel_region-zhytkavichy",
+      "name": "Zhytkavichy",
+      "countryIso2": "BY",
+      "stateId": "BY-gomel_region",
+      "iata": null
+    },
+    {
+      "id": "BY-brest_region-znamenka",
+      "name": "Znamenka",
+      "countryIso2": "BY",
+      "stateId": "BY-brest_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-zyembin",
+      "name": "Zyembin",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    },
+    {
+      "id": "BY-minsk_region-x",
+      "name": "Октябрьский",
+      "countryIso2": "BY",
+      "stateId": "BY-minsk_region",
+      "iata": null
+    }
+  ]
+}

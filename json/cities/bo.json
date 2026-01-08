@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BO",
+  "cities": [
+    {
+      "id": "BO-santa_cruz_department-abapo",
+      "name": "Abapó",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-achacachi",
+      "name": "Achacachi",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-aiquile",
+      "name": "Aiquile",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-amarete",
+      "name": "Amarete",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-arani",
+      "name": "Arani",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-ascencion_de_guarayos",
+      "name": "Ascención de Guarayos",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-ascension",
+      "name": "Ascensión",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-atocha",
+      "name": "Atocha",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-batallas",
+      "name": "Batallas",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-bermejo",
+      "name": "Bermejo",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-betanzos",
+      "name": "Betanzos",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-bolivar",
+      "name": "Bolivar",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-boyuibe",
+      "name": "Boyuibe",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-buena_vista",
+      "name": "Buena Vista",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-camargo",
+      "name": "Camargo",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-camiri",
+      "name": "Camiri",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-capinota",
+      "name": "Capinota",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-caranavi",
+      "name": "Caranavi",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-challapata",
+      "name": "Challapata",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-charagua",
+      "name": "Charagua",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-chimore",
+      "name": "Chimoré",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-chulumani",
+      "name": "Chulumani",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-cliza",
+      "name": "Cliza",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-pando_department-cobija",
+      "name": "Cobija",
+      "countryIso2": "BO",
+      "stateId": "BO-pando_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-cochabamba",
+      "name": "Cochabamba",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-colchani",
+      "name": "Colchani",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-colchani",
+      "name": "Colchani",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-colomi",
+      "name": "Colomi",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-colquechaca",
+      "name": "Colquechaca",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-colquiri",
+      "name": "Colquiri",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-comarapa",
+      "name": "Comarapa",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-concepcion",
+      "name": "Concepción",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-coripata",
+      "name": "Coripata",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-coroico",
+      "name": "Coroico",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-cotoca",
+      "name": "Cotoca",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-curahuara_de_carangas",
+      "name": "Curahuara de Carangas",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-enrique_baldivieso",
+      "name": "Enrique Baldivieso",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-entre_rios",
+      "name": "Entre Ríos",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-eucaliptus",
+      "name": "Eucaliptus",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-german_busch",
+      "name": "German Busch",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-guanay",
+      "name": "Guanay",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-guarayos",
+      "name": "Guarayos",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-guayaramerin",
+      "name": "Guayaramerín",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-huanuni",
+      "name": "Huanuni",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-huarina",
+      "name": "Huarina",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-huatajata",
+      "name": "Huatajata",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-independencia",
+      "name": "Independencia",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-irpa_irpa",
+      "name": "Irpa Irpa",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-jorochito",
+      "name": "Jorochito",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-jose_manuel_pando",
+      "name": "José Manuel Pando",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-la_belgica",
+      "name": "La Bélgica",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-la_paz",
+      "name": "La Paz",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-lahuachaca",
+      "name": "Lahuachaca",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-limoncito",
+      "name": "Limoncito",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-litoral_de_atacama",
+      "name": "Litoral de Atacama",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-llallagua",
+      "name": "Llallagua",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-los_negros",
+      "name": "Los Negros",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-machacamarca",
+      "name": "Machacamarca",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-mairana",
+      "name": "Mairana",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-mapiri",
+      "name": "Mapiri",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-mineros",
+      "name": "Mineros",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-mizque",
+      "name": "Mizque",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-monteagudo",
+      "name": "Monteagudo",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-montero",
+      "name": "Montero",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-nor_carangas_province",
+      "name": "Nor Carangas Province",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-okinawa_numero_uno",
+      "name": "Okinawa Número Uno",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-oruro",
+      "name": "Oruro",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-padilla",
+      "name": "Padilla",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-pailon",
+      "name": "Pailón",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-patacamaya",
+      "name": "Patacamaya",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-paurito",
+      "name": "Paurito",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-poopo",
+      "name": "Poopó",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-portachuelo",
+      "name": "Portachuelo",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-potosi",
+      "name": "Potosí",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-pando_department-provincia_abuna",
+      "name": "Provincia Abuná",
+      "countryIso2": "BO",
+      "stateId": "BO-pando_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_alonzo_de_ibanez",
+      "name": "Provincia Alonzo de Ibáñez",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_andres_ibanez",
+      "name": "Provincia Andrés Ibáñez",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_arani",
+      "name": "Provincia Arani",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-provincia_arce",
+      "name": "Provincia Arce",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_aroma",
+      "name": "Provincia Aroma",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_arque",
+      "name": "Provincia Arque",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_avaroa",
+      "name": "Provincia Avaroa",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-provincia_avilez",
+      "name": "Provincia Avilez",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_ayopaya",
+      "name": "Provincia Ayopaya",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_azurduy",
+      "name": "Provincia Azurduy",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_bautista_saavedra",
+      "name": "Provincia Bautista Saavedra",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_belisario_boeto",
+      "name": "Provincia Belisario Boeto",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_camacho",
+      "name": "Provincia Camacho",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_campero",
+      "name": "Provincia Campero",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_capinota",
+      "name": "Provincia Capinota",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_carangas",
+      "name": "Provincia Carangas",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_carrasco",
+      "name": "Provincia Carrasco",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_cercado",
+      "name": "Provincia Cercado",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_cercado",
+      "name": "Provincia Cercado",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_cercado",
+      "name": "Provincia Cercado",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-provincia_cercado",
+      "name": "Provincia Cercado",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_chapare",
+      "name": "Provincia Chaparé",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_charcas",
+      "name": "Provincia Charcas",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_chayanta",
+      "name": "Provincia Chayanta",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_chiquitos",
+      "name": "Provincia Chiquitos",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_cordillera",
+      "name": "Provincia Cordillera",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_daniel_campos",
+      "name": "Provincia Daniel Campos",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_esteban_arce",
+      "name": "Provincia Esteban Arce",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_florida",
+      "name": "Provincia Florida",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_franz_tamayo",
+      "name": "Provincia Franz Tamayo",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_general_bilbao",
+      "name": "Provincia General Bilbao",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-pando_department-provincia_general_federico_roman",
+      "name": "Provincia General Federico Román",
+      "countryIso2": "BO",
+      "stateId": "BO-pando_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_general_jose_ballivian",
+      "name": "Provincia General José Ballivián",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_german_jordan",
+      "name": "Provincia Germán Jordán",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-provincia_gran_chaco",
+      "name": "Provincia Gran Chaco",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_gualberto_villarroel",
+      "name": "Provincia Gualberto Villarroel",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_hernando_siles",
+      "name": "Provincia Hernando Siles",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_ichilo",
+      "name": "Provincia Ichilo",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_ingavi",
+      "name": "Provincia Ingavi",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_inquisivi",
+      "name": "Provincia Inquisivi",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_iturralde",
+      "name": "Provincia Iturralde",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_itenez",
+      "name": "Provincia Iténez",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_ladislao_cabrera",
+      "name": "Provincia Ladislao Cabrera",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_larecaja",
+      "name": "Provincia Larecaja",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_linares",
+      "name": "Provincia Linares",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_loayza",
+      "name": "Provincia Loayza",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_los_andes",
+      "name": "Provincia Los Andes",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_luis_calvo",
+      "name": "Provincia Luis Calvo",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-pando_department-provincia_madre_de_dios",
+      "name": "Provincia Madre de Dios",
+      "countryIso2": "BO",
+      "stateId": "BO-pando_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_mamore",
+      "name": "Provincia Mamoré",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_manco_kapac",
+      "name": "Provincia Manco Kapac",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_manuel_maria_caballero",
+      "name": "Provincia Manuel María Caballero",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-pando_department-provincia_manuripi",
+      "name": "Provincia Manuripi",
+      "countryIso2": "BO",
+      "stateId": "BO-pando_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_marban",
+      "name": "Provincia Marbán",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_mizque",
+      "name": "Provincia Mizque",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_modesto_omiste",
+      "name": "Provincia Modesto Omiste",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_moxos",
+      "name": "Provincia Moxos",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_murillo",
+      "name": "Provincia Murillo",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_munecas",
+      "name": "Provincia Muñecas",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-provincia_mendez",
+      "name": "Provincia Méndez",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-pando_department-provincia_nicolas_suarez",
+      "name": "Provincia Nicolás Suárez",
+      "countryIso2": "BO",
+      "stateId": "BO-pando_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_nor_chichas",
+      "name": "Provincia Nor Chichas",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_nor_cinti",
+      "name": "Provincia Nor Cinti",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_nor_lipez",
+      "name": "Provincia Nor Lípez",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_nor_yungas",
+      "name": "Provincia Nor Yungas",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_omasuyos",
+      "name": "Provincia Omasuyos",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_oropeza",
+      "name": "Provincia Oropeza",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-provincia_o_connor",
+      "name": "Provincia O’Connor",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_pacajes",
+      "name": "Provincia Pacajes",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_pantaleon_dalence",
+      "name": "Provincia Pantaleón Dalence",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_poopo",
+      "name": "Provincia Poopó",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_punata",
+      "name": "Provincia Punata",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_quijarro",
+      "name": "Provincia Quijarro",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_quillacollo",
+      "name": "Provincia Quillacollo",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_rafael_bustillo",
+      "name": "Provincia Rafael Bustillo",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_saavedra",
+      "name": "Provincia Saavedra",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_sabaya",
+      "name": "Provincia Sabaya",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_sajama",
+      "name": "Provincia Sajama",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_san_pedro_de_totora",
+      "name": "Provincia San Pedro de Totora",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_santiesteban",
+      "name": "Provincia Santiesteban",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_sara",
+      "name": "Provincia Sara",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_saucari",
+      "name": "Provincia Saucari",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_sud_chichas",
+      "name": "Provincia Sud Chichas",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_sud_cinti",
+      "name": "Provincia Sud Cinti",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_sud_lipez",
+      "name": "Provincia Sud Lípez",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-provincia_sud_yungas",
+      "name": "Provincia Sud Yungas",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-provincia_tapacari",
+      "name": "Provincia Tapacarí",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_tomina",
+      "name": "Provincia Tomina",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-provincia_tomas_barron",
+      "name": "Provincia Tomás Barron",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-provincia_tomas_frias",
+      "name": "Provincia Tomás Frías",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_vaca_diez",
+      "name": "Provincia Vaca Diez",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_vallegrande",
+      "name": "Provincia Vallegrande",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_velasco",
+      "name": "Provincia Velasco",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_warnes",
+      "name": "Provincia Warnes",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-provincia_yacuma",
+      "name": "Provincia Yacuma",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_yamparaez",
+      "name": "Provincia Yamparáez",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-provincia_zudanez",
+      "name": "Provincia Zudáñez",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_angel_sandoval",
+      "name": "Provincia Ángel Sandoval",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-provincia_nuflo_de_chavez",
+      "name": "Provincia Ñuflo de Chávez",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-puerto_de_mejillones",
+      "name": "Puerto de Mejillones",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-puerto_quijarro",
+      "name": "Puerto Quijarro",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-puesto_de_pailas",
+      "name": "Puesto de Pailas",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-punata",
+      "name": "Punata",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-quillacollo",
+      "name": "Quillacollo",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-quime",
+      "name": "Quime",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-reyes",
+      "name": "Reyes",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-riberalta",
+      "name": "Riberalta",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-robore",
+      "name": "Roboré",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-rurrenabaque",
+      "name": "Rurrenabaque",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-sacaba",
+      "name": "Sacaba",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-samaipata",
+      "name": "Samaipata",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-san_borja",
+      "name": "San Borja",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-san_ignacio_de_velasco",
+      "name": "San Ignacio de Velasco",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-san_juan_del_surutu",
+      "name": "San Juan del Surutú",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-san_julian",
+      "name": "San Julian",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-san_matias",
+      "name": "San Matías",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-san_pablo",
+      "name": "San Pablo",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-san_pedro",
+      "name": "San Pedro",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-san_pedro",
+      "name": "San Pedro",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-san_ramon",
+      "name": "San Ramón",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-santa_ana_de_yacuma",
+      "name": "Santa Ana de Yacuma",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-santa_barbara",
+      "name": "Santa Bárbara",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-santa_cruz_de_la_sierra",
+      "name": "Santa Cruz de la Sierra",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-santa_rosa_del_sara",
+      "name": "Santa Rosa del Sara",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-santiago_del_torno",
+      "name": "Santiago del Torno",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-sebastian_pagador_province",
+      "name": "Sebastian Pagador Province",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-sipe_sipe",
+      "name": "Sipe Sipe",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-sorata",
+      "name": "Sorata",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-sucre",
+      "name": "Sucre",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-sud_carangas_province",
+      "name": "Sud Carangas Province",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-chuquisaca_department-tarabuco",
+      "name": "Tarabuco",
+      "countryIso2": "BO",
+      "stateId": "BO-chuquisaca_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-tarata",
+      "name": "Tarata",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-tarija",
+      "name": "Tarija",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-tiahuanaco",
+      "name": "Tiahuanaco",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-tiquipaya",
+      "name": "Tiquipaya",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-tiraque_province",
+      "name": "Tiraque Province",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-cochabamba_department-totora",
+      "name": "Totora",
+      "countryIso2": "BO",
+      "stateId": "BO-cochabamba_department",
+      "iata": null
+    },
+    {
+      "id": "BO-oruro_department-totoral",
+      "name": "Totoral",
+      "countryIso2": "BO",
+      "stateId": "BO-oruro_department",
+      "iata": null
+    },
+    {
+      "id": "BO-beni_department-trinidad",
+      "name": "Trinidad",
+      "countryIso2": "BO",
+      "stateId": "BO-beni_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-tupiza",
+      "name": "Tupiza",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-urubicha",
+      "name": "Urubichá",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-uyuni",
+      "name": "Uyuni",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-vallegrande",
+      "name": "Vallegrande",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-villa_yapacani",
+      "name": "Villa Yapacaní",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-villamontes",
+      "name": "Villamontes",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-potosi_department-villazon",
+      "name": "Villazón",
+      "countryIso2": "BO",
+      "stateId": "BO-potosi_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-viloco",
+      "name": "Viloco",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-santa_cruz_department-warnes",
+      "name": "Warnes",
+      "countryIso2": "BO",
+      "stateId": "BO-santa_cruz_department",
+      "iata": null
+    },
+    {
+      "id": "BO-tarija_department-yacuiba",
+      "name": "Yacuiba",
+      "countryIso2": "BO",
+      "stateId": "BO-tarija_department",
+      "iata": null
+    },
+    {
+      "id": "BO-la_paz_department-yumani",
+      "name": "Yumani",
+      "countryIso2": "BO",
+      "stateId": "BO-la_paz_department",
+      "iata": null
+    }
+  ]
+}

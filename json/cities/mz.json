@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MZ",
+  "cities": [
+    {
+      "id": "MZ-zambezia_province-alto_molocue",
+      "name": "Alto Molócuè",
+      "countryIso2": "MZ",
+      "stateId": "MZ-zambezia_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-nampula_province-antonio_enes",
+      "name": "António Enes",
+      "countryIso2": "MZ",
+      "stateId": "MZ-nampula_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-sofala_province-beira",
+      "name": "Beira",
+      "countryIso2": "MZ",
+      "stateId": "MZ-sofala_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-boane_district",
+      "name": "Boane District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-gaza_province-chibuto",
+      "name": "Chibuto",
+      "countryIso2": "MZ",
+      "stateId": "MZ-gaza_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-manica_province-chimoio",
+      "name": "Chimoio",
+      "countryIso2": "MZ",
+      "stateId": "MZ-manica_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-zambezia_province-chinde",
+      "name": "Chinde",
+      "countryIso2": "MZ",
+      "stateId": "MZ-zambezia_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-cabo_delgado_province-chiure",
+      "name": "Chiure",
+      "countryIso2": "MZ",
+      "stateId": "MZ-cabo_delgado_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-gaza_province-chokwe",
+      "name": "Chokwé",
+      "countryIso2": "MZ",
+      "stateId": "MZ-gaza_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-concelho_de_matola",
+      "name": "Concelho de Matola",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-niassa_province-cuamba",
+      "name": "Cuamba",
+      "countryIso2": "MZ",
+      "stateId": "MZ-niassa_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-sofala_province-dondo",
+      "name": "Dondo",
+      "countryIso2": "MZ",
+      "stateId": "MZ-sofala_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-nampula_province-ilha_de_mocambique",
+      "name": "Ilha de Moçambique",
+      "countryIso2": "MZ",
+      "stateId": "MZ-nampula_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-inhambane_province-inhambane",
+      "name": "Inhambane",
+      "countryIso2": "MZ",
+      "stateId": "MZ-inhambane_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo-katembe",
+      "name": "KaTembe",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo",
+      "iata": null
+    },
+    {
+      "id": "MZ-niassa_province-lichinga",
+      "name": "Lichinga",
+      "countryIso2": "MZ",
+      "stateId": "MZ-niassa_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-gaza_province-macia",
+      "name": "Macia",
+      "countryIso2": "MZ",
+      "stateId": "MZ-gaza_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-magude_district",
+      "name": "Magude District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-niassa_province-mandimba",
+      "name": "Mandimba",
+      "countryIso2": "MZ",
+      "stateId": "MZ-niassa_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-manhica",
+      "name": "Manhica",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo-maputo",
+      "name": "Maputo",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-marracuene_district",
+      "name": "Marracuene District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-matola",
+      "name": "Matola",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-matutiune_district",
+      "name": "Matutiune District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-inhambane_province-maxixe",
+      "name": "Maxixe",
+      "countryIso2": "MZ",
+      "stateId": "MZ-inhambane_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-moamba_district",
+      "name": "Moamba District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-cabo_delgado_province-mocimboa",
+      "name": "Mocímboa",
+      "countryIso2": "MZ",
+      "stateId": "MZ-cabo_delgado_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-cabo_delgado_province-montepuez",
+      "name": "Montepuez",
+      "countryIso2": "MZ",
+      "stateId": "MZ-cabo_delgado_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-nampula_province-mutuali",
+      "name": "Mutuáli",
+      "countryIso2": "MZ",
+      "stateId": "MZ-nampula_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-nampula_province-nacala",
+      "name": "Nacala",
+      "countryIso2": "MZ",
+      "stateId": "MZ-nampula_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-namaacha_district",
+      "name": "Namaacha District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-nampula_province-nampula",
+      "name": "Nampula",
+      "countryIso2": "MZ",
+      "stateId": "MZ-nampula_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-sofala_province-nhamatanda_district",
+      "name": "Nhamatanda District",
+      "countryIso2": "MZ",
+      "stateId": "MZ-sofala_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-cabo_delgado_province-pemba",
+      "name": "Pemba",
+      "countryIso2": "MZ",
+      "stateId": "MZ-cabo_delgado_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-zambezia_province-quelimane",
+      "name": "Quelimane",
+      "countryIso2": "MZ",
+      "stateId": "MZ-zambezia_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-maputo_province-ressano_garcia",
+      "name": "Ressano Garcia",
+      "countryIso2": "MZ",
+      "stateId": "MZ-maputo_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-tete_province-tete",
+      "name": "Tete",
+      "countryIso2": "MZ",
+      "stateId": "MZ-tete_province",
+      "iata": null
+    },
+    {
+      "id": "MZ-gaza_province-xai_xai",
+      "name": "Xai-Xai",
+      "countryIso2": "MZ",
+      "stateId": "MZ-gaza_province",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BB",
+  "cities": [
+    {
+      "id": "BB-saint_joseph-bathsheba",
+      "name": "Bathsheba",
+      "countryIso2": "BB",
+      "stateId": "BB-saint_joseph",
+      "iata": null
+    },
+    {
+      "id": "BB-saint_michael-bridgetown",
+      "name": "Bridgetown",
+      "countryIso2": "BB",
+      "stateId": "BB-saint_michael",
+      "iata": null
+    },
+    {
+      "id": "BB-saint_philip-crane",
+      "name": "Crane",
+      "countryIso2": "BB",
+      "stateId": "BB-saint_philip",
+      "iata": null
+    },
+    {
+      "id": "BB-saint_andrew-greenland",
+      "name": "Greenland",
+      "countryIso2": "BB",
+      "stateId": "BB-saint_andrew",
+      "iata": null
+    },
+    {
+      "id": "BB-saint_james-holetown",
+      "name": "Holetown",
+      "countryIso2": "BB",
+      "stateId": "BB-saint_james",
+      "iata": null
+    },
+    {
+      "id": "BB-christ_church-oistins",
+      "name": "Oistins",
+      "countryIso2": "BB",
+      "stateId": "BB-christ_church",
+      "iata": null
+    },
+    {
+      "id": "BB-saint_peter-speightstown",
+      "name": "Speightstown",
+      "countryIso2": "BB",
+      "stateId": "BB-saint_peter",
+      "iata": null
+    }
+  ]
+}

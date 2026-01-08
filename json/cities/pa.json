@@ -1,0 +1,4207 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "PA",
+  "cities": [
+    {
+      "id": "PA-guna_yala-achutupo",
+      "name": "Achutupo",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-agua_buena",
+      "name": "Agua Buena",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-aguadulce",
+      "name": "Aguadulce",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-aguas_blancas",
+      "name": "Aguas Blancas",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-ailigandi",
+      "name": "Ailigandí",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-alanje",
+      "name": "Alanje",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-alcalde_diaz",
+      "name": "Alcalde Díaz",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-algarrobos_arriba",
+      "name": "Algarrobos Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-almirante",
+      "name": "Almirante",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-alto_boquete",
+      "name": "Alto Boquete",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-alto_de_jesus",
+      "name": "Alto de Jesús",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-alto_de_la_estancia",
+      "name": "Alto de La Estancia",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-alto_del_espino",
+      "name": "Alto del Espino",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-altos_de_san_francisco",
+      "name": "Altos de San Francisco",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-ancon",
+      "name": "Ancón",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-anton",
+      "name": "Antón",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-arenas",
+      "name": "Arenas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-arenosa",
+      "name": "Arenosa",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-arosemena",
+      "name": "Arosemena",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-arraijan",
+      "name": "Arraiján",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-aserrio_de_gariche",
+      "name": "Aserrío de Gariché",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-atalaya",
+      "name": "Atalaya",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-ave_maria",
+      "name": "Ave María",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-bahia_azul",
+      "name": "Bahía Azul",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-bahia_honda",
+      "name": "Bahía Honda",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-bajo_boquete",
+      "name": "Bajo Boquete",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-bajo_corral",
+      "name": "Bajo Corral",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-barnizal",
+      "name": "Barnizal",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-barranco",
+      "name": "Barranco",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-barranco_adentro",
+      "name": "Barranco Adentro",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-barranco_colorado",
+      "name": "Barranco Colorado",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-barrio_guadalupe",
+      "name": "Barrio Guadalupe",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-bastimentos",
+      "name": "Bastimentos",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-embera_wounaan_comarca-bayamon",
+      "name": "Bayamón",
+      "countryIso2": "PA",
+      "stateId": "PA-embera_wounaan_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-bayano",
+      "name": "Bayano",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-bejuco",
+      "name": "Bejuco",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-bella_vista",
+      "name": "Bella Vista",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-besiko",
+      "name": "Besiko",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-bijagual",
+      "name": "Bijagual",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-bisira",
+      "name": "Bisira",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-bisvalles",
+      "name": "Bisvalles",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-boca_chica",
+      "name": "Boca Chica",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-boca_de_balsa",
+      "name": "Boca de Balsa",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-boca_de_cupe",
+      "name": "Boca de Cupé",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-boca_de_parita",
+      "name": "Boca de Parita",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-boca_del_monte",
+      "name": "Boca del Monte",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-bocas_del_toro",
+      "name": "Bocas del Toro",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-boqueron",
+      "name": "Boquerón",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-boqueron",
+      "name": "Boquerón",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-boquete",
+      "name": "Boquete",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-boro",
+      "name": "Boró",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-brenon",
+      "name": "Breñón",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-brujas",
+      "name": "Brujas",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-buena_vista",
+      "name": "Buena Vista",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-bugaba",
+      "name": "Bugaba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-bugabita_arriba",
+      "name": "Bugabita Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-bagala",
+      "name": "Bágala",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-caballero",
+      "name": "Caballero",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-cabra_numero_uno",
+      "name": "Cabra Número Uno",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-cabuya",
+      "name": "Cabuya",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-cabuya",
+      "name": "Cabuya",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-cabuya",
+      "name": "Cabuya",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-caimitillo",
+      "name": "Caimitillo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-caimito",
+      "name": "Caimito",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-caimito",
+      "name": "Caimito",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-caimito",
+      "name": "Caimito",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-calabacito",
+      "name": "Calabacito",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-caldera",
+      "name": "Caldera",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-calidonia",
+      "name": "Calidonia",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-calobre",
+      "name": "Calobre",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-calovebora",
+      "name": "Calovébora",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-calzada_larga",
+      "name": "Calzada Larga",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-camaron_arriba",
+      "name": "Camarón Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-cambutal",
+      "name": "Cambutal",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-camoganti",
+      "name": "Camogantí",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-canto_del_llano",
+      "name": "Canto del Llano",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-capellania",
+      "name": "Capellanía",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-capira",
+      "name": "Capira",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-carti_sugdup",
+      "name": "Cartí Sugdup",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-cativa",
+      "name": "Cativá",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-cauchero",
+      "name": "Cauchero",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-canas",
+      "name": "Cañas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-canas_gordas",
+      "name": "Cañas Gordas",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-canaveral",
+      "name": "Cañaveral",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-canazas",
+      "name": "Cañazas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-canita",
+      "name": "Cañita",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-cedro_arriba",
+      "name": "Cedro Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-celmira",
+      "name": "Celmira",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-cermeno",
+      "name": "Cermeño",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-cerro_azul",
+      "name": "Cerro Azul",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-cerro_banco",
+      "name": "Cerro Banco",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-cerro_cama",
+      "name": "Cerro Cama",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-cerro_cana",
+      "name": "Cerro Caña",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-cerro_largo",
+      "name": "Cerro Largo",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-cerro_plata",
+      "name": "Cerro Plata",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-cerro_punta",
+      "name": "Cerro Punta",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-cerro_viejo",
+      "name": "Cerro Viejo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-chame",
+      "name": "Chame",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-changuinola",
+      "name": "Changuinola",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-chepillo",
+      "name": "Chepillo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-chepo",
+      "name": "Chepo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-chichica",
+      "name": "Chichica",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-chigore",
+      "name": "Chigoré",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-chiguiri_arriba",
+      "name": "Chiguirí Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-chilibre",
+      "name": "Chilibre",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-chiman",
+      "name": "Chimán",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-chiriqui",
+      "name": "Chiriquí",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-chiriqui_grande",
+      "name": "Chiriquí Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-chitre",
+      "name": "Chitré",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-chumical",
+      "name": "Chumical",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-chupampa",
+      "name": "Chupampa",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-churuquita_chiquita",
+      "name": "Churuquita Chiquita",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-churuquita_grande",
+      "name": "Churuquita Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-ciri_de_los_sotos",
+      "name": "Cirí de Los Sotos",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-cochea_abajo",
+      "name": "Cochea Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-cocle",
+      "name": "Coclé",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-cocle_del_norte",
+      "name": "Coclé del Norte",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-colon",
+      "name": "Colón",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-contadora",
+      "name": "Contadora",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-cordillera",
+      "name": "Cordillera",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-embera_wounaan_comarca-corozal",
+      "name": "Corozal",
+      "countryIso2": "PA",
+      "stateId": "PA-embera_wounaan_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-corozal",
+      "name": "Corozal",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-cristobal",
+      "name": "Cristóbal",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-cucunati",
+      "name": "Cucunatí",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-curundu",
+      "name": "Curundú",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-embera_wounaan_comarca-cemaco",
+      "name": "Cémaco",
+      "countryIso2": "PA",
+      "stateId": "PA-embera_wounaan_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-david",
+      "name": "David",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-distrito_arraijan",
+      "name": "Distrito Arraiján",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-distrito_chiriqui_grande",
+      "name": "Distrito Chiriquí Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-distrito_de_aguadulce",
+      "name": "Distrito de Aguadulce",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_alanje",
+      "name": "Distrito de Alanje",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-distrito_de_anton",
+      "name": "Distrito de Antón",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_atalaya",
+      "name": "Distrito de Atalaya",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-distrito_de_balboa",
+      "name": "Distrito de Balboa",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_baru",
+      "name": "Distrito de Barú",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-distrito_de_bocas_del_toro",
+      "name": "Distrito de Bocas del Toro",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_boqueron",
+      "name": "Distrito de Boquerón",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_boquete",
+      "name": "Distrito de Boquete",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_bugaba",
+      "name": "Distrito de Bugaba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_calobre",
+      "name": "Distrito de Calobre",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-distrito_de_capira",
+      "name": "Distrito de Capira",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_canazas",
+      "name": "Distrito de Cañazas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-distrito_de_chagres",
+      "name": "Distrito de Chagres",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-distrito_de_chame",
+      "name": "Distrito de Chame",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-distrito_de_changuinola",
+      "name": "Distrito de Changuinola",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-distrito_de_chepigana",
+      "name": "Distrito de Chepigana",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-distrito_de_chepo",
+      "name": "Distrito de Chepo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-distrito_de_chiman",
+      "name": "Distrito de Chimán",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_chitre",
+      "name": "Distrito de Chitré",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-distrito_de_colon",
+      "name": "Distrito de Colón",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_david",
+      "name": "Distrito de David",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_dolega",
+      "name": "Distrito de Dolega",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-distrito_de_donoso",
+      "name": "Distrito de Donoso",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_gualaca",
+      "name": "Distrito de Gualaca",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_guarare",
+      "name": "Distrito de Guararé",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-distrito_de_la_chorrera",
+      "name": "Distrito de La Chorrera",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_la_mesa",
+      "name": "Distrito de La Mesa",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-distrito_de_la_pintada",
+      "name": "Distrito de La Pintada",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_las_minas",
+      "name": "Distrito de Las Minas",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_las_palmas",
+      "name": "Distrito de Las Palmas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_las_tablas",
+      "name": "Distrito de Las Tablas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_los_pozos",
+      "name": "Distrito de Los Pozos",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_los_santos",
+      "name": "Distrito de Los Santos",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_macaracas",
+      "name": "Distrito de Macaracas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_montijo",
+      "name": "Distrito de Montijo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-distrito_de_nata",
+      "name": "Distrito de Natá",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_ocu",
+      "name": "Distrito de Ocú",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-distrito_de_ola",
+      "name": "Distrito de Olá",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-distrito_de_panama",
+      "name": "Distrito de Panamá",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_parita",
+      "name": "Distrito de Parita",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_pedasi",
+      "name": "Distrito de Pedasí",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_pese",
+      "name": "Distrito de Pesé",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-distrito_de_pinogana",
+      "name": "Distrito de Pinogana",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_pocri",
+      "name": "Distrito de Pocrí",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-distrito_de_portobelo",
+      "name": "Distrito de Portobelo",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_remedios",
+      "name": "Distrito de Remedios",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_renacimiento",
+      "name": "Distrito de Renacimiento",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_rio_de_jesus",
+      "name": "Distrito de Río de Jesús",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-distrito_de_san_carlos",
+      "name": "Distrito de San Carlos",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_san_francisco",
+      "name": "Distrito de San Francisco",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_san_felix",
+      "name": "Distrito de San Félix",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_san_lorenzo",
+      "name": "Distrito de San Lorenzo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_santa_fe",
+      "name": "Distrito de Santa Fé",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-distrito_de_santa_isabel",
+      "name": "Distrito de Santa Isabel",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-distrito_de_santa_maria",
+      "name": "Distrito de Santa María",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_santiago",
+      "name": "Distrito de Santiago",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-distrito_de_sona",
+      "name": "Distrito de Soná",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-distrito_de_taboga",
+      "name": "Distrito de Taboga",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-distrito_de_tole",
+      "name": "Distrito de Tolé",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-distrito_de_tonosi",
+      "name": "Distrito de Tonosí",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-distrito_penonome",
+      "name": "Distrito Penonomé",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-divala",
+      "name": "Divalá",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-dolega_district",
+      "name": "Dolega District",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_alto",
+      "name": "El Alto",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_barrito",
+      "name": "El Barrito",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_cacao",
+      "name": "El Cacao",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-el_cacao",
+      "name": "El Cacao",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-el_calabacito",
+      "name": "El Calabacito",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-el_capuri",
+      "name": "El Capurí",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_carate",
+      "name": "El Carate",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_canafistulo",
+      "name": "El Cañafístulo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_cano",
+      "name": "El Caño",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-el_cedro",
+      "name": "El Cedro",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_chiru",
+      "name": "El Chirú",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-el_chorrillo",
+      "name": "El Chorrillo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_cocal",
+      "name": "El Cocal",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_cocla",
+      "name": "El Coclá",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_coco",
+      "name": "El Coco",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-el_coco",
+      "name": "El Coco",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_cope",
+      "name": "El Copé",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_cortezo",
+      "name": "El Cortezo",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_cortezo",
+      "name": "El Cortezo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_cristo",
+      "name": "El Cristo",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_ejido",
+      "name": "El Ejido",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-el_empalme",
+      "name": "El Empalme",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-el_espave",
+      "name": "El Espavé",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-el_espino",
+      "name": "El Espino",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_espino_de_santa_rosa",
+      "name": "El Espino de Santa Rosa",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-el_giral",
+      "name": "El Giral",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-el_guabo",
+      "name": "El Guabo",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_guasimo",
+      "name": "El Guásimo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_hato",
+      "name": "El Hato",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-el_higo",
+      "name": "El Higo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-el_libano",
+      "name": "El Líbano",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_macano",
+      "name": "El Macano",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_manantial",
+      "name": "El Manantial",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_maranon",
+      "name": "El Marañón",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_maria",
+      "name": "El María",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_munoz",
+      "name": "El Muñoz",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-el_nancito",
+      "name": "El Nancito",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-el_palmar",
+      "name": "El Palmar",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_pantano",
+      "name": "El Pantano",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-el_pedregoso",
+      "name": "El Pedregoso",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-el_pedregoso",
+      "name": "El Pedregoso",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_penon",
+      "name": "El Peñón",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_picador",
+      "name": "El Picador",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-el_porvenir",
+      "name": "El Porvenir",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-el_porvenir",
+      "name": "El Porvenir",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_potrero",
+      "name": "El Potrero",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_potrero",
+      "name": "El Potrero",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-el_progreso",
+      "name": "El Progreso",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_pajaro",
+      "name": "El Pájaro",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_retiro",
+      "name": "El Retiro",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-el_rincon",
+      "name": "El Rincón",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_rincon",
+      "name": "El Rincón",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-el_roble",
+      "name": "El Roble",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-el_silencio",
+      "name": "El Silencio",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-el_tejar",
+      "name": "El Tejar",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-el_toro",
+      "name": "El Toro",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-el_uvito",
+      "name": "El Uvito",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-el_valle_de_la_union",
+      "name": "El Valle de la Unión",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-entradero",
+      "name": "Entradero",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-escobal",
+      "name": "Escobal",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-farallon",
+      "name": "Farallón",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-finca_blanco",
+      "name": "Finca Blanco",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-flores",
+      "name": "Flores",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-garachine",
+      "name": "Garachiné",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-gatuncillo",
+      "name": "Gatuncillo",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-gatun",
+      "name": "Gatún",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-gonzalillo",
+      "name": "Gonzalillo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-guabal",
+      "name": "Guabal",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-guabito",
+      "name": "Guabito",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-guaca_arriba",
+      "name": "Guaca Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-guadalupe",
+      "name": "Guadalupe",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-gualaca",
+      "name": "Gualaca",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-guarare",
+      "name": "Guararé",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-guarare_arriba",
+      "name": "Guararé Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-guarumal",
+      "name": "Guarumal",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-guarumal",
+      "name": "Guarumal",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-guayabal",
+      "name": "Guayabal",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-guayabito",
+      "name": "Guayabito",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-guayabito",
+      "name": "Guayabito",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-guzman",
+      "name": "Guzman",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-gomez",
+      "name": "Gómez",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-hato_chami",
+      "name": "Hato Chami",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-hato_corotu",
+      "name": "Hato Corotú",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-hato_montana",
+      "name": "Hato Montaña",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-horconcitos",
+      "name": "Horconcitos",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-howard",
+      "name": "Howard",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-isla_bastimentos",
+      "name": "Isla Bastimentos",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-jaque",
+      "name": "Jaqué",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-juan_diaz",
+      "name": "Juan Díaz",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-juan_diaz",
+      "name": "Juan Díaz",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-kankintu",
+      "name": "Kankintú",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-kusapin",
+      "name": "Kusapín",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-la_arena",
+      "name": "La Arena",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-la_cabima",
+      "name": "La Cabima",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-la_chorrera",
+      "name": "La Chorrera",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_colorada",
+      "name": "La Colorada",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-la_colorada",
+      "name": "La Colorada",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_colorada",
+      "name": "La Colorada",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-la_concepcion",
+      "name": "La Concepción",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_enea",
+      "name": "La Enea",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-la_ensenada",
+      "name": "La Ensenada",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-la_ermita",
+      "name": "La Ermita",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-la_esmeralda",
+      "name": "La Esmeralda",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-la_esperanza",
+      "name": "La Esperanza",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_espigadilla",
+      "name": "La Espigadilla",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-la_estrella",
+      "name": "La Estrella",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_garceana",
+      "name": "La Garceana",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-la_guinea",
+      "name": "La Guinea",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-la_herradura",
+      "name": "La Herradura",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-la_laguna",
+      "name": "La Laguna",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_laguna",
+      "name": "La Laguna",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_laja",
+      "name": "La Laja",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-la_loma",
+      "name": "La Loma",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_loma",
+      "name": "La Loma",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-la_mesa",
+      "name": "La Mesa",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_mesa",
+      "name": "La Mesa",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-la_mesa",
+      "name": "La Mesa",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_mesa",
+      "name": "La Mesa",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_miel",
+      "name": "La Miel",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-la_mitra",
+      "name": "La Mitra",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_montanuela",
+      "name": "La Montañuela",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-la_palma",
+      "name": "La Palma",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_palma",
+      "name": "La Palma",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_pasera",
+      "name": "La Pasera",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-la_pesa",
+      "name": "La Pesa",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_pena",
+      "name": "La Peña",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-la_pintada",
+      "name": "La Pintada",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_raya_de_calobre",
+      "name": "La Raya de Calobre",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_raya_de_santa_maria",
+      "name": "La Raya de Santa María",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_tiza",
+      "name": "La Tiza",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-la_trinidad",
+      "name": "La Trinidad",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-la_tronosa",
+      "name": "La Tronosa",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-la_yeguada",
+      "name": "La Yeguada",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-lajamina",
+      "name": "Lajamina",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-lajas_adentro",
+      "name": "Lajas Adentro",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-lajas_de_tole",
+      "name": "Lajas de Tolé",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-lajero_arriba",
+      "name": "Lajero Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-las_colinas",
+      "name": "Las Colinas",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-las_cruces",
+      "name": "Las Cruces",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-las_cumbres",
+      "name": "Las Cumbres",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-las_guabas",
+      "name": "Las Guabas",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-las_guabas",
+      "name": "Las Guabas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-las_guias_abajo",
+      "name": "Las Guías Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-las_huacas",
+      "name": "Las Huacas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-las_huacas_del_quije",
+      "name": "Las Huacas del Quije",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-las_lajas",
+      "name": "Las Lajas",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-las_lajas",
+      "name": "Las Lajas",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-las_lomas",
+      "name": "Las Lomas",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-las_margaritas",
+      "name": "Las Margaritas",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-las_margaritas",
+      "name": "Las Margaritas",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-las_marias",
+      "name": "Las Marias",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-las_minas",
+      "name": "Las Minas",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-las_minas",
+      "name": "Las Minas",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-las_palmas",
+      "name": "Las Palmas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-las_palmas",
+      "name": "Las Palmas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-las_palmitas",
+      "name": "Las Palmitas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-las_sabanas",
+      "name": "Las Sabanas",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-las_tablas",
+      "name": "Las Tablas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-las_trancas",
+      "name": "Las Trancas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-las_uvas",
+      "name": "Las Uvas",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-leones_arriba",
+      "name": "Leones Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-leones_arriba",
+      "name": "Leones Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-limones",
+      "name": "Limones",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-limon_de_tijeras",
+      "name": "Limón de Tijeras",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-llano_abajo",
+      "name": "Llano Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-llano_bonito",
+      "name": "Llano Bonito",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-llano_de_la_cruz",
+      "name": "Llano de La Cruz",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-llano_de_piedra",
+      "name": "Llano de Piedra",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-llano_grande",
+      "name": "Llano Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-llano_grande",
+      "name": "Llano Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-llano_grande",
+      "name": "Llano Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-llano_largo",
+      "name": "Llano Largo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-llano_largo",
+      "name": "Llano Largo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-llano_marin",
+      "name": "Llano Marín",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-llano_nopo",
+      "name": "Llano Ñopo",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-lola",
+      "name": "Lolá",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-loma_yuca",
+      "name": "Loma Yuca",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-los_algarrobos",
+      "name": "Los Algarrobos",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-los_algarrobos",
+      "name": "Los Algarrobos",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-los_anastacios",
+      "name": "Los Anastacios",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-los_asientos",
+      "name": "Los Asientos",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-los_canelos",
+      "name": "Los Canelos",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-los_castillos",
+      "name": "Los Castillos",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-los_castillos",
+      "name": "Los Castillos",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-los_cerritos",
+      "name": "Los Cerritos",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-los_cerros_de_paja",
+      "name": "Los Cerros de Paja",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-los_higos",
+      "name": "Los Higos",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-los_llanitos",
+      "name": "Los Llanitos",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-los_lotes",
+      "name": "Los Lotes",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-los_naranjos",
+      "name": "Los Naranjos",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-los_olivos",
+      "name": "Los Olivos",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-los_pollos",
+      "name": "Los Pollos",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-los_pozos",
+      "name": "Los Pozos",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-los_santos",
+      "name": "Los Santos",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-los_angeles",
+      "name": "Los Ángeles",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-los_angeles",
+      "name": "Los Ángeles",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-lidice",
+      "name": "Lídice",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-macaracas",
+      "name": "Macaracas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-manaca_civil",
+      "name": "Manaca Civil",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-manaca_norte",
+      "name": "Manaca Norte",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-mariato_district",
+      "name": "Mariato District",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-maria_chiquita",
+      "name": "María Chiquita",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-mata_del_nance",
+      "name": "Mata del Nance",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-mendoza",
+      "name": "Mendoza",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-meteti",
+      "name": "Metetí",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-miramar",
+      "name": "Miramar",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-miramar",
+      "name": "Miramar",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-mirono",
+      "name": "Mirono",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-mogollon",
+      "name": "Mogollón",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-monagrillo",
+      "name": "Monagrillo",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-monjaras",
+      "name": "Monjarás",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-monte_lirio",
+      "name": "Monte Lirio",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-montijo",
+      "name": "Montijo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-morti",
+      "name": "Mortí",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-mulatupo",
+      "name": "Mulatupo",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-muna",
+      "name": "Müna",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-nargana",
+      "name": "Narganá",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-nata",
+      "name": "Natá",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-nole_duima",
+      "name": "Nole Düima",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-nombre_de_dios",
+      "name": "Nombre de Dios",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-nuario",
+      "name": "Nuario",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-nuestro_amo",
+      "name": "Nuestro Amo",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-nueva_arenosa",
+      "name": "Nueva Arenosa",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-nueva_esperanza",
+      "name": "Nueva Esperanza",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-nueva_gorgona",
+      "name": "Nueva Gorgona",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-nuevo_arraijan",
+      "name": "Nuevo Arraiján",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-nuevo_belen",
+      "name": "Nuevo Belén",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-nuevo_chagres",
+      "name": "Nuevo Chagres",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-nuevo_emperador",
+      "name": "Nuevo Emperador",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-nuevo_san_carlitos",
+      "name": "Nuevo San Carlitos",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-nuevo_san_juan",
+      "name": "Nuevo San Juan",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-nuevo_vigia",
+      "name": "Nuevo Vigía",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-nurun",
+      "name": "Nurun",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-ocu",
+      "name": "Ocú",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-ola",
+      "name": "Olá",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-oma",
+      "name": "Oma",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-oria_arriba",
+      "name": "Oria Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-pacora",
+      "name": "Pacora",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-paja_de_sombrero",
+      "name": "Paja de Sombrero",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-palenque",
+      "name": "Palenque",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-palmas_bellas",
+      "name": "Palmas Bellas",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-palmira",
+      "name": "Palmira",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-palmira",
+      "name": "Palmira",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-palmira",
+      "name": "Palmira",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-palmira_centro",
+      "name": "Palmira Centro",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-panama",
+      "name": "Panamá",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-paraiso",
+      "name": "Paraíso",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-paraiso",
+      "name": "Paraíso",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-paredon_arriba",
+      "name": "Paredón Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-parita",
+      "name": "Parita",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-paritilla",
+      "name": "Paritilla",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-parque_lefevre",
+      "name": "Parque Lefevre",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-paris",
+      "name": "París",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-paso_canoas_arriba",
+      "name": "Paso Canoas Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-pedasi",
+      "name": "Pedasí",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-pedregal",
+      "name": "Pedregal",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-pedregal",
+      "name": "Pedregal",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-penonome",
+      "name": "Penonomé",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-perales",
+      "name": "Perales",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-pese",
+      "name": "Pesé",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-pena_blanca",
+      "name": "Peña Blanca",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-penas_chatas",
+      "name": "Peñas Chatas",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-piedras_gordas",
+      "name": "Piedras Gordas",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-piedras_gordas",
+      "name": "Piedras Gordas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-pitaloza_arriba",
+      "name": "Pitaloza Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-plan_de_chorcha",
+      "name": "Plan de Chorcha",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-playa_chiquita",
+      "name": "Playa Chiquita",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-playa_leona",
+      "name": "Playa Leona",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-playon_chico",
+      "name": "Playón Chico",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-plaza_de_caisan",
+      "name": "Plaza de Caisán",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-pocri",
+      "name": "Pocrí",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-pocri",
+      "name": "Pocrí",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-ponuga",
+      "name": "Ponuga",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-portobelillo",
+      "name": "Portobelillo",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-portobelo",
+      "name": "Portobelo",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-potrerillos_abajo",
+      "name": "Potrerillos Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-potrerillos_arriba",
+      "name": "Potrerillos Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-potrero_grande",
+      "name": "Potrero Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-potuga",
+      "name": "Potuga",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-progreso",
+      "name": "Progreso",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-pueblo_viejo",
+      "name": "Pueblo Viejo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-puerto_armuelles",
+      "name": "Puerto Armuelles",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-puerto_caimito",
+      "name": "Puerto Caimito",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-puerto_escondido",
+      "name": "Puerto Escondido",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-puerto_obaldia",
+      "name": "Puerto Obaldía",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-puerto_pilon",
+      "name": "Puerto Pilón",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-puerto_vidal",
+      "name": "Puerto Vidal",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-punta_de_burica",
+      "name": "Punta de Burica",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-punta_laurel",
+      "name": "Punta Laurel",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-punta_pena",
+      "name": "Punta Peña",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-punta_robalo",
+      "name": "Punta Róbalo",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-pasiga",
+      "name": "Pásiga",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-pucuro",
+      "name": "Púcuro",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-quebrada_bonita_adentro",
+      "name": "Quebrada Bonita Adentro",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-quebrada_canoa",
+      "name": "Quebrada Canoa",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-quebrada_de_oro",
+      "name": "Quebrada de Oro",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-quebrada_de_piedra",
+      "name": "Quebrada de Piedra",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-quebrada_del_rosario",
+      "name": "Quebrada del Rosario",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-quebrada_tula",
+      "name": "Quebrada Tula",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-querevalo",
+      "name": "Querévalo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-quinteno",
+      "name": "Quinteño",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-remedios",
+      "name": "Remedios",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-rincon",
+      "name": "Rincón",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-rincon_hondo",
+      "name": "Rincón Hondo",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-rodeo_viejo",
+      "name": "Rodeo Viejo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-rovira_arriba",
+      "name": "Rovira Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-rio_abajo",
+      "name": "Río Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-rio_alejandro",
+      "name": "Río Alejandro",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-rio_congo",
+      "name": "Río Congo",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-rio_de_jesus",
+      "name": "Río de Jesús",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-rio_duque",
+      "name": "Río Duque",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-rio_grande",
+      "name": "Río Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-rio_grande",
+      "name": "Río Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-rio_hato",
+      "name": "Río Hato",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-rio_hondo",
+      "name": "Río Hondo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-rio_rita",
+      "name": "Río Rita",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-rio_sereno",
+      "name": "Río Sereno",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-sabana_grande",
+      "name": "Sabana Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-sabana_grande",
+      "name": "Sabana Grande",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-sabanitas",
+      "name": "Sabanitas",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-embera_wounaan_comarca-sambu",
+      "name": "Sambú",
+      "countryIso2": "PA",
+      "stateId": "PA-embera_wounaan_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_andres",
+      "name": "San Andrés",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-san_bartolo",
+      "name": "San Bartolo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-san_felipe",
+      "name": "San Felipe",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_felix",
+      "name": "San Félix",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-san_ignacio_de_tupile",
+      "name": "San Ignacio de Tupile",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_isidro",
+      "name": "San Isidro",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-san_jose",
+      "name": "San José",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-san_jose",
+      "name": "San José",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-san_jose",
+      "name": "San José",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-san_juan",
+      "name": "San Juan",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-san_juan_bautista",
+      "name": "San Juan Bautista",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-san_juan_de_dios",
+      "name": "San Juan de Dios",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-san_marcelo",
+      "name": "San Marcelo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-san_miguelito",
+      "name": "San Miguelito",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_pablo_nuevo_abajo",
+      "name": "San Pablo Nuevo Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-san_pablo_viejo_abajo",
+      "name": "San Pablo Viejo Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-san_pedro_del_espino",
+      "name": "San Pedro del Espino",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-san_vicente",
+      "name": "San Vicente",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-san_vicente_de_bique",
+      "name": "San Vicente de Bique",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-santa_ana_arriba",
+      "name": "Santa Ana Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-santa_clara",
+      "name": "Santa Clara",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-santa_clara",
+      "name": "Santa Clara",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-santa_fe",
+      "name": "Santa Fé",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-santa_fe",
+      "name": "Santa Fé",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-santa_isabel",
+      "name": "Santa Isabel",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-santa_marta",
+      "name": "Santa Marta",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-herrera_province-santa_maria",
+      "name": "Santa María",
+      "countryIso2": "PA",
+      "stateId": "PA-herrera_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-santa_rita_arriba",
+      "name": "Santa Rita Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-santiago_de_veraguas",
+      "name": "Santiago de Veraguas",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-santo_domingo",
+      "name": "Santo Domingo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-santo_domingo",
+      "name": "Santo Domingo",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-santo_tomas",
+      "name": "Santo Tomás",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-sesteadero",
+      "name": "Sesteadero",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-siogui_abajo",
+      "name": "Sioguí Abajo",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-siogui_arriba",
+      "name": "Sioguí Arriba",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-sitio_prado",
+      "name": "Sitio Prado",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-sona",
+      "name": "Soná",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-sortova",
+      "name": "Sortova",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-sora",
+      "name": "Sorá",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-tebario",
+      "name": "Tebario",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-tijeras",
+      "name": "Tijeras",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-tinajas",
+      "name": "Tinajas",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-toabre",
+      "name": "Toabré",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-ngobe_bugle_comarca-tobobe",
+      "name": "Tobobe",
+      "countryIso2": "PA",
+      "stateId": "PA-ngobe_bugle_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-tocumen",
+      "name": "Tocumen",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-tole",
+      "name": "Tolé",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-tonosi",
+      "name": "Tonosí",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-torti",
+      "name": "Tortí",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-toza",
+      "name": "Toza",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-tres_quebradas",
+      "name": "Tres Quebradas",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-tubuala",
+      "name": "Tubualá",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-embera_wounaan_comarca-union_choco",
+      "name": "Unión Chocó",
+      "countryIso2": "PA",
+      "stateId": "PA-embera_wounaan_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-union_de_azuero",
+      "name": "Unión de Azuero",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-union_santena",
+      "name": "Unión Santeña",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-guna_yala-ustupo",
+      "name": "Ustupo",
+      "countryIso2": "PA",
+      "stateId": "PA-guna_yala",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-utira",
+      "name": "Utirá",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-bocas_del_toro_province-valle_del_risco",
+      "name": "Valle del Risco",
+      "countryIso2": "PA",
+      "stateId": "PA-bocas_del_toro_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-valle_rico",
+      "name": "Valle Rico",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-vallerriquito",
+      "name": "Vallerriquito",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-veladero",
+      "name": "Veladero",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-veracruz",
+      "name": "Veracruz",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-colon_province-viento_frio",
+      "name": "Viento Frío",
+      "countryIso2": "PA",
+      "stateId": "PA-colon_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-vigui",
+      "name": "Viguí",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-villa_carmen",
+      "name": "Villa Carmen",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-los_santos_province-villa_lourdes",
+      "name": "Villa Lourdes",
+      "countryIso2": "PA",
+      "stateId": "PA-los_santos_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-villa_rosario",
+      "name": "Villa Rosario",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-villa_unida",
+      "name": "Villa Unida",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_oeste_province-vista_alegre",
+      "name": "Vista Alegre",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_oeste_province",
+      "iata": null
+    },
+    {
+      "id": "PA-cocle_province-vista_hermosa",
+      "name": "Vista Hermosa",
+      "countryIso2": "PA",
+      "stateId": "PA-cocle_province",
+      "iata": null
+    },
+    {
+      "id": "PA-panama_province-vista_hermosa",
+      "name": "Vista Hermosa",
+      "countryIso2": "PA",
+      "stateId": "PA-panama_province",
+      "iata": null
+    },
+    {
+      "id": "PA-chiriqui_province-volcan",
+      "name": "Volcán",
+      "countryIso2": "PA",
+      "stateId": "PA-chiriqui_province",
+      "iata": null
+    },
+    {
+      "id": "PA-embera_wounaan_comarca-yape",
+      "name": "Yape",
+      "countryIso2": "PA",
+      "stateId": "PA-embera_wounaan_comarca",
+      "iata": null
+    },
+    {
+      "id": "PA-darien_province-yaviza",
+      "name": "Yaviza",
+      "countryIso2": "PA",
+      "stateId": "PA-darien_province",
+      "iata": null
+    },
+    {
+      "id": "PA-veraguas_province-zapotillo",
+      "name": "Zapotillo",
+      "countryIso2": "PA",
+      "stateId": "PA-veraguas_province",
+      "iata": null
+    }
+  ]
+}

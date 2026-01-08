@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "IL",
+  "cities": [
+    {
+      "id": "IL-jerusalem_district-abu_ghaush",
+      "name": "Abū Ghaush",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-acre",
+      "name": "Acre",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-afula",
+      "name": "Afula",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-arad",
+      "name": "Arad",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-ashdod",
+      "name": "Ashdod",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-ashkelon",
+      "name": "Ashkelon",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-atlit",
+      "name": "Atlit",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-azor",
+      "name": "Azor",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-basmat_tab_un",
+      "name": "Basmat Ṭab‘ūn",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-bat_yam",
+      "name": "Bat Yam",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-beersheba",
+      "name": "Beersheba",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-beit_jann",
+      "name": "Beit Jann",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-bet_dagan",
+      "name": "Bet Dagan",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-bet_shemesh",
+      "name": "Bet Shemesh",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-bet_she_an",
+      "name": "Bet She’an",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-bet_yizhaq",
+      "name": "Bet Yiẕẖaq",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-bnei_ayish",
+      "name": "Bnei Ayish",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-bnei_brak",
+      "name": "Bnei Brak",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-buqei_a",
+      "name": "Buqei‘a",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-bu_eina",
+      "name": "Bu‘eina",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-bir_el_maksur",
+      "name": "Bīr el Maksūr",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-caesarea",
+      "name": "Caesarea",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-dabburiya",
+      "name": "Dabbūrīya",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-daliyat_al_karmel",
+      "name": "Daliyat al Karmel",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-deir_hanna",
+      "name": "Deir Ḥannā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-dimona",
+      "name": "Dimona",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-eilat",
+      "name": "Eilat",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-el_fureidis",
+      "name": "El Fureidīs",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-el_mazra_a",
+      "name": "El Mazra‘a",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-elyakhin",
+      "name": "Elyakhin",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-er_reina",
+      "name": "Er Reina",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-esh_sheikh_dannun",
+      "name": "Esh Sheikh Dannūn",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-even_yehuda",
+      "name": "Even Yehuda",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-et_taiyiba",
+      "name": "Eṭ Ṭaiyiba",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-gan_yavne",
+      "name": "Gan Yavne",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-ganei_tikva",
+      "name": "Ganei Tikva",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-gedera",
+      "name": "Gedera",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-giv_at_shmuel",
+      "name": "Giv'at Shmuel",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-givatayim",
+      "name": "Givatayim",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-hadera",
+      "name": "Hadera",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-haifa",
+      "name": "Haifa",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-har_adar",
+      "name": "Har Adar",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-herzliya",
+      "name": "Herzliya",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-herzliya_pituah",
+      "name": "Herzliya Pituah",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-hod_hasharon",
+      "name": "Hod HaSharon",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-holon",
+      "name": "H̱olon",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-ibtin",
+      "name": "Ibṭīn",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-iksal",
+      "name": "Iksāl",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-jaffa",
+      "name": "Jaffa",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-jaljulya",
+      "name": "Jaljūlya",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-jerusalem",
+      "name": "Jerusalem",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-judeida_makr",
+      "name": "Judeida Makr",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-jish",
+      "name": "Jīsh",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kafr_kamma",
+      "name": "Kafr Kammā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kafr_kanna",
+      "name": "Kafr Kannā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kafr_manda",
+      "name": "Kafr Mandā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kafr_misr",
+      "name": "Kafr Miṣr",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-kafr_qasim",
+      "name": "Kafr Qāsim",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-karmi_el",
+      "name": "Karmi’el",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kaukab_abu_el_hija",
+      "name": "Kaukab Abū el Hījā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-kefar_habad",
+      "name": "Kefar H̱abad",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kefar_rosh_haniqra",
+      "name": "Kefar Rosh HaNiqra",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-kefar_shemaryahu",
+      "name": "Kefar Shemaryahu",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kefar_tavor",
+      "name": "Kefar Tavor",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kefar_weradim",
+      "name": "Kefar Weradim",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-kefar_yona",
+      "name": "Kefar Yona",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-kfar_saba",
+      "name": "Kfar Saba",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kfar_yasif",
+      "name": "Kfar Yasif",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-kabul",
+      "name": "Kābūl",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-lapid",
+      "name": "Lapid",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-lehavim",
+      "name": "Lehavim",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-lod",
+      "name": "Lod",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-maalot_tarshiha",
+      "name": "maalot Tarshīhā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-maghar",
+      "name": "Maghār",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-mazkeret_batya",
+      "name": "Mazkeret Batya",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-metulla",
+      "name": "Metulla",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-mevasseret_ziyyon",
+      "name": "Mevasseret Ẕiyyon",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-midreshet_ben_gurion",
+      "name": "Midreshet Ben-Gurion",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-migdal_ha_emeq",
+      "name": "Migdal Ha‘Emeq",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-mitzpe_ramon",
+      "name": "Mitzpe Ramon",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-mi_ilya",
+      "name": "Mi‘ilyā",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-modiin_ilit",
+      "name": "Modiin Ilit",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-modi_in_makkabbim_re_ut",
+      "name": "Modi‘in Makkabbim Re‘ut",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-nahariyya",
+      "name": "Nahariyya",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-nazareth",
+      "name": "Nazareth",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-nahf",
+      "name": "Naḥf",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-nefat_akko",
+      "name": "Nefat ‘Akko",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-nehalim",
+      "name": "Neẖalim",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-nein",
+      "name": "Nein",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-nesher",
+      "name": "Nesher",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-ness_ziona",
+      "name": "Ness Ziona",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-netanya",
+      "name": "Netanya",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-netivot",
+      "name": "Netivot",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-nirit",
+      "name": "Nirit",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-nof_ayalon",
+      "name": "Nof Ayalon",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-nordiyya",
+      "name": "Nordiyya",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-ofaqim",
+      "name": "Ofaqim",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-or_yehuda",
+      "name": "Or Yehuda",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-pardesiyya",
+      "name": "Pardesiyya",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-pasuta",
+      "name": "Pasuta",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-petah_tiqwa",
+      "name": "Petaẖ Tiqwa",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-qalansuwa",
+      "name": "Qalansuwa",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-qiryat_ata",
+      "name": "Qiryat Ata",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-qiryat_bialik",
+      "name": "Qiryat Bialik",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-qiryat_gat",
+      "name": "Qiryat Gat",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-qiryat_mozqin",
+      "name": "Qiryat Moẕqin",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-qiryat_shemona",
+      "name": "Qiryat Shemona",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-qiryat_yam",
+      "name": "Qiryat Yam",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-ra_anana",
+      "name": "Ra'anana",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-rahat",
+      "name": "Rahat",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-ramat_gan",
+      "name": "Ramat Gan",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-ramat_hasharon",
+      "name": "Ramat HaSharon",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-ramat_yishay",
+      "name": "Ramat Yishay",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-ramla",
+      "name": "Ramla",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-rehovot",
+      "name": "Reẖovot",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-rekhasim",
+      "name": "Rekhasim",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-rishon_leziyyon",
+      "name": "Rishon LeẔiyyon",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-rosh_ha_ayin",
+      "name": "Rosh Ha‘Ayin",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-rosh_pinna",
+      "name": "Rosh Pinna",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-rumat_heib",
+      "name": "Rumat Heib",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-safed",
+      "name": "Safed",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-sakhnin",
+      "name": "Sakhnīn",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-sallama",
+      "name": "Sallama",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-savyon",
+      "name": "Savyon",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-sederot",
+      "name": "Sederot",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-shelomi",
+      "name": "Shelomi",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-shibli",
+      "name": "Shibli",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-shoham",
+      "name": "Shoham",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-sajur",
+      "name": "Sājūr",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-sulam",
+      "name": "Sūlam",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-tamra",
+      "name": "Tamra",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-tel_aviv",
+      "name": "Tel Aviv",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-tel_mond",
+      "name": "Tel Mond",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-tiberias",
+      "name": "Tiberias",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-timrat",
+      "name": "Timrat",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-tirah",
+      "name": "Tirah",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-tirat_karmel",
+      "name": "Tirat Karmel",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-haifa_district-umm_el_fahm",
+      "name": "Umm el Faḥm",
+      "countryIso2": "IL",
+      "stateId": "IL-haifa_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-west_jerusalem",
+      "name": "West Jerusalem",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-yavne_el",
+      "name": "Yavne’el",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-yavne",
+      "name": "Yavné",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-yehud",
+      "name": "Yehud",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-tel_aviv_district-yehud_monosson",
+      "name": "Yehud-Monosson",
+      "countryIso2": "IL",
+      "stateId": "IL-tel_aviv_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-yeroham",
+      "name": "Yeroẖam",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-hurfeish",
+      "name": "Ḥurfeish",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-jerusalem_district-zur_hadassa",
+      "name": "Ẕur Hadassa",
+      "countryIso2": "IL",
+      "stateId": "IL-jerusalem_district",
+      "iata": null
+    },
+    {
+      "id": "IL-central_district-zur_moshe",
+      "name": "Ẕur Moshe",
+      "countryIso2": "IL",
+      "stateId": "IL-central_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-eilabun",
+      "name": "‘Eilabun",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-southern_district-en_boqeq",
+      "name": "‘En Boqeq",
+      "countryIso2": "IL",
+      "stateId": "IL-southern_district",
+      "iata": null
+    },
+    {
+      "id": "IL-northern_district-uzeir",
+      "name": "‘Uzeir",
+      "countryIso2": "IL",
+      "stateId": "IL-northern_district",
+      "iata": null
+    }
+  ]
+}

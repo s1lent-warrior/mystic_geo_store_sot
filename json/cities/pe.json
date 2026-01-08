@@ -1,0 +1,3297 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "PE",
+  "cities": [
+    {
+      "id": "PE-apurimac-abancay",
+      "name": "Abancay",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-acari",
+      "name": "Acarí",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-acolla",
+      "name": "Acolla",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-aguas_verdes",
+      "name": "Aguas Verdes",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-ambo",
+      "name": "Ambo",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-andahuaylas",
+      "name": "Andahuaylas",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-anta",
+      "name": "Anta",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-arequipa",
+      "name": "Arequipa",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-ascope",
+      "name": "Ascope",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-asentamiento_humano_nicolas_de_pierola",
+      "name": "Asentamiento Humano Nicolas de Pierola",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-asuncion",
+      "name": "Asuncion",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ucayali-atalaya",
+      "name": "Atalaya",
+      "countryIso2": "PE",
+      "stateId": "PE-ucayali",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-atuncolla",
+      "name": "Atuncolla",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-ayabaca",
+      "name": "Ayabaca",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-ayacucho",
+      "name": "Ayacucho",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-ayaviri",
+      "name": "Ayaviri",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-ayna",
+      "name": "Ayna",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-azangaro",
+      "name": "Azángaro",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-bagua_grande",
+      "name": "Bagua Grande",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-bambamarca",
+      "name": "Bambamarca",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-barranca",
+      "name": "Barranca",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-bellavista",
+      "name": "Bellavista",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-bellavista",
+      "name": "Bellavista",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-bernal",
+      "name": "Bernal",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-buenos_aires",
+      "name": "Buenos Aires",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-cahuanuyo",
+      "name": "Cahuanuyo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-cajabamba",
+      "name": "Cajabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-cajamarca",
+      "name": "Cajamarca",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-cajaruro",
+      "name": "Cajaruro",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-calana",
+      "name": "Calana",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-calca",
+      "name": "Calca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-caleta_de_carquin",
+      "name": "Caleta de Carquín",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-callanca",
+      "name": "Callanca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-callao-callao",
+      "name": "Callao",
+      "countryIso2": "PE",
+      "stateId": "PE-callao",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-camana",
+      "name": "Camaná",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ucayali-campoverde",
+      "name": "Campoverde",
+      "countryIso2": "PE",
+      "stateId": "PE-ucayali",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-candarave",
+      "name": "Candarave",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-carhuamayo",
+      "name": "Carhuamayo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-carhuaz",
+      "name": "Carhuaz",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-carlos_fermin_fitzcarrald",
+      "name": "Carlos Fermin Fitzcarrald",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-caras",
+      "name": "Carás",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-cascas",
+      "name": "Cascas",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-catacaos",
+      "name": "Catacaos",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-ccaquiracunca",
+      "name": "Ccaquiracunca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-ccolo",
+      "name": "Ccolo",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-ccuntuma",
+      "name": "Ccuntuma",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-celendin",
+      "name": "Celendín",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-cerro_de_pasco",
+      "name": "Cerro de Pasco",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-chachapoyas",
+      "name": "Chachapoyas",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-chancay",
+      "name": "Chancay",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-chanchamayo",
+      "name": "Chanchamayo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-chaupimarca",
+      "name": "Chaupimarca",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-chazuta",
+      "name": "Chazuta",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-checacupe",
+      "name": "Checacupe",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-checca",
+      "name": "Checca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-chepen",
+      "name": "Chepen",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-chepen",
+      "name": "Chepén",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-chicama",
+      "name": "Chicama",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-chiclayo",
+      "name": "Chiclayo",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-chignayhua",
+      "name": "Chignayhua",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-chilca",
+      "name": "Chilca",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-chimbote",
+      "name": "Chimbote",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-chincha_alta",
+      "name": "Chincha Alta",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-chinchero",
+      "name": "Chinchero",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-chipispaya",
+      "name": "Chipispaya",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-chivay",
+      "name": "Chivay",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-chocope",
+      "name": "Chocope",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-chongoyape",
+      "name": "Chongoyape",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-chosica",
+      "name": "Chosica",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-chota",
+      "name": "Chota",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-chulucanas",
+      "name": "Chulucanas",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-chupaca",
+      "name": "Chupaca",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-chuquitira",
+      "name": "Chuquitira",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-cocachacra",
+      "name": "Cocachacra",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-coishco",
+      "name": "Coishco",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-combapata",
+      "name": "Combapata",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-concepcion",
+      "name": "Concepción",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-conchopata",
+      "name": "Conchopata",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-condorcanqui",
+      "name": "Condorcanqui",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-coracora",
+      "name": "Coracora",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-cotahuasi",
+      "name": "Cotahuasi",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-cullcuyre",
+      "name": "Cullcuyre",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-cusco",
+      "name": "Cusco",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-desaguadero",
+      "name": "Desaguadero",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-el_alto",
+      "name": "El Alto",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-el_collao",
+      "name": "El Collao",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-el_dorado",
+      "name": "El Dorado",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-eten",
+      "name": "Eten",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-ferrenafe",
+      "name": "Ferreñafe",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-gran_chimu",
+      "name": "Gran Chimu",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-guadalupe",
+      "name": "Guadalupe",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-hacienda_huancane",
+      "name": "Hacienda Huancane",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-huacaybamba",
+      "name": "Huacaybamba",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-huacho",
+      "name": "Huacho",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-hualmay",
+      "name": "Hualmay",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-huamachuco",
+      "name": "Huamachuco",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-huancabamba",
+      "name": "Huancabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-huancavelica",
+      "name": "Huancavelica",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-huancayo",
+      "name": "Huancayo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-huanta",
+      "name": "Huanta",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-huaral",
+      "name": "Huaral",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-huarancante",
+      "name": "Huarancante",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-huaraz",
+      "name": "Huaraz",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-huarichancara",
+      "name": "Huarichancara",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-huarmey",
+      "name": "Huarmey",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-huasahuasi",
+      "name": "Huasahuasi",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-huaura",
+      "name": "Huaura",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-huayna_alcalde",
+      "name": "Huayna Alcalde",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-huaytara",
+      "name": "Huaytara",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-huayucachi",
+      "name": "Huayucachi",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-huicungo",
+      "name": "Huicungo",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-huanuco",
+      "name": "Huánuco",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-iberia",
+      "name": "Iberia",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-ica",
+      "name": "Ica",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-ilabaya",
+      "name": "Ilabaya",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-ilave",
+      "name": "Ilave",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-ilo",
+      "name": "Ilo",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-imperial",
+      "name": "Imperial",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-independencia",
+      "name": "Independencia",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-jatun_orcochiri",
+      "name": "Jatun Orcochiri",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-jauja",
+      "name": "Jauja",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-jayanca",
+      "name": "Jayanca",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-jayobamba",
+      "name": "Jayobamba",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-jayune",
+      "name": "Jayune",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-jaen",
+      "name": "Jaén",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-jepelacio",
+      "name": "Jepelacio",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-jorge_basadre",
+      "name": "Jorge Basadre",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-juanjui",
+      "name": "Juanjuí",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-julcan",
+      "name": "Julcan",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-juli",
+      "name": "Juli",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-juliaca",
+      "name": "Juliaca",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-junin",
+      "name": "Junín",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-la_breita",
+      "name": "La Breita",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-la_huaca",
+      "name": "La Huaca",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-la_oroya",
+      "name": "La Oroya",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-la_peca",
+      "name": "La Peca",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-la_rinconada",
+      "name": "La Rinconada",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-la_union",
+      "name": "La Unión",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-la_union",
+      "name": "La Unión",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-lamas",
+      "name": "Lamas",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-lambayeque",
+      "name": "Lambayeque",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-lampa",
+      "name": "Lampa",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-langui",
+      "name": "Langui",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-laredo",
+      "name": "Laredo",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-las_lomas",
+      "name": "Las Lomas",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-lauricocha",
+      "name": "Lauricocha",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-layo",
+      "name": "Layo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-lima",
+      "name": "Lima",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-lima_pampa",
+      "name": "Lima Pampa",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-llata",
+      "name": "Llata",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-llongasora",
+      "name": "Llongasora",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-lluta",
+      "name": "Lluta",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-los_aquijes",
+      "name": "Los Aquijes",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-macusani",
+      "name": "Macusani",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-mala",
+      "name": "Mala",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-marangani",
+      "name": "Maranganí",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-maras",
+      "name": "Maras",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-marcavelica",
+      "name": "Marcavelica",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-matucana",
+      "name": "Matucana",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-mazamari",
+      "name": "Mazamari",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-minas_de_marcona",
+      "name": "Minas de Marcona",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-moche",
+      "name": "Moche",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-mochumi",
+      "name": "Mochumí",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-mollendo",
+      "name": "Mollendo",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-monsefu",
+      "name": "Monsefú",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-moquegua",
+      "name": "Moquegua",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-morococha",
+      "name": "Morococha",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-morropon",
+      "name": "Morropon",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-morropon",
+      "name": "Morropón",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-mosoc_cancha",
+      "name": "Mosoc Cancha",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-mosoc_llacta",
+      "name": "Mosoc Llacta",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-motupe",
+      "name": "Motupe",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-moyobamba",
+      "name": "Moyobamba",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-mancora",
+      "name": "Máncora",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-morrope",
+      "name": "Mórrope",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-nazca",
+      "name": "Nazca",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-nuevo_imperial",
+      "name": "Nuevo Imperial",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-ollantaytambo",
+      "name": "Ollantaytambo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-olmos",
+      "name": "Olmos",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-orcopampa",
+      "name": "Orcopampa",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-orcotuna",
+      "name": "Orcotuna",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-oropesa",
+      "name": "Oropesa",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-otuzco",
+      "name": "Otuzco",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-oxapampa",
+      "name": "Oxapampa",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-oyon",
+      "name": "Oyon",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-oyotun",
+      "name": "Oyotún",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-oyon",
+      "name": "Oyón",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-pacanga",
+      "name": "Pacanga",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-pacasmayo",
+      "name": "Pacasmayo",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-pacocha",
+      "name": "Pacocha",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-ucayali-padre_abad",
+      "name": "Padre Abad",
+      "countryIso2": "PE",
+      "stateId": "PE-ucayali",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-paijan",
+      "name": "Paiján",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-paita",
+      "name": "Paita",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-palpa",
+      "name": "Palpa",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-pampamarca",
+      "name": "Pampamarca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-pampas",
+      "name": "Pampas",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-pangoa",
+      "name": "Pangoa",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-papayal",
+      "name": "Papayal",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-paracas",
+      "name": "Paracas",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-paramonga",
+      "name": "Paramonga",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-pativilca",
+      "name": "Pativilca",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-paucar_del_sara_sara",
+      "name": "Paucar Del Sara Sara",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-paucartambo",
+      "name": "Paucartambo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-paucartambo",
+      "name": "Paucartambo",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-perene",
+      "name": "Perené",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-picota",
+      "name": "Picota",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-picsi",
+      "name": "Picsi",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-pilcomay",
+      "name": "Pilcomay",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-pimentel",
+      "name": "Pimentel",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-pisac",
+      "name": "Pisac",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-pisco",
+      "name": "Pisco",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-piura",
+      "name": "Piura",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-pomabamba",
+      "name": "Pomabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-provincia_de_abancay",
+      "name": "Provincia de Abancay",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-provincia_de_acobamba",
+      "name": "Provincia de Acobamba",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_acomayo",
+      "name": "Provincia de Acomayo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_aija",
+      "name": "Provincia de Aija",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_ambo",
+      "name": "Provincia de Ambo",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-provincia_de_andahuaylas",
+      "name": "Provincia de Andahuaylas",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-provincia_de_angaraes",
+      "name": "Provincia de Angaraes",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_anta",
+      "name": "Provincia de Anta",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-provincia_de_antabamba",
+      "name": "Provincia de Antabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_antonio_raymondi",
+      "name": "Provincia de Antonio Raymondi",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_arequipa",
+      "name": "Provincia de Arequipa",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-provincia_de_ayabaca",
+      "name": "Provincia de Ayabaca",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-provincia_de_aymaraes",
+      "name": "Provincia de Aymaraes",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_azangaro",
+      "name": "Provincia de Azángaro",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-provincia_de_bagua",
+      "name": "Provincia de Bagua",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_bolognesi",
+      "name": "Provincia de Bolognesi",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-provincia_de_bolivar",
+      "name": "Provincia de Bolívar",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-provincia_de_bongara",
+      "name": "Provincia de Bongará",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_cajabamba",
+      "name": "Provincia de Cajabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_cajamarca",
+      "name": "Provincia de Cajamarca",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-provincia_de_cajatambo",
+      "name": "Provincia de Cajatambo",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_calca",
+      "name": "Provincia de Calca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_camana",
+      "name": "Provincia de Camaná",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_canas",
+      "name": "Provincia de Canas",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_canchis",
+      "name": "Provincia de Canchis",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_cangallo",
+      "name": "Provincia de Cangallo",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-provincia_de_canta",
+      "name": "Provincia de Canta",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_carabaya",
+      "name": "Provincia de Carabaya",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_caraveli",
+      "name": "Provincia de Caravelí",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_carhuaz",
+      "name": "Provincia de Carhuaz",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_casma",
+      "name": "Provincia de Casma",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_castilla",
+      "name": "Provincia de Castilla",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-provincia_de_castrovirreyna",
+      "name": "Provincia de Castrovirreyna",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_caylloma",
+      "name": "Provincia de Caylloma",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-provincia_de_canete",
+      "name": "Provincia de Cañete",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_celendin",
+      "name": "Provincia de Celendín",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-provincia_de_chachapoyas",
+      "name": "Provincia de Chachapoyas",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-provincia_de_chiclayo",
+      "name": "Provincia de Chiclayo",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-provincia_de_chincha",
+      "name": "Provincia de Chincha",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_chota",
+      "name": "Provincia de Chota",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_chucuito",
+      "name": "Provincia de Chucuito",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_chumbivilcas",
+      "name": "Provincia de Chumbivilcas",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_chupaca",
+      "name": "Provincia de Chupaca",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-provincia_de_churcampa",
+      "name": "Provincia de Churcampa",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_concepcion",
+      "name": "Provincia de Concepción",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_condesuyos",
+      "name": "Provincia de Condesuyos",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-provincia_de_contralmirante_villar",
+      "name": "Provincia de Contralmirante Villar",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_contumaza",
+      "name": "Provincia de Contumazá",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-ucayali-provincia_de_coronel_portillo",
+      "name": "Provincia de Coronel Portillo",
+      "countryIso2": "PE",
+      "stateId": "PE-ucayali",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_corongo",
+      "name": "Provincia de Corongo",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-provincia_de_cotabambas",
+      "name": "Provincia de Cotabambas",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_cusco",
+      "name": "Provincia de Cusco",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_cutervo",
+      "name": "Provincia de Cutervo",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-provincia_de_daniel_carrion",
+      "name": "Provincia de Daniel Carrión",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_dos_de_mayo",
+      "name": "Provincia de Dos de Mayo",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_espinar",
+      "name": "Provincia de Espinar",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-provincia_de_ferrenafe",
+      "name": "Provincia de Ferreñafe",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-provincia_de_general_sanchez_cerro",
+      "name": "Provincia de General Sánchez Cerro",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-provincia_de_grau",
+      "name": "Provincia de Grau",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_hualgayoc",
+      "name": "Provincia de Hualgayoc",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-provincia_de_huallaga",
+      "name": "Provincia de Huallaga",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_huamalies",
+      "name": "Provincia de Huamalíes",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_huamanga",
+      "name": "Provincia de Huamanga",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_huanca_sancos",
+      "name": "Provincia de Huanca Sancos",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-provincia_de_huancabamba",
+      "name": "Provincia de Huancabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_huancane",
+      "name": "Provincia de Huancané",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-provincia_de_huancavelica",
+      "name": "Provincia de Huancavelica",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_huancayo",
+      "name": "Provincia de Huancayo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_huanta",
+      "name": "Provincia de Huanta",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-provincia_de_huaral",
+      "name": "Provincia de Huaral",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_huaraz",
+      "name": "Provincia de Huaraz",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_huari",
+      "name": "Provincia de Huari",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_huarmey",
+      "name": "Provincia de Huarmey",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-provincia_de_huarochiri",
+      "name": "Provincia de Huarochirí",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_huaylas",
+      "name": "Provincia de Huaylas",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_huanuco",
+      "name": "Provincia de Huánuco",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-provincia_de_ica",
+      "name": "Provincia de Ica",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-provincia_de_ilo",
+      "name": "Provincia de Ilo",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_islay",
+      "name": "Provincia de Islay",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_jauja",
+      "name": "Provincia de Jauja",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_jaen",
+      "name": "Provincia de Jaén",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_junin",
+      "name": "Provincia de Junín",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_la_convencion",
+      "name": "Provincia de La Convención",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_la_mar",
+      "name": "Provincia de La Mar",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-provincia_de_la_union",
+      "name": "Provincia de La Unión",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-provincia_de_lamas",
+      "name": "Provincia de Lamas",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-provincia_de_lambayeque",
+      "name": "Provincia de Lambayeque",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_lampa",
+      "name": "Provincia de Lampa",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_leoncio_prado",
+      "name": "Provincia de Leoncio Prado",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_lucanas",
+      "name": "Provincia de Lucanas",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-provincia_de_luya",
+      "name": "Provincia de Luya",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-provincia_de_manu",
+      "name": "Provincia de Manú",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_maranon",
+      "name": "Provincia de Marañón",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-provincia_de_mariscal_caceres",
+      "name": "Provincia de Mariscal Cáceres",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_mariscal_luzuriaga",
+      "name": "Provincia de Mariscal Luzuriaga",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-provincia_de_mariscal_nieto",
+      "name": "Provincia de Mariscal Nieto",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_melgar",
+      "name": "Provincia de Melgar",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-provincia_de_moyobamba",
+      "name": "Provincia de Moyobamba",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-provincia_de_nazca",
+      "name": "Provincia de Nazca",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-provincia_de_otuzco",
+      "name": "Provincia de Otuzco",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-provincia_de_oxapampa",
+      "name": "Provincia de Oxapampa",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-provincia_de_pacasmayo",
+      "name": "Provincia de Pacasmayo",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-provincia_de_pachitea",
+      "name": "Provincia de Pachitea",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-provincia_de_paita",
+      "name": "Provincia de Paita",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_pallasca",
+      "name": "Provincia de Pallasca",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-provincia_de_palpa",
+      "name": "Provincia de Palpa",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_parinacochas",
+      "name": "Provincia de Parinacochas",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_paruro",
+      "name": "Provincia de Paruro",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-provincia_de_pasco",
+      "name": "Provincia de Pasco",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-provincia_de_pataz",
+      "name": "Provincia de Pataz",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_paucartambo",
+      "name": "Provincia de Paucartambo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-provincia_de_pisco",
+      "name": "Provincia de Pisco",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-provincia_de_piura",
+      "name": "Provincia de Piura",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_pomabamba",
+      "name": "Provincia de Pomabamba",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_puno",
+      "name": "Provincia de Puno",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_quispicanchis",
+      "name": "Provincia de Quispicanchis",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_recuay",
+      "name": "Provincia de Recuay",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-provincia_de_rioja",
+      "name": "Provincia de Rioja",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-provincia_de_rodriguez_de_mendoza",
+      "name": "Provincia de Rodríguez de Mendoza",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_san_ignacio",
+      "name": "Provincia de San Ignacio",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-provincia_de_san_martin",
+      "name": "Provincia de San Martín",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_san_miguel",
+      "name": "Provincia de San Miguel",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-provincia_de_sandia",
+      "name": "Provincia de Sandia",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_santa",
+      "name": "Provincia de Santa",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-provincia_de_santa_cruz",
+      "name": "Provincia de Santa Cruz",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-provincia_de_santiago_de_chuco",
+      "name": "Provincia de Santiago de Chuco",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_satipo",
+      "name": "Provincia de Satipo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_sihuas",
+      "name": "Provincia de Sihuas",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_sucre",
+      "name": "Provincia de Sucre",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-provincia_de_sullana",
+      "name": "Provincia de Sullana",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-provincia_de_tacna",
+      "name": "Provincia de Tacna",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-provincia_de_tahuamanu",
+      "name": "Provincia de Tahuamanú",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-provincia_de_talara",
+      "name": "Provincia de Talara",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-provincia_de_tambopata",
+      "name": "Provincia de Tambopata",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-provincia_de_tarata",
+      "name": "Provincia de Tarata",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_tarma",
+      "name": "Provincia de Tarma",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-huancavelica-provincia_de_tayacaja",
+      "name": "Provincia de Tayacaja",
+      "countryIso2": "PE",
+      "stateId": "PE-huancavelica",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-provincia_de_trujillo",
+      "name": "Provincia de Trujillo",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-provincia_de_tumbes",
+      "name": "Provincia de Tumbes",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-provincia_de_urubamba",
+      "name": "Provincia de Urubamba",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_vilcas_huaman",
+      "name": "Provincia de Vilcas Huamán",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-provincia_de_victor_fajardo",
+      "name": "Provincia de Víctor Fajardo",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-provincia_de_yauli",
+      "name": "Provincia de Yauli",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-provincia_de_yauyos",
+      "name": "Provincia de Yauyos",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-provincia_de_yungay",
+      "name": "Provincia de Yungay",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-provincia_de_zarumilla",
+      "name": "Provincia de Zarumilla",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-ucayali-pucallpa",
+      "name": "Pucallpa",
+      "countryIso2": "PE",
+      "stateId": "PE-ucayali",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-pucara",
+      "name": "Pucara",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-pueblo_nuevo",
+      "name": "Pueblo Nuevo",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-puerto_inca",
+      "name": "Puerto Inca",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-puerto_maldonado",
+      "name": "Puerto Maldonado",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-puerto_santa",
+      "name": "Puerto Santa",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-puerto_supe",
+      "name": "Puerto Supe",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-pujocucho",
+      "name": "Pujocucho",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-puno",
+      "name": "Puno",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-punta_de_bombon",
+      "name": "Punta de Bombón",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-puquio",
+      "name": "Puquio",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-ucayali-purus",
+      "name": "Purus",
+      "countryIso2": "PE",
+      "stateId": "PE-ucayali",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-qquea",
+      "name": "Qquea",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-querecotillo",
+      "name": "Querecotillo",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-queromarca",
+      "name": "Queromarca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-quilahuani",
+      "name": "Quilahuani",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-quilmana",
+      "name": "Quilmaná",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-quiruvilca",
+      "name": "Quiruvilca",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-reque",
+      "name": "Reque",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-ricardo_palma",
+      "name": "Ricardo Palma",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-rioja",
+      "name": "Rioja",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-rio_grande",
+      "name": "Río Grande",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-salaverry",
+      "name": "Salaverry",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-salinera_colan",
+      "name": "Salinera Colán",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-salitral",
+      "name": "Salitral",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-salvacion",
+      "name": "Salvación",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-san_agustin",
+      "name": "San Agustin",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-san_antonio_de_putina",
+      "name": "San Antonio De Putina",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-san_bartolo",
+      "name": "San Bartolo",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-san_clemente",
+      "name": "San Clemente",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-cajamarca-san_ignacio",
+      "name": "San Ignacio",
+      "countryIso2": "PE",
+      "stateId": "PE-cajamarca",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-san_isidro",
+      "name": "San Isidro",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-san_jeronimo",
+      "name": "San Jerónimo",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-san_jeronimo",
+      "name": "San Jerónimo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-san_jose",
+      "name": "San José",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-san_juan_bautista",
+      "name": "San Juan Bautista",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-san_luis",
+      "name": "San Luis",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-san_miguel_de_cauri",
+      "name": "San Miguel de Cauri",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-san_pablo",
+      "name": "San Pablo",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-san_pedro_de_cajas",
+      "name": "San Pedro de Cajas",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-san_pedro_de_lloc",
+      "name": "San Pedro de Lloc",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-san_ramon",
+      "name": "San Ramón",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-san_roman",
+      "name": "San Roman",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-san_vicente_de_canete",
+      "name": "San Vicente de Cañete",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-sanchez_carrion",
+      "name": "Sanchez Carrion",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-santa_maria",
+      "name": "Santa María",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-santiago",
+      "name": "Santiago",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-santiago_de_cao",
+      "name": "Santiago de Cao",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-santiago_de_chuco",
+      "name": "Santiago de Chuco",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-santiago_de_surco",
+      "name": "Santiago de Surco",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-santo_tomas",
+      "name": "Santo Tomas",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-saposoa",
+      "name": "Saposoa",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-satipo",
+      "name": "Satipo",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-sayan",
+      "name": "Sayán",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-sana",
+      "name": "Saña",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-sechura",
+      "name": "Sechura",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-sicaya",
+      "name": "Sicaya",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-sicuani",
+      "name": "Sicuani",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-sisa",
+      "name": "Sisa",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-soritor",
+      "name": "Soritor",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-subtanjalla",
+      "name": "Subtanjalla",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-sullana",
+      "name": "Sullana",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-supe",
+      "name": "Supe",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-tabalosos",
+      "name": "Tabalosos",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-tacna",
+      "name": "Tacna",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-talara",
+      "name": "Talara",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-apurimac-talavera",
+      "name": "Talavera",
+      "countryIso2": "PE",
+      "stateId": "PE-apurimac",
+      "iata": null
+    },
+    {
+      "id": "PE-ayacucho-tambo",
+      "name": "Tambo",
+      "countryIso2": "PE",
+      "stateId": "PE-ayacucho",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-tambo_grande",
+      "name": "Tambo Grande",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-madre_de_dios-tambopata",
+      "name": "Tambopata",
+      "countryIso2": "PE",
+      "stateId": "PE-madre_de_dios",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-taquile",
+      "name": "Taquile",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-tarapoto",
+      "name": "Tarapoto",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-tarata",
+      "name": "Tarata",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-junin-tarma",
+      "name": "Tarma",
+      "countryIso2": "PE",
+      "stateId": "PE-junin",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-tingo_maria",
+      "name": "Tingo María",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-tinta",
+      "name": "Tinta",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-tinyahuarco",
+      "name": "Tinyahuarco",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-tocache",
+      "name": "Tocache",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-moquegua-torata",
+      "name": "Torata",
+      "countryIso2": "PE",
+      "stateId": "PE-moquegua",
+      "iata": null
+    },
+    {
+      "id": "PE-tacna-totoral",
+      "name": "Totoral",
+      "countryIso2": "PE",
+      "stateId": "PE-tacna",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-trujillo",
+      "name": "Trujillo",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-tumbes",
+      "name": "Tumbes",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-tungasuca",
+      "name": "Tungasuca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-lambayeque-tucume",
+      "name": "Túcume",
+      "countryIso2": "PE",
+      "stateId": "PE-lambayeque",
+      "iata": null
+    },
+    {
+      "id": "PE-san_martin-uchiza",
+      "name": "Uchiza",
+      "countryIso2": "PE",
+      "stateId": "PE-san_martin",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-urb_santo_domingo",
+      "name": "Urb. Santo Domingo",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-urcos",
+      "name": "Urcos",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-urubamba",
+      "name": "Urubamba",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-amazonas-utcubamba",
+      "name": "Utcubamba",
+      "countryIso2": "PE",
+      "stateId": "PE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "PE-piura-vice",
+      "name": "Vice",
+      "countryIso2": "PE",
+      "stateId": "PE-piura",
+      "iata": null
+    },
+    {
+      "id": "PE-pasco-villa_rica",
+      "name": "Villa Rica",
+      "countryIso2": "PE",
+      "stateId": "PE-pasco",
+      "iata": null
+    },
+    {
+      "id": "PE-ica-villa_tupac_amaru",
+      "name": "Villa Tupac Amaru",
+      "countryIso2": "PE",
+      "stateId": "PE-ica",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-viru",
+      "name": "Viru",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-la_libertad-viru",
+      "name": "Virú",
+      "countryIso2": "PE",
+      "stateId": "PE-la_libertad",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-vizcachane",
+      "name": "Vizcachane",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-lima-vegueta",
+      "name": "Végueta",
+      "countryIso2": "PE",
+      "stateId": "PE-lima",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-yanacancha",
+      "name": "Yanacancha",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-cusco-yanaoca",
+      "name": "Yanaoca",
+      "countryIso2": "PE",
+      "stateId": "PE-cusco",
+      "iata": null
+    },
+    {
+      "id": "PE-huanuco-yarowilca",
+      "name": "Yarowilca",
+      "countryIso2": "PE",
+      "stateId": "PE-huanuco",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-yauya",
+      "name": "Yauya",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-ancash-yungay",
+      "name": "Yungay",
+      "countryIso2": "PE",
+      "stateId": "PE-ancash",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-yunguyo",
+      "name": "Yunguyo",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    },
+    {
+      "id": "PE-arequipa-yura",
+      "name": "Yura",
+      "countryIso2": "PE",
+      "stateId": "PE-arequipa",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-zarumilla",
+      "name": "Zarumilla",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-tumbes-zorritos",
+      "name": "Zorritos",
+      "countryIso2": "PE",
+      "stateId": "PE-tumbes",
+      "iata": null
+    },
+    {
+      "id": "PE-puno-nunoa",
+      "name": "Ñuñoa",
+      "countryIso2": "PE",
+      "stateId": "PE-puno",
+      "iata": null
+    }
+  ]
+}

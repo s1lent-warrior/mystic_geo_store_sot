@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ST",
+  "cities": [
+    {
+      "id": "ST-sao_tome_province-cantagalo_district",
+      "name": "Cantagalo District",
+      "countryIso2": "ST",
+      "stateId": "ST-sao_tome_province",
+      "iata": null
+    },
+    {
+      "id": "ST-sao_tome_province-caue_district",
+      "name": "Caué District",
+      "countryIso2": "ST",
+      "stateId": "ST-sao_tome_province",
+      "iata": null
+    },
+    {
+      "id": "ST-principe_province-santo_antonio",
+      "name": "Santo António",
+      "countryIso2": "ST",
+      "stateId": "ST-principe_province",
+      "iata": null
+    },
+    {
+      "id": "ST-sao_tome_province-sao_tome",
+      "name": "São Tomé",
+      "countryIso2": "ST",
+      "stateId": "ST-sao_tome_province",
+      "iata": null
+    },
+    {
+      "id": "ST-sao_tome_province-trindade",
+      "name": "Trindade",
+      "countryIso2": "ST",
+      "stateId": "ST-sao_tome_province",
+      "iata": null
+    }
+  ]
+}

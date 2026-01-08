@@ -1,0 +1,980 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CM",
+  "cities": [
+    {
+      "id": "CM-east-abong_mbang",
+      "name": "Abong Mbang",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-south-akom_ii",
+      "name": "Akom II",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-akono",
+      "name": "Akono",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-akonolinga",
+      "name": "Akonolinga",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-south-ambam",
+      "name": "Ambam",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-babanki",
+      "name": "Babanki",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bafang",
+      "name": "Bafang",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-bafia",
+      "name": "Bafia",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bafoussam",
+      "name": "Bafoussam",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-bali",
+      "name": "Bali",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-bamenda",
+      "name": "Bamenda",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bamendjou",
+      "name": "Bamendjou",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-bamusso",
+      "name": "Bamusso",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bana",
+      "name": "Bana",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bandjoun",
+      "name": "Bandjoun",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bangangte",
+      "name": "Bangangté",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-bankim",
+      "name": "Bankim",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bansoa",
+      "name": "Bansoa",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-banyo",
+      "name": "Banyo",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-batibo",
+      "name": "Batibo",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-east-batouri",
+      "name": "Batouri",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-west-bazou",
+      "name": "Bazou",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-bekondo",
+      "name": "Bekondo",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-belo",
+      "name": "Belo",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-east-bertoua",
+      "name": "Bertoua",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-bogo",
+      "name": "Bogo",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-bonaberi",
+      "name": "Bonabéri",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-boyo",
+      "name": "Boyo",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-buea",
+      "name": "Buea",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-east-belabo",
+      "name": "Bélabo",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-belel",
+      "name": "Bélel",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-east-betare_oya",
+      "name": "Bétaré Oya",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-diang",
+      "name": "Diang",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-dibombari",
+      "name": "Dibombari",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-east-dimako",
+      "name": "Dimako",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-dizangue",
+      "name": "Dizangué",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-djohong",
+      "name": "Djohong",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-douala",
+      "name": "Douala",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-east-doume",
+      "name": "Doumé",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-west-dschang",
+      "name": "Dschang",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-edea",
+      "name": "Edéa",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-esse",
+      "name": "Essé",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-eseka",
+      "name": "Eséka",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-fako_division",
+      "name": "Fako Division",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-north-faro_department",
+      "name": "Faro Department",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-fontem",
+      "name": "Fontem",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-west-foumban",
+      "name": "Foumban",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-west-foumbot",
+      "name": "Foumbot",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-fundong",
+      "name": "Fundong",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-north-garoua",
+      "name": "Garoua",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-east-garoua_boulai",
+      "name": "Garoua Boulaï",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-north-guider",
+      "name": "Guider",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-west-hauts_plateaux",
+      "name": "Hauts-Plateaux",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-jakiri",
+      "name": "Jakiri",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-kaele",
+      "name": "Kaélé",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-kontcha",
+      "name": "Kontcha",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-west-koung_khi",
+      "name": "Koung-Khi",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-kousseri",
+      "name": "Kousséri",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-koza",
+      "name": "Koza",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-south-kribi",
+      "name": "Kribi",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-kumba",
+      "name": "Kumba",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-kumbo",
+      "name": "Kumbo",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-north-lagdo",
+      "name": "Lagdo",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-lebialem",
+      "name": "Lebialem",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-limbe",
+      "name": "Limbe",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-south-lolodorf",
+      "name": "Lolodorf",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-loum",
+      "name": "Loum",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-makary",
+      "name": "Makary",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-mamfe",
+      "name": "Mamfe",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-manjo",
+      "name": "Manjo",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-maroua",
+      "name": "Maroua",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-mayo_banyo",
+      "name": "Mayo-Banyo",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-north-mayo_louti",
+      "name": "Mayo-Louti",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-north-mayo_rey",
+      "name": "Mayo-Rey",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-mayo_sava",
+      "name": "Mayo-Sava",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-mayo_tsanaga",
+      "name": "Mayo-Tsanaga",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-mbalmayo",
+      "name": "Mbalmayo",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-mbam_et_inoubou",
+      "name": "Mbam-Et-Inoubou",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-mbandjok",
+      "name": "Mbandjok",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-east-mbang",
+      "name": "Mbang",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-mbanga",
+      "name": "Mbanga",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-mbankomo",
+      "name": "Mbankomo",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-mbengwi",
+      "name": "Mbengwi",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-west-mbouda",
+      "name": "Mbouda",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-mefou_et_akono",
+      "name": "Mefou-et-Akono",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-melong",
+      "name": "Melong",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-meiganga",
+      "name": "Meïganga",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-mfoundi",
+      "name": "Mfoundi",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-mindif",
+      "name": "Mindif",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-minta",
+      "name": "Minta",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-mme_bafumen",
+      "name": "Mme-Bafumen",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-mokolo",
+      "name": "Mokolo",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-mora",
+      "name": "Mora",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-mouanko",
+      "name": "Mouanko",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-mundemba",
+      "name": "Mundemba",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-mutengene",
+      "name": "Mutengene",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-muyuka",
+      "name": "Muyuka",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-south-mvangue",
+      "name": "Mvangué",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-south-mvila",
+      "name": "Mvila",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-nanga_eboko",
+      "name": "Nanga Eboko",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-east-ndelele",
+      "name": "Ndelele",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-ndikinimeki",
+      "name": "Ndikiniméki",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-ndom",
+      "name": "Ndom",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-ngambe",
+      "name": "Ngambé",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-ngaoundere",
+      "name": "Ngaoundéré",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-ngomedzap",
+      "name": "Ngomedzap",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-ngoro",
+      "name": "Ngoro",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-west-ngou",
+      "name": "Ngou",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-nguti",
+      "name": "Nguti",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-njinikom",
+      "name": "Njinikom",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-nkongsamba",
+      "name": "Nkongsamba",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-nkoteng",
+      "name": "Nkoteng",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-west-noun",
+      "name": "Noun",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-ntui",
+      "name": "Ntui",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-obala",
+      "name": "Obala",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-okoa",
+      "name": "Okoa",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-okola",
+      "name": "Okola",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-ombesa",
+      "name": "Ombésa",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-penja",
+      "name": "Penja",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-north-pitoa",
+      "name": "Pitoa",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-north-poli",
+      "name": "Poli",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-north-rey_bouba",
+      "name": "Rey Bouba",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-saa",
+      "name": "Saa",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-south-sangmelima",
+      "name": "Sangmélima",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-somie",
+      "name": "Somié",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-north-tchollire",
+      "name": "Tcholliré",
+      "countryIso2": "CM",
+      "stateId": "CM-north",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-tibati",
+      "name": "Tibati",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-tignere",
+      "name": "Tignère",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-southwest-tiko",
+      "name": "Tiko",
+      "countryIso2": "CM",
+      "stateId": "CM-southwest",
+      "iata": null
+    },
+    {
+      "id": "CM-west-tonga",
+      "name": "Tonga",
+      "countryIso2": "CM",
+      "stateId": "CM-west",
+      "iata": null
+    },
+    {
+      "id": "CM-adamawa-vina",
+      "name": "Vina",
+      "countryIso2": "CM",
+      "stateId": "CM-adamawa",
+      "iata": null
+    },
+    {
+      "id": "CM-northwest-wum",
+      "name": "Wum",
+      "countryIso2": "CM",
+      "stateId": "CM-northwest",
+      "iata": null
+    },
+    {
+      "id": "CM-littoral-yabassi",
+      "name": "Yabassi",
+      "countryIso2": "CM",
+      "stateId": "CM-littoral",
+      "iata": null
+    },
+    {
+      "id": "CM-far_north-yagoua",
+      "name": "Yagoua",
+      "countryIso2": "CM",
+      "stateId": "CM-far_north",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-yaounde",
+      "name": "Yaoundé",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-east-yokadouma",
+      "name": "Yokadouma",
+      "countryIso2": "CM",
+      "stateId": "CM-east",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-yoko",
+      "name": "Yoko",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    },
+    {
+      "id": "CM-south-ebolowa",
+      "name": "Ébolowa",
+      "countryIso2": "CM",
+      "stateId": "CM-south",
+      "iata": null
+    },
+    {
+      "id": "CM-centre-evodoula",
+      "name": "Évodoula",
+      "countryIso2": "CM",
+      "stateId": "CM-centre",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TN",
+  "cities": [
+    {
+      "id": "TN-sfax_governorate-agareb",
+      "name": "Agareb",
+      "countryIso2": "TN",
+      "stateId": "TN-sfax_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-akouda",
+      "name": "Akouda",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tunis_governorate-al_marsa",
+      "name": "Al Marsá",
+      "countryIso2": "TN",
+      "stateId": "TN-tunis_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-al_matlin",
+      "name": "Al Matlīn",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gafsa_governorate-ar_rudayyif",
+      "name": "Ar Rudayyif",
+      "countryIso2": "TN",
+      "stateId": "TN-gafsa_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ariana_governorate-ariana",
+      "name": "Ariana",
+      "countryIso2": "TN",
+      "stateId": "TN-ariana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gafsa_governorate-as_sanad",
+      "name": "As Sanad",
+      "countryIso2": "TN",
+      "stateId": "TN-gafsa_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-as_sars",
+      "name": "As Sars",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-banbalah",
+      "name": "Banbalah",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-bekalta",
+      "name": "Bekalta",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ben_arous_governorate-ben_arous",
+      "name": "Ben Arous",
+      "countryIso2": "TN",
+      "stateId": "TN-ben_arous_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-ben_gardane",
+      "name": "Ben Gardane",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-beni_hassane",
+      "name": "Beni Hassane",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-beni_kheddache",
+      "name": "Beni Kheddache",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sfax_governorate-bir_ali_ben_khalifa",
+      "name": "Bir Ali Ben Khalifa",
+      "countryIso2": "TN",
+      "stateId": "TN-sfax_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sidi_bouzid_governorate-bir_el_hafey",
+      "name": "Bir el Hafey",
+      "countryIso2": "TN",
+      "stateId": "TN-sidi_bouzid_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-bizerte",
+      "name": "Bizerte",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-bizerte_sud",
+      "name": "Bizerte Sud",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-siliana_governorate-bou_arada",
+      "name": "Bou Arada",
+      "countryIso2": "TN",
+      "stateId": "TN-siliana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gabes_governorate-bou_attouche",
+      "name": "Bou Attouche",
+      "countryIso2": "TN",
+      "stateId": "TN-gabes_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kassrine-beja",
+      "name": "Béja",
+      "countryIso2": "TN",
+      "stateId": "TN-kassrine",
+      "iata": null
+    },
+    {
+      "id": "TN-tunis_governorate-carthage",
+      "name": "Carthage",
+      "countryIso2": "TN",
+      "stateId": "TN-tunis_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-chebba",
+      "name": "Chebba",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tozeur_governorate-chebika",
+      "name": "Chebika",
+      "countryIso2": "TN",
+      "stateId": "TN-tozeur_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-chorbane",
+      "name": "Chorbane",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tozeur_governorate-degache",
+      "name": "Degache",
+      "countryIso2": "TN",
+      "stateId": "TN-tozeur_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sfax_governorate-djebeniana",
+      "name": "Djebeniana",
+      "countryIso2": "TN",
+      "stateId": "TN-sfax_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-djemmal",
+      "name": "Djemmal",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-douar_tindja",
+      "name": "Douar Tindja",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kebili_governorate-douz",
+      "name": "Douz",
+      "countryIso2": "TN",
+      "stateId": "TN-kebili_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kassrine-delegation_de_beja_nord",
+      "name": "Délégation de Béja Nord",
+      "countryIso2": "TN",
+      "stateId": "TN-kassrine",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-el_alia",
+      "name": "El Alia",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-manouba_governorate-el_battan",
+      "name": "El Battan",
+      "countryIso2": "TN",
+      "stateId": "TN-manouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-zaghouan_governorate-el_fahs",
+      "name": "El Fahs",
+      "countryIso2": "TN",
+      "stateId": "TN-zaghouan_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kebili_governorate-el_golaa",
+      "name": "El Golaa",
+      "countryIso2": "TN",
+      "stateId": "TN-kebili_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gabes_governorate-el_hamma",
+      "name": "El Hamma",
+      "countryIso2": "TN",
+      "stateId": "TN-gabes_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-el_jem",
+      "name": "El Jem",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-el_kef",
+      "name": "El Kef",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-el_ksour",
+      "name": "El Ksour",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sidi_bouzid_governorate-er_regueb",
+      "name": "Er Regueb",
+      "countryIso2": "TN",
+      "stateId": "TN-sidi_bouzid_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-erriadh",
+      "name": "Erriadh",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-jendouba_governorate-fernana",
+      "name": "Fernana",
+      "countryIso2": "TN",
+      "stateId": "TN-jendouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gabes_governorate-gabes",
+      "name": "Gabès",
+      "countryIso2": "TN",
+      "stateId": "TN-gabes_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-siliana_governorate-gafour",
+      "name": "Gafour",
+      "countryIso2": "TN",
+      "stateId": "TN-siliana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gafsa_governorate-gafsa",
+      "name": "Gafsa",
+      "countryIso2": "TN",
+      "stateId": "TN-gafsa_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ariana_governorate-galaat_el_andeless",
+      "name": "Galaat el Andeless",
+      "countryIso2": "TN",
+      "stateId": "TN-ariana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kassrine-goubellat",
+      "name": "Goubellat",
+      "countryIso2": "TN",
+      "stateId": "TN-kassrine",
+      "iata": null
+    },
+    {
+      "id": "TN-sfax_governorate-gremda",
+      "name": "Gremda",
+      "countryIso2": "TN",
+      "stateId": "TN-sfax_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kairouan_governorate-haffouz",
+      "name": "Haffouz",
+      "countryIso2": "TN",
+      "stateId": "TN-kairouan_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ben_arous_governorate-hammam_lif",
+      "name": "Hammam Lif",
+      "countryIso2": "TN",
+      "stateId": "TN-ben_arous_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-hammam_sousse",
+      "name": "Hammam Sousse",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ben_arous_governorate-hammam_lif",
+      "name": "Hammam-Lif",
+      "countryIso2": "TN",
+      "stateId": "TN-ben_arous_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-harqalah",
+      "name": "Harqalah",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-houmt_el_souk",
+      "name": "Houmt El Souk",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kebili_governorate-jemna",
+      "name": "Jemna",
+      "countryIso2": "TN",
+      "stateId": "TN-kebili_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-jendouba_governorate-jendouba",
+      "name": "Jendouba",
+      "countryIso2": "TN",
+      "stateId": "TN-jendouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-jerba_midoun",
+      "name": "Jerba Midoun",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sidi_bouzid_governorate-jilma",
+      "name": "Jilma",
+      "countryIso2": "TN",
+      "stateId": "TN-sidi_bouzid_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kairouan_governorate-kairouan",
+      "name": "Kairouan",
+      "countryIso2": "TN",
+      "stateId": "TN-kairouan_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kasserine_governorate-kasserine",
+      "name": "Kasserine",
+      "countryIso2": "TN",
+      "stateId": "TN-kasserine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kebili_governorate-kebili",
+      "name": "Kebili",
+      "countryIso2": "TN",
+      "stateId": "TN-kebili_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-siliana_governorate-kesra",
+      "name": "Kesra",
+      "countryIso2": "TN",
+      "stateId": "TN-siliana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-ksar_hellal",
+      "name": "Ksar Hellal",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-ksibet_el_mediouni",
+      "name": "Ksibet el Mediouni",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-ksour_essaf",
+      "name": "Ksour Essaf",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tunis_governorate-la_goulette",
+      "name": "La Goulette",
+      "countryIso2": "TN",
+      "stateId": "TN-tunis_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tunis_governorate-la_mohammedia",
+      "name": "La Mohammedia",
+      "countryIso2": "TN",
+      "stateId": "TN-tunis_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ben_arous_governorate-la_sebala_du_mornag",
+      "name": "La Sebala du Mornag",
+      "countryIso2": "TN",
+      "stateId": "TN-ben_arous_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-siliana_governorate-le_krib",
+      "name": "Le Krib",
+      "countryIso2": "TN",
+      "stateId": "TN-siliana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-lemta",
+      "name": "Lemta",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-mahdia",
+      "name": "Mahdia",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-siliana_governorate-maktar",
+      "name": "Maktar",
+      "countryIso2": "TN",
+      "stateId": "TN-siliana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-manouba_governorate-manouba",
+      "name": "Manouba",
+      "countryIso2": "TN",
+      "stateId": "TN-manouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-mateur",
+      "name": "Mateur",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gabes_governorate-matmata",
+      "name": "Matmata",
+      "countryIso2": "TN",
+      "stateId": "TN-gabes_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-medenine",
+      "name": "Medenine",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kassrine-medjez_el_bab",
+      "name": "Medjez el Bab",
+      "countryIso2": "TN",
+      "stateId": "TN-kassrine",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-mellouleche",
+      "name": "Melloulèche",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-menzel_abderhaman",
+      "name": "Menzel Abderhaman",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-menzel_bourguiba",
+      "name": "Menzel Bourguiba",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-menzel_jemil",
+      "name": "Menzel Jemil",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-menzel_kamel",
+      "name": "Menzel Kamel",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-menzel_salem",
+      "name": "Menzel Salem",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-mesdour",
+      "name": "Mesdour",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gafsa_governorate-metlaoui",
+      "name": "Metlaoui",
+      "countryIso2": "TN",
+      "stateId": "TN-gafsa_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sidi_bouzid_governorate-mezzouna",
+      "name": "Mezzouna",
+      "countryIso2": "TN",
+      "stateId": "TN-sidi_bouzid_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-midoun",
+      "name": "Midoun",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-monastir",
+      "name": "Monastir",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-msaken",
+      "name": "Msaken",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-gafsa_governorate-mu_tamadiyat_ar_rudayyif",
+      "name": "Mu‘tamadīyat ar Rudayyif",
+      "countryIso2": "TN",
+      "stateId": "TN-gafsa_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-manouba_governorate-mu_tamadiyat_manubah",
+      "name": "Mu‘tamadīyat Manūbah",
+      "countryIso2": "TN",
+      "stateId": "TN-manouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tozeur_governorate-nefta",
+      "name": "Nefta",
+      "countryIso2": "TN",
+      "stateId": "TN-tozeur_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-nibbar",
+      "name": "Nibbar",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-ouardenine",
+      "name": "Ouardenine",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-manouba_governorate-oued_lill",
+      "name": "Oued Lill",
+      "countryIso2": "TN",
+      "stateId": "TN-manouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-jendouba_governorate-oued_meliz",
+      "name": "Oued Meliz",
+      "countryIso2": "TN",
+      "stateId": "TN-jendouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-port_el_kantaoui",
+      "name": "Port el Kantaoui",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-ben_arous_governorate-rades",
+      "name": "Radès",
+      "countryIso2": "TN",
+      "stateId": "TN-ben_arous_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-rafraf",
+      "name": "Rafrāf",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tataouine_governorate-remada",
+      "name": "Remada",
+      "countryIso2": "TN",
+      "stateId": "TN-tataouine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-rhar_el_melah",
+      "name": "Rhar el Melah",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kasserine_governorate-rohia",
+      "name": "Rohia",
+      "countryIso2": "TN",
+      "stateId": "TN-kasserine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-sahline",
+      "name": "Sahline",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-sakiet_sidi_youssef",
+      "name": "Sakiet Sidi Youssef",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-salakta",
+      "name": "Salakta",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kasserine_governorate-sbiba",
+      "name": "Sbiba",
+      "countryIso2": "TN",
+      "stateId": "TN-kasserine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kairouan_governorate-sbikha",
+      "name": "Sbikha",
+      "countryIso2": "TN",
+      "stateId": "TN-kairouan_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-sejenane",
+      "name": "Sejenane",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-seiada",
+      "name": "Seïada",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sfax_governorate-sfax",
+      "name": "Sfax",
+      "countryIso2": "TN",
+      "stateId": "TN-sfax_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-sidi_alouane",
+      "name": "Sidi Alouane",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-sidi_ben_nour",
+      "name": "Sidi Ben Nour",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-sidi_bou_ali",
+      "name": "Sidi Bou Ali",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tunis_governorate-sidi_bou_said",
+      "name": "Sidi Bou Saïd",
+      "countryIso2": "TN",
+      "stateId": "TN-tunis_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sidi_bouzid_governorate-sidi_bouzid",
+      "name": "Sidi Bouzid",
+      "countryIso2": "TN",
+      "stateId": "TN-sidi_bouzid_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-sidi_el_hani",
+      "name": "Sidi el Hani",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-siliana_governorate-siliana",
+      "name": "Siliana",
+      "countryIso2": "TN",
+      "stateId": "TN-siliana_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-skanes",
+      "name": "Skanes",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sfax_governorate-skhira",
+      "name": "Skhira",
+      "countryIso2": "TN",
+      "stateId": "TN-sfax_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-sousse_governorate-sousse",
+      "name": "Sousse",
+      "countryIso2": "TN",
+      "stateId": "TN-sousse_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-jendouba_governorate-tabarka",
+      "name": "Tabarka",
+      "countryIso2": "TN",
+      "stateId": "TN-jendouba_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kassrine-tabursuq",
+      "name": "Tabursuq",
+      "countryIso2": "TN",
+      "stateId": "TN-kassrine",
+      "iata": null
+    },
+    {
+      "id": "TN-kef_governorate-tajerouine",
+      "name": "Tajerouine",
+      "countryIso2": "TN",
+      "stateId": "TN-kef_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tozeur_governorate-tamaghzah",
+      "name": "Tamaghzah",
+      "countryIso2": "TN",
+      "stateId": "TN-tozeur_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tataouine_governorate-tataouine",
+      "name": "Tataouine",
+      "countryIso2": "TN",
+      "stateId": "TN-tataouine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-kassrine-testour",
+      "name": "Testour",
+      "countryIso2": "TN",
+      "stateId": "TN-kassrine",
+      "iata": null
+    },
+    {
+      "id": "TN-kasserine_governorate-thala",
+      "name": "Thala",
+      "countryIso2": "TN",
+      "stateId": "TN-kasserine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-monastir_governorate-touza",
+      "name": "Touza",
+      "countryIso2": "TN",
+      "stateId": "TN-monastir_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tozeur_governorate-tozeur",
+      "name": "Tozeur",
+      "countryIso2": "TN",
+      "stateId": "TN-tozeur_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-tunis_governorate-tunis",
+      "name": "Tunis",
+      "countryIso2": "TN",
+      "stateId": "TN-tunis_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-zaghouan_governorate-zaghouan",
+      "name": "Zaghouan",
+      "countryIso2": "TN",
+      "stateId": "TN-zaghouan_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-bizerte_governorate-zahanah",
+      "name": "Zahānah",
+      "countryIso2": "TN",
+      "stateId": "TN-bizerte_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-medenine_governorate-zarzis",
+      "name": "Zarzis",
+      "countryIso2": "TN",
+      "stateId": "TN-medenine_governorate",
+      "iata": null
+    },
+    {
+      "id": "TN-mahdia_governorate-zouila",
+      "name": "Zouila",
+      "countryIso2": "TN",
+      "stateId": "TN-mahdia_governorate",
+      "iata": null
+    }
+  ]
+}

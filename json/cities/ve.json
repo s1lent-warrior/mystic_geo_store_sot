@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "VE",
+  "cities": [
+    {
+      "id": "VE-portuguesa-acarigua",
+      "name": "Acarigua",
+      "countryIso2": "VE",
+      "stateId": "VE-portuguesa",
+      "iata": null
+    },
+    {
+      "id": "VE-guarico-altagracia_de_orituco",
+      "name": "Altagracia de Orituco",
+      "countryIso2": "VE",
+      "stateId": "VE-guarico",
+      "iata": null
+    },
+    {
+      "id": "VE-barinas-alto_barinas",
+      "name": "Alto Barinas",
+      "countryIso2": "VE",
+      "stateId": "VE-barinas",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-anaco",
+      "name": "Anaco",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-aragua_de_barcelona",
+      "name": "Aragua de Barcelona",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-portuguesa-araure",
+      "name": "Araure",
+      "countryIso2": "VE",
+      "stateId": "VE-portuguesa",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-barcelona",
+      "name": "Barcelona",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-barinas-barinas",
+      "name": "Barinas",
+      "countryIso2": "VE",
+      "stateId": "VE-barinas",
+      "iata": null
+    },
+    {
+      "id": "VE-barinas-barinitas",
+      "name": "Barinitas",
+      "countryIso2": "VE",
+      "stateId": "VE-barinas",
+      "iata": null
+    },
+    {
+      "id": "VE-lara-barquisimeto",
+      "name": "Barquisimeto",
+      "countryIso2": "VE",
+      "stateId": "VE-lara",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-baruta",
+      "name": "Baruta",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-trujillo-bocono",
+      "name": "Boconó",
+      "countryIso2": "VE",
+      "stateId": "VE-trujillo",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-cabimas",
+      "name": "Cabimas",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-lara-cabudare",
+      "name": "Cabudare",
+      "countryIso2": "VE",
+      "stateId": "VE-lara",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-cagua",
+      "name": "Cagua",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-guarico-calabozo",
+      "name": "Calabozo",
+      "countryIso2": "VE",
+      "stateId": "VE-guarico",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-cantaura",
+      "name": "Cantaura",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-vargas-caraballeda",
+      "name": "Caraballeda",
+      "countryIso2": "VE",
+      "stateId": "VE-vargas",
+      "iata": null
+    },
+    {
+      "id": "VE-monagas-caripito",
+      "name": "Caripito",
+      "countryIso2": "VE",
+      "stateId": "VE-monagas",
+      "iata": null
+    },
+    {
+      "id": "VE-lara-carora",
+      "name": "Carora",
+      "countryIso2": "VE",
+      "stateId": "VE-lara",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-carrizal",
+      "name": "Carrizal",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-sucre-carupano",
+      "name": "Carúpano",
+      "countryIso2": "VE",
+      "stateId": "VE-sucre",
+      "iata": null
+    },
+    {
+      "id": "VE-vargas-catia_la_mar",
+      "name": "Catia La Mar",
+      "countryIso2": "VE",
+      "stateId": "VE-vargas",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-caucaguita",
+      "name": "Caucaguita",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-caucaguito",
+      "name": "Caucagüito",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-chacao",
+      "name": "Chacao",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-charallave",
+      "name": "Charallave",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-chichiriviche",
+      "name": "Chichiriviche",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-yaracuy-chivacoa",
+      "name": "Chivacoa",
+      "countryIso2": "VE",
+      "stateId": "VE-yaracuy",
+      "iata": null
+    },
+    {
+      "id": "VE-bolivar-ciudad_bolivar",
+      "name": "Ciudad Bolívar",
+      "countryIso2": "VE",
+      "stateId": "VE-bolivar",
+      "iata": null
+    },
+    {
+      "id": "VE-bolivar-ciudad_guayana",
+      "name": "Ciudad Guayana",
+      "countryIso2": "VE",
+      "stateId": "VE-bolivar",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-ciudad_ojeda",
+      "name": "Ciudad Ojeda",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-colon",
+      "name": "Colón",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-coro",
+      "name": "Coro",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-sucre-cumana",
+      "name": "Cumaná",
+      "countryIso2": "VE",
+      "stateId": "VE-sucre",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-cua",
+      "name": "Cúa",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-merida-ejido",
+      "name": "Ejido",
+      "countryIso2": "VE",
+      "stateId": "VE-merida",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-el_cafetal",
+      "name": "El Cafetal",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-el_hatillo",
+      "name": "El Hatillo",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-el_limon",
+      "name": "El Limón",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-el_tigre",
+      "name": "El Tigre",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-lara-el_tocuyo",
+      "name": "El Tocuyo",
+      "countryIso2": "VE",
+      "stateId": "VE-lara",
+      "iata": null
+    },
+    {
+      "id": "VE-merida-el_vigia",
+      "name": "El Vigía",
+      "countryIso2": "VE",
+      "stateId": "VE-merida",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-guacara",
+      "name": "Guacara",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-portuguesa-guanare",
+      "name": "Guanare",
+      "countryIso2": "VE",
+      "stateId": "VE-portuguesa",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-guarenas",
+      "name": "Guarenas",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-guatire",
+      "name": "Guatire",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-guigue",
+      "name": "Güigüe",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-sucre-guiria",
+      "name": "Güiria",
+      "countryIso2": "VE",
+      "stateId": "VE-sucre",
+      "iata": null
+    },
+    {
+      "id": "VE-nueva_esparta-juan_griego",
+      "name": "Juan Griego",
+      "countryIso2": "VE",
+      "stateId": "VE-nueva_esparta",
+      "iata": null
+    },
+    {
+      "id": "VE-nueva_esparta-la_asuncion",
+      "name": "La Asunción",
+      "countryIso2": "VE",
+      "stateId": "VE-nueva_esparta",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-la_dolorita",
+      "name": "La Dolorita",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-la_fria",
+      "name": "La Fría",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-la_grita",
+      "name": "La Grita",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-vargas-la_guaira",
+      "name": "La Guaira",
+      "countryIso2": "VE",
+      "stateId": "VE-vargas",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-la_victoria",
+      "name": "La Victoria",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-la_villa_del_rosario",
+      "name": "La Villa del Rosario",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-lagunillas",
+      "name": "Lagunillas",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-las_tejerias",
+      "name": "Las Tejerías",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-los_dos_caminos",
+      "name": "Los Dos Caminos",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-los_guayos",
+      "name": "Los Guayos",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-lara-los_rastrojos",
+      "name": "Los Rastrojos",
+      "countryIso2": "VE",
+      "stateId": "VE-lara",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-los_teques",
+      "name": "Los Teques",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-machiques",
+      "name": "Machiques",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-vargas-maiquetia",
+      "name": "Maiquetía",
+      "countryIso2": "VE",
+      "stateId": "VE-vargas",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-maracaibo",
+      "name": "Maracaibo",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-maracay",
+      "name": "Maracay",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-mariara",
+      "name": "Mariara",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-amazonas-maroa",
+      "name": "Maroa",
+      "countryIso2": "VE",
+      "stateId": "VE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "VE-monagas-maturin",
+      "name": "Maturín",
+      "countryIso2": "VE",
+      "stateId": "VE-monagas",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-moron",
+      "name": "Morón",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-merida-mucumpiz",
+      "name": "Mucumpiz",
+      "countryIso2": "VE",
+      "stateId": "VE-merida",
+      "iata": null
+    },
+    {
+      "id": "VE-amazonas-municipio_autonomo_alto_orinoco",
+      "name": "Municipio Autónomo Alto Orinoco",
+      "countryIso2": "VE",
+      "stateId": "VE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "VE-barinas-municipio_barinas",
+      "name": "Municipio Barinas",
+      "countryIso2": "VE",
+      "stateId": "VE-barinas",
+      "iata": null
+    },
+    {
+      "id": "VE-yaracuy-municipio_independencia",
+      "name": "Municipio Independencia",
+      "countryIso2": "VE",
+      "stateId": "VE-yaracuy",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-municipio_jose_gregorio_monagas",
+      "name": "Municipio José Gregorio Monagas",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-municipio_jose_maria_vargas",
+      "name": "Municipio José María Vargas",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-merida-municipio_libertador",
+      "name": "Municipio Libertador",
+      "countryIso2": "VE",
+      "stateId": "VE-merida",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-municipio_los_taques",
+      "name": "Municipio Los Taques",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-monagas-municipio_maturin",
+      "name": "Municipio Maturín",
+      "countryIso2": "VE",
+      "stateId": "VE-monagas",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-municipio_miranda",
+      "name": "Municipio Miranda",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-bolivar-municipio_padre_pedro_chien",
+      "name": "Municipio Padre Pedro Chien",
+      "countryIso2": "VE",
+      "stateId": "VE-bolivar",
+      "iata": null
+    },
+    {
+      "id": "VE-trujillo-municipio_pampanito",
+      "name": "Municipio Pampanito",
+      "countryIso2": "VE",
+      "stateId": "VE-trujillo",
+      "iata": null
+    },
+    {
+      "id": "VE-trujillo-municipio_san_rafael_de_carvajal",
+      "name": "Municipio San Rafael de Carvajal",
+      "countryIso2": "VE",
+      "stateId": "VE-trujillo",
+      "iata": null
+    },
+    {
+      "id": "VE-monagas-municipio_uracoa",
+      "name": "Municipio Uracoa",
+      "countryIso2": "VE",
+      "stateId": "VE-monagas",
+      "iata": null
+    },
+    {
+      "id": "VE-sucre-municipio_valdez",
+      "name": "Municipio Valdez",
+      "countryIso2": "VE",
+      "stateId": "VE-sucre",
+      "iata": null
+    },
+    {
+      "id": "VE-merida-merida",
+      "name": "Mérida",
+      "countryIso2": "VE",
+      "stateId": "VE-merida",
+      "iata": null
+    },
+    {
+      "id": "VE-yaracuy-nirgua",
+      "name": "Nirgua",
+      "countryIso2": "VE",
+      "stateId": "VE-yaracuy",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-ocumare_del_tuy",
+      "name": "Ocumare del Tuy",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-onoto",
+      "name": "Onoto",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-palo_negro",
+      "name": "Palo Negro",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-petare",
+      "name": "Petare",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-nueva_esparta-porlamar",
+      "name": "Porlamar",
+      "countryIso2": "VE",
+      "stateId": "VE-nueva_esparta",
+      "iata": null
+    },
+    {
+      "id": "VE-amazonas-puerto_ayacucho",
+      "name": "Puerto Ayacucho",
+      "countryIso2": "VE",
+      "stateId": "VE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-puerto_cabello",
+      "name": "Puerto Cabello",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-puerto_la_cruz",
+      "name": "Puerto La Cruz",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-puerto_piritu",
+      "name": "Puerto Píritu",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-punta_cardon",
+      "name": "Punta Cardón",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-punto_fijo",
+      "name": "Punto Fijo",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-lara-quibor",
+      "name": "Quíbor",
+      "countryIso2": "VE",
+      "stateId": "VE-lara",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-rubio",
+      "name": "Rubio",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-san_antonio_de_los_altos",
+      "name": "San Antonio de Los Altos",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-san_antonio_del_tachira",
+      "name": "San Antonio del Táchira",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-cojedes-san_carlos",
+      "name": "San Carlos",
+      "countryIso2": "VE",
+      "stateId": "VE-cojedes",
+      "iata": null
+    },
+    {
+      "id": "VE-amazonas-san_carlos_de_rio_negro",
+      "name": "San Carlos de Río Negro",
+      "countryIso2": "VE",
+      "stateId": "VE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-san_carlos_del_zulia",
+      "name": "San Carlos del Zulia",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-san_cristobal",
+      "name": "San Cristóbal",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-yaracuy-san_felipe",
+      "name": "San Felipe",
+      "countryIso2": "VE",
+      "stateId": "VE-yaracuy",
+      "iata": null
+    },
+    {
+      "id": "VE-amazonas-san_fernando_de_atabapo",
+      "name": "San Fernando de Atabapo",
+      "countryIso2": "VE",
+      "stateId": "VE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-san_joaquin",
+      "name": "San Joaquín",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-anzoategui-san_jose_de_guanipa",
+      "name": "San José de Guanipa",
+      "countryIso2": "VE",
+      "stateId": "VE-anzoategui",
+      "iata": null
+    },
+    {
+      "id": "VE-guarico-san_juan_de_los_morros",
+      "name": "San Juan de los Morros",
+      "countryIso2": "VE",
+      "stateId": "VE-guarico",
+      "iata": null
+    },
+    {
+      "id": "VE-amazonas-san_juan_de_manapiare",
+      "name": "San Juan de Manapiare",
+      "countryIso2": "VE",
+      "stateId": "VE-amazonas",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-san_mateo",
+      "name": "San Mateo",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-bolivar-santa_elena_de_uairen",
+      "name": "Santa Elena de Uairén",
+      "countryIso2": "VE",
+      "stateId": "VE-bolivar",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-zulia-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "VE",
+      "stateId": "VE-zulia",
+      "iata": null
+    },
+    {
+      "id": "VE-miranda-santa_teresa_del_tuy",
+      "name": "Santa Teresa del Tuy",
+      "countryIso2": "VE",
+      "stateId": "VE-miranda",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-tacarigua",
+      "name": "Tacarigua",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-cojedes-tinaquillo",
+      "name": "Tinaquillo",
+      "countryIso2": "VE",
+      "stateId": "VE-cojedes",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-tocuyito",
+      "name": "Tocuyito",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-trujillo-trujillo",
+      "name": "Trujillo",
+      "countryIso2": "VE",
+      "stateId": "VE-trujillo",
+      "iata": null
+    },
+    {
+      "id": "VE-falcon-tucacas",
+      "name": "Tucacas",
+      "countryIso2": "VE",
+      "stateId": "VE-falcon",
+      "iata": null
+    },
+    {
+      "id": "VE-delta_amacuro-tucupita",
+      "name": "Tucupita",
+      "countryIso2": "VE",
+      "stateId": "VE-delta_amacuro",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-turmero",
+      "name": "Turmero",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-tachira-tariba",
+      "name": "Táriba",
+      "countryIso2": "VE",
+      "stateId": "VE-tachira",
+      "iata": null
+    },
+    {
+      "id": "VE-bolivar-upata",
+      "name": "Upata",
+      "countryIso2": "VE",
+      "stateId": "VE-bolivar",
+      "iata": null
+    },
+    {
+      "id": "VE-carabobo-valencia",
+      "name": "Valencia",
+      "countryIso2": "VE",
+      "stateId": "VE-carabobo",
+      "iata": null
+    },
+    {
+      "id": "VE-trujillo-valera",
+      "name": "Valera",
+      "countryIso2": "VE",
+      "stateId": "VE-trujillo",
+      "iata": null
+    },
+    {
+      "id": "VE-guarico-valle_de_la_pascua",
+      "name": "Valle de La Pascua",
+      "countryIso2": "VE",
+      "stateId": "VE-guarico",
+      "iata": null
+    },
+    {
+      "id": "VE-portuguesa-villa_bruzual",
+      "name": "Villa Bruzual",
+      "countryIso2": "VE",
+      "stateId": "VE-portuguesa",
+      "iata": null
+    },
+    {
+      "id": "VE-aragua-villa_de_cura",
+      "name": "Villa de Cura",
+      "countryIso2": "VE",
+      "stateId": "VE-aragua",
+      "iata": null
+    },
+    {
+      "id": "VE-yaracuy-yaritagua",
+      "name": "Yaritagua",
+      "countryIso2": "VE",
+      "stateId": "VE-yaracuy",
+      "iata": null
+    },
+    {
+      "id": "VE-guarico-zaraza",
+      "name": "Zaraza",
+      "countryIso2": "VE",
+      "stateId": "VE-guarico",
+      "iata": null
+    }
+  ]
+}

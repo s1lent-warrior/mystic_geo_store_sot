@@ -1,0 +1,4249 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "IR",
+  "cities": [
+    {
+      "id": "IR-khuzestan_province-abadan",
+      "name": "Abadan",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-abhar",
+      "name": "Abhar",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-abrisham",
+      "name": "Abrīsham",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-aghajari",
+      "name": "Aghajari",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-ahar",
+      "name": "Ahar",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-ahram",
+      "name": "Ahram",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-ahvaz",
+      "name": "Ahvaz",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-akbarabad",
+      "name": "Akbarābād",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-alborz",
+      "name": "Alborz",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-aleshtar",
+      "name": "Aleshtar",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-alvand",
+      "name": "Alvand",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-alvand",
+      "name": "Alvand",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-aligudarz",
+      "name": "Alīgūdarz",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-ardabil",
+      "name": "Ardabīl",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-ardakan",
+      "name": "Ardakān",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-ardestan",
+      "name": "Ardestān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-arak",
+      "name": "Arāk",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-avaj",
+      "name": "Avaj",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-azna",
+      "name": "Aznā",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-badreh",
+      "name": "Badreh",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-bam",
+      "name": "Bam",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-bandar_abbas",
+      "name": "Bandar Abbas",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-bandar_lengeh",
+      "name": "Bandar Lengeh",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-bandar_e_anzali",
+      "name": "Bandar-e Anzalī",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-bandar_e_genaveh",
+      "name": "Bandar-e Genāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-bandar_e_lengeh",
+      "name": "Bandar-e Lengeh",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-bardaskan",
+      "name": "Bardaskan",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-bardsir",
+      "name": "Bardsīr",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-bastak",
+      "name": "Bastak",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-behbahan",
+      "name": "Behbahān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-behshahr",
+      "name": "Behshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-ben",
+      "name": "Ben",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-bojnurd",
+      "name": "Bojnūrd",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-bonab",
+      "name": "Bonāb",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-borazjan",
+      "name": "Borāzjān",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-borujen",
+      "name": "Borūjen",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-borujerd",
+      "name": "Borūjerd",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-boshruyeh",
+      "name": "Boshrūyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-buin_va_miandasht",
+      "name": "Buin va Miandasht",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-bushehr",
+      "name": "Bushehr",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-babol",
+      "name": "Bābol",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-babolsar",
+      "name": "Bābolsar",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-bafq",
+      "name": "Bāfq",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-baft",
+      "name": "Bāft",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-bagh_shahrestan_e_malek",
+      "name": "Bāgh Shahrestān-e Malek",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-baneh",
+      "name": "Bāneh",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-bijar",
+      "name": "Bījār",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-bileh_savar",
+      "name": "Bīleh Savār",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-birjand",
+      "name": "Bīrjand",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-bukan",
+      "name": "Būkān",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-chabahar",
+      "name": "Chabahar",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-chardavol_county",
+      "name": "Chardavol County",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-chelgard",
+      "name": "Chelgard",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-chenaran",
+      "name": "Chenārān",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-chadegan",
+      "name": "Chādegān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-chalus",
+      "name": "Chālūs",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-chaypareh",
+      "name": "Chāypāreh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-damavand",
+      "name": "Damāvand",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-dargaz",
+      "name": "Dargaz",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-darreh_shahr",
+      "name": "Darreh Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-darrehshahr",
+      "name": "Darrehshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-dehdasht",
+      "name": "Dehdasht",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-dehloran",
+      "name": "Dehlorān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-dehaqan",
+      "name": "Dehāqān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-delfan",
+      "name": "Delfan",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-delijan",
+      "name": "Delījān",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-deylam",
+      "name": "Deylam",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-dogonbadan",
+      "name": "Dogonbadan",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-dorcheh_piaz",
+      "name": "Dorcheh Pīāz",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-dowlatabad",
+      "name": "Dowlatābād",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-damghan",
+      "name": "Dāmghān",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-darab",
+      "name": "Dārāb",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-daran",
+      "name": "Dārān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-davarzan",
+      "name": "Dāvarzan",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-eqbaliyeh",
+      "name": "Eqbālīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-esfarayen",
+      "name": "Esfarāyen",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-eslamshahr",
+      "name": "Eslāmshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-falavarjan",
+      "name": "Falāvarjān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-fannuj",
+      "name": "Fannūj",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-fanuj",
+      "name": "Fanuj",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-fardis",
+      "name": "Fardis",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-fareydunshahr",
+      "name": "Fareydūnshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-farrokh_shahr",
+      "name": "Farrokh Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-fasa",
+      "name": "Fasā",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-fereydan",
+      "name": "Fereydan",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-fereydunkenar",
+      "name": "Fereydūnkenār",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-farsan",
+      "name": "Fārsān",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-firuzabad",
+      "name": "Fīrūzābād",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-fuman",
+      "name": "Fūman",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-gerash",
+      "name": "Gerāsh",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-golpayegan",
+      "name": "Golpāyegān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-gonbad_e_kavus",
+      "name": "Gonbad-e Kāvūs",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-gonabad",
+      "name": "Gonābād",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-gorgan",
+      "name": "Gorgān",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-gotvand",
+      "name": "Gotvand",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-hamidiyeh",
+      "name": "Hamidiyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-hamoon",
+      "name": "Hamoon",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-harsin",
+      "name": "Harsīn",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-hashtpar",
+      "name": "Hashtpar",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-hashtrud",
+      "name": "Hashtrūd",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-iranshahr",
+      "name": "Iranshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-isfahan",
+      "name": "Isfahan",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-javanrud",
+      "name": "Javānrūd",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-jongiyeh",
+      "name": "Jongīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-joveyn",
+      "name": "Joveyn",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-juybar",
+      "name": "Jūybār",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-kahriz",
+      "name": "Kahrīz",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-kalaleh",
+      "name": "Kalāleh",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-kangavar",
+      "name": "Kangāvar",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-karaj",
+      "name": "Karaj",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-karun",
+      "name": "Karun",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-kelishad_va_sudarjan",
+      "name": "Kelīshād va Sūdarjān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-kerman",
+      "name": "Kerman",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-kermanshah",
+      "name": "Kermanshah",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-khalkhal",
+      "name": "Khalkhāl",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-khavas_kuh",
+      "name": "Khavāş Kūh",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-khomeyn",
+      "name": "Khomeyn",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-khomeyni_shahr",
+      "name": "Khomeynī Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-khorramabad",
+      "name": "Khorramabad",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-khorramdarreh",
+      "name": "Khorramdarreh",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-khorramshahr",
+      "name": "Khorramshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-khowy",
+      "name": "Khowy",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-khvansar",
+      "name": "Khvānsār",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-khark",
+      "name": "Khārk",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-khash",
+      "name": "Khāsh",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-khur",
+      "name": "Khūr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-komijan",
+      "name": "Komījān",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-kamyaran",
+      "name": "Kāmyārān",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-kashmar",
+      "name": "Kāshmar",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-kazerun",
+      "name": "Kāzerūn",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-kish",
+      "name": "Kīsh",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-kuh_sefid",
+      "name": "Kūh Sefīd",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-kuhdasht",
+      "name": "Kūhdasht",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-landeh",
+      "name": "Landeh",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-langarud",
+      "name": "Langarūd",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-mahdishahr",
+      "name": "Mahdishahr",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-mahriz",
+      "name": "Mahrīz",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-mahabad",
+      "name": "Mahābād",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-malard",
+      "name": "Malārd",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-mamasani",
+      "name": "Mamasanī",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-marand",
+      "name": "Marand",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-marvdasht",
+      "name": "Marvdasht",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-marivan",
+      "name": "Marīvān",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-mashhad",
+      "name": "Mashhad",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-masjed_soleyman",
+      "name": "Masjed Soleymān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-mehran",
+      "name": "Mehrān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-meybod",
+      "name": "Meybod",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-mirjaveh",
+      "name": "Mirjaveh",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-mobarakeh",
+      "name": "Mobārakeh",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-mohr",
+      "name": "Mohr",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-minab",
+      "name": "Mīnāb",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-miandoab",
+      "name": "Mīāndoāb",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-najafabad",
+      "name": "Najafābād",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-naqadeh",
+      "name": "Naqadeh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-nashtarud",
+      "name": "Nashtārūd",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-nazarabad",
+      "name": "Naz̧arābād",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-natanz",
+      "name": "Naţanz",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-neka",
+      "name": "Nekā",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-neyriz",
+      "name": "Neyrīz",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-neyshabur",
+      "name": "Neyshābūr",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-nimruz",
+      "name": "Nimruz",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-nowshahr",
+      "name": "Nowshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-nosratabad",
+      "name": "Noşratābād",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-na_in",
+      "name": "Nā’īn",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-nikshahr",
+      "name": "Nīkshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-nurabad",
+      "name": "Nūrābād",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-nurabad",
+      "name": "Nūrābād",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-omidcheh",
+      "name": "Omīdcheh",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-omidiyeh",
+      "name": "Omīdīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-orumiyeh",
+      "name": "Orūmīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-oshnaviyeh",
+      "name": "Oshnavīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-pardis",
+      "name": "Pardis",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-piranshahr",
+      "name": "Piranshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-pol_e_dokhtar",
+      "name": "Pol-e Dokhtar",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-poldasht",
+      "name": "Poldasht",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-padegan_e_manjil",
+      "name": "Pādegān-e Manjīl",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-parsabad",
+      "name": "Pārsābād",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-pasargad",
+      "name": "Pāsārgād",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-paveh",
+      "name": "Pāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-pishva",
+      "name": "Pīshvā",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-qahderijan",
+      "name": "Qahderījān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-qarah_zia_od_din",
+      "name": "Qarah Ẕīā’ od Dīn",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-qarchak",
+      "name": "Qarchak",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-qarnabad",
+      "name": "Qarnābād",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-qaser_e_qand",
+      "name": "Qaser-e Qand",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-qazvin",
+      "name": "Qazvin",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-qasr_e_qand",
+      "name": "Qaşr-e Qand",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-qeshm",
+      "name": "Qeshm",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-qods",
+      "name": "Qods",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qom_province-qom",
+      "name": "Qom",
+      "countryIso2": "IR",
+      "stateId": "IR-qom_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-qorveh",
+      "name": "Qorveh",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-qa_en",
+      "name": "Qā’en",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-quchan",
+      "name": "Qūchān",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-rafsanjan",
+      "name": "Rafsanjān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-rasht",
+      "name": "Rasht",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-raz_and_jargalan",
+      "name": "Raz and Jargalan",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-rehnan",
+      "name": "Rehnān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-rey",
+      "name": "Rey",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-rezvanshahr",
+      "name": "Reẕvānshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-robat_karim",
+      "name": "Robāţ Karīm",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-rostam",
+      "name": "Rostam",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-rumeshkhan_county",
+      "name": "Rumeshkhan County",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-ramhormoz",
+      "name": "Rāmhormoz",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-ramshir",
+      "name": "Rāmshīr",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-ravar",
+      "name": "Rāvar",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-rigan",
+      "name": "Rīgān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-rudsar",
+      "name": "Rūdsar",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-sabzevar",
+      "name": "Sabzevar",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-salmas",
+      "name": "Salmās",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-saman",
+      "name": "Saman",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-sanandaj",
+      "name": "Sanandaj",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-saqqez",
+      "name": "Saqqez",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-sarakhs",
+      "name": "Sarakhs",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-sardasht",
+      "name": "Sardasht",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-sari",
+      "name": "Sari",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-sarpol_e_zahab",
+      "name": "Sarpol-e Z̄ahāb",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-sarab",
+      "name": "Sarāb",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-savadkuh_e_shomali",
+      "name": "Savadkuh-e Shomali",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-sedeyen_e_yek",
+      "name": "sedeyen-e Yek",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-selseleh",
+      "name": "Selseleh",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-semnan",
+      "name": "Semnan",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-semirom",
+      "name": "Semīrom",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahr_e_babak",
+      "name": "Shahr-e Bābak",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahr_e_kord",
+      "name": "Shahr-e Kord",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahr_e_qadim_e_lar",
+      "name": "Shahr-e Qadīm-e Lār",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrak_e_emam_hasan",
+      "name": "Shahrak-e Emām Ḩasan",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrak_e_kuluri",
+      "name": "Shahrak-e Kūlūrī",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrak_e_pabedana",
+      "name": "Shahrak-e Pābedānā",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahre_jadide_andisheh",
+      "name": "Shahre Jadide Andisheh",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahrekord",
+      "name": "Shahrekord",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_kalar_dasht",
+      "name": "Shahrestan-e Kalār Dasht",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_abarkuh",
+      "name": "Shahrestān-e Abarkūh",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_abu_musa",
+      "name": "Shahrestān-e Abū Mūsá",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_ahvaz",
+      "name": "Shahrestān-e Ahvāz",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-shahrestan_e_aligudarz",
+      "name": "Shahrestān-e Alīgūdarz",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_andika",
+      "name": "Shahrestān-e Andīkā",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_andimeshk",
+      "name": "Shahrestān-e Andīmeshk",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_anar",
+      "name": "Shahrestān-e Anār",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_ardabil",
+      "name": "Shahrestān-e Ardabīl",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_ardakan",
+      "name": "Shahrestān-e Ardakān",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_ardestan",
+      "name": "Shahrestān-e Ardestān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_arsanjan",
+      "name": "Shahrestān-e Arsanjān",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_arak",
+      "name": "Shahrestān-e Arāk",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_ashkezar",
+      "name": "Shahrestān-e Ashkez̄ar",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-shahrestan_e_azna",
+      "name": "Shahrestān-e Aznā",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_bahma_i",
+      "name": "Shahrestān-e Bahma’ī",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_baharestan",
+      "name": "Shahrestān-e Bahārestān",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_bajestan",
+      "name": "Shahrestān-e Bajestān",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_bandar_abbas",
+      "name": "Shahrestān-e Bandar ‘Abbās",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_bandar_e_anzali",
+      "name": "Shahrestān-e Bandar-e Anzalī",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_bandar_e_mahshahr",
+      "name": "Shahrestān-e Bandar-e Māhshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_bardsir",
+      "name": "Shahrestān-e Bardsīr",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_bashagard",
+      "name": "Shahrestān-e Bashāgard",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_bavanat",
+      "name": "Shahrestān-e Bavānāt",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_behbahan",
+      "name": "Shahrestān-e Behbahān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_behabad",
+      "name": "Shahrestān-e Behābād",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shahrestan_e_bojnurd",
+      "name": "Shahrestān-e Bojnūrd",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_bonab",
+      "name": "Shahrestān-e Bonāb",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_borkhvar",
+      "name": "Shahrestān-e Borkhvār",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahrestan_e_borujen",
+      "name": "Shahrestān-e Borūjen",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-shahrestan_e_borujerd",
+      "name": "Shahrestān-e Borūjerd",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_bostanabad",
+      "name": "Shahrestān-e Bostānābād",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_bowyer_ahmad",
+      "name": "Shahrestān-e Bowyer Aḩmad",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_babol",
+      "name": "Shahrestān-e Bābol",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_babolsar",
+      "name": "Shahrestān-e Bābolsar",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_bafq",
+      "name": "Shahrestān-e Bāfq",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_baft",
+      "name": "Shahrestān-e Bāft",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_bakharz",
+      "name": "Shahrestān-e Bākharz",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_baneh",
+      "name": "Shahrestān-e Bāneh",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_basht",
+      "name": "Shahrestān-e Bāsht",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_bavi",
+      "name": "Shahrestān-e Bāvī",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_bijar",
+      "name": "Shahrestān-e Bījār",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_bileh_savar",
+      "name": "Shahrestān-e Bīleh Savār",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_binalud",
+      "name": "Shahrestān-e Bīnālūd",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_birjand",
+      "name": "Shahrestān-e Bīrjand",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_bukan",
+      "name": "Shahrestān-e Būkān",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_bushehr",
+      "name": "Shahrestān-e Būshehr",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-shahrestan_e_bu_in_zahra",
+      "name": "Shahrestān-e Bū’īn Zahrā",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_charam",
+      "name": "Shahrestān-e Charām",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_chenaran",
+      "name": "Shahrestān-e Chenārān",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_chabahar",
+      "name": "Shahrestān-e Chābahār",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_chadegan",
+      "name": "Shahrestān-e Chādegān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_chaldoran",
+      "name": "Shahrestān-e Chāldorān",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_chalus",
+      "name": "Shahrestān-e Chālūs",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_charavimaq",
+      "name": "Shahrestān-e Chārāvīmāq",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_dalgan",
+      "name": "Shahrestān-e Dalgān",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_damavand",
+      "name": "Shahrestān-e Damāvand",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_dana",
+      "name": "Shahrestān-e Danā",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_darmian",
+      "name": "Shahrestān-e Darmīān",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_dasht_e_azadegan",
+      "name": "Shahrestān-e Dasht-e Āzādegān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_dashtestan",
+      "name": "Shahrestān-e Dashtestān",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_dashti",
+      "name": "Shahrestān-e Dashtī",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_dehgolan",
+      "name": "Shahrestān-e Dehgolān",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-shahrestan_e_dehloran",
+      "name": "Shahrestān-e Dehlorān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_dehaqan",
+      "name": "Shahrestān-e Dehāqān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_delijan",
+      "name": "Shahrestān-e Delījān",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_dezful",
+      "name": "Shahrestān-e Dezfūl",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_dalahu",
+      "name": "Shahrestān-e Dālāhū",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrestan_e_damghan",
+      "name": "Shahrestān-e Dāmghān",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_darab",
+      "name": "Shahrestān-e Dārāb",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_divandarreh",
+      "name": "Shahrestān-e Dīvāndarreh",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-shahrestan_e_dureh",
+      "name": "Shahrestān-e Dūreh",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_eqlid",
+      "name": "Shahrestān-e Eqlīd",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shahrestan_e_esfarayen",
+      "name": "Shahrestān-e Esfarāyen",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-shahrestan_e_eshtehard",
+      "name": "Shahrestān-e Eshtehārd",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_eslamshahr",
+      "name": "Shahrestān-e Eslāmshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_eslamabad_e_gharb",
+      "name": "Shahrestān-e Eslāmābād-e Gharb",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_estahban",
+      "name": "Shahrestān-e Estahbān",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-shahrestan_e_eyvan",
+      "name": "Shahrestān-e Eyvān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_esfahan",
+      "name": "Shahrestān-e Eşfahān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_falavarjan",
+      "name": "Shahrestān-e Falāvarjān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_farahan",
+      "name": "Shahrestān-e Farahān",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_fareydunkenar",
+      "name": "Shahrestān-e Fareydūnkenār",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_fareydunshahr",
+      "name": "Shahrestān-e Fareydūnshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_farashband",
+      "name": "Shahrestān-e Farāshband",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_fariman",
+      "name": "Shahrestān-e Farīmān",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_fasa",
+      "name": "Shahrestān-e Fasā",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahrestan_e_farsan",
+      "name": "Shahrestān-e Fārsān",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_faryab",
+      "name": "Shahrestān-e Fāryāb",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shahrestan_e_faruj",
+      "name": "Shahrestān-e Fārūj",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_firuzeh",
+      "name": "Shahrestān-e Fīrūzeh",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_firuzkuh",
+      "name": "Shahrestān-e Fīrūzkūh",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_firuzabad",
+      "name": "Shahrestān-e Fīrūzābād",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_fuman",
+      "name": "Shahrestān-e Fūman",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_gachsaran",
+      "name": "Shahrestān-e Gachsārān",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_galugah",
+      "name": "Shahrestān-e Galūgāh",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrestan_e_garmsar",
+      "name": "Shahrestān-e Garmsār",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_genaveh",
+      "name": "Shahrestān-e Genāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_germi",
+      "name": "Shahrestān-e Germī",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_gerash",
+      "name": "Shahrestān-e Gerāsh",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_golpayegan",
+      "name": "Shahrestān-e Golpāyegān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_gomishan",
+      "name": "Shahrestān-e Gomīshān",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_gonbad_e_kavus",
+      "name": "Shahrestān-e Gonbad-e Kāvūs",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_gonabad",
+      "name": "Shahrestān-e Gonābād",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_gorgan",
+      "name": "Shahrestān-e Gorgān",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_galikesh",
+      "name": "Shahrestān-e Gālīkesh",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_gilan_e_gharb",
+      "name": "Shahrestān-e Gīlān-e Gharb",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_harsin",
+      "name": "Shahrestān-e Harsīn",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_hashtrud",
+      "name": "Shahrestān-e Hashtrūd",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_hendijan",
+      "name": "Shahrestān-e Hendījān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_heris",
+      "name": "Shahrestān-e Herīs",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_hirmand",
+      "name": "Shahrestān-e Hīrmand",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_javanrud",
+      "name": "Shahrestān-e Javānrūd",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_joghatay",
+      "name": "Shahrestān-e Joghatāy",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_jolfa",
+      "name": "Shahrestān-e Jolfā",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shahrestan_e_jajarm",
+      "name": "Shahrestān-e Jājarm",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_jask",
+      "name": "Shahrestān-e Jāsk",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_jiroft",
+      "name": "Shahrestān-e Jīroft",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_juybar",
+      "name": "Shahrestān-e Jūybār",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_kahnuj",
+      "name": "Shahrestān-e Kahnūj",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_kalaleh",
+      "name": "Shahrestān-e Kalāleh",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_kalat",
+      "name": "Shahrestān-e Kalāt",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_kangan",
+      "name": "Shahrestān-e Kangān",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_kangavar",
+      "name": "Shahrestān-e Kangāvar",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_kavar",
+      "name": "Shahrestān-e Kavār",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_kerman",
+      "name": "Shahrestān-e Kermān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_kermanshah",
+      "name": "Shahrestān-e Kermānshāh",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_khalkhal",
+      "name": "Shahrestān-e Khalkhāl",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_khalilabad",
+      "name": "Shahrestān-e Khalīlābād",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_khamir",
+      "name": "Shahrestān-e Khamīr",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_kherameh",
+      "name": "Shahrestān-e Kherāmeh",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_khoda_afarin",
+      "name": "Shahrestān-e Khodā Āfarīn",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-shahrestan_e_khodabandeh",
+      "name": "Shahrestān-e Khodābandeh",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_khomeyni_shahr",
+      "name": "Shahrestān-e Khomeynī Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_khondab",
+      "name": "Shahrestān-e Khondāb",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_khorrambid",
+      "name": "Shahrestān-e Khorrambīd",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-shahrestan_e_khorramabad",
+      "name": "Shahrestān-e Khorramābād",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_khowshab",
+      "name": "Shahrestān-e Khowshāb",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_khvaf",
+      "name": "Shahrestān-e Khvāf",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_khvansar",
+      "name": "Shahrestān-e Khvānsār",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_khash",
+      "name": "Shahrestān-e Khāsh",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_khatam",
+      "name": "Shahrestān-e Khātam",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_khur_va_biabanak",
+      "name": "Shahrestān-e Khūr va Bīābānak",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_khusf",
+      "name": "Shahrestān-e Khūsf",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-shahrestan_e_kohgiluyeh",
+      "name": "Shahrestān-e Kohgīlūyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_komijan",
+      "name": "Shahrestān-e Komījān",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_konarak",
+      "name": "Shahrestān-e Konārak",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_kordkuy",
+      "name": "Shahrestān-e Kordkūy",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_kowsar",
+      "name": "Shahrestān-e Kows̄ar",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_kamyaran",
+      "name": "Shahrestān-e Kāmyārān",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_kashmar",
+      "name": "Shahrestān-e Kāshmar",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_kashan",
+      "name": "Shahrestān-e Kāshān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_kazerun",
+      "name": "Shahrestān-e Kāzerūn",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahrestan_e_kiar",
+      "name": "Shahrestān-e Kīār",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_kuhbanan",
+      "name": "Shahrestān-e Kūhbanān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-shahrestan_e_kuhdasht",
+      "name": "Shahrestān-e Kūhdasht",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahrestan_e_kuhrang",
+      "name": "Shahrestān-e Kūhrang",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_langarud",
+      "name": "Shahrestān-e Langarūd",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_lenjan",
+      "name": "Shahrestān-e Lenjān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-chaharmahal_and_bakhtiari_province-shahrestan_e_lordegan",
+      "name": "Shahrestān-e Lordegān",
+      "countryIso2": "IR",
+      "stateId": "IR-chaharmahal_and_bakhtiari_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_lahijan",
+      "name": "Shahrestān-e Lāhījān",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_lali",
+      "name": "Shahrestān-e Lālī",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_lamerd",
+      "name": "Shahrestān-e Lāmerd",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_larestan",
+      "name": "Shahrestān-e Lārestān",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_mah_velat",
+      "name": "Shahrestān-e Mah Velāt",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_mahabad",
+      "name": "Shahrestān-e Mahābād",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-shahrestan_e_malekshahi",
+      "name": "Shahrestān-e Malekshāhī",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_malekan",
+      "name": "Shahrestān-e Malekān",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_malard",
+      "name": "Shahrestān-e Malārd",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_manujan",
+      "name": "Shahrestān-e Manūjān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_maragheh",
+      "name": "Shahrestān-e Marāgheh",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_maraveh_tappeh",
+      "name": "Shahrestān-e Marāveh Tappeh",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_marivan",
+      "name": "Shahrestān-e Marīvān",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_masjed_soleyman",
+      "name": "Shahrestān-e Masjed Soleymān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrestan_e_mayamey",
+      "name": "Shahrestān-e Mayāmey",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_mahallat",
+      "name": "Shahrestān-e Maḩallāt",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_mahmudabad",
+      "name": "Shahrestān-e Maḩmūdābād",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_mehrestan",
+      "name": "Shahrestān-e Mehrestān",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-shahrestan_e_mehran",
+      "name": "Shahrestān-e Mehrān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_mehriz",
+      "name": "Shahrestān-e Mehrīz",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_meshgin_shahr",
+      "name": "Shahrestān-e Meshgīn Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_mobarakeh",
+      "name": "Shahrestān-e Mobārakeh",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-shahrestan_e_mahneshan",
+      "name": "Shahrestān-e Māhneshān",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_maku",
+      "name": "Shahrestān-e Mākū",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shahrestan_e_maneh_va_samalqan",
+      "name": "Shahrestān-e Māneh va Samalqān",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_masal",
+      "name": "Shahrestān-e Māsāl",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_minab",
+      "name": "Shahrestān-e Mīnāb",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_minudasht",
+      "name": "Shahrestān-e Mīnūdasht",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_miandorud",
+      "name": "Shahrestān-e Mīāndorūd",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_miandoab",
+      "name": "Shahrestān-e Mīāndoāb",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_mianeh",
+      "name": "Shahrestān-e Mīāneh",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_najafabad",
+      "name": "Shahrestān-e Najafābād",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_namin",
+      "name": "Shahrestān-e Namīn",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_narmashir",
+      "name": "Shahrestān-e Narmāshīr",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-shahrestan_e_nazarabad",
+      "name": "Shahrestān-e Naz̧arābād",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_natanz",
+      "name": "Shahrestān-e Naţanz",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_nehbandan",
+      "name": "Shahrestān-e Nehbandān",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_neka",
+      "name": "Shahrestān-e Nekā",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_neyriz",
+      "name": "Shahrestān-e Neyrīz",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_neyshabur",
+      "name": "Shahrestān-e Neyshābūr",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_na_in",
+      "name": "Shahrestān-e Nā’īn",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_nikshahr",
+      "name": "Shahrestān-e Nīkshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_nir",
+      "name": "Shahrestān-e Nīr",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_nur",
+      "name": "Shahrestān-e Nūr",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_omidiyeh",
+      "name": "Shahrestān-e Omīdīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_orzu_iyeh",
+      "name": "Shahrestān-e Orzū‘īyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_orumiyeh",
+      "name": "Shahrestān-e Orūmīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_oshnaviyeh",
+      "name": "Shahrestān-e Oshnavīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_osku",
+      "name": "Shahrestān-e Oskū",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_pakdasht",
+      "name": "Shahrestān-e Pākdasht",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_parsabad",
+      "name": "Shahrestān-e Pārsābād",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_parsian",
+      "name": "Shahrestān-e Pārsīān",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_pasargad",
+      "name": "Shahrestān-e Pāsārgād",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_paveh",
+      "name": "Shahrestān-e Pāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_piranshahr",
+      "name": "Shahrestān-e Pīrānshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_pishva",
+      "name": "Shahrestān-e Pīshvā",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_qal_eh_ganj",
+      "name": "Shahrestān-e Qal‘eh Ganj",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-shahrestan_e_qazvin",
+      "name": "Shahrestān-e Qazvīn",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_qasr_e_shirin",
+      "name": "Shahrestān-e Qaşr-e Shīrīn",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_qa_em_shahr",
+      "name": "Shahrestān-e Qā’em Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_qa_en",
+      "name": "Shahrestān-e Qā’en",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_qir_va_karzin",
+      "name": "Shahrestān-e Qīr va Kārzīn",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_quchan",
+      "name": "Shahrestān-e Qūchān",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_rafsanjan",
+      "name": "Shahrestān-e Rafsanjān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_ravansar",
+      "name": "Shahrestān-e Ravānsar",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_rezvanshahr",
+      "name": "Shahrestān-e Reẕvānshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_robat_karim",
+      "name": "Shahrestān-e Robāţ Karīm",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_roshtkhvar",
+      "name": "Shahrestān-e Roshtkhvār",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_rabor",
+      "name": "Shahrestān-e Rābor",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_ramhormoz",
+      "name": "Shahrestān-e Rāmhormoz",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_ramsar",
+      "name": "Shahrestān-e Rāmsar",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_ramshir",
+      "name": "Shahrestān-e Rāmshīr",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_ramian",
+      "name": "Shahrestān-e Rāmīān",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_rudbar",
+      "name": "Shahrestān-e Rūdbār",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_rudbar_e_jonubi",
+      "name": "Shahrestān-e Rūdbār-e Jonūbī",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_rudsar",
+      "name": "Shahrestān-e Rūdsar",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_rudan",
+      "name": "Shahrestān-e Rūdān",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_sabzevar",
+      "name": "Shahrestān-e Sabzevār",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_salmas",
+      "name": "Shahrestān-e Salmās",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_sarbaz",
+      "name": "Shahrestān-e Sarbāz",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_sarbisheh",
+      "name": "Shahrestān-e Sarbīsheh",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_sarpol_e_zahab",
+      "name": "Shahrestān-e Sarpol-e Z̄ahāb",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_sarvestan",
+      "name": "Shahrestān-e Sarvestān",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kurdistan_province-shahrestan_e_sarvabad",
+      "name": "Shahrestān-e Sarvābād",
+      "countryIso2": "IR",
+      "stateId": "IR-kurdistan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_sarab",
+      "name": "Shahrestān-e Sarāb",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_saravan",
+      "name": "Shahrestān-e Sarāvān",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_sarayan",
+      "name": "Shahrestān-e Sarāyān",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ardabil_province-shahrestan_e_sar_eyn",
+      "name": "Shahrestān-e Sar‘eyn",
+      "countryIso2": "IR",
+      "stateId": "IR-ardabil_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_savadkuh",
+      "name": "Shahrestān-e Savādkūh",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrestan_e_semnan",
+      "name": "Shahrestān-e Semnān",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_semirom",
+      "name": "Shahrestān-e Semīrom",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_sepidan",
+      "name": "Shahrestān-e Sepīdān",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_shahr_e_babak",
+      "name": "Shahrestān-e Shahr-e Bābak",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_shahreza",
+      "name": "Shahrestān-e Shahreẕā",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_shahriar",
+      "name": "Shahrestān-e Shahrīār",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_shemiranat",
+      "name": "Shahrestān-e Shemīrānāt",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_shadegan",
+      "name": "Shahrestān-e Shādegān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrestan_e_shahrud",
+      "name": "Shahrestān-e Shāhrūd",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_shahin_dezh",
+      "name": "Shahrestān-e Shāhīn Dezh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_shahin_shahr_va_meymeh",
+      "name": "Shahrestān-e Shāhīn Shahr va Meymeh",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_shazand",
+      "name": "Shahrestān-e Shāzand",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shahrestan_e_shirvan",
+      "name": "Shahrestān-e Shīrvān",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_shiraz",
+      "name": "Shahrestān-e Shīrāz",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_shush",
+      "name": "Shahrestān-e Shūsh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_shushtar",
+      "name": "Shahrestān-e Shūshtar",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_sari",
+      "name": "Shahrestān-e Sārī",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_saveh",
+      "name": "Shahrestān-e Sāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-shahrestan_e_savojbolagh",
+      "name": "Shahrestān-e Sāvojbolāgh",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_sib_va_suran",
+      "name": "Shahrestān-e Sīb va Sūrān",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_sirjan",
+      "name": "Shahrestān-e Sīrjān",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_sirik",
+      "name": "Shahrestān-e Sīrīk",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_siahkal",
+      "name": "Shahrestān-e Sīāhkal",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_salas_e_baba_jani",
+      "name": "Shahrestān-e S̄alās̄-e Bābā Jānī",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_tabriz",
+      "name": "Shahrestān-e Tabrīz",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahrestan_e_takab",
+      "name": "Shahrestān-e Takāb",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_tangestan",
+      "name": "Shahrestān-e Tangestān",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_tehran",
+      "name": "Shahrestān-e Tehrān",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_tonekabon",
+      "name": "Shahrestān-e Tonekābon",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_torbat_e_jam",
+      "name": "Shahrestān-e Torbat-e Jām",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_torbat_e_heydariyeh",
+      "name": "Shahrestān-e Torbat-e Ḩeydarīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-shahrestan_e_takestan",
+      "name": "Shahrestān-e Tākestān",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_talesh",
+      "name": "Shahrestān-e Tālesh",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_taybad",
+      "name": "Shahrestān-e Tāybād",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_tiran_va_karvan",
+      "name": "Shahrestān-e Tīrān va Karvan",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_varzaqan",
+      "name": "Shahrestān-e Varzaqān",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahrestan_e_varamin",
+      "name": "Shahrestān-e Varāmīn",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-shahrestan_e_yazd",
+      "name": "Shahrestān-e Yazd",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-shahrestan_e_zanjan",
+      "name": "Shahrestān-e Zanjān",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_zarandiyeh",
+      "name": "Shahrestān-e Zarandīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_zarrin_dasht",
+      "name": "Shahrestān-e Zarrīn Dasht",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_zabol",
+      "name": "Shahrestān-e Zābol",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_zahedan",
+      "name": "Shahrestān-e Zāhedān",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-shahrestan_e_zaveh",
+      "name": "Shahrestān-e Zāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-shahrestan_e_zirkuh",
+      "name": "Shahrestān-e Zīrkūh",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-shahrestan_e_abdanan",
+      "name": "Shahrestān-e Ābdānān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shahrestan_e_abadeh",
+      "name": "Shahrestān-e Ābādeh",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_abadan",
+      "name": "Shahrestān-e Ābādān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_amol",
+      "name": "Shahrestān-e Āmol",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_aq_qala",
+      "name": "Shahrestān-e Āq Qalā",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrestan_e_aradan",
+      "name": "Shahrestān-e Ārādān",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahrestan_e_aran_va_bidgol",
+      "name": "Shahrestān-e Ārān va Bīdgol",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-shahrestan_e_ashtian",
+      "name": "Shahrestān-e Āshtīān",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_astaneh_ye_ashrafiyeh",
+      "name": "Shahrestān-e Āstāneh-ye Ashrafīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_astara",
+      "name": "Shahrestān-e Āstārā",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_azadshahr",
+      "name": "Shahrestān-e Āzādshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_azarshahr",
+      "name": "Shahrestān-e Āz̄arshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-shahrestan_e_ijrud",
+      "name": "Shahrestān-e Ījrūd",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-shahrestan_e_ilam",
+      "name": "Shahrestān-e Īlām",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-shahrestan_e_iranshahr",
+      "name": "Shahrestān-e Īrānshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shahrestan_e_izeh",
+      "name": "Shahrestān-e Īz̄eh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-shahrestan_e_sahneh",
+      "name": "Shahrestān-e Şaḩneh",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-shahrestan_e_sowme_eh_sara",
+      "name": "Shahrestān-e Şowme‘eh Sarā",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-alborz_province-shahrestan_e_taleqan",
+      "name": "Shahrestān-e Ţāleqān",
+      "countryIso2": "IR",
+      "stateId": "IR-alborz_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-shahrestan_e_tarom",
+      "name": "Shahrestān-e Ţārom",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-hormozgan_province-shahrestan_e_hajjiabad",
+      "name": "Shahrestān-e Ḩājjīābād",
+      "countryIso2": "IR",
+      "stateId": "IR-hormozgan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-shahrestan_e_abbasabad",
+      "name": "Shahrestān-e ‘Abbāsābād",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-shahrestan_e_ajab_shir",
+      "name": "Shahrestān-e ‘Ajab Shīr",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-shahrestan_e_aliabad",
+      "name": "Shahrestān-e ‘Alīābād",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-shahrestan_e_anbarabad",
+      "name": "Shahrestān-e ‘Anbarābād",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-bushehr_province-shahrestan_e_asaluyeh",
+      "name": "Shahrestān-e ‘Asalūyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-bushehr_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahreza",
+      "name": "Shahreẕā",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-shahrud",
+      "name": "Shahrud",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-shahriar",
+      "name": "Shahrīār",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-sharifabad",
+      "name": "Sharīfābād",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-shiraz",
+      "name": "Shiraz",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shadegan",
+      "name": "Shādegān",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-shahin_dezh",
+      "name": "Shāhīn Dezh",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-shahin_shahr",
+      "name": "Shāhīn Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-north_khorasan_province-shirvan",
+      "name": "Shīrvān",
+      "countryIso2": "IR",
+      "stateId": "IR-north_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shush",
+      "name": "Shūsh",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-shushtar",
+      "name": "Shūshtar",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-simorgh_county",
+      "name": "Simorgh County",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-sirjan",
+      "name": "Sirjan",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-sirvan",
+      "name": "Sirvan",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-soleh_bon",
+      "name": "Soleh Bon",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-soltaniyeh",
+      "name": "Soltaniyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kermanshah_province-sonqor",
+      "name": "Sonqor",
+      "countryIso2": "IR",
+      "stateId": "IR-kermanshah_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-saveh",
+      "name": "Sāveh",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-khuzestan_province-susangerd",
+      "name": "Sūsangerd",
+      "countryIso2": "IR",
+      "stateId": "IR-khuzestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-south_khorasan_province-tabas",
+      "name": "Tabas",
+      "countryIso2": "IR",
+      "stateId": "IR-south_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-tabas",
+      "name": "Tabas",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-tabriz",
+      "name": "Tabriz",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-tafresh",
+      "name": "Tafresh",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-taft",
+      "name": "Taft",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-west_azarbaijan_province-takab",
+      "name": "Takāb",
+      "countryIso2": "IR",
+      "stateId": "IR-west_azarbaijan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-tehran",
+      "name": "Tehran",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-tonekabon",
+      "name": "Tonekābon",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-torbat_e_jam",
+      "name": "Torbat-e Jām",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-torbat_e_heydariyeh",
+      "name": "Torbat-e Ḩeydarīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-torkaman",
+      "name": "Torkaman",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-qazvin_province-takestan",
+      "name": "Tākestān",
+      "countryIso2": "IR",
+      "stateId": "IR-qazvin_province",
+      "iata": null
+    },
+    {
+      "id": "IR-razavi_khorasan_province-taybad",
+      "name": "Tāybād",
+      "countryIso2": "IR",
+      "stateId": "IR-razavi_khorasan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-tiran",
+      "name": "Tīrān",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-varamin",
+      "name": "Varāmīn",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-lorestan_province-vasian",
+      "name": "Vasīān",
+      "countryIso2": "IR",
+      "stateId": "IR-lorestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kohgiluyeh_and_boyer_ahmad_province-yasuj",
+      "name": "Yasuj",
+      "countryIso2": "IR",
+      "stateId": "IR-kohgiluyeh_and_boyer_ahmad_province",
+      "iata": null
+    },
+    {
+      "id": "IR-yazd_province-yazd",
+      "name": "Yazd",
+      "countryIso2": "IR",
+      "stateId": "IR-yazd_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-zahedan",
+      "name": "Zahedan",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-zanjan_province-zanjan",
+      "name": "Zanjān",
+      "countryIso2": "IR",
+      "stateId": "IR-zanjan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-kerman_province-zarand",
+      "name": "Zarand",
+      "countryIso2": "IR",
+      "stateId": "IR-kerman_province",
+      "iata": null
+    },
+    {
+      "id": "IR-isfahan_province-zarrin_shahr",
+      "name": "Zarrīn Shahr",
+      "countryIso2": "IR",
+      "stateId": "IR-isfahan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-zehak",
+      "name": "Zehak",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-ziabar_gaskar",
+      "name": "Ziabar (Gaskar)",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-sistan_and_baluchestan-zabol",
+      "name": "Zābol",
+      "countryIso2": "IR",
+      "stateId": "IR-sistan_and_baluchestan",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-abdanan",
+      "name": "Ābdānān",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-markazi_province-abyek",
+      "name": "Ābyek",
+      "countryIso2": "IR",
+      "stateId": "IR-markazi_province",
+      "iata": null
+    },
+    {
+      "id": "IR-fars_province-abadeh",
+      "name": "Ābādeh",
+      "countryIso2": "IR",
+      "stateId": "IR-fars_province",
+      "iata": null
+    },
+    {
+      "id": "IR-mazandaran_province-amol",
+      "name": "Āmol",
+      "countryIso2": "IR",
+      "stateId": "IR-mazandaran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-aq_qayeh",
+      "name": "Āq Qāyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-astaneh_ye_ashrafiyeh",
+      "name": "Āstāneh-ye Ashrafīyeh",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-gilan_province-astara",
+      "name": "Āstārā",
+      "countryIso2": "IR",
+      "stateId": "IR-gilan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-golestan_province-azadshahr",
+      "name": "Āzādshahr",
+      "countryIso2": "IR",
+      "stateId": "IR-golestan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-ilam_province-ilam",
+      "name": "Īlām",
+      "countryIso2": "IR",
+      "stateId": "IR-ilam_province",
+      "iata": null
+    },
+    {
+      "id": "IR-semnan_province-istgah_e_rah_ahan_e_garmsar",
+      "name": "Īstgāh-e Rāh Āhan-e Garmsār",
+      "countryIso2": "IR",
+      "stateId": "IR-semnan_province",
+      "iata": null
+    },
+    {
+      "id": "IR-tehran_province-taleb_abad",
+      "name": "Ţāleb ābād",
+      "countryIso2": "IR",
+      "stateId": "IR-tehran_province",
+      "iata": null
+    },
+    {
+      "id": "IR-east_azerbaijan_province-ajab_shir",
+      "name": "‘Ajab Shīr",
+      "countryIso2": "IR",
+      "stateId": "IR-east_azerbaijan_province",
+      "iata": null
+    }
+  ]
+}

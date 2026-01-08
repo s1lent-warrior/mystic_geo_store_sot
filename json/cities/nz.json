@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NZ",
+  "cities": [
+    {
+      "id": "NZ-northland_region-ahipara",
+      "name": "Ahipara",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-amberley",
+      "name": "Amberley",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-arrowtown",
+      "name": "Arrowtown",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-ashburton",
+      "name": "Ashburton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-ashburton_district",
+      "name": "Ashburton District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-auckland",
+      "name": "Auckland",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-balclutha",
+      "name": "Balclutha",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-marlborough_region-blenheim",
+      "name": "Blenheim",
+      "countryIso2": "NZ",
+      "stateId": "NZ-marlborough_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-bluff",
+      "name": "Bluff",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-tasman_district-brightwater",
+      "name": "Brightwater",
+      "countryIso2": "NZ",
+      "stateId": "NZ-tasman_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-brooklyn",
+      "name": "Brooklyn",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-bulls",
+      "name": "Bulls",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-burnham",
+      "name": "Burnham",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-cambridge",
+      "name": "Cambridge",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-castlepoint",
+      "name": "Castlepoint",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-christchurch",
+      "name": "Christchurch",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-christchurch_city",
+      "name": "Christchurch City",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-clutha_district",
+      "name": "Clutha District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-coromandel",
+      "name": "Coromandel",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-cromwell",
+      "name": "Cromwell",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-darfield",
+      "name": "Darfield",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-dargaville",
+      "name": "Dargaville",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-dunedin",
+      "name": "Dunedin",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-edgecumbe",
+      "name": "Edgecumbe",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-eltham",
+      "name": "Eltham",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-far_north_district",
+      "name": "Far North District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-foxton",
+      "name": "Foxton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-geraldine",
+      "name": "Geraldine",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-gisborne_district-gisborne",
+      "name": "Gisborne",
+      "countryIso2": "NZ",
+      "stateId": "NZ-gisborne_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-gore",
+      "name": "Gore",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-west_coast_region-greymouth",
+      "name": "Greymouth",
+      "countryIso2": "NZ",
+      "stateId": "NZ-west_coast_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-hamilton",
+      "name": "Hamilton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-hawke_s_bay_region-hastings",
+      "name": "Hastings",
+      "countryIso2": "NZ",
+      "stateId": "NZ-hawke_s_bay_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-hawera",
+      "name": "Hawera",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-west_coast_region-hokitika",
+      "name": "Hokitika",
+      "countryIso2": "NZ",
+      "stateId": "NZ-west_coast_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-horowhenua_district",
+      "name": "Horowhenua District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-invercargill",
+      "name": "Invercargill",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-kaiapoi",
+      "name": "Kaiapoi",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-kaipara_district",
+      "name": "Kaipara District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-kaitaia",
+      "name": "Kaitaia",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-kapiti_coast_district",
+      "name": "Kapiti Coast District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-katikati",
+      "name": "Katikati",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-kawakawa",
+      "name": "Kawakawa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-kawerau",
+      "name": "Kawerau",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-kelburn",
+      "name": "Kelburn",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-kerikeri",
+      "name": "Kerikeri",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-khandallah",
+      "name": "Khandallah",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-kingston",
+      "name": "Kingston",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-leeston",
+      "name": "Leeston",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-levin",
+      "name": "Levin",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-lincoln",
+      "name": "Lincoln",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-lower_hutt",
+      "name": "Lower Hutt",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-mackenzie_district",
+      "name": "Mackenzie District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-maketu",
+      "name": "Maketu",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-manawatu_district",
+      "name": "Manawatu District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-mangere",
+      "name": "Mangere",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-manukau_city",
+      "name": "Manukau City",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-tasman_district-mapua",
+      "name": "Mapua",
+      "countryIso2": "NZ",
+      "stateId": "NZ-tasman_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-masterton",
+      "name": "Masterton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-matamata",
+      "name": "Matamata",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-maungatapere",
+      "name": "Maungatapere",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-methven",
+      "name": "Methven",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-milton",
+      "name": "Milton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-moerewa",
+      "name": "Moerewa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-tasman_district-motueka",
+      "name": "Motueka",
+      "countryIso2": "NZ",
+      "stateId": "NZ-tasman_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-muriwai_beach",
+      "name": "Muriwai Beach",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-murrays_bay",
+      "name": "Murrays Bay",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-murupara",
+      "name": "Murupara",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-hawke_s_bay_region-napier",
+      "name": "Napier",
+      "countryIso2": "NZ",
+      "stateId": "NZ-hawke_s_bay_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-nelson_region-nelson",
+      "name": "Nelson",
+      "countryIso2": "NZ",
+      "stateId": "NZ-nelson_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-new_plymouth",
+      "name": "New Plymouth",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-new_plymouth_district",
+      "name": "New Plymouth District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-ngaruawahia",
+      "name": "Ngaruawahia",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-ngatea",
+      "name": "Ngatea",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-ngunguru",
+      "name": "Ngunguru",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-north_shore",
+      "name": "North Shore",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-oamaru",
+      "name": "Oamaru",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-opotiki",
+      "name": "Opotiki",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-opunake",
+      "name": "Opunake",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-otaki",
+      "name": "Otaki",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-otorohanga",
+      "name": "Otorohanga",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-oxford",
+      "name": "Oxford",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-paeroa",
+      "name": "Paeroa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-paihia",
+      "name": "Paihia",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-pakuranga",
+      "name": "Pakuranga",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-palmerston_north",
+      "name": "Palmerston North",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-papakura",
+      "name": "Papakura",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-papatowai",
+      "name": "Papatowai",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-parakai",
+      "name": "Parakai",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-paraparaumu",
+      "name": "Paraparaumu",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-patea",
+      "name": "Patea",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-petone",
+      "name": "Petone",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-marlborough_region-picton",
+      "name": "Picton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-marlborough_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-pleasant_point",
+      "name": "Pleasant Point",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-porirua",
+      "name": "Porirua",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-portobello",
+      "name": "Portobello",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-prebbleton",
+      "name": "Prebbleton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-pukekohe_east",
+      "name": "Pukekohe East",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-queenstown",
+      "name": "Queenstown",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-raglan",
+      "name": "Raglan",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-rakaia",
+      "name": "Rakaia",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-red_hill",
+      "name": "Red Hill",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-tasman_district-richmond",
+      "name": "Richmond",
+      "countryIso2": "NZ",
+      "stateId": "NZ-tasman_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-riverton",
+      "name": "Riverton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-rolleston",
+      "name": "Rolleston",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-rosebank",
+      "name": "Rosebank",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-rothesay_bay",
+      "name": "Rothesay Bay",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-rotorua",
+      "name": "Rotorua",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-ruakaka",
+      "name": "Ruakaka",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-selwyn_district",
+      "name": "Selwyn District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-south_taranaki_district",
+      "name": "South Taranaki District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-south_waikato_district",
+      "name": "South Waikato District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-south_wairarapa_district",
+      "name": "South Wairarapa District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-southland_district",
+      "name": "Southland District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-taipa",
+      "name": "Taipa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-tairua",
+      "name": "Tairua",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-tasman_district-takaka",
+      "name": "Takaka",
+      "countryIso2": "NZ",
+      "stateId": "NZ-tasman_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-takanini",
+      "name": "Takanini",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-tamaki",
+      "name": "Tamaki",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-hawke_s_bay_region-taradale",
+      "name": "Taradale",
+      "countryIso2": "NZ",
+      "stateId": "NZ-hawke_s_bay_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-taupo",
+      "name": "Taupo",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-tauranga",
+      "name": "Tauranga",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-te_anau",
+      "name": "Te Anau",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-te_kauwhata",
+      "name": "Te Kauwhata",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-thames",
+      "name": "Thames",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-timaru",
+      "name": "Timaru",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-timaru_district",
+      "name": "Timaru District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-tinwald",
+      "name": "Tinwald",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-titirangi",
+      "name": "Titirangi",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-tokoroa",
+      "name": "Tokoroa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-turangi",
+      "name": "Turangi",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-upper_hutt",
+      "name": "Upper Hutt",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-waihi",
+      "name": "Waihi",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-waihi_beach",
+      "name": "Waihi Beach",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-waimakariri_district",
+      "name": "Waimakariri District",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-waimate_north",
+      "name": "Waimate North",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-waiouru",
+      "name": "Waiouru",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-waipawa",
+      "name": "Waipawa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-hawke_s_bay_region-wairoa",
+      "name": "Wairoa",
+      "countryIso2": "NZ",
+      "stateId": "NZ-hawke_s_bay_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-waitakere",
+      "name": "Waitakere",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-chatham_islands-waitangi",
+      "name": "Waitangi",
+      "countryIso2": "NZ",
+      "stateId": "NZ-chatham_islands",
+      "iata": null
+    },
+    {
+      "id": "NZ-taranaki_region-waitara",
+      "name": "Waitara",
+      "countryIso2": "NZ",
+      "stateId": "NZ-taranaki_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-waiuku",
+      "name": "Waiuku",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-tasman_district-wakefield",
+      "name": "Wakefield",
+      "countryIso2": "NZ",
+      "stateId": "NZ-tasman_district",
+      "iata": null
+    },
+    {
+      "id": "NZ-otago_region-wanaka",
+      "name": "Wanaka",
+      "countryIso2": "NZ",
+      "stateId": "NZ-otago_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-manawatu_wanganui_region-wanganui",
+      "name": "Wanganui",
+      "countryIso2": "NZ",
+      "stateId": "NZ-manawatu_wanganui_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-warkworth",
+      "name": "Warkworth",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-wellington",
+      "name": "Wellington",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-wellington_region-wellington_city",
+      "name": "Wellington City",
+      "countryIso2": "NZ",
+      "stateId": "NZ-wellington_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-wellsford",
+      "name": "Wellsford",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-west_coast_region-westport",
+      "name": "Westport",
+      "countryIso2": "NZ",
+      "stateId": "NZ-west_coast_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-bay_of_plenty_region-whakatane",
+      "name": "Whakatane",
+      "countryIso2": "NZ",
+      "stateId": "NZ-bay_of_plenty_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-whangamata",
+      "name": "Whangamata",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-northland_region-whangarei",
+      "name": "Whangarei",
+      "countryIso2": "NZ",
+      "stateId": "NZ-northland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-waikato_region-whitianga",
+      "name": "Whitianga",
+      "countryIso2": "NZ",
+      "stateId": "NZ-waikato_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-southland_region-winton",
+      "name": "Winton",
+      "countryIso2": "NZ",
+      "stateId": "NZ-southland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-auckland_region-wiri",
+      "name": "Wiri",
+      "countryIso2": "NZ",
+      "stateId": "NZ-auckland_region",
+      "iata": null
+    },
+    {
+      "id": "NZ-canterbury_region-woodend",
+      "name": "Woodend",
+      "countryIso2": "NZ",
+      "stateId": "NZ-canterbury_region",
+      "iata": null
+    }
+  ]
+}

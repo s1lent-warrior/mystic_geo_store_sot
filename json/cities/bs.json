@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BS",
+  "cities": [
+    {
+      "id": "BS-mayaguana_district-abraham_s_bay",
+      "name": "Abraham’s Bay",
+      "countryIso2": "BS",
+      "stateId": "BS-mayaguana_district",
+      "iata": null
+    },
+    {
+      "id": "BS-bimini-alice_town",
+      "name": "Alice Town",
+      "countryIso2": "BS",
+      "stateId": "BS-bimini",
+      "iata": null
+    },
+    {
+      "id": "BS-north_andros-andros_town",
+      "name": "Andros Town",
+      "countryIso2": "BS",
+      "stateId": "BS-north_andros",
+      "iata": null
+    },
+    {
+      "id": "BS-cat_island-arthur_s_town",
+      "name": "Arthur’s Town",
+      "countryIso2": "BS",
+      "stateId": "BS-cat_island",
+      "iata": null
+    },
+    {
+      "id": "BS-long_island-clarence_town",
+      "name": "Clarence Town",
+      "countryIso2": "BS",
+      "stateId": "BS-long_island",
+      "iata": null
+    },
+    {
+      "id": "BS-san_salvador_island-cockburn_town",
+      "name": "Cockburn Town",
+      "countryIso2": "BS",
+      "stateId": "BS-san_salvador_island",
+      "iata": null
+    },
+    {
+      "id": "BS-crooked_island-colonel_hill",
+      "name": "Colonel Hill",
+      "countryIso2": "BS",
+      "stateId": "BS-crooked_island",
+      "iata": null
+    },
+    {
+      "id": "BS-north_abaco-cooper_s_town",
+      "name": "Cooper’s Town",
+      "countryIso2": "BS",
+      "stateId": "BS-north_abaco",
+      "iata": null
+    },
+    {
+      "id": "BS-ragged_island-duncan_town",
+      "name": "Duncan Town",
+      "countryIso2": "BS",
+      "stateId": "BS-ragged_island",
+      "iata": null
+    },
+    {
+      "id": "BS-harbour_island-dunmore_town",
+      "name": "Dunmore Town",
+      "countryIso2": "BS",
+      "stateId": "BS-harbour_island",
+      "iata": null
+    },
+    {
+      "id": "BS-freeport-freeport",
+      "name": "Freeport",
+      "countryIso2": "BS",
+      "stateId": "BS-freeport",
+      "iata": null
+    },
+    {
+      "id": "BS-exuma-george_town",
+      "name": "George Town",
+      "countryIso2": "BS",
+      "stateId": "BS-exuma",
+      "iata": null
+    },
+    {
+      "id": "BS-east_grand_bahama-high_rock",
+      "name": "High Rock",
+      "countryIso2": "BS",
+      "stateId": "BS-east_grand_bahama",
+      "iata": null
+    },
+    {
+      "id": "BS-freeport-lucaya",
+      "name": "Lucaya",
+      "countryIso2": "BS",
+      "stateId": "BS-freeport",
+      "iata": null
+    },
+    {
+      "id": "BS-central_abaco-marsh_harbour",
+      "name": "Marsh Harbour",
+      "countryIso2": "BS",
+      "stateId": "BS-central_abaco",
+      "iata": null
+    },
+    {
+      "id": "BS-inagua-matthew_town",
+      "name": "Matthew Town",
+      "countryIso2": "BS",
+      "stateId": "BS-inagua",
+      "iata": null
+    },
+    {
+      "id": "BS-new_providence-nassau",
+      "name": "Nassau",
+      "countryIso2": "BS",
+      "stateId": "BS-new_providence",
+      "iata": null
+    },
+    {
+      "id": "BS-rum_cay_district-port_nelson",
+      "name": "Port Nelson",
+      "countryIso2": "BS",
+      "stateId": "BS-rum_cay_district",
+      "iata": null
+    },
+    {
+      "id": "BS-north_andros-san_andros",
+      "name": "San Andros",
+      "countryIso2": "BS",
+      "stateId": "BS-north_andros",
+      "iata": null
+    },
+    {
+      "id": "BS-spanish_wells-spanish_wells",
+      "name": "Spanish Wells",
+      "countryIso2": "BS",
+      "stateId": "BS-spanish_wells",
+      "iata": null
+    },
+    {
+      "id": "BS-west_grand_bahama-west_end",
+      "name": "West End",
+      "countryIso2": "BS",
+      "stateId": "BS-west_grand_bahama",
+      "iata": null
+    }
+  ]
+}

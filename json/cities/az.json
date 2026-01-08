@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AZ",
+  "cities": [
+    {
+      "id": "AZ-aghjabadi_district-agdzhabedy",
+      "name": "Agdzhabedy",
+      "countryIso2": "AZ",
+      "stateId": "AZ-aghjabadi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-agstafa_district-aghstafa",
+      "name": "Aghstafa",
+      "countryIso2": "AZ",
+      "stateId": "AZ-agstafa_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-agsu_district-aghsu",
+      "name": "Aghsu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-agsu_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-zaqatala_district-aliabad",
+      "name": "Aliabad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zaqatala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-khizi_district-alt_agac",
+      "name": "Altıağac",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khizi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-amirdzhan",
+      "name": "Amirdzhan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-yevlakh_district-aran",
+      "name": "Aran",
+      "countryIso2": "AZ",
+      "stateId": "AZ-yevlakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-g_d_b_y-ar_qdam",
+      "name": "Arıqdam",
+      "countryIso2": "AZ",
+      "stateId": "AZ-g_d_b_y",
+      "iata": null
+    },
+    {
+      "id": "AZ-g_d_b_y-ar_q_ran",
+      "name": "Arıqıran",
+      "countryIso2": "AZ",
+      "stateId": "AZ-g_d_b_y",
+      "iata": null
+    },
+    {
+      "id": "AZ-khojali_district-askyaran",
+      "name": "Askyaran",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khojali_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-astara_district-astara",
+      "name": "Astara",
+      "countryIso2": "AZ",
+      "stateId": "AZ-astara_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-aghjabadi_district-avsar",
+      "name": "Avşar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-aghjabadi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-agdam_district-agdam",
+      "name": "Ağdam",
+      "countryIso2": "AZ",
+      "stateId": "AZ-agdam_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-agdash_district-agdas",
+      "name": "Ağdaş",
+      "countryIso2": "AZ",
+      "stateId": "AZ-agdash_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-badamdar",
+      "name": "Badamdar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-baku",
+      "name": "Baku",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-bak_xanov",
+      "name": "Bakıxanov",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-balakhani",
+      "name": "Balakhani",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-barda_district-barda",
+      "name": "Barda",
+      "countryIso2": "AZ",
+      "stateId": "AZ-barda_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-ismailli_district-basqal",
+      "name": "Basqal",
+      "countryIso2": "AZ",
+      "stateId": "AZ-ismailli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-shaki_district-bas_goynuk",
+      "name": "Baş Göynük",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shaki_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-balakan_district-belokany",
+      "name": "Belokany",
+      "countryIso2": "AZ",
+      "stateId": "AZ-balakan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-beylagan_district-beylagan",
+      "name": "Beylagan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-beylagan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-bilajari",
+      "name": "Bilajari",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-bilajer",
+      "name": "Bilajer",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-binagadi",
+      "name": "Binagadi",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-biny_selo",
+      "name": "Biny Selo",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-beylagan_district-birinci_as_ql",
+      "name": "Birinci Aşıqlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-beylagan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-masally_district-boradigah",
+      "name": "Boradigah",
+      "countryIso2": "AZ",
+      "stateId": "AZ-masally_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-buzovna",
+      "name": "Buzovna",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-g_d_b_y-boyuk_qaramurad",
+      "name": "Böyük Qaramurad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-g_d_b_y",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-cahri",
+      "name": "Cahri",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-absheron_district-ceyranbatan",
+      "name": "Ceyranbatan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-absheron_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-sumqayit-corat",
+      "name": "Corat",
+      "countryIso2": "AZ",
+      "stateId": "AZ-sumqayit",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-culfa",
+      "name": "Culfa",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-deste",
+      "name": "Deste",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-absheron_district-digah",
+      "name": "Digah",
+      "countryIso2": "AZ",
+      "stateId": "AZ-absheron_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-shabran_district-divichibazar",
+      "name": "Divichibazar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shabran_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-shamkir_district-dolyar",
+      "name": "Dolyar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shamkir_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-tovuz_district-dondar_quscu",
+      "name": "Dondar Quşçu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tovuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-shamkir_district-dzagam",
+      "name": "Dzagam",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shamkir_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-beylagan_district-dunyamal_lar",
+      "name": "Dünyamalılar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-beylagan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-zaqatala_district-faldarl",
+      "name": "Faldarlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zaqatala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-fizuli_district-fizuli",
+      "name": "Fizuli",
+      "countryIso2": "AZ",
+      "stateId": "AZ-fizuli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-ganja-ganja",
+      "name": "Ganja",
+      "countryIso2": "AZ",
+      "stateId": "AZ-ganja",
+      "iata": null
+    },
+    {
+      "id": "AZ-goychay-geoktschai",
+      "name": "Geoktschai",
+      "countryIso2": "AZ",
+      "stateId": "AZ-goychay",
+      "iata": null
+    },
+    {
+      "id": "AZ-siazan_district-gilgilcay",
+      "name": "Gilgilçay",
+      "countryIso2": "AZ",
+      "stateId": "AZ-siazan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-goranboy_district-goranboy",
+      "name": "Goranboy",
+      "countryIso2": "AZ",
+      "stateId": "AZ-goranboy_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-absheron_district-gyuzdek",
+      "name": "Gyuzdek",
+      "countryIso2": "AZ",
+      "stateId": "AZ-absheron_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-sumqayit-hac_zeynalabdin",
+      "name": "Hacı Zeynalabdin",
+      "countryIso2": "AZ",
+      "stateId": "AZ-sumqayit",
+      "iata": null
+    },
+    {
+      "id": "AZ-quba_district-hac_huseynli",
+      "name": "Hacıhüseynli",
+      "countryIso2": "AZ",
+      "stateId": "AZ-quba_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-hajigabul_district-hac_qabul",
+      "name": "Hacıqabul",
+      "countryIso2": "AZ",
+      "stateId": "AZ-hajigabul_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-martuni-hadrut",
+      "name": "Hadrut",
+      "countryIso2": "AZ",
+      "stateId": "AZ-martuni",
+      "iata": null
+    },
+    {
+      "id": "AZ-lankaran_district-haftoni",
+      "name": "Haftoni",
+      "countryIso2": "AZ",
+      "stateId": "AZ-lankaran_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-heydarabad",
+      "name": "Heydarabad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-fizuli_district-horadiz",
+      "name": "Horadiz",
+      "countryIso2": "AZ",
+      "stateId": "AZ-fizuli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-hovsan",
+      "name": "Hövsan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-imishli_district-imishli",
+      "name": "Imishli",
+      "countryIso2": "AZ",
+      "stateId": "AZ-imishli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-ismailli_district-ismay_ll",
+      "name": "İsmayıllı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-ismailli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-jalilabad_district-jalilabad",
+      "name": "Jalilabad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-jalilabad_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-jabrayil_district-jebrail",
+      "name": "Jebrail",
+      "countryIso2": "AZ",
+      "stateId": "AZ-jabrayil_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-julfa_rayon",
+      "name": "Julfa Rayon",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-kalbajar_district-kerbakhiar",
+      "name": "Kerbakhiar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-kalbajar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-absheron_district-khirdalan",
+      "name": "Khirdalan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-absheron_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-khodzhi_gasan",
+      "name": "Khodzhi-Gasan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-khizi_district-khyzy",
+      "name": "Khyzy",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khizi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-khizi_district-kilyazi",
+      "name": "Kilyazi",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khizi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-astara_district-kizhaba",
+      "name": "Kizhaba",
+      "countryIso2": "AZ",
+      "stateId": "AZ-astara_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-korgoz",
+      "name": "Korgöz",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-g_d_b_y-kyadabek",
+      "name": "Kyadabek",
+      "countryIso2": "AZ",
+      "stateId": "AZ-g_d_b_y",
+      "iata": null
+    },
+    {
+      "id": "AZ-kurdamir_district-kyurdarmir",
+      "name": "Kyurdarmir",
+      "countryIso2": "AZ",
+      "stateId": "AZ-kurdamir_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-siazan_district-kyzyl_burun",
+      "name": "Kyzyl-Burun",
+      "countryIso2": "AZ",
+      "stateId": "AZ-siazan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-lankaran_district-lankaran",
+      "name": "Lankaran",
+      "countryIso2": "AZ",
+      "stateId": "AZ-lankaran_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-lachin_district-lac_n",
+      "name": "Laçın",
+      "countryIso2": "AZ",
+      "stateId": "AZ-lachin_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-lerik_district-lerik",
+      "name": "Lerik",
+      "countryIso2": "AZ",
+      "stateId": "AZ-lerik_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-lokbatan",
+      "name": "Lökbatan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-zaqatala_district-mamrux",
+      "name": "Mamrux",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zaqatala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-mardakan",
+      "name": "Mardakan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-tartar_district-martakert",
+      "name": "Martakert",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tartar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-masally_district-masally",
+      "name": "Masally",
+      "countryIso2": "AZ",
+      "stateId": "AZ-masally_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-mastaga",
+      "name": "Maştağa",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-zangilan_district-mincivan",
+      "name": "Mincivan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zangilan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-mingachevir-mingelchaur",
+      "name": "Mingelchaur",
+      "countryIso2": "AZ",
+      "stateId": "AZ-mingachevir",
+      "iata": null
+    },
+    {
+      "id": "AZ-hajigabul_district-mughan",
+      "name": "Mughan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-hajigabul_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-nakhchivan",
+      "name": "Nakhchivan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-nardaran",
+      "name": "Nardaran",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-neftchala_district-neftcala",
+      "name": "Neftçala",
+      "countryIso2": "AZ",
+      "stateId": "AZ-neftchala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-nizami_rayonu",
+      "name": "Nizami Rayonu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-g_d_b_y-novosaratovka",
+      "name": "Novosaratovka",
+      "countryIso2": "AZ",
+      "stateId": "AZ-g_d_b_y",
+      "iata": null
+    },
+    {
+      "id": "AZ-martuni-novyy_karanlug",
+      "name": "Novyy Karanlug",
+      "countryIso2": "AZ",
+      "stateId": "AZ-martuni",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-ordubad",
+      "name": "Ordubad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-ordubad_rayon",
+      "name": "Ordubad Rayon",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-beylagan_district-orjonikidze",
+      "name": "Orjonikidze",
+      "countryIso2": "AZ",
+      "stateId": "AZ-beylagan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-oglanqala",
+      "name": "Oğlanqala",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-oghuz_district-oguz",
+      "name": "Oğuz",
+      "countryIso2": "AZ",
+      "stateId": "AZ-oghuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-pirallah",
+      "name": "Pirallahı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-jalilabad_district-prishibinskoye",
+      "name": "Prishibinskoye",
+      "countryIso2": "AZ",
+      "stateId": "AZ-jalilabad_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-bilasuvar_district-pushkino",
+      "name": "Pushkino",
+      "countryIso2": "AZ",
+      "stateId": "AZ-bilasuvar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-puta",
+      "name": "Puta",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-balakan_district-qabaqcol",
+      "name": "Qabaqçöl",
+      "countryIso2": "AZ",
+      "stateId": "AZ-balakan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-qala",
+      "name": "Qala",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-zaqatala_district-qandax",
+      "name": "Qandax",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zaqatala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-yevlakh_district-qaramanl",
+      "name": "Qaramanlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-yevlakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-tovuz_district-qaraxanl",
+      "name": "Qaraxanlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tovuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-samukh_district-qarayeri",
+      "name": "Qarayeri",
+      "countryIso2": "AZ",
+      "stateId": "AZ-samukh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-salyan_district-qaracala",
+      "name": "Qaraçala",
+      "countryIso2": "AZ",
+      "stateId": "AZ-salyan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-qaracuxur",
+      "name": "Qaraçuxur",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-shamkir_district-qas_m_ismay_lov",
+      "name": "Qasım İsmayılov",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shamkir_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qakh_district-qax",
+      "name": "Qax",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qakh_district-qax_ingiloy",
+      "name": "Qax İngiloy",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qakh_district-qaxbas",
+      "name": "Qaxbaş",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qazakh_district-qazax",
+      "name": "Qazax",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qazakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-absheron_district-qobu",
+      "name": "Qobu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-absheron_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-qobustan",
+      "name": "Qobustan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-gobustan_district-qobustan",
+      "name": "Qobustan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-gobustan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-quba_district-quba",
+      "name": "Quba",
+      "countryIso2": "AZ",
+      "stateId": "AZ-quba_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qubadli_district-qubadl",
+      "name": "Qubadlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qubadli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qusar_district-qusar",
+      "name": "Qusar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qusar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qabala_district-qutqashen",
+      "name": "Qutqashen",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qabala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-martuni-q_rm_z_bazar",
+      "name": "Qırmızı Bazar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-martuni",
+      "iata": null
+    },
+    {
+      "id": "AZ-samukh_district-q_rm_z_samux",
+      "name": "Qırmızı Samux",
+      "countryIso2": "AZ",
+      "stateId": "AZ-samukh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-q_vraq",
+      "name": "Qıvraq",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-goranboy_district-q_z_lhac_l",
+      "name": "Qızılhacılı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-goranboy_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-ramana",
+      "name": "Ramana",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-saatly_district-saatl",
+      "name": "Saatlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-saatly_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-sabirabad_district-sabirabad",
+      "name": "Sabirabad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-sabirabad_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-sabuncu",
+      "name": "Sabunçu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-agstafa_district-saloglu",
+      "name": "Saloğlu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-agstafa_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-salyan_district-salyan",
+      "name": "Salyan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-salyan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qusar_district-samur",
+      "name": "Samur",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qusar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-samukh_district-samux",
+      "name": "Samux",
+      "countryIso2": "AZ",
+      "stateId": "AZ-samukh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-barda_district-samuxlu",
+      "name": "Samuxlu",
+      "countryIso2": "AZ",
+      "stateId": "AZ-barda_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-sanqacal",
+      "name": "Sanqaçal",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-absheron_district-saray",
+      "name": "Saray",
+      "countryIso2": "AZ",
+      "stateId": "AZ-absheron_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-sedarak",
+      "name": "Sedarak",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-neftchala_district-severo_vostotchnyi_bank",
+      "name": "Severo-Vostotchnyi Bank",
+      "countryIso2": "AZ",
+      "stateId": "AZ-neftchala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-shahbuz_rayon",
+      "name": "Shahbuz Rayon",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-shamakhi_district-shamakhi",
+      "name": "Shamakhi",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shamakhi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-shamkir_district-shamkhor",
+      "name": "Shamkhor",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shamkir_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-sharur_city",
+      "name": "Sharur City",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-shaki-sheki",
+      "name": "Sheki",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shaki",
+      "iata": null
+    },
+    {
+      "id": "AZ-shusha_district-shushi",
+      "name": "Shushi",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shusha_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-neftchala_district-sovetabad",
+      "name": "Sovetabad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-neftchala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-sumbatan_diza",
+      "name": "Sumbatan-diza",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-sumqayit-sumqay_t",
+      "name": "Sumqayıt",
+      "countryIso2": "AZ",
+      "stateId": "AZ-sumqayit",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-tazakend",
+      "name": "Tazakend",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-tartar_district-terter",
+      "name": "Terter",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tartar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-tovuz_district-tovuz",
+      "name": "Tovuz",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tovuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-turkan",
+      "name": "Türkan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-ujar_district-ujar",
+      "name": "Ujar",
+      "countryIso2": "AZ",
+      "stateId": "AZ-ujar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-kalbajar_district-vank",
+      "name": "Vank",
+      "countryIso2": "AZ",
+      "stateId": "AZ-kalbajar_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-dashkasan_district-verkhniy_dashkesan",
+      "name": "Verkhniy Dashkesan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-dashkasan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-agstafa_district-vurgun",
+      "name": "Vurğun",
+      "countryIso2": "AZ",
+      "stateId": "AZ-agstafa_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-khachmaz_district-xacmaz",
+      "name": "Xaçmaz",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khachmaz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-khojali_district-xocal",
+      "name": "Xocalı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khojali_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-khachmaz_district-xudat",
+      "name": "Xudat",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khachmaz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-neftchala_district-x_ll",
+      "name": "Xıllı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-neftchala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-tovuz_district-yan_ql",
+      "name": "Yanıqlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tovuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-yardymli_district-yard_ml",
+      "name": "Yardımlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-yardymli_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-yayc",
+      "name": "Yaycı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-goygol_district-yelenendorf",
+      "name": "Yelenendorf",
+      "countryIso2": "AZ",
+      "stateId": "AZ-goygol_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-yeni_suraxan",
+      "name": "Yeni Suraxanı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-yevlakh-yevlakh",
+      "name": "Yevlakh",
+      "countryIso2": "AZ",
+      "stateId": "AZ-yevlakh",
+      "iata": null
+    },
+    {
+      "id": "AZ-dashkasan_district-yukhary_dashkesan",
+      "name": "Yukhary-Dashkesan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-dashkasan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-beylagan_district-yuxar_aran",
+      "name": "Yuxarı Aran",
+      "countryIso2": "AZ",
+      "stateId": "AZ-beylagan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-zabrat",
+      "name": "Zabrat",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-zangilan_district-zangilan",
+      "name": "Zangilan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zangilan_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-zaqatala_district-zaqatala",
+      "name": "Zaqatala",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zaqatala_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-zardab_district-zardob",
+      "name": "Zardob",
+      "countryIso2": "AZ",
+      "stateId": "AZ-zardab_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-baku-zyrya",
+      "name": "Zyrya",
+      "countryIso2": "AZ",
+      "stateId": "AZ-baku",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-calxanqala",
+      "name": "Çalxanqala",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-tovuz_district-catax",
+      "name": "Çatax",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tovuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-qakh_district-cinarl",
+      "name": "Çinarlı",
+      "countryIso2": "AZ",
+      "stateId": "AZ-qakh_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-tovuz_district-cobans_gnaq",
+      "name": "Çobansığnaq",
+      "countryIso2": "AZ",
+      "stateId": "AZ-tovuz_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic-sahbuz",
+      "name": "Şahbuz",
+      "countryIso2": "AZ",
+      "stateId": "AZ-nakhchivan_autonomous_republic",
+      "iata": null
+    },
+    {
+      "id": "AZ-shirvan-sirvan",
+      "name": "Şirvan",
+      "countryIso2": "AZ",
+      "stateId": "AZ-shirvan",
+      "iata": null
+    },
+    {
+      "id": "AZ-khizi_district-suraabad",
+      "name": "Şuraabad",
+      "countryIso2": "AZ",
+      "stateId": "AZ-khizi_district",
+      "iata": null
+    },
+    {
+      "id": "AZ-saatly_district-hm_db_yli",
+      "name": "Əhmədbəyli",
+      "countryIso2": "AZ",
+      "stateId": "AZ-saatly_district",
+      "iata": null
+    }
+  ]
+}

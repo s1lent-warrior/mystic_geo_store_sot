@@ -1,0 +1,1436 @@
+{
+  "schemaVersion": 1,
+  "bucket": "A",
+  "states": [
+    {
+      "id": "AD-andorra_la_vella",
+      "name": "Andorra la Vella",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AD-canillo",
+      "name": "Canillo",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AD-encamp",
+      "name": "Encamp",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AD-escaldes_engordany",
+      "name": "Escaldes-Engordany",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AD-la_massana",
+      "name": "La Massana",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AD-ordino",
+      "name": "Ordino",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AD-sant_julia_de_loria",
+      "name": "Sant Julià de Lòria",
+      "countryIso2": "AD"
+    },
+    {
+      "id": "AF-badakhshan",
+      "name": "Badakhshan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-badghis",
+      "name": "Badghis",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-baghlan",
+      "name": "Baghlan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-balkh",
+      "name": "Balkh",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-bamyan",
+      "name": "Bamyan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-daykundi",
+      "name": "Daykundi",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-farah",
+      "name": "Farah",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-faryab",
+      "name": "Faryab",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-ghazni",
+      "name": "Ghazni",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-ghor",
+      "name": "Ghōr",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-helmand",
+      "name": "Helmand",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-herat",
+      "name": "Herat",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-jowzjan",
+      "name": "Jowzjan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-kabul",
+      "name": "Kabul",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-kandahar",
+      "name": "Kandahar",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-kapisa",
+      "name": "Kapisa",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-khost",
+      "name": "Khost",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-kunar",
+      "name": "Kunar",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-kunduz_province",
+      "name": "Kunduz Province",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-laghman",
+      "name": "Laghman",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-logar",
+      "name": "Logar",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-nangarhar",
+      "name": "Nangarhar",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-nimruz",
+      "name": "Nimruz",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-nuristan",
+      "name": "Nuristan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-paktia",
+      "name": "Paktia",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-paktika",
+      "name": "Paktika",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-panjshir",
+      "name": "Panjshir",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-parwan",
+      "name": "Parwan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-samangan",
+      "name": "Samangan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-sar_e_pol",
+      "name": "Sar-e Pol",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-takhar",
+      "name": "Takhar",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-urozgan",
+      "name": "Urozgan",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AF-zabul",
+      "name": "Zabul",
+      "countryIso2": "AF"
+    },
+    {
+      "id": "AG-barbuda",
+      "name": "Barbuda",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-redonda",
+      "name": "Redonda",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-saint_george_parish",
+      "name": "Saint George Parish",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-saint_john_parish",
+      "name": "Saint John Parish",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-saint_mary_parish",
+      "name": "Saint Mary Parish",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-saint_paul_parish",
+      "name": "Saint Paul Parish",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-saint_peter_parish",
+      "name": "Saint Peter Parish",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AG-saint_philip_parish",
+      "name": "Saint Philip Parish",
+      "countryIso2": "AG"
+    },
+    {
+      "id": "AL-berat_county",
+      "name": "Berat County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-berat_district",
+      "name": "Berat District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-bulqize_district",
+      "name": "Bulqizë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-delvine_district",
+      "name": "Delvinë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-devoll_district",
+      "name": "Devoll District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-diber_county",
+      "name": "Dibër County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-diber_district",
+      "name": "Dibër District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-durres_county",
+      "name": "Durrës County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-durres_district",
+      "name": "Durrës District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-elbasan_county",
+      "name": "Elbasan County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-fier_county",
+      "name": "Fier County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-fier_district",
+      "name": "Fier District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-gjirokaster_county",
+      "name": "Gjirokastër County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-gjirokaster_district",
+      "name": "Gjirokastër District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-gramsh_district",
+      "name": "Gramsh District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-has_district",
+      "name": "Has District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kavaje_district",
+      "name": "Kavajë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kolonje_district",
+      "name": "Kolonjë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-korce_county",
+      "name": "Korçë County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-korce_district",
+      "name": "Korçë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kruje_district",
+      "name": "Krujë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kukes_county",
+      "name": "Kukës County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kukes_district",
+      "name": "Kukës District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kurbin_district",
+      "name": "Kurbin District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-kucove_district",
+      "name": "Kuçovë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-lezhe_county",
+      "name": "Lezhë County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-lezhe_district",
+      "name": "Lezhë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-librazhd_district",
+      "name": "Librazhd District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-lushnje_district",
+      "name": "Lushnjë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-mallakaster_district",
+      "name": "Mallakastër District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-malesi_e_madhe_district",
+      "name": "Malësi e Madhe District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-mat_district",
+      "name": "Mat District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-mirdite_district",
+      "name": "Mirditë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-peqin_district",
+      "name": "Peqin District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-pogradec_district",
+      "name": "Pogradec District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-puke_district",
+      "name": "Pukë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-permet_district",
+      "name": "Përmet District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-sarande_district",
+      "name": "Sarandë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-shkoder_county",
+      "name": "Shkodër County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-shkoder_district",
+      "name": "Shkodër District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-skrapar_district",
+      "name": "Skrapar District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-tepelene_district",
+      "name": "Tepelenë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-tirana_county",
+      "name": "Tirana County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-tirana_district",
+      "name": "Tirana District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-tropoje_district",
+      "name": "Tropojë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-vlore_county",
+      "name": "Vlorë County",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AL-vlore_district",
+      "name": "Vlorë District",
+      "countryIso2": "AL"
+    },
+    {
+      "id": "AM-aragatsotn_region",
+      "name": "Aragatsotn Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-ararat_province",
+      "name": "Ararat Province",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-armavir_region",
+      "name": "Armavir Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-gegharkunik_province",
+      "name": "Gegharkunik Province",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-kotayk_region",
+      "name": "Kotayk Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-lori_region",
+      "name": "Lori Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-shirak_region",
+      "name": "Shirak Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-syunik_province",
+      "name": "Syunik Province",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-tavush_region",
+      "name": "Tavush Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-vayots_dzor_region",
+      "name": "Vayots Dzor Region",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AM-yerevan",
+      "name": "Yerevan",
+      "countryIso2": "AM"
+    },
+    {
+      "id": "AO-bengo_province",
+      "name": "Bengo Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-benguela_province",
+      "name": "Benguela Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-bie_province",
+      "name": "Bié Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-cabinda_province",
+      "name": "Cabinda Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-cuando_cubango_province",
+      "name": "Cuando Cubango Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-cuanza_norte_province",
+      "name": "Cuanza Norte Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-cuanza_sul",
+      "name": "Cuanza Sul",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-cunene_province",
+      "name": "Cunene Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-huambo_province",
+      "name": "Huambo Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-huila_province",
+      "name": "Huíla Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-luanda_province",
+      "name": "Luanda Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-lunda_norte_province",
+      "name": "Lunda Norte Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-lunda_sul_province",
+      "name": "Lunda Sul Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-malanje_province",
+      "name": "Malanje Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-moxico_province",
+      "name": "Moxico Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-uige_province",
+      "name": "Uíge Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AO-zaire_province",
+      "name": "Zaire Province",
+      "countryIso2": "AO"
+    },
+    {
+      "id": "AR-autonomous_city_of_buenos_aires",
+      "name": "Autonomous City Of Buenos Aires",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-buenos_aires_province",
+      "name": "Buenos Aires Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-catamarca_province",
+      "name": "Catamarca Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-chaco_province",
+      "name": "Chaco Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-chubut_province",
+      "name": "Chubut Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-corrientes",
+      "name": "Corrientes",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-cordoba_province",
+      "name": "Córdoba Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-entre_rios_province",
+      "name": "Entre Ríos Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-formosa_province",
+      "name": "Formosa Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-jujuy_province",
+      "name": "Jujuy Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-la_pampa",
+      "name": "La Pampa",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-la_rioja_province",
+      "name": "La Rioja Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-mendoza",
+      "name": "Mendoza",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-misiones_province",
+      "name": "Misiones Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-neuquen_province",
+      "name": "Neuquén Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-rio_negro_province",
+      "name": "Río Negro Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-salta_province",
+      "name": "Salta Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-san_juan_province",
+      "name": "San Juan Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-san_luis_province",
+      "name": "San Luis Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-santa_cruz_province",
+      "name": "Santa Cruz Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-santa_fe_province",
+      "name": "Santa Fe Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-santiago_del_estero_province",
+      "name": "Santiago del Estero Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-tierra_del_fuego_province",
+      "name": "Tierra del Fuego Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AR-tucuman_province",
+      "name": "Tucumán Province",
+      "countryIso2": "AR"
+    },
+    {
+      "id": "AT-burgenland",
+      "name": "Burgenland",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-carinthia",
+      "name": "Carinthia",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-lower_austria",
+      "name": "Lower Austria",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-salzburg",
+      "name": "Salzburg",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-styria",
+      "name": "Styria",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-tyrol",
+      "name": "Tyrol",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-upper_austria",
+      "name": "Upper Austria",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-vienna",
+      "name": "Vienna",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AT-vorarlberg",
+      "name": "Vorarlberg",
+      "countryIso2": "AT"
+    },
+    {
+      "id": "AU-australian_capital_territory",
+      "name": "Australian Capital Territory",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-new_south_wales",
+      "name": "New South Wales",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-northern_territory",
+      "name": "Northern Territory",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-queensland",
+      "name": "Queensland",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-south_australia",
+      "name": "South Australia",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-tasmania",
+      "name": "Tasmania",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-victoria",
+      "name": "Victoria",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AU-western_australia",
+      "name": "Western Australia",
+      "countryIso2": "AU"
+    },
+    {
+      "id": "AZ-absheron_district",
+      "name": "Absheron District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-agdam_district",
+      "name": "Agdam District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-agdash_district",
+      "name": "Agdash District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-aghjabadi_district",
+      "name": "Aghjabadi District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-agstafa_district",
+      "name": "Agstafa District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-agsu_district",
+      "name": "Agsu District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-astara_district",
+      "name": "Astara District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-babek_district",
+      "name": "Babek District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-baku",
+      "name": "Baku",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-balakan_district",
+      "name": "Balakan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-barda_district",
+      "name": "Barda District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-beylagan_district",
+      "name": "Beylagan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-bilasuvar_district",
+      "name": "Bilasuvar District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-dashkasan_district",
+      "name": "Dashkasan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-fizuli_district",
+      "name": "Fizuli District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-ganja",
+      "name": "Ganja",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-gobustan_district",
+      "name": "Gobustan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-goranboy_district",
+      "name": "Goranboy District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-goychay",
+      "name": "Goychay",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-goygol_district",
+      "name": "Goygol District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-g_d_b_y",
+      "name": "Gədəbəy",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-hajigabul_district",
+      "name": "Hajigabul District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-imishli_district",
+      "name": "Imishli District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-ismailli_district",
+      "name": "Ismailli District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-jabrayil_district",
+      "name": "Jabrayil District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-jalilabad_district",
+      "name": "Jalilabad District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-julfa_district",
+      "name": "Julfa District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-kalbajar_district",
+      "name": "Kalbajar District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-kangarli_district",
+      "name": "Kangarli District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-khachmaz_district",
+      "name": "Khachmaz District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-khizi_district",
+      "name": "Khizi District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-khojali_district",
+      "name": "Khojali District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-kurdamir_district",
+      "name": "Kurdamir District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-lachin_district",
+      "name": "Lachin District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-lankaran",
+      "name": "Lankaran",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-lankaran_district",
+      "name": "Lankaran District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-lerik_district",
+      "name": "Lerik District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-martuni",
+      "name": "Martuni",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-masally_district",
+      "name": "Masally District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-mingachevir",
+      "name": "Mingachevir",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-nakhchivan_autonomous_republic",
+      "name": "Nakhchivan Autonomous Republic",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-neftchala_district",
+      "name": "Neftchala District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-oghuz_district",
+      "name": "Oghuz District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-ordubad_district",
+      "name": "Ordubad District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-qabala_district",
+      "name": "Qabala District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-qakh_district",
+      "name": "Qakh District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-qazakh_district",
+      "name": "Qazakh District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-quba_district",
+      "name": "Quba District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-qubadli_district",
+      "name": "Qubadli District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-qusar_district",
+      "name": "Qusar District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-saatly_district",
+      "name": "Saatly District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-sabirabad_district",
+      "name": "Sabirabad District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-sadarak_district",
+      "name": "Sadarak District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-salyan_district",
+      "name": "Salyan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-samukh_district",
+      "name": "Samukh District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shabran_district",
+      "name": "Shabran District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shahbuz_district",
+      "name": "Shahbuz District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shaki",
+      "name": "Shaki",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shaki_district",
+      "name": "Shaki District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shamakhi_district",
+      "name": "Shamakhi District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shamkir_district",
+      "name": "Shamkir District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-sharur_district",
+      "name": "Sharur District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shirvan",
+      "name": "Shirvan",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-shusha_district",
+      "name": "Shusha District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-siazan_district",
+      "name": "Siazan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-sumqayit",
+      "name": "Sumqayit",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-tartar_district",
+      "name": "Tartar District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-tovuz_district",
+      "name": "Tovuz District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-ujar_district",
+      "name": "Ujar District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-yardymli_district",
+      "name": "Yardymli District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-yevlakh",
+      "name": "Yevlakh",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-yevlakh_district",
+      "name": "Yevlakh District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-zangilan_district",
+      "name": "Zangilan District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-zaqatala_district",
+      "name": "Zaqatala District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "AZ-zardab_district",
+      "name": "Zardab District",
+      "countryIso2": "AZ"
+    },
+    {
+      "id": "DZ-adrar_province",
+      "name": "Adrar Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-algiers_province",
+      "name": "Algiers Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-annaba_province",
+      "name": "Annaba Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-ain_defla_province",
+      "name": "Aïn Defla Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-ain_temouchent_province",
+      "name": "Aïn Témouchent Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-batna_province",
+      "name": "Batna Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-biskra",
+      "name": "Biskra",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-blida_province",
+      "name": "Blida Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province",
+      "name": "Bordj Bou Arréridj Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-boumerdes_province",
+      "name": "Boumerdès Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-bouira_province",
+      "name": "Bouïra Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-bechar_province",
+      "name": "Béchar Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-bejaia_province",
+      "name": "Béjaïa Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-chlef_province",
+      "name": "Chlef Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-constantine_province",
+      "name": "Constantine Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-djelfa_province",
+      "name": "Djelfa Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-el_bayadh_province",
+      "name": "El Bayadh Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-el_oued_province",
+      "name": "El Oued Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-el_tarf_province",
+      "name": "El Tarf Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-ghardaia_province",
+      "name": "Ghardaïa Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-guelma_province",
+      "name": "Guelma Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-illizi_province",
+      "name": "Illizi Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-jijel_province",
+      "name": "Jijel Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-khenchela_province",
+      "name": "Khenchela Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-laghouat_province",
+      "name": "Laghouat Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-m_sila_province",
+      "name": "M'Sila Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-mascara_province",
+      "name": "Mascara Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-mila_province",
+      "name": "Mila Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-mostaganem_province",
+      "name": "Mostaganem Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-medea_province",
+      "name": "Médéa Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-naama_province",
+      "name": "Naama Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-oran_province",
+      "name": "Oran Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-ouargla_province",
+      "name": "Ouargla Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province",
+      "name": "Oum El Bouaghi Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-relizane_province",
+      "name": "Relizane Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-saida_province",
+      "name": "Saïda Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-skikda_province",
+      "name": "Skikda Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-souk_ahras_province",
+      "name": "Souk Ahras Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-setif_province",
+      "name": "Sétif Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tamanghasset_province",
+      "name": "Tamanghasset Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tiaret_province",
+      "name": "Tiaret Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tindouf_province",
+      "name": "Tindouf Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tipasa_province",
+      "name": "Tipasa Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tissemsilt_province",
+      "name": "Tissemsilt Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tizi_ouzou_province",
+      "name": "Tizi Ouzou Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tlemcen_province",
+      "name": "Tlemcen Province",
+      "countryIso2": "DZ"
+    },
+    {
+      "id": "DZ-tebessa_province",
+      "name": "Tébessa Province",
+      "countryIso2": "DZ"
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SV",
+  "cities": [
+    {
+      "id": "SV-sonsonate_department-acajutla",
+      "name": "Acajutla",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-aguilares",
+      "name": "Aguilares",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-ahuachapan",
+      "name": "Ahuachapán",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-anamoros",
+      "name": "Anamorós",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-antiguo_cuscatlan",
+      "name": "Antiguo Cuscatlán",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_vicente_department-apastepeque",
+      "name": "Apastepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-san_vicente_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-apopa",
+      "name": "Apopa",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-armenia",
+      "name": "Armenia",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-atiquizaya",
+      "name": "Atiquizaya",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-ayutuxtepeque",
+      "name": "Ayutuxtepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-berlin",
+      "name": "Berlín",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-morazan_department-cacaopera",
+      "name": "Cacaopera",
+      "countryIso2": "SV",
+      "stateId": "SV-morazan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-candelaria_de_la_frontera",
+      "name": "Candelaria de La Frontera",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-chalatenango_department-chalatenango",
+      "name": "Chalatenango",
+      "countryIso2": "SV",
+      "stateId": "SV-chalatenango_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-chalchuapa",
+      "name": "Chalchuapa",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-chapeltique",
+      "name": "Chapeltique",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-chinameca",
+      "name": "Chinameca",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-chirilagua",
+      "name": "Chirilagua",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-ciudad_arce",
+      "name": "Ciudad Arce",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-ciudad_barrios",
+      "name": "Ciudad Barrios",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-coatepeque",
+      "name": "Coatepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cuscatlan_department-cojutepeque",
+      "name": "Cojutepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-cuscatlan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-concepcion_batres",
+      "name": "Concepción Batres",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-concepcion_de_ataco",
+      "name": "Concepción de Ataco",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-conchagua",
+      "name": "Conchagua",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-morazan_department-corinto",
+      "name": "Corinto",
+      "countryIso2": "SV",
+      "stateId": "SV-morazan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-cuscatancingo",
+      "name": "Cuscatancingo",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-delgado",
+      "name": "Delgado",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-el_congo",
+      "name": "El Congo",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-el_paisnal",
+      "name": "El Paisnal",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_paz_department-el_rosario",
+      "name": "El Rosario",
+      "countryIso2": "SV",
+      "stateId": "SV-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-el_transito",
+      "name": "El Tránsito",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-morazan_department-guatajiagua",
+      "name": "Guatajiagua",
+      "countryIso2": "SV",
+      "stateId": "SV-morazan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-guaymango",
+      "name": "Guaymango",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-guazapa",
+      "name": "Guazapa",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-ilopango",
+      "name": "Ilopango",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-intipuca",
+      "name": "Intipucá",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-izalco",
+      "name": "Izalco",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-jiquilisco",
+      "name": "Jiquilisco",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-morazan_department-jocoro",
+      "name": "Jocoro",
+      "countryIso2": "SV",
+      "stateId": "SV-morazan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-juayua",
+      "name": "Juayúa",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-jucuapa",
+      "name": "Jucuapa",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-jucuaran",
+      "name": "Jucuarán",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-jujutla",
+      "name": "Jujutla",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-la_union",
+      "name": "La Unión",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-lolotique",
+      "name": "Lolotique",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-mejicanos",
+      "name": "Mejicanos",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-metapan",
+      "name": "Metapán",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-moncagua",
+      "name": "Moncagua",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-nahuizalco",
+      "name": "Nahuizalco",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-chalatenango_department-nueva_concepcion",
+      "name": "Nueva Concepción",
+      "countryIso2": "SV",
+      "stateId": "SV-chalatenango_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-nueva_esparta",
+      "name": "Nueva Esparta",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-nueva_guadalupe",
+      "name": "Nueva Guadalupe",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-nuevo_cuscatlan",
+      "name": "Nuevo Cuscatlán",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_paz_department-olocuilta",
+      "name": "Olocuilta",
+      "countryIso2": "SV",
+      "stateId": "SV-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-ozatlan",
+      "name": "Ozatlán",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-panchimalco",
+      "name": "Panchimalco",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-pasaquina",
+      "name": "Pasaquina",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-puerto_el_triunfo",
+      "name": "Puerto El Triunfo",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-quezaltepeque",
+      "name": "Quezaltepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-rosario_de_mora",
+      "name": "Rosario de Mora",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-san_agustin",
+      "name": "San Agustín",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-san_alejo",
+      "name": "San Alejo",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-san_antonio_del_monte",
+      "name": "San Antonio del Monte",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-morazan_department-san_francisco",
+      "name": "San Francisco",
+      "countryIso2": "SV",
+      "stateId": "SV-morazan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-san_francisco_menendez",
+      "name": "San Francisco Menéndez",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-san_juan_opico",
+      "name": "San Juan Opico",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-san_marcos",
+      "name": "San Marcos",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cuscatlan_department-san_martin",
+      "name": "San Martín",
+      "countryIso2": "SV",
+      "stateId": "SV-cuscatlan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-san_pablo_tacachico",
+      "name": "San Pablo Tacachico",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_paz_department-san_pedro_masahuat",
+      "name": "San Pedro Masahuat",
+      "countryIso2": "SV",
+      "stateId": "SV-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-san_rafael_oriente",
+      "name": "San Rafael Oriente",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-san_salvador",
+      "name": "San Salvador",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_vicente_department-san_sebastian",
+      "name": "San Sebastián",
+      "countryIso2": "SV",
+      "stateId": "SV-san_vicente_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_vicente_department-san_vicente",
+      "name": "San Vicente",
+      "countryIso2": "SV",
+      "stateId": "SV-san_vicente_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-santa_elena",
+      "name": "Santa Elena",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_union_department-santa_rosa_de_lima",
+      "name": "Santa Rosa de Lima",
+      "countryIso2": "SV",
+      "stateId": "SV-la_union_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-santa_tecla",
+      "name": "Santa Tecla",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-santiago_de_maria",
+      "name": "Santiago de María",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_paz_department-santiago_nonualco",
+      "name": "Santiago Nonualco",
+      "countryIso2": "SV",
+      "stateId": "SV-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-santo_tomas",
+      "name": "Santo Tomás",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cabanas_department-sensuntepeque",
+      "name": "Sensuntepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-cabanas_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_miguel_department-sesori",
+      "name": "Sesori",
+      "countryIso2": "SV",
+      "stateId": "SV-san_miguel_department",
+      "iata": null
+    },
+    {
+      "id": "SV-morazan_department-sociedad",
+      "name": "Sociedad",
+      "countryIso2": "SV",
+      "stateId": "SV-morazan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-sonsonate",
+      "name": "Sonsonate",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-sonsonate_department-sonzacate",
+      "name": "Sonzacate",
+      "countryIso2": "SV",
+      "stateId": "SV-sonsonate_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-soyapango",
+      "name": "Soyapango",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cuscatlan_department-suchitoto",
+      "name": "Suchitoto",
+      "countryIso2": "SV",
+      "stateId": "SV-cuscatlan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-ahuachapan_department-tacuba",
+      "name": "Tacuba",
+      "countryIso2": "SV",
+      "stateId": "SV-ahuachapan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cuscatlan_department-tecoluca",
+      "name": "Tecoluca",
+      "countryIso2": "SV",
+      "stateId": "SV-cuscatlan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cuscatlan_department-tenancingo",
+      "name": "Tenancingo",
+      "countryIso2": "SV",
+      "stateId": "SV-cuscatlan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-santa_ana_department-texistepeque",
+      "name": "Texistepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-santa_ana_department",
+      "iata": null
+    },
+    {
+      "id": "SV-san_salvador_department-tonacatepeque",
+      "name": "Tonacatepeque",
+      "countryIso2": "SV",
+      "stateId": "SV-san_salvador_department",
+      "iata": null
+    },
+    {
+      "id": "SV-usulutan_department-usulutan",
+      "name": "Usulután",
+      "countryIso2": "SV",
+      "stateId": "SV-usulutan_department",
+      "iata": null
+    },
+    {
+      "id": "SV-cabanas_department-victoria",
+      "name": "Victoria",
+      "countryIso2": "SV",
+      "stateId": "SV-cabanas_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_paz_department-zacatecoluca",
+      "name": "Zacatecoluca",
+      "countryIso2": "SV",
+      "stateId": "SV-la_paz_department",
+      "iata": null
+    },
+    {
+      "id": "SV-la_libertad_department-zaragoza",
+      "name": "Zaragoza",
+      "countryIso2": "SV",
+      "stateId": "SV-la_libertad_department",
+      "iata": null
+    }
+  ]
+}

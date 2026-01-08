@@ -1,0 +1,1436 @@
+{
+  "schemaVersion": 1,
+  "bucket": "L",
+  "states": [
+    {
+      "id": "LA-attapeu_province",
+      "name": "Attapeu Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-bokeo_province",
+      "name": "Bokeo Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-bolikhamsai_province",
+      "name": "Bolikhamsai Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-champasak_province",
+      "name": "Champasak Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-houaphanh_province",
+      "name": "Houaphanh Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-khammouane_province",
+      "name": "Khammouane Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-luang_namtha_province",
+      "name": "Luang Namtha Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-luang_prabang_province",
+      "name": "Luang Prabang Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-oudomxay_province",
+      "name": "Oudomxay Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-phongsaly_province",
+      "name": "Phongsaly Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-sainyabuli_province",
+      "name": "Sainyabuli Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-salavan_province",
+      "name": "Salavan Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-savannakhet_province",
+      "name": "Savannakhet Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-sekong_province",
+      "name": "Sekong Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-vientiane_prefecture",
+      "name": "Vientiane Prefecture",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-vientiane_province",
+      "name": "Vientiane Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-xaisomboun",
+      "name": "Xaisomboun",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-xaisomboun_province",
+      "name": "Xaisomboun Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LA-xiangkhouang_province",
+      "name": "Xiangkhouang Province",
+      "countryIso2": "LA"
+    },
+    {
+      "id": "LB-akkar_governorate",
+      "name": "Akkar Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-baalbek_hermel_governorate",
+      "name": "Baalbek-Hermel Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-beirut_governorate",
+      "name": "Beirut Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-beqaa_governorate",
+      "name": "Beqaa Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-mount_lebanon_governorate",
+      "name": "Mount Lebanon Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-nabatieh_governorate",
+      "name": "Nabatieh Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-north_governorate",
+      "name": "North Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LB-south_governorate",
+      "name": "South Governorate",
+      "countryIso2": "LB"
+    },
+    {
+      "id": "LI-balzers",
+      "name": "Balzers",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-eschen",
+      "name": "Eschen",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-gamprin",
+      "name": "Gamprin",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-mauren",
+      "name": "Mauren",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-planken",
+      "name": "Planken",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-ruggell",
+      "name": "Ruggell",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-schaan",
+      "name": "Schaan",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-schellenberg",
+      "name": "Schellenberg",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-triesen",
+      "name": "Triesen",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-triesenberg",
+      "name": "Triesenberg",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LI-vaduz",
+      "name": "Vaduz",
+      "countryIso2": "LI"
+    },
+    {
+      "id": "LR-bomi_county",
+      "name": "Bomi County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-bong_county",
+      "name": "Bong County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-gbarpolu_county",
+      "name": "Gbarpolu County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-grand_bassa_county",
+      "name": "Grand Bassa County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-grand_cape_mount_county",
+      "name": "Grand Cape Mount County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-grand_gedeh_county",
+      "name": "Grand Gedeh County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-grand_kru_county",
+      "name": "Grand Kru County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-lofa_county",
+      "name": "Lofa County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-margibi_county",
+      "name": "Margibi County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-maryland_county",
+      "name": "Maryland County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-montserrado_county",
+      "name": "Montserrado County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-nimba",
+      "name": "Nimba",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-river_cess_county",
+      "name": "River Cess County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-river_gee_county",
+      "name": "River Gee County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LR-sinoe_county",
+      "name": "Sinoe County",
+      "countryIso2": "LR"
+    },
+    {
+      "id": "LS-berea_district",
+      "name": "Berea District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-butha_buthe_district",
+      "name": "Butha-Buthe District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-leribe_district",
+      "name": "Leribe District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-mafeteng_district",
+      "name": "Mafeteng District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-maseru_district",
+      "name": "Maseru District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-mohale_s_hoek_district",
+      "name": "Mohale's Hoek District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-mokhotlong_district",
+      "name": "Mokhotlong District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-qacha_s_nek_district",
+      "name": "Qacha's Nek District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-quthing_district",
+      "name": "Quthing District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LS-thaba_tseka_district",
+      "name": "Thaba-Tseka District",
+      "countryIso2": "LS"
+    },
+    {
+      "id": "LT-akmene_district_municipality",
+      "name": "Akmenė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-alytus_city_municipality",
+      "name": "Alytus City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-alytus_county",
+      "name": "Alytus County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-alytus_district_municipality",
+      "name": "Alytus District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-birstonas_municipality",
+      "name": "Birštonas Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-birzai_district_municipality",
+      "name": "Biržai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-druskininkai_municipality",
+      "name": "Druskininkai municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-elektrenai_municipality",
+      "name": "Elektrėnai municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-ignalina_district_municipality",
+      "name": "Ignalina District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-jonava_district_municipality",
+      "name": "Jonava District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-joniskis_district_municipality",
+      "name": "Joniškis District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-jurbarkas_district_municipality",
+      "name": "Jurbarkas District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kaisiadorys_district_municipality",
+      "name": "Kaišiadorys District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kalvarija_municipality",
+      "name": "Kalvarija municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kaunas_city_municipality",
+      "name": "Kaunas City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kaunas_county",
+      "name": "Kaunas County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kaunas_district_municipality",
+      "name": "Kaunas District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kazlu_ruda_municipality",
+      "name": "Kazlų Rūda municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kelme_district_municipality",
+      "name": "Kelmė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-klaipeda_city_municipality",
+      "name": "Klaipeda City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-klaipeda_county",
+      "name": "Klaipėda County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-klaipeda_district_municipality",
+      "name": "Klaipėda District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kretinga_district_municipality",
+      "name": "Kretinga District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kupiskis_district_municipality",
+      "name": "Kupiškis District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-kedainiai_district_municipality",
+      "name": "Kėdainiai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-lazdijai_district_municipality",
+      "name": "Lazdijai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-marijampole_county",
+      "name": "Marijampolė County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-marijampole_municipality",
+      "name": "Marijampolė Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-mazeikiai_district_municipality",
+      "name": "Mažeikiai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-moletai_district_municipality",
+      "name": "Molėtai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-neringa_municipality",
+      "name": "Neringa Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-pagegiai_municipality",
+      "name": "Pagėgiai municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-pakruojis_district_municipality",
+      "name": "Pakruojis District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-palanga_city_municipality",
+      "name": "Palanga City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-panevezys_city_municipality",
+      "name": "Panevėžys City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-panevezys_county",
+      "name": "Panevėžys County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-panevezys_district_municipality",
+      "name": "Panevėžys District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-pasvalys_district_municipality",
+      "name": "Pasvalys District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-plunge_district_municipality",
+      "name": "Plungė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-prienai_district_municipality",
+      "name": "Prienai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-radviliskis_district_municipality",
+      "name": "Radviliškis District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-raseiniai_district_municipality",
+      "name": "Raseiniai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-rietavas_municipality",
+      "name": "Rietavas municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-rokiskis_district_municipality",
+      "name": "Rokiškis District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-skuodas_district_municipality",
+      "name": "Skuodas District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-taurage_county",
+      "name": "Tauragė County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-taurage_district_municipality",
+      "name": "Tauragė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-telsiai_county",
+      "name": "Telšiai County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-telsiai_district_municipality",
+      "name": "Telšiai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-trakai_district_municipality",
+      "name": "Trakai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-ukmerge_district_municipality",
+      "name": "Ukmergė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-utena_county",
+      "name": "Utena County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-utena_district_municipality",
+      "name": "Utena District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-varena_district_municipality",
+      "name": "Varėna District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-vilkaviskis_district_municipality",
+      "name": "Vilkaviškis District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-vilnius_city_municipality",
+      "name": "Vilnius City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-vilnius_county",
+      "name": "Vilnius County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-vilnius_district_municipality",
+      "name": "Vilnius District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-visaginas_municipality",
+      "name": "Visaginas Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-zarasai_district_municipality",
+      "name": "Zarasai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-sakiai_district_municipality",
+      "name": "Šakiai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-salcininkai_district_municipality",
+      "name": "Šalčininkai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-siauliai_city_municipality",
+      "name": "Šiauliai City Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-siauliai_county",
+      "name": "Šiauliai County",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-siauliai_district_municipality",
+      "name": "Šiauliai District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-silale_district_municipality",
+      "name": "Šilalė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-silute_district_municipality",
+      "name": "Šilutė District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-sirvintos_district_municipality",
+      "name": "Širvintos District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LT-svencionys_district_municipality",
+      "name": "Švenčionys District Municipality",
+      "countryIso2": "LT"
+    },
+    {
+      "id": "LU-canton_of_capellen",
+      "name": "Canton of Capellen",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_clervaux",
+      "name": "Canton of Clervaux",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_diekirch",
+      "name": "Canton of Diekirch",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_echternach",
+      "name": "Canton of Echternach",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_esch_sur_alzette",
+      "name": "Canton of Esch-sur-Alzette",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_grevenmacher",
+      "name": "Canton of Grevenmacher",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_luxembourg",
+      "name": "Canton of Luxembourg",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_mersch",
+      "name": "Canton of Mersch",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_redange",
+      "name": "Canton of Redange",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_remich",
+      "name": "Canton of Remich",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_vianden",
+      "name": "Canton of Vianden",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-canton_of_wiltz",
+      "name": "Canton of Wiltz",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-diekirch_district",
+      "name": "Diekirch District",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-grevenmacher_district",
+      "name": "Grevenmacher District",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LU-luxembourg_district",
+      "name": "Luxembourg District",
+      "countryIso2": "LU"
+    },
+    {
+      "id": "LV-aglona_municipality",
+      "name": "Aglona Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-aizkraukle_municipality",
+      "name": "Aizkraukle Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-aizpute_municipality",
+      "name": "Aizpute Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-akniste_municipality",
+      "name": "Aknīste Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-aloja_municipality",
+      "name": "Aloja Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-alsunga_municipality",
+      "name": "Alsunga Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-aluksne_municipality",
+      "name": "Alūksne Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-amata_municipality",
+      "name": "Amata Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ape_municipality",
+      "name": "Ape Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-auce_municipality",
+      "name": "Auce Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-babite_municipality",
+      "name": "Babīte Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-baldone_municipality",
+      "name": "Baldone Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-baltinava_municipality",
+      "name": "Baltinava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-balvi_municipality",
+      "name": "Balvi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-bauska_municipality",
+      "name": "Bauska Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-beverina_municipality",
+      "name": "Beverīna Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-broceni_municipality",
+      "name": "Brocēni Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-burtnieki_municipality",
+      "name": "Burtnieki Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-carnikava_municipality",
+      "name": "Carnikava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-cesvaine_municipality",
+      "name": "Cesvaine Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-cibla_municipality",
+      "name": "Cibla Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-cesis_municipality",
+      "name": "Cēsis Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-dagda_municipality",
+      "name": "Dagda Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-daugavpils",
+      "name": "Daugavpils",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-daugavpils_municipality",
+      "name": "Daugavpils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-dobele_municipality",
+      "name": "Dobele Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-dundaga_municipality",
+      "name": "Dundaga Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-durbe_municipality",
+      "name": "Durbe Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-engure_municipality",
+      "name": "Engure Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-garkalne_municipality",
+      "name": "Garkalne Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-grobina_municipality",
+      "name": "Grobiņa Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-gulbene_municipality",
+      "name": "Gulbene Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-iecava_municipality",
+      "name": "Iecava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ikskile_municipality",
+      "name": "Ikšķile Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ilukste_municipality",
+      "name": "Ilūkste Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-incukalns_municipality",
+      "name": "Inčukalns Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jaunjelgava_municipality",
+      "name": "Jaunjelgava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jaunpiebalga_municipality",
+      "name": "Jaunpiebalga Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jaunpils_municipality",
+      "name": "Jaunpils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jelgava",
+      "name": "Jelgava",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jelgava_municipality",
+      "name": "Jelgava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jekabpils",
+      "name": "Jēkabpils",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jekabpils_municipality",
+      "name": "Jēkabpils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-jurmala",
+      "name": "Jūrmala",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-kandava_municipality",
+      "name": "Kandava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-koceni_municipality",
+      "name": "Kocēni Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-koknese_municipality",
+      "name": "Koknese Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-krimulda_municipality",
+      "name": "Krimulda Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-krustpils_municipality",
+      "name": "Krustpils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-kraslava_municipality",
+      "name": "Krāslava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-kuldiga_municipality",
+      "name": "Kuldīga Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-karsava_municipality",
+      "name": "Kārsava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-lielvarde_municipality",
+      "name": "Lielvārde Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-liepaja",
+      "name": "Liepāja",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-limbazi_municipality",
+      "name": "Limbaži Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-lubana_municipality",
+      "name": "Lubāna Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ludza_municipality",
+      "name": "Ludza Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ligatne_municipality",
+      "name": "Līgatne Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-livani_municipality",
+      "name": "Līvāni Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-madona_municipality",
+      "name": "Madona Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-mazsalaca_municipality",
+      "name": "Mazsalaca Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-malpils_municipality",
+      "name": "Mālpils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-marupe_municipality",
+      "name": "Mārupe Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-mersrags_municipality",
+      "name": "Mērsrags Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-naukseni_municipality",
+      "name": "Naukšēni Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-nereta_municipality",
+      "name": "Nereta Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-nica_municipality",
+      "name": "Nīca Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ogre_municipality",
+      "name": "Ogre Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-olaine_municipality",
+      "name": "Olaine Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ozolnieki_municipality",
+      "name": "Ozolnieki Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-preili_municipality",
+      "name": "Preiļi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-priekule_municipality",
+      "name": "Priekule Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-priekuli_municipality",
+      "name": "Priekuļi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-pargauja_municipality",
+      "name": "Pārgauja Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-pavilosta_municipality",
+      "name": "Pāvilosta Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-plavinas_municipality",
+      "name": "Pļaviņas Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rauna_municipality",
+      "name": "Rauna Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-riebini_municipality",
+      "name": "Riebiņi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-riga",
+      "name": "Riga",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-roja_municipality",
+      "name": "Roja Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ropazi_municipality",
+      "name": "Ropaži Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rucava_municipality",
+      "name": "Rucava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rugaji_municipality",
+      "name": "Rugāji Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rundale_municipality",
+      "name": "Rundāle Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rezekne",
+      "name": "Rēzekne",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rezekne_municipality",
+      "name": "Rēzekne Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-rujiena_municipality",
+      "name": "Rūjiena Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-sala_municipality",
+      "name": "Sala Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-salacgriva_municipality",
+      "name": "Salacgrīva Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-salaspils_municipality",
+      "name": "Salaspils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-saldus_municipality",
+      "name": "Saldus Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-saulkrasti_municipality",
+      "name": "Saulkrasti Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-sigulda_municipality",
+      "name": "Sigulda Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-skrunda_municipality",
+      "name": "Skrunda Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-skriveri_municipality",
+      "name": "Skrīveri Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-smiltene_municipality",
+      "name": "Smiltene Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-stopini_municipality",
+      "name": "Stopiņi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-strenci_municipality",
+      "name": "Strenči Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-seja_municipality",
+      "name": "Sēja Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-talsi_municipality",
+      "name": "Talsi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-tukums_municipality",
+      "name": "Tukums Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-tervete_municipality",
+      "name": "Tērvete Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-vainode_municipality",
+      "name": "Vaiņode Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-valka_municipality",
+      "name": "Valka Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-valmiera",
+      "name": "Valmiera",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-varaklani_municipality",
+      "name": "Varakļāni Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-vecpiebalga_municipality",
+      "name": "Vecpiebalga Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-vecumnieki_municipality",
+      "name": "Vecumnieki Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ventspils",
+      "name": "Ventspils",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ventspils_municipality",
+      "name": "Ventspils Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-viesite_municipality",
+      "name": "Viesīte Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-vilaka_municipality",
+      "name": "Viļaka Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-vilani_municipality",
+      "name": "Viļāni Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-varkava_municipality",
+      "name": "Vārkava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-zilupe_municipality",
+      "name": "Zilupe Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-ergli_municipality",
+      "name": "Ērgļi Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-kegums_municipality",
+      "name": "Ķegums Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LV-kekava_municipality",
+      "name": "Ķekava Municipality",
+      "countryIso2": "LV"
+    },
+    {
+      "id": "LY-al_wahat_district",
+      "name": "Al Wahat District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-benghazi",
+      "name": "Benghazi",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-derna_district",
+      "name": "Derna District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-ghat_district",
+      "name": "Ghat District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-jabal_al_akhdar",
+      "name": "Jabal al Akhdar",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-jabal_al_gharbi_district",
+      "name": "Jabal al Gharbi District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-jafara",
+      "name": "Jafara",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-jufra",
+      "name": "Jufra",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-kufra_district",
+      "name": "Kufra District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-marj_district",
+      "name": "Marj District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-misrata_district",
+      "name": "Misrata District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-murqub",
+      "name": "Murqub",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-murzuq_district",
+      "name": "Murzuq District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-nalut_district",
+      "name": "Nalut District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-nuqat_al_khams",
+      "name": "Nuqat al Khams",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-sabha_district",
+      "name": "Sabha District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-sirte_district",
+      "name": "Sirte District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-tripoli_district",
+      "name": "Tripoli District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-wadi_al_hayaa_district",
+      "name": "Wadi al Hayaa District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-wadi_al_shatii_district",
+      "name": "Wadi al Shatii District",
+      "countryIso2": "LY"
+    },
+    {
+      "id": "LY-zawiya_district",
+      "name": "Zawiya District",
+      "countryIso2": "LY"
+    }
+  ]
+}

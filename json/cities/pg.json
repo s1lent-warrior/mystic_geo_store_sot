@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "PG",
+  "cities": [
+    {
+      "id": "PG-central_province-abau",
+      "name": "Abau",
+      "countryIso2": "PG",
+      "stateId": "PG-central_province",
+      "iata": null
+    },
+    {
+      "id": "PG-sandaun_province-aitape",
+      "name": "Aitape",
+      "countryIso2": "PG",
+      "stateId": "PG-sandaun_province",
+      "iata": null
+    },
+    {
+      "id": "PG-sandaun_province-aitape_lumi",
+      "name": "Aitape Lumi",
+      "countryIso2": "PG",
+      "stateId": "PG-sandaun_province",
+      "iata": null
+    },
+    {
+      "id": "PG-milne_bay_province-alotau",
+      "name": "Alotau",
+      "countryIso2": "PG",
+      "stateId": "PG-milne_bay_province",
+      "iata": null
+    },
+    {
+      "id": "PG-jiwaka_province-angalimp_south_wahgi",
+      "name": "Angalimp South Wahgi",
+      "countryIso2": "PG",
+      "stateId": "PG-jiwaka_province",
+      "iata": null
+    },
+    {
+      "id": "PG-bougainville-arawa",
+      "name": "Arawa",
+      "countryIso2": "PG",
+      "stateId": "PG-bougainville",
+      "iata": null
+    },
+    {
+      "id": "PG-western_highlands_province-baiyer_mul",
+      "name": "Baiyer Mul",
+      "countryIso2": "PG",
+      "stateId": "PG-western_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-madang_province-bogia",
+      "name": "Bogia",
+      "countryIso2": "PG",
+      "stateId": "PG-madang_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-bulolo",
+      "name": "Bulolo",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-bougainville-central_bougainville",
+      "name": "Central Bougainville",
+      "countryIso2": "PG",
+      "stateId": "PG-bougainville",
+      "iata": null
+    },
+    {
+      "id": "PG-chimbu_province-chuave",
+      "name": "Chuave",
+      "countryIso2": "PG",
+      "stateId": "PG-chimbu_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_province-daru",
+      "name": "Daru",
+      "countryIso2": "PG",
+      "stateId": "PG-western_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-daulo",
+      "name": "Daulo",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_highlands_province-dei",
+      "name": "Dei",
+      "countryIso2": "PG",
+      "stateId": "PG-western_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-milne_bay_province-esa_ala",
+      "name": "Esa’ala",
+      "countryIso2": "PG",
+      "stateId": "PG-milne_bay_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-finschhafen",
+      "name": "Finschhafen",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-east_new_britain-gazelle",
+      "name": "Gazelle",
+      "countryIso2": "PG",
+      "stateId": "PG-east_new_britain",
+      "iata": null
+    },
+    {
+      "id": "PG-central_province-goilala",
+      "name": "Goilala",
+      "countryIso2": "PG",
+      "stateId": "PG-central_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-goroka",
+      "name": "Goroka",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-chimbu_province-gumine",
+      "name": "Gumine",
+      "countryIso2": "PG",
+      "stateId": "PG-chimbu_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_highlands_province-hagen",
+      "name": "Hagen",
+      "countryIso2": "PG",
+      "stateId": "PG-western_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-henganofi",
+      "name": "Henganofi",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-huon_gulf",
+      "name": "Huon Gulf",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-southern_highlands_province-ialibu",
+      "name": "Ialibu",
+      "countryIso2": "PG",
+      "stateId": "PG-southern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-southern_highlands_province-ialibu_pangia",
+      "name": "Ialibu Pangia",
+      "countryIso2": "PG",
+      "stateId": "PG-southern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-oro_province-ijivitari",
+      "name": "Ijivitari",
+      "countryIso2": "PG",
+      "stateId": "PG-oro_province",
+      "iata": null
+    },
+    {
+      "id": "PG-southern_highlands_province-imbonggu",
+      "name": "Imbonggu",
+      "countryIso2": "PG",
+      "stateId": "PG-southern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-jiwaka_province-jimi",
+      "name": "Jimi",
+      "countryIso2": "PG",
+      "stateId": "PG-jiwaka_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-kabwum",
+      "name": "Kabwum",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-southern_highlands_province-kagua_erave",
+      "name": "Kagua Erave",
+      "countryIso2": "PG",
+      "stateId": "PG-southern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-kainantu",
+      "name": "Kainantu",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-central_province-kairuku_hiri",
+      "name": "Kairuku-Hiri",
+      "countryIso2": "PG",
+      "stateId": "PG-central_province",
+      "iata": null
+    },
+    {
+      "id": "PG-enga_province-kandep",
+      "name": "Kandep",
+      "countryIso2": "PG",
+      "stateId": "PG-enga_province",
+      "iata": null
+    },
+    {
+      "id": "PG-west_new_britain_province-kandrian",
+      "name": "Kandrian",
+      "countryIso2": "PG",
+      "stateId": "PG-west_new_britain_province",
+      "iata": null
+    },
+    {
+      "id": "PG-west_new_britain_province-kandrian_gloucester",
+      "name": "Kandrian Gloucester",
+      "countryIso2": "PG",
+      "stateId": "PG-west_new_britain_province",
+      "iata": null
+    },
+    {
+      "id": "PG-chimbu_province-karimui_nomane",
+      "name": "Karimui Nomane",
+      "countryIso2": "PG",
+      "stateId": "PG-chimbu_province",
+      "iata": null
+    },
+    {
+      "id": "PG-new_ireland_province-kavieng",
+      "name": "Kavieng",
+      "countryIso2": "PG",
+      "stateId": "PG-new_ireland_province",
+      "iata": null
+    },
+    {
+      "id": "PG-gulf-kerema",
+      "name": "Kerema",
+      "countryIso2": "PG",
+      "stateId": "PG-gulf",
+      "iata": null
+    },
+    {
+      "id": "PG-chimbu_province-kerowagi",
+      "name": "Kerowagi",
+      "countryIso2": "PG",
+      "stateId": "PG-chimbu_province",
+      "iata": null
+    },
+    {
+      "id": "PG-bougainville-kieta",
+      "name": "Kieta",
+      "countryIso2": "PG",
+      "stateId": "PG-bougainville",
+      "iata": null
+    },
+    {
+      "id": "PG-gulf-kikori",
+      "name": "Kikori",
+      "countryIso2": "PG",
+      "stateId": "PG-gulf",
+      "iata": null
+    },
+    {
+      "id": "PG-west_new_britain_province-kimbe",
+      "name": "Kimbe",
+      "countryIso2": "PG",
+      "stateId": "PG-west_new_britain_province",
+      "iata": null
+    },
+    {
+      "id": "PG-milne_bay_province-kiriwina_goodenough",
+      "name": "Kiriwina Goodenough",
+      "countryIso2": "PG",
+      "stateId": "PG-milne_bay_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_province-kiunga",
+      "name": "Kiunga",
+      "countryIso2": "PG",
+      "stateId": "PG-western_province",
+      "iata": null
+    },
+    {
+      "id": "PG-oro_province-kokoda",
+      "name": "Kokoda",
+      "countryIso2": "PG",
+      "stateId": "PG-oro_province",
+      "iata": null
+    },
+    {
+      "id": "PG-east_new_britain-kokopo",
+      "name": "Kokopo",
+      "countryIso2": "PG",
+      "stateId": "PG-east_new_britain",
+      "iata": null
+    },
+    {
+      "id": "PG-hela-komo_margarima",
+      "name": "Komo Margarima",
+      "countryIso2": "PG",
+      "stateId": "PG-hela",
+      "iata": null
+    },
+    {
+      "id": "PG-enga_province-kompiam_ambum",
+      "name": "Kompiam Ambum",
+      "countryIso2": "PG",
+      "stateId": "PG-enga_province",
+      "iata": null
+    },
+    {
+      "id": "PG-hela-koroba_lake_kopiago",
+      "name": "Koroba-Lake Kopiago",
+      "countryIso2": "PG",
+      "stateId": "PG-hela",
+      "iata": null
+    },
+    {
+      "id": "PG-chimbu_province-kundiawa",
+      "name": "Kundiawa",
+      "countryIso2": "PG",
+      "stateId": "PG-chimbu_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-lae",
+      "name": "Lae",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-enga_province-lagaip_porgera",
+      "name": "Lagaip Porgera",
+      "countryIso2": "PG",
+      "stateId": "PG-enga_province",
+      "iata": null
+    },
+    {
+      "id": "PG-manus_province-lorengau",
+      "name": "Lorengau",
+      "countryIso2": "PG",
+      "stateId": "PG-manus_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-lufa",
+      "name": "Lufa",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-madang_province-madang",
+      "name": "Madang",
+      "countryIso2": "PG",
+      "stateId": "PG-madang_province",
+      "iata": null
+    },
+    {
+      "id": "PG-manus_province-manus",
+      "name": "Manus",
+      "countryIso2": "PG",
+      "stateId": "PG-manus_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-markham",
+      "name": "Markham",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-southern_highlands_province-mendi",
+      "name": "Mendi",
+      "countryIso2": "PG",
+      "stateId": "PG-southern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-menyamya",
+      "name": "Menyamya",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_province-middle_fly",
+      "name": "Middle Fly",
+      "countryIso2": "PG",
+      "stateId": "PG-western_province",
+      "iata": null
+    },
+    {
+      "id": "PG-madang_province-middle_ramu",
+      "name": "Middle Ramu",
+      "countryIso2": "PG",
+      "stateId": "PG-madang_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_province-morehead",
+      "name": "Morehead",
+      "countryIso2": "PG",
+      "stateId": "PG-western_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_highlands_province-mount_hagen",
+      "name": "Mount Hagen",
+      "countryIso2": "PG",
+      "stateId": "PG-western_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-new_ireland_province-namatanai",
+      "name": "Namatanai",
+      "countryIso2": "PG",
+      "stateId": "PG-new_ireland_province",
+      "iata": null
+    },
+    {
+      "id": "PG-port_moresby-national_capital_district",
+      "name": "National Capital District",
+      "countryIso2": "PG",
+      "stateId": "PG-port_moresby",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-nawae",
+      "name": "Nawae",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-southern_highlands_province-nipa_kutubu",
+      "name": "Nipa Kutubu",
+      "countryIso2": "PG",
+      "stateId": "PG-southern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-bougainville-north_bougainville",
+      "name": "North Bougainville",
+      "countryIso2": "PG",
+      "stateId": "PG-bougainville",
+      "iata": null
+    },
+    {
+      "id": "PG-western_province-north_fly",
+      "name": "North Fly",
+      "countryIso2": "PG",
+      "stateId": "PG-western_province",
+      "iata": null
+    },
+    {
+      "id": "PG-jiwaka_province-north_wahgi",
+      "name": "North Wahgi",
+      "countryIso2": "PG",
+      "stateId": "PG-jiwaka_province",
+      "iata": null
+    },
+    {
+      "id": "PG-sandaun_province-nuku",
+      "name": "Nuku",
+      "countryIso2": "PG",
+      "stateId": "PG-sandaun_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-obura_wonenara",
+      "name": "Obura Wonenara",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-okapa",
+      "name": "Okapa",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-bougainville-panguna",
+      "name": "Panguna",
+      "countryIso2": "PG",
+      "stateId": "PG-bougainville",
+      "iata": null
+    },
+    {
+      "id": "PG-east_new_britain-pomio",
+      "name": "Pomio",
+      "countryIso2": "PG",
+      "stateId": "PG-east_new_britain",
+      "iata": null
+    },
+    {
+      "id": "PG-oro_province-popondetta",
+      "name": "Popondetta",
+      "countryIso2": "PG",
+      "stateId": "PG-oro_province",
+      "iata": null
+    },
+    {
+      "id": "PG-enga_province-porgera",
+      "name": "Porgera",
+      "countryIso2": "PG",
+      "stateId": "PG-enga_province",
+      "iata": null
+    },
+    {
+      "id": "PG-port_moresby-port_moresby",
+      "name": "Port Moresby",
+      "countryIso2": "PG",
+      "stateId": "PG-port_moresby",
+      "iata": null
+    },
+    {
+      "id": "PG-east_new_britain-rabaul",
+      "name": "Rabaul",
+      "countryIso2": "PG",
+      "stateId": "PG-east_new_britain",
+      "iata": null
+    },
+    {
+      "id": "PG-madang_province-rai_coast",
+      "name": "Rai Coast",
+      "countryIso2": "PG",
+      "stateId": "PG-madang_province",
+      "iata": null
+    },
+    {
+      "id": "PG-central_province-rigo",
+      "name": "Rigo",
+      "countryIso2": "PG",
+      "stateId": "PG-central_province",
+      "iata": null
+    },
+    {
+      "id": "PG-milne_bay_province-samarai",
+      "name": "Samarai",
+      "countryIso2": "PG",
+      "stateId": "PG-milne_bay_province",
+      "iata": null
+    },
+    {
+      "id": "PG-milne_bay_province-samarai_murua",
+      "name": "Samarai Murua",
+      "countryIso2": "PG",
+      "stateId": "PG-milne_bay_province",
+      "iata": null
+    },
+    {
+      "id": "PG-chimbu_province-sinasina_yonggamugl",
+      "name": "Sinasina Yonggamugl",
+      "countryIso2": "PG",
+      "stateId": "PG-chimbu_province",
+      "iata": null
+    },
+    {
+      "id": "PG-oro_province-sohe",
+      "name": "Sohe",
+      "countryIso2": "PG",
+      "stateId": "PG-oro_province",
+      "iata": null
+    },
+    {
+      "id": "PG-bougainville-south_bougainville",
+      "name": "South Bougainville",
+      "countryIso2": "PG",
+      "stateId": "PG-bougainville",
+      "iata": null
+    },
+    {
+      "id": "PG-western_province-south_fly",
+      "name": "South Fly",
+      "countryIso2": "PG",
+      "stateId": "PG-western_province",
+      "iata": null
+    },
+    {
+      "id": "PG-madang_province-sumkar",
+      "name": "Sumkar",
+      "countryIso2": "PG",
+      "stateId": "PG-madang_province",
+      "iata": null
+    },
+    {
+      "id": "PG-west_new_britain_province-talasea",
+      "name": "Talasea",
+      "countryIso2": "PG",
+      "stateId": "PG-west_new_britain_province",
+      "iata": null
+    },
+    {
+      "id": "PG-western_highlands_province-tambul_nebilyer",
+      "name": "Tambul Nebilyer",
+      "countryIso2": "PG",
+      "stateId": "PG-western_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-hela-tari",
+      "name": "Tari",
+      "countryIso2": "PG",
+      "stateId": "PG-hela",
+      "iata": null
+    },
+    {
+      "id": "PG-hela-tari_pori",
+      "name": "Tari Pori",
+      "countryIso2": "PG",
+      "stateId": "PG-hela",
+      "iata": null
+    },
+    {
+      "id": "PG-sandaun_province-telefomin",
+      "name": "Telefomin",
+      "countryIso2": "PG",
+      "stateId": "PG-sandaun_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-tewai_siassi",
+      "name": "Tewai Siassi",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    },
+    {
+      "id": "PG-eastern_highlands_province-unggai_bena",
+      "name": "Unggai Bena",
+      "countryIso2": "PG",
+      "stateId": "PG-eastern_highlands_province",
+      "iata": null
+    },
+    {
+      "id": "PG-madang_province-usino_bundi",
+      "name": "Usino Bundi",
+      "countryIso2": "PG",
+      "stateId": "PG-madang_province",
+      "iata": null
+    },
+    {
+      "id": "PG-sandaun_province-vanimo",
+      "name": "Vanimo",
+      "countryIso2": "PG",
+      "stateId": "PG-sandaun_province",
+      "iata": null
+    },
+    {
+      "id": "PG-sandaun_province-vanimo_green",
+      "name": "Vanimo Green",
+      "countryIso2": "PG",
+      "stateId": "PG-sandaun_province",
+      "iata": null
+    },
+    {
+      "id": "PG-enga_province-wabag",
+      "name": "Wabag",
+      "countryIso2": "PG",
+      "stateId": "PG-enga_province",
+      "iata": null
+    },
+    {
+      "id": "PG-enga_province-wapenamanda",
+      "name": "Wapenamanda",
+      "countryIso2": "PG",
+      "stateId": "PG-enga_province",
+      "iata": null
+    },
+    {
+      "id": "PG-morobe_province-wau",
+      "name": "Wau",
+      "countryIso2": "PG",
+      "stateId": "PG-morobe_province",
+      "iata": null
+    }
+  ]
+}

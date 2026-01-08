@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "VU",
+  "cities": [
+    {
+      "id": "VU-tafea-isangel",
+      "name": "Isangel",
+      "countryIso2": "VU",
+      "stateId": "VU-tafea",
+      "iata": null
+    },
+    {
+      "id": "VU-malampa-lakatoro",
+      "name": "Lakatoro",
+      "countryIso2": "VU",
+      "stateId": "VU-malampa",
+      "iata": null
+    },
+    {
+      "id": "VU-sanma-luganville",
+      "name": "Luganville",
+      "countryIso2": "VU",
+      "stateId": "VU-sanma",
+      "iata": null
+    },
+    {
+      "id": "VU-malampa-norsup",
+      "name": "Norsup",
+      "countryIso2": "VU",
+      "stateId": "VU-malampa",
+      "iata": null
+    },
+    {
+      "id": "VU-sanma-port_olry",
+      "name": "Port-Olry",
+      "countryIso2": "VU",
+      "stateId": "VU-sanma",
+      "iata": null
+    },
+    {
+      "id": "VU-shefa-port_vila",
+      "name": "Port-Vila",
+      "countryIso2": "VU",
+      "stateId": "VU-shefa",
+      "iata": null
+    },
+    {
+      "id": "VU-torba-sola",
+      "name": "Sola",
+      "countryIso2": "VU",
+      "stateId": "VU-torba",
+      "iata": null
+    }
+  ]
+}

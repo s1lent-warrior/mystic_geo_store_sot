@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AF",
+  "cities": [
+    {
+      "id": "AF-faryab-andkhoy",
+      "name": "Andkhoy",
+      "countryIso2": "AF",
+      "stateId": "AF-faryab",
+      "iata": null
+    },
+    {
+      "id": "AF-kunar-asadabad",
+      "name": "Asadabad",
+      "countryIso2": "AF",
+      "stateId": "AF-kunar",
+      "iata": null
+    },
+    {
+      "id": "AF-badakhshan-ashkasham",
+      "name": "Ashkāsham",
+      "countryIso2": "AF",
+      "stateId": "AF-badakhshan",
+      "iata": null
+    },
+    {
+      "id": "AF-samangan-aibak",
+      "name": "Aībak",
+      "countryIso2": "AF",
+      "stateId": "AF-samangan",
+      "iata": null
+    },
+    {
+      "id": "AF-baghlan-baghlan",
+      "name": "Baghlān",
+      "countryIso2": "AF",
+      "stateId": "AF-baghlan",
+      "iata": null
+    },
+    {
+      "id": "AF-balkh-balkh",
+      "name": "Balkh",
+      "countryIso2": "AF",
+      "stateId": "AF-balkh",
+      "iata": null
+    },
+    {
+      "id": "AF-logar-baraki_barak",
+      "name": "Baraki Barak",
+      "countryIso2": "AF",
+      "stateId": "AF-logar",
+      "iata": null
+    },
+    {
+      "id": "AF-bamyan-bamyan",
+      "name": "Bāmyān",
+      "countryIso2": "AF",
+      "stateId": "AF-bamyan",
+      "iata": null
+    },
+    {
+      "id": "AF-nangarhar-basawul",
+      "name": "Bāsawul",
+      "countryIso2": "AF",
+      "stateId": "AF-nangarhar",
+      "iata": null
+    },
+    {
+      "id": "AF-panjshir-bazarak",
+      "name": "Bāzārak",
+      "countryIso2": "AF",
+      "stateId": "AF-panjshir",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-chahar_burj",
+      "name": "Chahār Burj",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-parwan-charikar",
+      "name": "Charikar",
+      "countryIso2": "AF",
+      "stateId": "AF-parwan",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-chiras",
+      "name": "Chīras",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-jowzjan-darzab",
+      "name": "Darzāb",
+      "countryIso2": "AF",
+      "stateId": "AF-jowzjan",
+      "iata": null
+    },
+    {
+      "id": "AF-kunduz_province-dasht_e_archi",
+      "name": "Dasht-e Archī",
+      "countryIso2": "AF",
+      "stateId": "AF-kunduz_province",
+      "iata": null
+    },
+    {
+      "id": "AF-balkh-dowlatabad",
+      "name": "Dowlatābād",
+      "countryIso2": "AF",
+      "stateId": "AF-balkh",
+      "iata": null
+    },
+    {
+      "id": "AF-farah-farah",
+      "name": "Farah",
+      "countryIso2": "AF",
+      "stateId": "AF-farah",
+      "iata": null
+    },
+    {
+      "id": "AF-ghor-fayroz_koh",
+      "name": "Fayrōz Kōh",
+      "countryIso2": "AF",
+      "stateId": "AF-ghor",
+      "iata": null
+    },
+    {
+      "id": "AF-badakhshan-fayzabad",
+      "name": "Fayzabad",
+      "countryIso2": "AF",
+      "stateId": "AF-badakhshan",
+      "iata": null
+    },
+    {
+      "id": "AF-paktia-gardez",
+      "name": "Gardez",
+      "countryIso2": "AF",
+      "stateId": "AF-paktia",
+      "iata": null
+    },
+    {
+      "id": "AF-helmand-gereshk",
+      "name": "Gereshk",
+      "countryIso2": "AF",
+      "stateId": "AF-helmand",
+      "iata": null
+    },
+    {
+      "id": "AF-ghazni-ghazni",
+      "name": "Ghazni",
+      "countryIso2": "AF",
+      "stateId": "AF-ghazni",
+      "iata": null
+    },
+    {
+      "id": "AF-badghis-ghormach",
+      "name": "Ghormach",
+      "countryIso2": "AF",
+      "stateId": "AF-badghis",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-ghoriyan",
+      "name": "Ghōriyān",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-herat",
+      "name": "Herāt",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-kunduz_province-imam_sahib",
+      "name": "Imām Şāḩib",
+      "countryIso2": "AF",
+      "stateId": "AF-kunduz_province",
+      "iata": null
+    },
+    {
+      "id": "AF-parwan-jabal_os_saraj",
+      "name": "Jabal os Saraj",
+      "countryIso2": "AF",
+      "stateId": "AF-parwan",
+      "iata": null
+    },
+    {
+      "id": "AF-nangarhar-jalalabad",
+      "name": "Jalālābād",
+      "countryIso2": "AF",
+      "stateId": "AF-nangarhar",
+      "iata": null
+    },
+    {
+      "id": "AF-badakhshan-jurm",
+      "name": "Jurm",
+      "countryIso2": "AF",
+      "stateId": "AF-badakhshan",
+      "iata": null
+    },
+    {
+      "id": "AF-kabul-kabul",
+      "name": "Kabul",
+      "countryIso2": "AF",
+      "stateId": "AF-kabul",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-kafir_qala",
+      "name": "Kafir Qala",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-kandahar-kandahar",
+      "name": "Kandahār",
+      "countryIso2": "AF",
+      "stateId": "AF-kandahar",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-karukh",
+      "name": "Karukh",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-kunduz_province-khanabad",
+      "name": "Khanabad",
+      "countryIso2": "AF",
+      "stateId": "AF-kunduz_province",
+      "iata": null
+    },
+    {
+      "id": "AF-badakhshan-khandud",
+      "name": "Khandūd",
+      "countryIso2": "AF",
+      "stateId": "AF-badakhshan",
+      "iata": null
+    },
+    {
+      "id": "AF-balkh-khulm",
+      "name": "Khulm",
+      "countryIso2": "AF",
+      "stateId": "AF-balkh",
+      "iata": null
+    },
+    {
+      "id": "AF-nimruz-khash",
+      "name": "Khāsh",
+      "countryIso2": "AF",
+      "stateId": "AF-nimruz",
+      "iata": null
+    },
+    {
+      "id": "AF-khost-khost",
+      "name": "Khōst",
+      "countryIso2": "AF",
+      "stateId": "AF-khost",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-kuhsan",
+      "name": "Kuhsān",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-kunduz_province-kunduz",
+      "name": "Kunduz",
+      "countryIso2": "AF",
+      "stateId": "AF-kunduz_province",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-kushk",
+      "name": "Kushk",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-balkh-lab_sar",
+      "name": "Lab-Sar",
+      "countryIso2": "AF",
+      "stateId": "AF-balkh",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-larkird",
+      "name": "Larkird",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-helmand-lashkar_gah",
+      "name": "Lashkar Gāh",
+      "countryIso2": "AF",
+      "stateId": "AF-helmand",
+      "iata": null
+    },
+    {
+      "id": "AF-nangarhar-markaz_e_woluswali_ye_achin",
+      "name": "Markaz-e Woluswalī-ye Āchīn",
+      "countryIso2": "AF",
+      "stateId": "AF-nangarhar",
+      "iata": null
+    },
+    {
+      "id": "AF-helmand-markaz_e_hukumat_e_darweshan",
+      "name": "Markaz-e Ḩukūmat-e Darwēshān",
+      "countryIso2": "AF",
+      "stateId": "AF-helmand",
+      "iata": null
+    },
+    {
+      "id": "AF-faryab-maymana",
+      "name": "Maymana",
+      "countryIso2": "AF",
+      "stateId": "AF-faryab",
+      "iata": null
+    },
+    {
+      "id": "AF-balkh-mazar_e_sharif",
+      "name": "Mazār-e Sharīf",
+      "countryIso2": "AF",
+      "stateId": "AF-balkh",
+      "iata": null
+    },
+    {
+      "id": "AF-laghman-mehtar_lam",
+      "name": "Mehtar Lām",
+      "countryIso2": "AF",
+      "stateId": "AF-laghman",
+      "iata": null
+    },
+    {
+      "id": "AF-kabul-mir_bachah_kot",
+      "name": "Mīr Bachah Kōṯ",
+      "countryIso2": "AF",
+      "stateId": "AF-kabul",
+      "iata": null
+    },
+    {
+      "id": "AF-nimruz-mirabad",
+      "name": "Mīrābād",
+      "countryIso2": "AF",
+      "stateId": "AF-nimruz",
+      "iata": null
+    },
+    {
+      "id": "AF-baghlan-nahrin",
+      "name": "Nahrīn",
+      "countryIso2": "AF",
+      "stateId": "AF-baghlan",
+      "iata": null
+    },
+    {
+      "id": "AF-daykundi-nili",
+      "name": "Nīlī",
+      "countryIso2": "AF",
+      "stateId": "AF-daykundi",
+      "iata": null
+    },
+    {
+      "id": "AF-kabul-paghman",
+      "name": "Paghmān",
+      "countryIso2": "AF",
+      "stateId": "AF-kabul",
+      "iata": null
+    },
+    {
+      "id": "AF-bamyan-panjab",
+      "name": "Panjāb",
+      "countryIso2": "AF",
+      "stateId": "AF-bamyan",
+      "iata": null
+    },
+    {
+      "id": "AF-baghlan-pul_e_khumri",
+      "name": "Pul-e Khumrī",
+      "countryIso2": "AF",
+      "stateId": "AF-baghlan",
+      "iata": null
+    },
+    {
+      "id": "AF-logar-pul_e_alam",
+      "name": "Pul-e ‘Alam",
+      "countryIso2": "AF",
+      "stateId": "AF-logar",
+      "iata": null
+    },
+    {
+      "id": "AF-nuristan-parun",
+      "name": "Pārūn",
+      "countryIso2": "AF",
+      "stateId": "AF-nuristan",
+      "iata": null
+    },
+    {
+      "id": "AF-badghis-qala_i_naw",
+      "name": "Qala i Naw",
+      "countryIso2": "AF",
+      "stateId": "AF-badghis",
+      "iata": null
+    },
+    {
+      "id": "AF-zabul-qalat",
+      "name": "Qalāt",
+      "countryIso2": "AF",
+      "stateId": "AF-zabul",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-qal_ah_ye_shahr",
+      "name": "Qal‘ah-ye Shahr",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-qarah_bagh",
+      "name": "Qarah Bāgh",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-balkh-qarchi_gak",
+      "name": "Qarchī Gak",
+      "countryIso2": "AF",
+      "stateId": "AF-balkh",
+      "iata": null
+    },
+    {
+      "id": "AF-jowzjan-qarqin",
+      "name": "Qarqīn",
+      "countryIso2": "AF",
+      "stateId": "AF-jowzjan",
+      "iata": null
+    },
+    {
+      "id": "AF-kunduz_province-qarawul",
+      "name": "Qarāwul",
+      "countryIso2": "AF",
+      "stateId": "AF-kunduz_province",
+      "iata": null
+    },
+    {
+      "id": "AF-badakhshan-raghistan",
+      "name": "Rāghistān",
+      "countryIso2": "AF",
+      "stateId": "AF-badakhshan",
+      "iata": null
+    },
+    {
+      "id": "AF-nimruz-rudbar",
+      "name": "Rūdbār",
+      "countryIso2": "AF",
+      "stateId": "AF-nimruz",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-sang_e_charak",
+      "name": "Sang-e Chārak",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-helmand-sangin",
+      "name": "Sangīn",
+      "countryIso2": "AF",
+      "stateId": "AF-helmand",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-sar_e_pul",
+      "name": "Sar-e Pul",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-paktika-sarobi",
+      "name": "Saṟōbī",
+      "countryIso2": "AF",
+      "stateId": "AF-paktika",
+      "iata": null
+    },
+    {
+      "id": "AF-ghor-shahrak",
+      "name": "Shahrak",
+      "countryIso2": "AF",
+      "stateId": "AF-ghor",
+      "iata": null
+    },
+    {
+      "id": "AF-jowzjan-shibirghan",
+      "name": "Shibirghān",
+      "countryIso2": "AF",
+      "stateId": "AF-jowzjan",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-shindand",
+      "name": "Shīnḏanḏ",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-kapisa-sidqabad",
+      "name": "Sidqābād",
+      "countryIso2": "AF",
+      "stateId": "AF-kapisa",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-tagaw_bay",
+      "name": "Tagāw-Bāy",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-takhar-taloqan",
+      "name": "Taloqan",
+      "countryIso2": "AF",
+      "stateId": "AF-takhar",
+      "iata": null
+    },
+    {
+      "id": "AF-urozgan-tarinkot",
+      "name": "Tarinkot",
+      "countryIso2": "AF",
+      "stateId": "AF-urozgan",
+      "iata": null
+    },
+    {
+      "id": "AF-sar_e_pol-tukzar",
+      "name": "Tukzār",
+      "countryIso2": "AF",
+      "stateId": "AF-sar_e_pol",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-tir_pul",
+      "name": "Tīr Pul",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-urozgan-uruzgan",
+      "name": "Uruzgān",
+      "countryIso2": "AF",
+      "stateId": "AF-urozgan",
+      "iata": null
+    },
+    {
+      "id": "AF-badakhshan-wakhan",
+      "name": "Wākhān",
+      "countryIso2": "AF",
+      "stateId": "AF-badakhshan",
+      "iata": null
+    },
+    {
+      "id": "AF-nimruz-zaranj",
+      "name": "Zaranj",
+      "countryIso2": "AF",
+      "stateId": "AF-nimruz",
+      "iata": null
+    },
+    {
+      "id": "AF-paktika-zarghun_shahr",
+      "name": "Zarghūn Shahr",
+      "countryIso2": "AF",
+      "stateId": "AF-paktika",
+      "iata": null
+    },
+    {
+      "id": "AF-paktika-zarah_sharan",
+      "name": "Zaṟah Sharan",
+      "countryIso2": "AF",
+      "stateId": "AF-paktika",
+      "iata": null
+    },
+    {
+      "id": "AF-herat-zindah_jan",
+      "name": "Zindah Jān",
+      "countryIso2": "AF",
+      "stateId": "AF-herat",
+      "iata": null
+    },
+    {
+      "id": "AF-jowzjan-aqchah",
+      "name": "Āqchah",
+      "countryIso2": "AF",
+      "stateId": "AF-jowzjan",
+      "iata": null
+    },
+    {
+      "id": "AF-takhar-art_khwajah",
+      "name": "Ārt Khwājah",
+      "countryIso2": "AF",
+      "stateId": "AF-takhar",
+      "iata": null
+    },
+    {
+      "id": "AF-kunar-asmar",
+      "name": "Āsmār",
+      "countryIso2": "AF",
+      "stateId": "AF-kunar",
+      "iata": null
+    },
+    {
+      "id": "AF-logar-hukumati_azrah",
+      "name": "Ḩukūmatī Azrah",
+      "countryIso2": "AF",
+      "stateId": "AF-logar",
+      "iata": null
+    },
+    {
+      "id": "AF-baghlan-hukumati_dahanah_ye_ghori",
+      "name": "Ḩukūmatī Dahanah-ye Ghōrī",
+      "countryIso2": "AF",
+      "stateId": "AF-baghlan",
+      "iata": null
+    },
+    {
+      "id": "AF-helmand-alaqahdari_dishu",
+      "name": "‘Alāqahdārī Dīshū",
+      "countryIso2": "AF",
+      "stateId": "AF-helmand",
+      "iata": null
+    }
+  ]
+}

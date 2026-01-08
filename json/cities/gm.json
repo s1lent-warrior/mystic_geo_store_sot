@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GM",
+  "cities": [
+    {
+      "id": "GM-west_coast_division-abuko",
+      "name": "Abuko",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-bakadagy",
+      "name": "Bakadagy",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-banjul-bakau",
+      "name": "Bakau",
+      "countryIso2": "GM",
+      "stateId": "GM-banjul",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-bambali",
+      "name": "Bambali",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-banjul-banjul",
+      "name": "Banjul",
+      "countryIso2": "GM",
+      "stateId": "GM-banjul",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-bansang",
+      "name": "Bansang",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-baro_kunda",
+      "name": "Baro Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-barra",
+      "name": "Barra",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-basse_santa_su",
+      "name": "Basse Santa Su",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-brifu",
+      "name": "Brifu",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-brikama",
+      "name": "Brikama",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-brikama_nding",
+      "name": "Brikama Nding",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-bureng",
+      "name": "Bureng",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-central_baddibu",
+      "name": "Central Baddibu",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-chilla",
+      "name": "Chilla",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-daba_kunda",
+      "name": "Daba Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-dankunku",
+      "name": "Dankunku",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-daru_rilwan",
+      "name": "Daru Rilwan",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-demba_kunda",
+      "name": "Demba Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-denton",
+      "name": "Denton",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-diabugu",
+      "name": "Diabugu",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-diabugu_basilla",
+      "name": "Diabugu Basilla",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-essau",
+      "name": "Essau",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-farafenni",
+      "name": "Farafenni",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-foni_bondali",
+      "name": "Foni Bondali",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-foni_brefet",
+      "name": "Foni Brefet",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-foni_jarrol",
+      "name": "Foni Jarrol",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-foni_kansala",
+      "name": "Foni Kansala",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-fulladu_east",
+      "name": "Fulladu East",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-fulladu_west",
+      "name": "Fulladu West",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-galleh_manda",
+      "name": "Galleh Manda",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-georgetown",
+      "name": "Georgetown",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-gunjur",
+      "name": "Gunjur",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-gunjur",
+      "name": "Gunjur",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-gunjur_kuta",
+      "name": "Gunjur Kuta",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-jakhaly",
+      "name": "Jakhaly",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-jali",
+      "name": "Jali",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-janjanbureh",
+      "name": "Janjanbureh",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-jarra_central",
+      "name": "Jarra Central",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-jarra_east",
+      "name": "Jarra East",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-jarra_west",
+      "name": "Jarra West",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-jarreng",
+      "name": "Jarreng",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-jenoi",
+      "name": "Jenoi",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-jifarong",
+      "name": "Jifarong",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-jokadu",
+      "name": "Jokadu",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-kaiaf",
+      "name": "Kaiaf",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-kantora",
+      "name": "Kantora",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-karantaba",
+      "name": "Karantaba",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-karantaba",
+      "name": "Karantaba",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-kass_wollof",
+      "name": "Kass Wollof",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-katchang",
+      "name": "Katchang",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-keneba",
+      "name": "Keneba",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-kerewan",
+      "name": "Kerewan",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-kiang_central",
+      "name": "Kiang Central",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-kiang_east",
+      "name": "Kiang East",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-kiang_west_district",
+      "name": "Kiang West District",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-koina",
+      "name": "Koina",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-kombo_central_district",
+      "name": "Kombo Central District",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-kombo_east_district",
+      "name": "Kombo East District",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-kombo_north_district",
+      "name": "Kombo North District",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-banjul-kombo_saint_mary_district",
+      "name": "Kombo Saint Mary District",
+      "countryIso2": "GM",
+      "stateId": "GM-banjul",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-kombo_south_district",
+      "name": "Kombo South District",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-kumbija",
+      "name": "Kumbija",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-kuntaur",
+      "name": "Kuntaur",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-kunting",
+      "name": "Kunting",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-lamin",
+      "name": "Lamin",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-lower_baddibu_district",
+      "name": "Lower Baddibu District",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-lower_niumi_district",
+      "name": "Lower Niumi District",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-lower_saloum",
+      "name": "Lower Saloum",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-mansa_konko",
+      "name": "Mansa Konko",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-niamina_east_district",
+      "name": "Niamina East District",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-niamina_west_district",
+      "name": "Niamina West District",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-niani",
+      "name": "Niani",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-nianija_district",
+      "name": "Nianija District",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-nioro",
+      "name": "Nioro",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-no_kunda",
+      "name": "No Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-nyamanari",
+      "name": "Nyamanari",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-pateh_sam",
+      "name": "Pateh Sam",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-perai",
+      "name": "Perai",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-saba",
+      "name": "Saba",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-sabi",
+      "name": "Sabi",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-sami",
+      "name": "Sami",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-sami_district",
+      "name": "Sami District",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-sandu",
+      "name": "Sandu",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-sankwia",
+      "name": "Sankwia",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-sara_kunda",
+      "name": "Sara Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-saruja",
+      "name": "Saruja",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-banjul-serekunda",
+      "name": "Serekunda",
+      "countryIso2": "GM",
+      "stateId": "GM-banjul",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-si_kunda",
+      "name": "Si Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-soma",
+      "name": "Soma",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-somita",
+      "name": "Somita",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-sudowol",
+      "name": "Sudowol",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-sukuta",
+      "name": "Sukuta",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-west_coast_division-sukuta",
+      "name": "Sukuta",
+      "countryIso2": "GM",
+      "stateId": "GM-west_coast_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-sun_kunda",
+      "name": "Sun Kunda",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-sutukoba",
+      "name": "Sutukoba",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-sutukung",
+      "name": "Sutukung",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-toniataba",
+      "name": "Toniataba",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-upper_baddibu",
+      "name": "Upper Baddibu",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-north_bank_division-upper_niumi_district",
+      "name": "Upper Niumi District",
+      "countryIso2": "GM",
+      "stateId": "GM-north_bank_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-upper_saloum",
+      "name": "Upper Saloum",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-central_river_division-wassu",
+      "name": "Wassu",
+      "countryIso2": "GM",
+      "stateId": "GM-central_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-lower_river_division-wellingara_ba",
+      "name": "Wellingara Ba",
+      "countryIso2": "GM",
+      "stateId": "GM-lower_river_division",
+      "iata": null
+    },
+    {
+      "id": "GM-upper_river_division-wuli",
+      "name": "Wuli",
+      "countryIso2": "GM",
+      "stateId": "GM-upper_river_division",
+      "iata": null
+    }
+  ]
+}

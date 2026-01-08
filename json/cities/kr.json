@@ -1,0 +1,2170 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KR",
+  "cities": [
+    {
+      "id": "KR-north_gyeongsang_province-andong",
+      "name": "Andong",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-andong_si",
+      "name": "Andong-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-ansan_si",
+      "name": "Ansan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-anseong",
+      "name": "Anseong",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-anyang_si",
+      "name": "Anyang-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-asan",
+      "name": "Asan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-asan_si",
+      "name": "Asan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-beolgyo",
+      "name": "Beolgyo",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-boeun_gun",
+      "name": "Boeun-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-bonghwa_gun",
+      "name": "Bonghwa-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-boryeong",
+      "name": "Boryeong",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-boryeong_si",
+      "name": "Boryeong-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-boseong_gun",
+      "name": "Boseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-buan_gun",
+      "name": "Buan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-bucheon_si",
+      "name": "Bucheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-buk_gu",
+      "name": "Buk-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-ulsan-buk_gu",
+      "name": "Buk-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-ulsan",
+      "iata": null
+    },
+    {
+      "id": "KR-incheon-bupyeong_gu",
+      "name": "Bupyeong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-incheon",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-busan",
+      "name": "Busan",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-buyeo",
+      "name": "Buyeo",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-buyeo_gun",
+      "name": "Buyeo-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-changnyeong",
+      "name": "Changnyeong",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-changnyeong_gun",
+      "name": "Changnyeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-changsu",
+      "name": "Changsu",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-changwon",
+      "name": "Changwon",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-changwon_si",
+      "name": "Changwon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-cheonan",
+      "name": "Cheonan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-cheonan_si",
+      "name": "Cheonan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-cheongdo_gun",
+      "name": "Cheongdo-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-cheongju_si",
+      "name": "Cheongju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-cheongsong_gun",
+      "name": "Cheongsong gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-cheongsong_gun",
+      "name": "Cheongsong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-cheongyang_gun",
+      "name": "Cheongyang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-cheorwon_gun",
+      "name": "Cheorwon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-chilgok_gun",
+      "name": "Chilgok-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-chinch_on",
+      "name": "Chinch'ŏn",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-chinju",
+      "name": "Chinju",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-chuncheon",
+      "name": "Chuncheon",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-chuncheon_si",
+      "name": "Chuncheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-chungju_si",
+      "name": "Chungju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-daegu",
+      "name": "Daegu",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-daejeon-daejeon",
+      "name": "Daejeon",
+      "countryIso2": "KR",
+      "stateId": "KR-daejeon",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-dalseo_gu",
+      "name": "Dalseo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-dalseong_gun",
+      "name": "Dalseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-damyang_gun",
+      "name": "Damyang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-danyang_gun",
+      "name": "Danyang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-dobong_gu",
+      "name": "Dobong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-dong_gu",
+      "name": "Dong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-ulsan-dong_gu",
+      "name": "Dong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-ulsan",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-dongdaemun_gu",
+      "name": "Dongdaemun-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-dongducheon",
+      "name": "Dongducheon",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-donghae_si",
+      "name": "Donghae-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-dongjak_gu",
+      "name": "Dongjak-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-dongnae_gu",
+      "name": "Dongnae-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-eisen",
+      "name": "Eisen",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-eumseong_gun",
+      "name": "Eumseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-eunpyeong_gu",
+      "name": "Eunpyeong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-jeju-gaigeturi",
+      "name": "Gaigeturi",
+      "countryIso2": "KR",
+      "stateId": "KR-jeju",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-gangbuk_gu",
+      "name": "Gangbuk-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-gangdong_gu",
+      "name": "Gangdong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-gangjin_gun",
+      "name": "Gangjin-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-gangnam_gu",
+      "name": "Gangnam-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-gangneung",
+      "name": "Gangneung",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-gangneung_si",
+      "name": "Gangneung-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-gangseo_gu",
+      "name": "Gangseo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-gangseo_gu",
+      "name": "Gangseo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gapyeong",
+      "name": "Gapyeong",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gapyeong_gun",
+      "name": "Gapyeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-geochang_gun",
+      "name": "Geochang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-geoje_si",
+      "name": "Geoje-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-geumcheon_gu",
+      "name": "Geumcheon-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-geumjeong_gu",
+      "name": "Geumjeong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-geumsan_gun",
+      "name": "Geumsan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-gijang",
+      "name": "Gijang",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-gijang_gun",
+      "name": "Gijang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-gimcheon",
+      "name": "Gimcheon",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-gimcheon_si",
+      "name": "Gimcheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-gimhae_si",
+      "name": "Gimhae-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-gimje_si",
+      "name": "Gimje-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gimpo_si",
+      "name": "Gimpo-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-gochang_gun",
+      "name": "Gochang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-goesan_gun",
+      "name": "Goesan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-goheung_gun",
+      "name": "Goheung-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-gokseong_gun",
+      "name": "Gokseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-gongju",
+      "name": "Gongju",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-gongju_si",
+      "name": "Gongju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-goryeong_gun",
+      "name": "Goryeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-goseong",
+      "name": "Goseong",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-goseong_gun",
+      "name": "Goseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-goseong_gun",
+      "name": "Goseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-goyang_si",
+      "name": "Goyang-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-gumi_si",
+      "name": "Gumi-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gunpo_si",
+      "name": "Gunpo-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-gunsan",
+      "name": "Gunsan",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-gunsan_si",
+      "name": "Gunsan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-gunwi_gun",
+      "name": "Gunwi-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-guri_si",
+      "name": "Guri-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-guro_gu",
+      "name": "Guro-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-gurye_gun",
+      "name": "Gurye-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gwacheon_si",
+      "name": "Gwacheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-gwanak_gu",
+      "name": "Gwanak-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-gwangjin_gu",
+      "name": "Gwangjin-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gwangju-gwangju",
+      "name": "Gwangju",
+      "countryIso2": "KR",
+      "stateId": "KR-gwangju",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gwangju",
+      "name": "Gwangju",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gwangju_si",
+      "name": "Gwangju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-gwangmyeong_si",
+      "name": "Gwangmyeong-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gwangju-gwangsan_gu",
+      "name": "Gwangsan-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-gwangju",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-gwangyang",
+      "name": "Gwangyang",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-gwangyang_si",
+      "name": "Gwangyang-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-gyeongju",
+      "name": "Gyeongju",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-gyeongsan_si",
+      "name": "Gyeongsan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-gyeryong_si",
+      "name": "Gyeryong-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-hadong_gun",
+      "name": "Hadong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-haenam",
+      "name": "Haenam",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-haenam_gun",
+      "name": "Haenam-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-haeundae_gu",
+      "name": "Haeundae-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-haman_gun",
+      "name": "Haman-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-hampyeong_gun",
+      "name": "Hampyeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-hanam",
+      "name": "Hanam",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-hanam_si",
+      "name": "Hanam-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-hapcheon_gun",
+      "name": "Hapcheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-hayang",
+      "name": "Hayang",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-heunghae",
+      "name": "Heunghae",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-hoengseong_gun",
+      "name": "Hoengseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-hongcheon_gun",
+      "name": "Hongcheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-hongch_on",
+      "name": "Hongch’ŏn",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-hongseong",
+      "name": "Hongseong",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-hongseong_gun",
+      "name": "Hongseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-hwacheon",
+      "name": "Hwacheon",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-hwacheon_gun",
+      "name": "Hwacheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-hwado",
+      "name": "Hwado",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-hwaseong_si",
+      "name": "Hwaseong-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-hwasun",
+      "name": "Hwasun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-hwasun_gun",
+      "name": "Hwasun-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-hwawon",
+      "name": "Hwawŏn",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-icheon_si",
+      "name": "Icheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-iksan",
+      "name": "Iksan",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-iksan_si",
+      "name": "Iksan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-imsil",
+      "name": "Imsil",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-imsil_gun",
+      "name": "Imsil-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-incheon-incheon",
+      "name": "Incheon",
+      "countryIso2": "KR",
+      "stateId": "KR-incheon",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-inje_gun",
+      "name": "Inje-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-jangheung_gun",
+      "name": "Jangheung-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-jangseong_gun",
+      "name": "Jangseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-jangsu_gun",
+      "name": "Jangsu-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-jecheon_si",
+      "name": "Jecheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-jeju-jeju_city",
+      "name": "Jeju City",
+      "countryIso2": "KR",
+      "stateId": "KR-jeju",
+      "iata": null
+    },
+    {
+      "id": "KR-jeju-jeju_si",
+      "name": "Jeju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-jeju",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-jenzan",
+      "name": "Jenzan",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-jeongeup",
+      "name": "Jeongeup",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-jeongeup_si",
+      "name": "Jeongeup-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-jeongseon_gun",
+      "name": "Jeongseon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-jeonju",
+      "name": "Jeonju",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-jeonju_si",
+      "name": "Jeonju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-jeungpyeong_gun",
+      "name": "Jeungpyeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-jinan_gun",
+      "name": "Jinan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-jincheon_gun",
+      "name": "Jincheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-jindo_gun",
+      "name": "Jindo-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-jinju_si",
+      "name": "Jinju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-jongno_gu",
+      "name": "Jongno-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-jung_gu",
+      "name": "Jung-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-jung_gu",
+      "name": "Jung-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-jung_gu",
+      "name": "Jung-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-ulsan-jung_gu",
+      "name": "Jung-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-ulsan",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-jungnang_gu",
+      "name": "Jungnang-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-kimhae",
+      "name": "Kimhae",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-kimje",
+      "name": "Kimje",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-kinzan",
+      "name": "Kinzan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-koch_ang",
+      "name": "Koch'ang",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-koesan",
+      "name": "Koesan",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-kosong",
+      "name": "Kosong",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-kunwi",
+      "name": "Kunwi",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-kurye",
+      "name": "Kurye",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-kwangmyong",
+      "name": "Kwangmyŏng",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-kwangyang",
+      "name": "Kwangyang",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-kyosai",
+      "name": "Kyosai",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-mapo_gu",
+      "name": "Mapo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gwangju-masan",
+      "name": "Masan",
+      "countryIso2": "KR",
+      "stateId": "KR-gwangju",
+      "iata": null
+    },
+    {
+      "id": "KR-incheon-michuhol",
+      "name": "Michuhol",
+      "countryIso2": "KR",
+      "stateId": "KR-incheon",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-miryang",
+      "name": "Miryang",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-miryang_si",
+      "name": "Miryang-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-mokpo",
+      "name": "Mokpo",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-mokpo_si",
+      "name": "Mokpo-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-muan",
+      "name": "Muan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-muan_gun",
+      "name": "Muan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-muju_gun",
+      "name": "Muju-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-mungyeong",
+      "name": "Mungyeong",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-mungyeong_si",
+      "name": "Mungyeong-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-munsan",
+      "name": "Munsan",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-naeso",
+      "name": "Naesŏ",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-naju",
+      "name": "Naju",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-naju_si",
+      "name": "Naju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-nam_gu",
+      "name": "Nam-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-ulsan-nam_gu",
+      "name": "Nam-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-ulsan",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-namhae_gun",
+      "name": "Namhae-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-namwon",
+      "name": "Namwon",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-namyangju",
+      "name": "Namyangju",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-namyangju_si",
+      "name": "Namyangju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-nangen",
+      "name": "Nangen",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-neietsu",
+      "name": "Neietsu",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-nonsan",
+      "name": "Nonsan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-nonsan_si",
+      "name": "Nonsan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-nowon_gu",
+      "name": "Nowon-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-okcheon",
+      "name": "Okcheon",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-okcheon_gun",
+      "name": "Okcheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-osan",
+      "name": "Osan",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-osan_si",
+      "name": "Osan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-paju_si",
+      "name": "Paju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-pocheon_si",
+      "name": "Pocheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-pohang",
+      "name": "Pohang",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-pohang_si",
+      "name": "Pohang-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-puan",
+      "name": "Puan",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-pubal",
+      "name": "Pubal",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-pyeongchang",
+      "name": "Pyeongchang",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-pyeongchang_gun",
+      "name": "Pyeongchang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-pyeongtaek",
+      "name": "Pyeongtaek",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-sacheon_si",
+      "name": "Sacheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-saha_gu",
+      "name": "Saha-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-samcheok_si",
+      "name": "Samcheok-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-sancheong_gun",
+      "name": "Sancheong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-sangju",
+      "name": "Sangju",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-santyoku",
+      "name": "Santyoku",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-sasang_gu",
+      "name": "Sasang-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-sejong_city-sejong",
+      "name": "Sejong",
+      "countryIso2": "KR",
+      "stateId": "KR-sejong_city",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-seo_gu",
+      "name": "Seo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-seo_gu",
+      "name": "Seo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-daejeon-seo_gu",
+      "name": "Seo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daejeon",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-seocheon_gun",
+      "name": "Seocheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-seocho_gu",
+      "name": "Seocho-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-seodaemun_gu",
+      "name": "Seodaemun-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-jeju-seogwipo",
+      "name": "Seogwipo",
+      "countryIso2": "KR",
+      "stateId": "KR-jeju",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-seongbuk_gu",
+      "name": "Seongbuk-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-seongdong_gu",
+      "name": "Seongdong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-seonghwan",
+      "name": "Seonghwan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-seongju_gun",
+      "name": "Seongju-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-seongnam_si",
+      "name": "Seongnam-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-seosan",
+      "name": "Seosan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-seosan_si",
+      "name": "Seosan-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-seoul",
+      "name": "Seoul",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-siheung",
+      "name": "Siheung",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-sinan",
+      "name": "Sinan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-sinan_gun",
+      "name": "Sinan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-sinhyeon",
+      "name": "Sinhyeon",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-daejeon-sintansin",
+      "name": "Sintansin",
+      "countryIso2": "KR",
+      "stateId": "KR-daejeon",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-sokcho",
+      "name": "Sokcho",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-sokcho_si",
+      "name": "Sokcho-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-daejeon-songgangdong",
+      "name": "Songgangdong",
+      "countryIso2": "KR",
+      "stateId": "KR-daejeon",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-songpa_gu",
+      "name": "Songpa-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-sunchang_gun",
+      "name": "Sunchang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-suncheon",
+      "name": "Suncheon",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-suncheon_si",
+      "name": "Suncheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-daegu-suseong_gu",
+      "name": "Suseong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daegu",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-suwon",
+      "name": "Suwon",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-suyeong_gu",
+      "name": "Suyeong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-taean_gun",
+      "name": "Taean-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-taebaek_si",
+      "name": "Taebaek-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-taesal_li",
+      "name": "Taesal-li",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-tangjin",
+      "name": "Tangjin",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-tonghae",
+      "name": "Tonghae",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-t_aebaek",
+      "name": "T’aebaek",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-uijeongbu_si",
+      "name": "Uijeongbu-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-uiryeong_gun",
+      "name": "Uiryeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-uiseong_gun",
+      "name": "Uiseong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-uiwang_si",
+      "name": "Uiwang-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-uljin_gun",
+      "name": "Uljin-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-ulsan-ulju_gun",
+      "name": "Ulju-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-ulsan",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-ulleung_gun",
+      "name": "Ulleung-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-ulsan-ulsan",
+      "name": "Ulsan",
+      "countryIso2": "KR",
+      "stateId": "KR-ulsan",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-ungsang",
+      "name": "Ungsang",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-wabu",
+      "name": "Wabu",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-waegwan",
+      "name": "Waegwan",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-wando_gun",
+      "name": "Wando-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_jeolla_province-wanju",
+      "name": "Wanju",
+      "countryIso2": "KR",
+      "stateId": "KR-north_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-wonju_si",
+      "name": "Wonju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-wonju",
+      "name": "Wŏnju",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-yangcheon_gu",
+      "name": "Yangcheon-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-yanggu",
+      "name": "Yanggu",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-yanggu_gun",
+      "name": "Yanggu-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yangju",
+      "name": "Yangju",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yangju_si",
+      "name": "Yangju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yangp_yong",
+      "name": "Yangp'yŏng",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yangpyeong_gun",
+      "name": "Yangpyeong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_gyeongsang_province-yangsan",
+      "name": "Yangsan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gangwon_province-yangyang_gun",
+      "name": "Yangyang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gangwon_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-yecheon_gun",
+      "name": "Yecheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yeoju_si",
+      "name": "Yeoju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yeoncheon_gun",
+      "name": "Yeoncheon-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-yeongam",
+      "name": "Yeongam",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-yeongam_gun",
+      "name": "Yeongam-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-yeongcheon_si",
+      "name": "Yeongcheon-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-yeongdeok_gun",
+      "name": "Yeongdeok-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-yeongdeungpo_gu",
+      "name": "Yeongdeungpo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-busan-yeongdo_gu",
+      "name": "Yeongdo-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-busan",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-yeongdong",
+      "name": "Yeongdong",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_chungcheong_province-yeongdong_gun",
+      "name": "Yeongdong-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-yeonggwang",
+      "name": "Yeonggwang",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-yeonggwang_gun",
+      "name": "Yeonggwang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-yeongju_si",
+      "name": "Yeongju-si",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-yeongyang_gun",
+      "name": "Yeongyang-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-north_gyeongsang_province-yeonil",
+      "name": "Yeonil",
+      "countryIso2": "KR",
+      "stateId": "KR-north_gyeongsang_province",
+      "iata": null
+    },
+    {
+      "id": "KR-incheon-yeonsu_gu",
+      "name": "Yeonsu-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-incheon",
+      "iata": null
+    },
+    {
+      "id": "KR-south_jeolla_province-yeosu",
+      "name": "Yeosu",
+      "countryIso2": "KR",
+      "stateId": "KR-south_jeolla_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-yesan",
+      "name": "Yesan",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-yesan_gun",
+      "name": "Yesan-gun",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    },
+    {
+      "id": "KR-gyeonggi_province-yongin_si",
+      "name": "Yongin-si",
+      "countryIso2": "KR",
+      "stateId": "KR-gyeonggi_province",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-yongsan_dong",
+      "name": "Yongsan-dong",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-seoul-yongsan_gu",
+      "name": "Yongsan-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-seoul",
+      "iata": null
+    },
+    {
+      "id": "KR-daejeon-yuseong_gu",
+      "name": "Yuseong-gu",
+      "countryIso2": "KR",
+      "stateId": "KR-daejeon",
+      "iata": null
+    },
+    {
+      "id": "KR-south_chungcheong_province-yonmu",
+      "name": "Yŏnmu",
+      "countryIso2": "KR",
+      "stateId": "KR-south_chungcheong_province",
+      "iata": null
+    }
+  ]
+}

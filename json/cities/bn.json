@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BN",
+  "cities": [
+    {
+      "id": "BN-brunei_muara_district-bandar_seri_begawan",
+      "name": "Bandar Seri Begawan",
+      "countryIso2": "BN",
+      "stateId": "BN-brunei_muara_district",
+      "iata": null
+    },
+    {
+      "id": "BN-temburong_district-bangar",
+      "name": "Bangar",
+      "countryIso2": "BN",
+      "stateId": "BN-temburong_district",
+      "iata": null
+    },
+    {
+      "id": "BN-brunei_muara_district-berakas_a",
+      "name": "Berakas A",
+      "countryIso2": "BN",
+      "stateId": "BN-brunei_muara_district",
+      "iata": null
+    },
+    {
+      "id": "BN-brunei_muara_district-kapok",
+      "name": "Kapok",
+      "countryIso2": "BN",
+      "stateId": "BN-brunei_muara_district",
+      "iata": null
+    },
+    {
+      "id": "BN-belait_district-kuala_belait",
+      "name": "Kuala Belait",
+      "countryIso2": "BN",
+      "stateId": "BN-belait_district",
+      "iata": null
+    },
+    {
+      "id": "BN-brunei_muara_district-mentiri",
+      "name": "Mentiri",
+      "countryIso2": "BN",
+      "stateId": "BN-brunei_muara_district",
+      "iata": null
+    },
+    {
+      "id": "BN-brunei_muara_district-serasa",
+      "name": "Serasa",
+      "countryIso2": "BN",
+      "stateId": "BN-brunei_muara_district",
+      "iata": null
+    },
+    {
+      "id": "BN-belait_district-seria",
+      "name": "Seria",
+      "countryIso2": "BN",
+      "stateId": "BN-belait_district",
+      "iata": null
+    },
+    {
+      "id": "BN-tutong_district-tutong",
+      "name": "Tutong",
+      "countryIso2": "BN",
+      "stateId": "BN-tutong_district",
+      "iata": null
+    }
+  ]
+}

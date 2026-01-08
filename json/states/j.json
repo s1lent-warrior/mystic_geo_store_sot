@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "bucket": "J",
+  "states": [
+    {
+      "id": "JM-clarendon_parish",
+      "name": "Clarendon Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-hanover_parish",
+      "name": "Hanover Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-kingston_parish",
+      "name": "Kingston Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-manchester_parish",
+      "name": "Manchester Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-portland_parish",
+      "name": "Portland Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_andrew",
+      "name": "Saint Andrew",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_ann_parish",
+      "name": "Saint Ann Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_catherine_parish",
+      "name": "Saint Catherine Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_elizabeth_parish",
+      "name": "Saint Elizabeth Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_james_parish",
+      "name": "Saint James Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_mary_parish",
+      "name": "Saint Mary Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-saint_thomas_parish",
+      "name": "Saint Thomas Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-trelawny_parish",
+      "name": "Trelawny Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JM-westmoreland_parish",
+      "name": "Westmoreland Parish",
+      "countryIso2": "JM"
+    },
+    {
+      "id": "JO-ajloun_governorate",
+      "name": "Ajloun Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-amman_governorate",
+      "name": "Amman Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-aqaba_governorate",
+      "name": "Aqaba Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-balqa_governorate",
+      "name": "Balqa Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-irbid_governorate",
+      "name": "Irbid Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-jerash_governorate",
+      "name": "Jerash Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-karak_governorate",
+      "name": "Karak Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-ma_an_governorate",
+      "name": "Ma'an Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-madaba_governorate",
+      "name": "Madaba Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-mafraq_governorate",
+      "name": "Mafraq Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-tafilah_governorate",
+      "name": "Tafilah Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JO-zarqa_governorate",
+      "name": "Zarqa Governorate",
+      "countryIso2": "JO"
+    },
+    {
+      "id": "JP-aichi_prefecture",
+      "name": "Aichi Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-akita_prefecture",
+      "name": "Akita Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-aomori_prefecture",
+      "name": "Aomori Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-chiba_prefecture",
+      "name": "Chiba Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-ehime_prefecture",
+      "name": "Ehime Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-fukui_prefecture",
+      "name": "Fukui Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-fukuoka_prefecture",
+      "name": "Fukuoka Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-fukushima_prefecture",
+      "name": "Fukushima Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-gifu_prefecture",
+      "name": "Gifu Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-gunma_prefecture",
+      "name": "Gunma Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-hiroshima_prefecture",
+      "name": "Hiroshima Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-hokkaido_prefecture",
+      "name": "Hokkaidō Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-hyogo_prefecture",
+      "name": "Hyōgo Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-ibaraki_prefecture",
+      "name": "Ibaraki Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-ishikawa_prefecture",
+      "name": "Ishikawa Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-iwate_prefecture",
+      "name": "Iwate Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-kagawa_prefecture",
+      "name": "Kagawa Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-kagoshima_prefecture",
+      "name": "Kagoshima Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-kanagawa_prefecture",
+      "name": "Kanagawa Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-kumamoto_prefecture",
+      "name": "Kumamoto Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-kyoto_prefecture",
+      "name": "Kyōto Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-mie_prefecture",
+      "name": "Mie Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-miyagi_prefecture",
+      "name": "Miyagi Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-miyazaki_prefecture",
+      "name": "Miyazaki Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-nagano_prefecture",
+      "name": "Nagano Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-nagasaki_prefecture",
+      "name": "Nagasaki Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-nara_prefecture",
+      "name": "Nara Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-niigata_prefecture",
+      "name": "Niigata Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-okayama_prefecture",
+      "name": "Okayama Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-okinawa_prefecture",
+      "name": "Okinawa Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-saga_prefecture",
+      "name": "Saga Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-saitama_prefecture",
+      "name": "Saitama Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-shiga_prefecture",
+      "name": "Shiga Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-shimane_prefecture",
+      "name": "Shimane Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-shizuoka_prefecture",
+      "name": "Shizuoka Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-tochigi_prefecture",
+      "name": "Tochigi Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-tokushima_prefecture",
+      "name": "Tokushima Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-tokyo",
+      "name": "Tokyo",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-tottori_prefecture",
+      "name": "Tottori Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-toyama_prefecture",
+      "name": "Toyama Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-wakayama_prefecture",
+      "name": "Wakayama Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-yamagata_prefecture",
+      "name": "Yamagata Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-yamaguchi_prefecture",
+      "name": "Yamaguchi Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-yamanashi_prefecture",
+      "name": "Yamanashi Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-oita_prefecture",
+      "name": "Ōita Prefecture",
+      "countryIso2": "JP"
+    },
+    {
+      "id": "JP-osaka_prefecture",
+      "name": "Ōsaka Prefecture",
+      "countryIso2": "JP"
+    }
+  ]
+}

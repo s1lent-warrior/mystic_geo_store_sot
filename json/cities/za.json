@@ -1,0 +1,2205 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "ZA",
+  "cities": [
+    {
+      "id": "ZA-eastern_cape-adelaide",
+      "name": "Adelaide",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-albertina",
+      "name": "Albertina",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-alberton",
+      "name": "Alberton",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-alfred_nzo_district_municipality",
+      "name": "Alfred Nzo District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-alice",
+      "name": "Alice",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-aliwal_north",
+      "name": "Aliwal North",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-allanridge",
+      "name": "Allanridge",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-amajuba_district_municipality",
+      "name": "Amajuba District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-amathole_district_municipality",
+      "name": "Amathole District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-arniston",
+      "name": "Arniston",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-atlantis",
+      "name": "Atlantis",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-balfour",
+      "name": "Balfour",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ballito",
+      "name": "Ballito",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-barberton",
+      "name": "Barberton",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-barkly_west",
+      "name": "Barkly West",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-beaufort_west",
+      "name": "Beaufort West",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-belfast",
+      "name": "Belfast",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-benoni",
+      "name": "Benoni",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-berea",
+      "name": "Berea",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-bergvliet",
+      "name": "Bergvliet",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-bethal",
+      "name": "Bethal",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-bethlehem",
+      "name": "Bethlehem",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-bhisho",
+      "name": "Bhisho",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-bloemfontein",
+      "name": "Bloemfontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-bloemhof",
+      "name": "Bloemhof",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-bochum",
+      "name": "Bochum",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-bojanala_platinum_district_municipality",
+      "name": "Bojanala Platinum District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-boksburg",
+      "name": "Boksburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-bothaville",
+      "name": "Bothaville",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-botshabelo",
+      "name": "Botshabelo",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-brakpan",
+      "name": "Brakpan",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-brandfort",
+      "name": "Brandfort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-brandvlei",
+      "name": "Brandvlei",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-bredasdorp",
+      "name": "Bredasdorp",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-breyten",
+      "name": "Breyten",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-brits",
+      "name": "Brits",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-bronkhorstspruit",
+      "name": "Bronkhorstspruit",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-buffalo_city_metropolitan_municipality",
+      "name": "Buffalo City Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-burgersdorp",
+      "name": "Burgersdorp",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-butterworth",
+      "name": "Butterworth",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-cacadu_district_municipality",
+      "name": "Cacadu District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-caledon",
+      "name": "Caledon",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-calitzdorp",
+      "name": "Calitzdorp",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-calvinia",
+      "name": "Calvinia",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-cape_town",
+      "name": "Cape Town",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-cape_winelands_district_municipality",
+      "name": "Cape Winelands District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-capricorn_district_municipality",
+      "name": "Capricorn District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-carletonville",
+      "name": "Carletonville",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-carnarvon",
+      "name": "Carnarvon",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-carolina",
+      "name": "Carolina",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-central_karoo_district_municipality",
+      "name": "Central Karoo District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-centurion",
+      "name": "Centurion",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-ceres",
+      "name": "Ceres",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-chris_hani_district_municipality",
+      "name": "Chris Hani District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-christiana",
+      "name": "Christiana",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-city_of_cape_town",
+      "name": "City of Cape Town",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-city_of_johannesburg_metropolitan_municipality",
+      "name": "City of Johannesburg Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-city_of_tshwane_metropolitan_municipality",
+      "name": "City of Tshwane Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-clanwilliam",
+      "name": "Clanwilliam",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-claremont",
+      "name": "Claremont",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-clocolan",
+      "name": "Clocolan",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-colesberg",
+      "name": "Colesberg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-constantia",
+      "name": "Constantia",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-cradock",
+      "name": "Cradock",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-cullinan",
+      "name": "Cullinan",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-danielskuil",
+      "name": "Daniëlskuil",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-de_aar",
+      "name": "De Aar",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-de_rust",
+      "name": "De Rust",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-delmas",
+      "name": "Delmas",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-deneysville",
+      "name": "Deneysville",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-diepsloot",
+      "name": "Diepsloot",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-dordrecht",
+      "name": "Dordrecht",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-dr_kenneth_kaunda_district_municipality",
+      "name": "Dr Kenneth Kaunda District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-dr_ruth_segomotsi_mompati_district_municipality",
+      "name": "Dr Ruth Segomotsi Mompati District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-driefontein",
+      "name": "Driefontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-duiwelskloof",
+      "name": "Duiwelskloof",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-dundee",
+      "name": "Dundee",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-durban",
+      "name": "Durban",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-east_london",
+      "name": "East London",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-eastleigh",
+      "name": "Eastleigh",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-eden_district_municipality",
+      "name": "Eden District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-eden_glen",
+      "name": "Eden Glen",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-eden_glen_ext_60",
+      "name": "Eden Glen Ext 60",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-edenvale",
+      "name": "Edenvale",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-ehlanzeni_district",
+      "name": "Ehlanzeni District",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-ekangala",
+      "name": "Ekangala",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-ekurhuleni_metropolitan_municipality",
+      "name": "Ekurhuleni Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ekuvukeni",
+      "name": "Ekuvukeni",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-elliot",
+      "name": "Elliot",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-embalenhle",
+      "name": "eMbalenhle",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-emkhomazi",
+      "name": "eMkhomazi",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-empangeni",
+      "name": "Empangeni",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-ermelo",
+      "name": "Ermelo",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-eshowe",
+      "name": "Eshowe",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-esikhaleni",
+      "name": "eSikhaleni",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ethekwini_metropolitan_municipality",
+      "name": "eThekwini Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-fezile_dabi_district_municipality",
+      "name": "Fezile Dabi District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-fochville",
+      "name": "Fochville",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-fort_beaufort",
+      "name": "Fort Beaufort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-frances_baard_district_municipality",
+      "name": "Frances Baard District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-frankfort",
+      "name": "Frankfort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-fraserburg",
+      "name": "Fraserburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-ga_kgapane",
+      "name": "Ga-Kgapane",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-ga_rankuwa",
+      "name": "Ga-Rankuwa",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-george",
+      "name": "George",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-gert_sibande_district_municipality",
+      "name": "Gert Sibande District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-giyani",
+      "name": "Giyani",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-glencoe",
+      "name": "Glencoe",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-graaff_reinet",
+      "name": "Graaff-Reinet",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-grabouw",
+      "name": "Grabouw",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-grahamstown",
+      "name": "Grahamstown",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-greytown",
+      "name": "Greytown",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-hardys_memories_of_africa",
+      "name": "Hardys Memories of Africa",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-harrismith",
+      "name": "Harrismith",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-heidelberg",
+      "name": "Heidelberg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-heilbron",
+      "name": "Heilbron",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-hendrina",
+      "name": "Hendrina",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-hennenman",
+      "name": "Hennenman",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-hermanus",
+      "name": "Hermanus",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-hluhluwe",
+      "name": "Hluhluwe",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-hoopstad",
+      "name": "Hoopstad",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-howick",
+      "name": "Howick",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ilembe_district_municipality",
+      "name": "iLembe District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-ilinge",
+      "name": "Ilinge",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-jan_kempdorp",
+      "name": "Jan Kempdorp",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-joe_gqabi_district_municipality",
+      "name": "Joe Gqabi District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-johannesburg",
+      "name": "Johannesburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-john_taolo_gaetsewe_district_municipality",
+      "name": "John Taolo Gaetsewe District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-kathu",
+      "name": "Kathu",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-kenhardt",
+      "name": "Kenhardt",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-kimberley",
+      "name": "Kimberley",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-kirkwood",
+      "name": "Kirkwood",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-klerksdorp",
+      "name": "Klerksdorp",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-knysna",
+      "name": "Knysna",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-kokstad",
+      "name": "Kokstad",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-komatipoort",
+      "name": "Komatipoort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-koppies",
+      "name": "Koppies",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-koster",
+      "name": "Koster",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-kraaifontein",
+      "name": "Kraaifontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-kriel",
+      "name": "Kriel",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-kroonstad",
+      "name": "Kroonstad",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-krugersdorp",
+      "name": "Krugersdorp",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-kruisfontein",
+      "name": "Kruisfontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-kuruman",
+      "name": "Kuruman",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-kutloanong",
+      "name": "Kutloanong",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-kwadukuza",
+      "name": "KwaDukuza",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-ladismith",
+      "name": "Ladismith",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-lady_frere",
+      "name": "Lady Frere",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-ladybrand",
+      "name": "Ladybrand",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-lansdowne",
+      "name": "Lansdowne",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-lebowakgomo",
+      "name": "Lebowakgomo",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-lejweleputswa_district_municipality",
+      "name": "Lejweleputswa District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-lichtenburg",
+      "name": "Lichtenburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-lindley",
+      "name": "Lindley",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-louis_trichardt",
+      "name": "Louis Trichardt",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-lydenburg",
+      "name": "Lydenburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-mabopane",
+      "name": "Mabopane",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-mahikeng",
+      "name": "Mahikeng",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-maile",
+      "name": "Maile",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-malmesbury",
+      "name": "Malmesbury",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-mangaung_metropolitan_municipality",
+      "name": "Mangaung Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-mankoeng",
+      "name": "Mankoeng",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-margate",
+      "name": "Margate",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-marquard",
+      "name": "Marquard",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-middelburg",
+      "name": "Middelburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-middelburg",
+      "name": "Middelburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-midrand",
+      "name": "Midrand",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-midstream",
+      "name": "Midstream",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-mmabatho",
+      "name": "Mmabatho",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-modderfontein",
+      "name": "Modderfontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-modimolle",
+      "name": "Modimolle",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-mokopane",
+      "name": "Mokopane",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-molteno",
+      "name": "Molteno",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-mondlo",
+      "name": "Mondlo",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-montagu",
+      "name": "Montagu",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-mooirivier",
+      "name": "Mooirivier",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-moorreesburg",
+      "name": "Moorreesburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-mopani_district_municipality",
+      "name": "Mopani District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-mossel_bay",
+      "name": "Mossel Bay",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-mpophomeni",
+      "name": "Mpophomeni",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-mpumalanga",
+      "name": "Mpumalanga",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-mthatha",
+      "name": "Mthatha",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-mtubatuba",
+      "name": "Mtubatuba",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-muldersdriseloop",
+      "name": "Muldersdriseloop",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-musina",
+      "name": "Musina",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-namakwa_district_municipality",
+      "name": "Namakwa District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ndwedwe",
+      "name": "Ndwedwe",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-nelson_mandela_bay_metropolitan_municipality",
+      "name": "Nelson Mandela Bay Metropolitan Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-nelspruit",
+      "name": "Nelspruit",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-newcastle",
+      "name": "Newcastle",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-newlands",
+      "name": "Newlands",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-ngaka_modiri_molema_district_municipality",
+      "name": "Ngaka Modiri Molema District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-nigel",
+      "name": "Nigel",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-nkangala_district_municipality",
+      "name": "Nkangala District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-nkowakowa",
+      "name": "Nkowakowa",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-noupoort",
+      "name": "Noupoort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-or_tambo_district_municipality",
+      "name": "OR Tambo District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-orange_farm",
+      "name": "Orange Farm",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-orania",
+      "name": "Orania",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-orkney",
+      "name": "Orkney",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-oudtshoorn",
+      "name": "Oudtshoorn",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-overberg_district_municipality",
+      "name": "Overberg District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-paarl",
+      "name": "Paarl",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-pampierstad",
+      "name": "Pampierstad",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-parys",
+      "name": "Parys",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-phalaborwa",
+      "name": "Phalaborwa",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-phuthaditjhaba",
+      "name": "Phuthaditjhaba",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-piet_retief",
+      "name": "Piet Retief",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-pietermaritzburg",
+      "name": "Pietermaritzburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-piketberg",
+      "name": "Piketberg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-pixley_ka_seme_district_municipality",
+      "name": "Pixley ka Seme District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-plettenberg_bay",
+      "name": "Plettenberg Bay",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-pofadder",
+      "name": "Pofadder",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-polokwane",
+      "name": "Polokwane",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-port_alfred",
+      "name": "Port Alfred",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-port_elizabeth",
+      "name": "Port Elizabeth",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-port_saint_john_s",
+      "name": "Port Saint John’s",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-port_shepstone",
+      "name": "Port Shepstone",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-postmasburg",
+      "name": "Postmasburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-potchefstroom",
+      "name": "Potchefstroom",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-pretoria",
+      "name": "Pretoria",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-prieska",
+      "name": "Prieska",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-prince_albert",
+      "name": "Prince Albert",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-queensdale",
+      "name": "Queensdale",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-queenstown",
+      "name": "Queenstown",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-randburg",
+      "name": "Randburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-randfontein",
+      "name": "Randfontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-reitz",
+      "name": "Reitz",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-retreat",
+      "name": "Retreat",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-richards_bay",
+      "name": "Richards Bay",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-richmond",
+      "name": "Richmond",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-ritchie",
+      "name": "Ritchie",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-riversdale",
+      "name": "Riversdale",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-robertson",
+      "name": "Robertson",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-rondebosch",
+      "name": "Rondebosch",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-roodepoort",
+      "name": "Roodepoort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-rosebank",
+      "name": "Rosebank",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-rustenburg",
+      "name": "Rustenburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-saldanha",
+      "name": "Saldanha",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-sasolburg",
+      "name": "Sasolburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-schweizer_reneke",
+      "name": "Schweizer-Reneke",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-scottburgh",
+      "name": "Scottburgh",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-secunda",
+      "name": "Secunda",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-sedibeng_district_municipality",
+      "name": "Sedibeng District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-sekhukhune_district_municipality",
+      "name": "Sekhukhune District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-senekal",
+      "name": "Senekal",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-sisonke_district_municipality",
+      "name": "Sisonke District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-siyabuswa",
+      "name": "Siyabuswa",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-siyanda_district_municipality",
+      "name": "Siyanda District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-somerset_east",
+      "name": "Somerset East",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-soweto",
+      "name": "Soweto",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-springbok",
+      "name": "Springbok",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-springs",
+      "name": "Springs",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-standerton",
+      "name": "Standerton",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-stellenbosch",
+      "name": "Stellenbosch",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-stilfontein",
+      "name": "Stilfontein",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-stutterheim",
+      "name": "Stutterheim",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-sundumbili",
+      "name": "Sundumbili",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-sunset_beach",
+      "name": "Sunset Beach",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-swellendam",
+      "name": "Swellendam",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-tembisa",
+      "name": "Tembisa",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-thaba_nchu",
+      "name": "Thaba Nchu",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-thabazimbi",
+      "name": "Thabazimbi",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-thabo_mofutsanyana_district_municipality",
+      "name": "Thabo Mofutsanyana District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-theunissen",
+      "name": "Theunissen",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-thohoyandou",
+      "name": "Thohoyandou",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-thulamahashi",
+      "name": "Thulamahashi",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-tzaneen",
+      "name": "Tzaneen",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ugu_district_municipality",
+      "name": "Ugu District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-uitenhage",
+      "name": "Uitenhage",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-ulundi",
+      "name": "Ulundi",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-umgungundlovu_district_municipality",
+      "name": "uMgungundlovu District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-umkhanyakude_district_municipality",
+      "name": "uMkhanyakude District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-umzinyathi_district_municipality",
+      "name": "uMzinyathi District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-upington",
+      "name": "Upington",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-uthukela_district_municipality",
+      "name": "uThukela District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-uthungulu_district_municipality",
+      "name": "uThungulu District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-utrecht",
+      "name": "Utrecht",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-van_wyksvlei",
+      "name": "Van Wyksvlei",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-vanderbijlpark",
+      "name": "Vanderbijlpark",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-ventersburg",
+      "name": "Ventersburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-vereeniging",
+      "name": "Vereeniging",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-vhembe_district_municipality",
+      "name": "Vhembe District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-viljoenskroon",
+      "name": "Viljoenskroon",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-villiers",
+      "name": "Villiers",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-virginia",
+      "name": "Virginia",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-volksrust",
+      "name": "Volksrust",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-vrede",
+      "name": "Vrede",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-vredefort",
+      "name": "Vredefort",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-vredenburg",
+      "name": "Vredenburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-vredendal",
+      "name": "Vredendal",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-vryburg",
+      "name": "Vryburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-vryheid",
+      "name": "Vryheid",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-warmbaths",
+      "name": "Warmbaths",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-northern_cape-warrenton",
+      "name": "Warrenton",
+      "countryIso2": "ZA",
+      "stateId": "ZA-northern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-limpopo-waterberg_district_municipality",
+      "name": "Waterberg District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-limpopo",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-welkom",
+      "name": "Welkom",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-wellington",
+      "name": "Wellington",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-wesselsbron",
+      "name": "Wesselsbron",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-west_coast_district_municipality",
+      "name": "West Coast District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-west_rand_district_municipality",
+      "name": "West Rand District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-gauteng-westonaria",
+      "name": "Westonaria",
+      "countryIso2": "ZA",
+      "stateId": "ZA-gauteng",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-white_river",
+      "name": "White River",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-whittlesea",
+      "name": "Whittlesea",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-eastern_cape-willowmore",
+      "name": "Willowmore",
+      "countryIso2": "ZA",
+      "stateId": "ZA-eastern_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-winburg",
+      "name": "Winburg",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-mpumalanga-witbank",
+      "name": "Witbank",
+      "countryIso2": "ZA",
+      "stateId": "ZA-mpumalanga",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-wolmaransstad",
+      "name": "Wolmaransstad",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-worcester",
+      "name": "Worcester",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-xhariep_district_municipality",
+      "name": "Xhariep District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-free_state-zastron",
+      "name": "Zastron",
+      "countryIso2": "ZA",
+      "stateId": "ZA-free_state",
+      "iata": null
+    },
+    {
+      "id": "ZA-north_west-zeerust",
+      "name": "Zeerust",
+      "countryIso2": "ZA",
+      "stateId": "ZA-north_west",
+      "iata": null
+    },
+    {
+      "id": "ZA-western_cape-zoar",
+      "name": "Zoar",
+      "countryIso2": "ZA",
+      "stateId": "ZA-western_cape",
+      "iata": null
+    },
+    {
+      "id": "ZA-kwazulu_natal-zululand_district_municipality",
+      "name": "Zululand District Municipality",
+      "countryIso2": "ZA",
+      "stateId": "ZA-kwazulu_natal",
+      "iata": null
+    }
+  ]
+}

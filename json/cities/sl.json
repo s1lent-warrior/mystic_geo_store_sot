@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SL",
+  "cities": [
+    {
+      "id": "SL-northern_province-alikalia",
+      "name": "Alikalia",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-baiima",
+      "name": "Baiima",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-baoma",
+      "name": "Baoma",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-barma",
+      "name": "Barma",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-bindi",
+      "name": "Bindi",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-binkolo",
+      "name": "Binkolo",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-blama",
+      "name": "Blama",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-bo",
+      "name": "Bo",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-bo_district",
+      "name": "Bo District",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-boajibu",
+      "name": "Boajibu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-bombali_district",
+      "name": "Bombali District",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-bomi",
+      "name": "Bomi",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-bonthe",
+      "name": "Bonthe",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-bonthe_district",
+      "name": "Bonthe District",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-buedu",
+      "name": "Buedu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-bumbuna",
+      "name": "Bumbuna",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-bumpe",
+      "name": "Bumpe",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-bunumbu",
+      "name": "Bunumbu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-daru",
+      "name": "Daru",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-foindu",
+      "name": "Foindu",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-western_area-freetown",
+      "name": "Freetown",
+      "countryIso2": "SL",
+      "stateId": "SL-western_area",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-gandorhun",
+      "name": "Gandorhun",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-gberia_fotombu",
+      "name": "Gberia Fotombu",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-gbewebu",
+      "name": "Gbewebu",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-giehun",
+      "name": "Giehun",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-gorahun",
+      "name": "Gorahun",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-hangha",
+      "name": "Hangha",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-western_area-hastings",
+      "name": "Hastings",
+      "countryIso2": "SL",
+      "stateId": "SL-western_area",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-jojoima",
+      "name": "Jojoima",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-kabala",
+      "name": "Kabala",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-kailahun",
+      "name": "Kailahun",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-kailahun_district",
+      "name": "Kailahun District",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-kamakwie",
+      "name": "Kamakwie",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-kambia",
+      "name": "Kambia",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-kassiri",
+      "name": "Kassiri",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-kayima",
+      "name": "Kayima",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-kenema",
+      "name": "Kenema",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-kenema_district",
+      "name": "Kenema District",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-western_area-kent",
+      "name": "Kent",
+      "countryIso2": "SL",
+      "stateId": "SL-western_area",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-koidu",
+      "name": "Koidu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-koinadugu_district",
+      "name": "Koinadugu District",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-konakridee",
+      "name": "Konakridee",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-kono_district",
+      "name": "Kono District",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-koribundu",
+      "name": "Koribundu",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-koyima",
+      "name": "Koyima",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-kukuna",
+      "name": "Kukuna",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-largo",
+      "name": "Largo",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-loma",
+      "name": "Loma",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-lunsar",
+      "name": "Lunsar",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-magburaka",
+      "name": "Magburaka",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-makali",
+      "name": "Makali",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-makeni",
+      "name": "Makeni",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-mambolo",
+      "name": "Mambolo",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-mamboma",
+      "name": "Mamboma",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-mange",
+      "name": "Mange",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-manowa",
+      "name": "Manowa",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-masaka",
+      "name": "Masaka",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-masingbi",
+      "name": "Masingbi",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-masoyila",
+      "name": "Masoyila",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-mobai",
+      "name": "Mobai",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-mogbwemo",
+      "name": "Mogbwemo",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-motema",
+      "name": "Motema",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-moyamba",
+      "name": "Moyamba",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-moyamba_district",
+      "name": "Moyamba District",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-palima",
+      "name": "Palima",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-panguma",
+      "name": "Panguma",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-pendembu",
+      "name": "Pendembu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-pepel",
+      "name": "Pepel",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-potoru",
+      "name": "Potoru",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-pujehun",
+      "name": "Pujehun",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-pujehun_district",
+      "name": "Pujehun District",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-rokupr",
+      "name": "Rokupr",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-rotifunk",
+      "name": "Rotifunk",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-sawkta",
+      "name": "Sawkta",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-segbwema",
+      "name": "Segbwema",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-seidu",
+      "name": "Seidu",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-serabu",
+      "name": "Serabu",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-simbakoro",
+      "name": "Simbakoro",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-sumbuya",
+      "name": "Sumbuya",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-tefeya",
+      "name": "Tefeya",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-tintafor",
+      "name": "Tintafor",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-tombodu",
+      "name": "Tombodu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-tombu",
+      "name": "Tombu",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-tongole",
+      "name": "Tongole",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-tonkolili_district",
+      "name": "Tonkolili District",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-western_area-waterloo",
+      "name": "Waterloo",
+      "countryIso2": "SL",
+      "stateId": "SL-western_area",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-wima",
+      "name": "Wima",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-eastern_province-yengema",
+      "name": "Yengema",
+      "countryIso2": "SL",
+      "stateId": "SL-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-northern_province-yonibana",
+      "name": "Yonibana",
+      "countryIso2": "SL",
+      "stateId": "SL-northern_province",
+      "iata": null
+    },
+    {
+      "id": "SL-southern_province-zimmi",
+      "name": "Zimmi",
+      "countryIso2": "SL",
+      "stateId": "SL-southern_province",
+      "iata": null
+    }
+  ]
+}

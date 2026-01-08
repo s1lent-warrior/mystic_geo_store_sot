@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CU",
+  "cities": [
+    {
+      "id": "CU-cienfuegos_province-abreus",
+      "name": "Abreus",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-aguada_de_pasajeros",
+      "name": "Aguada de Pasajeros",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-alacranes",
+      "name": "Alacranes",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-alamar",
+      "name": "Alamar",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-alquizar",
+      "name": "Alquízar",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-amancio",
+      "name": "Amancio",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-arroyo_naranjo",
+      "name": "Arroyo Naranjo",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-artemisa",
+      "name": "Artemisa",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-bahia_honda",
+      "name": "Bahía Honda",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-banes",
+      "name": "Banes",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-guantanamo_province-baracoa",
+      "name": "Baracoa",
+      "countryIso2": "CU",
+      "stateId": "CU-guantanamo_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-baragua",
+      "name": "Baraguá",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-bartolome_maso",
+      "name": "Bartolomé Masó",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-batabano",
+      "name": "Batabanó",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-bauta",
+      "name": "Bauta",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-bayamo",
+      "name": "Bayamo",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-bejucal",
+      "name": "Bejucal",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-bolondron",
+      "name": "Bolondrón",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-boyeros",
+      "name": "Boyeros",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-cabaiguan",
+      "name": "Cabaiguán",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-cabanas",
+      "name": "Cabañas",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-cacocum",
+      "name": "Cacocum",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-caibarien",
+      "name": "Caibarién",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-calabazar_de_sagua",
+      "name": "Calabazar de Sagua",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-calimete",
+      "name": "Calimete",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-camaguey",
+      "name": "Camagüey",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-camajuani",
+      "name": "Camajuaní",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-campechuela",
+      "name": "Campechuela",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-candelaria",
+      "name": "Candelaria",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-cauto_cristo",
+      "name": "Cauto Cristo",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-centro_habana",
+      "name": "Centro Habana",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-cerro",
+      "name": "Cerro",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-chambas",
+      "name": "Chambas",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-ciego_de_avila",
+      "name": "Ciego de Ávila",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-cienfuegos",
+      "name": "Cienfuegos",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-cifuentes",
+      "name": "Cifuentes",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-ciro_redondo",
+      "name": "Ciro Redondo",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-colombia",
+      "name": "Colombia",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-colon",
+      "name": "Colón",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-condado",
+      "name": "Condado",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-consolacion_del_sur",
+      "name": "Consolación del Sur",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-contramaestre",
+      "name": "Contramaestre",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-corralillo",
+      "name": "Corralillo",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-cruces",
+      "name": "Cruces",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-cueto",
+      "name": "Cueto",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-cumanayagua",
+      "name": "Cumanayagua",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-cardenas",
+      "name": "Cárdenas",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-diez_de_octubre",
+      "name": "Diez de Octubre",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-el_caney",
+      "name": "El Caney",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-el_cobre",
+      "name": "El Cobre",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-encrucijada",
+      "name": "Encrucijada",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-esmeralda",
+      "name": "Esmeralda",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-esperanza",
+      "name": "Esperanza",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-florencia",
+      "name": "Florencia",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-florida",
+      "name": "Florida",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-fomento",
+      "name": "Fomento",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-gibara",
+      "name": "Gibara",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-guanabacoa",
+      "name": "Guanabacoa",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-guanajay",
+      "name": "Guanajay",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-guane",
+      "name": "Guane",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-guantanamo_province-guantanamo",
+      "name": "Guantánamo",
+      "countryIso2": "CU",
+      "stateId": "CU-guantanamo_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-guayos",
+      "name": "Guayos",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-guisa",
+      "name": "Guisa",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-guaimaro",
+      "name": "Guáimaro",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-guines",
+      "name": "Güines",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-guira_de_melena",
+      "name": "Güira de Melena",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-habana_del_este",
+      "name": "Habana del Este",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-havana",
+      "name": "Havana",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-holguin",
+      "name": "Holguín",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-isabela_de_sagua",
+      "name": "Isabela de Sagua",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-jaguey_grande",
+      "name": "Jagüey Grande",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-jamaica",
+      "name": "Jamaica",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-jaruco",
+      "name": "Jaruco",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-jatibonico",
+      "name": "Jatibonico",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-jesus_menendez",
+      "name": "Jesús Menéndez",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-jiguani",
+      "name": "Jiguaní",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-jimaguayu",
+      "name": "Jimaguayú",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-jobabo",
+      "name": "Jobabo",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-jobabo",
+      "name": "Jobabo",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-jovellanos",
+      "name": "Jovellanos",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-la_habana_vieja",
+      "name": "La Habana Vieja",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-la_salud",
+      "name": "La Salud",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-la_sierpe",
+      "name": "La Sierpe",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-lajas",
+      "name": "Lajas",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-las_tunas",
+      "name": "Las Tunas",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-limonar",
+      "name": "Limonar",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-los_arabos",
+      "name": "Los Arabos",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-los_palacios",
+      "name": "Los Palacios",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-madruga",
+      "name": "Madruga",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-guantanamo_province-maisi",
+      "name": "Maisí",
+      "countryIso2": "CU",
+      "stateId": "CU-guantanamo_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-manati",
+      "name": "Manatí",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-manguito",
+      "name": "Manguito",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-manicaragua",
+      "name": "Manicaragua",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-mantua",
+      "name": "Mantua",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-manzanillo",
+      "name": "Manzanillo",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-mariel",
+      "name": "Mariel",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-marti",
+      "name": "Martí",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-matanzas",
+      "name": "Matanzas",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-media_luna",
+      "name": "Media Luna",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-minas",
+      "name": "Minas",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-minas_de_matahambre",
+      "name": "Minas de Matahambre",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-moa",
+      "name": "Moa",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-moron",
+      "name": "Morón",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-municipio_de_abreus",
+      "name": "Municipio de Abreus",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-municipio_de_artemisa",
+      "name": "Municipio de Artemisa",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-municipio_de_banes",
+      "name": "Municipio de Banes",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-municipio_de_bauta",
+      "name": "Municipio de Bauta",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-municipio_de_bayamo",
+      "name": "Municipio de Bayamo",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-municipio_de_cabaiguan",
+      "name": "Municipio de Cabaiguán",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-municipio_de_ciego_de_avila",
+      "name": "Municipio de Ciego de Ávila",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-municipio_de_cienfuegos",
+      "name": "Municipio de Cienfuegos",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-municipio_de_consolacion_del_sur",
+      "name": "Municipio de Consolación del Sur",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-municipio_de_cardenas",
+      "name": "Municipio de Cárdenas",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-municipio_de_florida",
+      "name": "Municipio de Florida",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-municipio_de_guanajay",
+      "name": "Municipio de Guanajay",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-municipio_de_guane",
+      "name": "Municipio de Guane",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-guantanamo_province-municipio_de_guantanamo",
+      "name": "Municipio de Guantánamo",
+      "countryIso2": "CU",
+      "stateId": "CU-guantanamo_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-municipio_de_guines",
+      "name": "Municipio de Güines",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-municipio_de_holguin",
+      "name": "Municipio de Holguín",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-municipio_de_jatibonico",
+      "name": "Municipio de Jatibonico",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-municipio_de_la_palma",
+      "name": "Municipio de La Palma",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-municipio_de_los_palacios",
+      "name": "Municipio de Los Palacios",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-municipio_de_manzanillo",
+      "name": "Municipio de Manzanillo",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-municipio_de_mariel",
+      "name": "Municipio de Mariel",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-municipio_de_matanzas",
+      "name": "Municipio de Matanzas",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-municipio_de_melena_del_sur",
+      "name": "Municipio de Melena del Sur",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-municipio_de_moron",
+      "name": "Municipio de Morón",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-municipio_de_niquero",
+      "name": "Municipio de Niquero",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-municipio_de_nuevitas",
+      "name": "Municipio de Nuevitas",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-municipio_de_palma_soriano",
+      "name": "Municipio de Palma Soriano",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-municipio_de_placetas",
+      "name": "Municipio de Placetas",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-municipio_de_san_cristobal",
+      "name": "Municipio de San Cristóbal",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-municipio_de_sancti_spiritus",
+      "name": "Municipio de Sancti Spíritus",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-municipio_de_santa_clara",
+      "name": "Municipio de Santa Clara",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-municipio_de_santiago_de_cuba",
+      "name": "Municipio de Santiago de Cuba",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-municipio_de_trinidad",
+      "name": "Municipio de Trinidad",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-niquero",
+      "name": "Niquero",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-isla_de_la_juventud-nueva_gerona",
+      "name": "Nueva Gerona",
+      "countryIso2": "CU",
+      "stateId": "CU-isla_de_la_juventud",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-nuevitas",
+      "name": "Nuevitas",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-palma_soriano",
+      "name": "Palma Soriano",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-palmira",
+      "name": "Palmira",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-pedro_betancourt",
+      "name": "Pedro Betancourt",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-perico",
+      "name": "Perico",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-pinar_del_rio",
+      "name": "Pinar del Río",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-placetas",
+      "name": "Placetas",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-primero_de_enero",
+      "name": "Primero de Enero",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-puerto_esperanza",
+      "name": "Puerto Esperanza",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-las_tunas_province-puerto_padre",
+      "name": "Puerto Padre",
+      "countryIso2": "CU",
+      "stateId": "CU-las_tunas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-quemado_de_guines",
+      "name": "Quemado de Güines",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-quivican",
+      "name": "Quivicán",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-rancho_veloz",
+      "name": "Rancho Veloz",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-ranchuelo",
+      "name": "Ranchuelo",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-regla",
+      "name": "Regla",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-cienfuegos_province-rodas",
+      "name": "Rodas",
+      "countryIso2": "CU",
+      "stateId": "CU-cienfuegos_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-rio_cauto",
+      "name": "Río Cauto",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-guantanamo_province-rio_guayabal_de_yateras",
+      "name": "Río Guayabal de Yateras",
+      "countryIso2": "CU",
+      "stateId": "CU-guantanamo_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-sagua_de_tanamo",
+      "name": "Sagua de Tánamo",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-sagua_la_grande",
+      "name": "Sagua la Grande",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-san_antonio_de_los_banos",
+      "name": "San Antonio de los Baños",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-guantanamo_province-san_antonio_del_sur",
+      "name": "San Antonio del Sur",
+      "countryIso2": "CU",
+      "stateId": "CU-guantanamo_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-san_cristobal",
+      "name": "San Cristobal",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-san_diego_de_los_banos",
+      "name": "San Diego de Los Baños",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-holguin_province-san_german",
+      "name": "San Germán",
+      "countryIso2": "CU",
+      "stateId": "CU-holguin_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-san_jose_de_las_lajas",
+      "name": "San José de las Lajas",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-san_luis",
+      "name": "San Luis",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-san_luis",
+      "name": "San Luis",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-san_miguel_del_padron",
+      "name": "San Miguel del Padrón",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-san_nicolas_de_bari",
+      "name": "San Nicolás de Bari",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-sancti_spiritus",
+      "name": "Sancti Spíritus",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-santa_clara",
+      "name": "Santa Clara",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-mayabeque_province-santa_cruz_del_norte",
+      "name": "Santa Cruz del Norte",
+      "countryIso2": "CU",
+      "stateId": "CU-mayabeque_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-santa_cruz_del_sur",
+      "name": "Santa Cruz del Sur",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-santiago_de_cuba_province-santiago_de_cuba",
+      "name": "Santiago de Cuba",
+      "countryIso2": "CU",
+      "stateId": "CU-santiago_de_cuba_province",
+      "iata": null
+    },
+    {
+      "id": "CU-havana_province-santiago_de_las_vegas",
+      "name": "Santiago de las Vegas",
+      "countryIso2": "CU",
+      "stateId": "CU-havana_province",
+      "iata": null
+    },
+    {
+      "id": "CU-villa_clara_province-santo_domingo",
+      "name": "Santo Domingo",
+      "countryIso2": "CU",
+      "stateId": "CU-villa_clara_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-sibanicu",
+      "name": "Sibanicú",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-artemisa_province-soroa",
+      "name": "Soroa",
+      "countryIso2": "CU",
+      "stateId": "CU-artemisa_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-topes_de_collantes",
+      "name": "Topes de Collantes",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-trinidad",
+      "name": "Trinidad",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-union_de_reyes",
+      "name": "Unión de Reyes",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-matanzas_province-varadero",
+      "name": "Varadero",
+      "countryIso2": "CU",
+      "stateId": "CU-matanzas_province",
+      "iata": null
+    },
+    {
+      "id": "CU-ciego_de_avila_province-venezuela",
+      "name": "Venezuela",
+      "countryIso2": "CU",
+      "stateId": "CU-ciego_de_avila_province",
+      "iata": null
+    },
+    {
+      "id": "CU-camaguey_province-vertientes",
+      "name": "Vertientes",
+      "countryIso2": "CU",
+      "stateId": "CU-camaguey_province",
+      "iata": null
+    },
+    {
+      "id": "CU-pinar_del_rio_province-vinales",
+      "name": "Viñales",
+      "countryIso2": "CU",
+      "stateId": "CU-pinar_del_rio_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-yaguajay",
+      "name": "Yaguajay",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    },
+    {
+      "id": "CU-granma_province-yara",
+      "name": "Yara",
+      "countryIso2": "CU",
+      "stateId": "CU-granma_province",
+      "iata": null
+    },
+    {
+      "id": "CU-sancti_spiritus_province-zaza_del_medio",
+      "name": "Zaza del Medio",
+      "countryIso2": "CU",
+      "stateId": "CU-sancti_spiritus_province",
+      "iata": null
+    }
+  ]
+}

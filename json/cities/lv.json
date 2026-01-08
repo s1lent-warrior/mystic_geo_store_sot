@@ -1,0 +1,882 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LV",
+  "cities": [
+    {
+      "id": "LV-aglona_municipality-aglona",
+      "name": "Aglona",
+      "countryIso2": "LV",
+      "stateId": "LV-aglona_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-salacgriva_municipality-ainazi",
+      "name": "Ainaži",
+      "countryIso2": "LV",
+      "stateId": "LV-salacgriva_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-aizkraukle_municipality-aizkraukle",
+      "name": "Aizkraukle",
+      "countryIso2": "LV",
+      "stateId": "LV-aizkraukle_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-aizpute_municipality-aizpute",
+      "name": "Aizpute",
+      "countryIso2": "LV",
+      "stateId": "LV-aizpute_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-akniste_municipality-akniste",
+      "name": "Aknīste",
+      "countryIso2": "LV",
+      "stateId": "LV-akniste_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-aloja_municipality-aloja",
+      "name": "Aloja",
+      "countryIso2": "LV",
+      "stateId": "LV-aloja_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-alsunga_municipality-alsunga",
+      "name": "Alsunga",
+      "countryIso2": "LV",
+      "stateId": "LV-alsunga_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-aluksne_municipality-aluksne",
+      "name": "Alūksne",
+      "countryIso2": "LV",
+      "stateId": "LV-aluksne_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ape_municipality-ape",
+      "name": "Ape",
+      "countryIso2": "LV",
+      "stateId": "LV-ape_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-auce_municipality-auce",
+      "name": "Auce",
+      "countryIso2": "LV",
+      "stateId": "LV-auce_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-baldone_municipality-baldone",
+      "name": "Baldone",
+      "countryIso2": "LV",
+      "stateId": "LV-baldone_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-kekava_municipality-balozi",
+      "name": "Baloži",
+      "countryIso2": "LV",
+      "stateId": "LV-kekava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-baltinava_municipality-baltinava",
+      "name": "Baltinava",
+      "countryIso2": "LV",
+      "stateId": "LV-baltinava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-balvi_municipality-balvi",
+      "name": "Balvi",
+      "countryIso2": "LV",
+      "stateId": "LV-balvi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-bauska_municipality-bauska",
+      "name": "Bauska",
+      "countryIso2": "LV",
+      "stateId": "LV-bauska_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-riga-bolderaja",
+      "name": "Bolderaja",
+      "countryIso2": "LV",
+      "stateId": "LV-riga",
+      "iata": null
+    },
+    {
+      "id": "LV-broceni_municipality-broceni",
+      "name": "Brocēni",
+      "countryIso2": "LV",
+      "stateId": "LV-broceni_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-carnikava_municipality-carnikava",
+      "name": "Carnikava",
+      "countryIso2": "LV",
+      "stateId": "LV-carnikava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-cesvaine_municipality-cesvaine",
+      "name": "Cesvaine",
+      "countryIso2": "LV",
+      "stateId": "LV-cesvaine_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-cibla_municipality-cibla",
+      "name": "Cibla",
+      "countryIso2": "LV",
+      "stateId": "LV-cibla_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-cesis_municipality-cesis",
+      "name": "Cēsis",
+      "countryIso2": "LV",
+      "stateId": "LV-cesis_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-dagda_municipality-dagda",
+      "name": "Dagda",
+      "countryIso2": "LV",
+      "stateId": "LV-dagda_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-riga-daugavgriva",
+      "name": "Daugavgrīva",
+      "countryIso2": "LV",
+      "stateId": "LV-riga",
+      "iata": null
+    },
+    {
+      "id": "LV-daugavpils_municipality-daugavpils",
+      "name": "Daugavpils",
+      "countryIso2": "LV",
+      "stateId": "LV-daugavpils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-dobele_municipality-dobele",
+      "name": "Dobele",
+      "countryIso2": "LV",
+      "stateId": "LV-dobele_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-dundaga_municipality-dundaga",
+      "name": "Dundaga",
+      "countryIso2": "LV",
+      "stateId": "LV-dundaga_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-seja_municipality-engure",
+      "name": "Engure",
+      "countryIso2": "LV",
+      "stateId": "LV-seja_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-garkalne_municipality-garkalne",
+      "name": "Garkalne",
+      "countryIso2": "LV",
+      "stateId": "LV-garkalne_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-grobina_municipality-grobina",
+      "name": "Grobiņa",
+      "countryIso2": "LV",
+      "stateId": "LV-grobina_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-gulbene_municipality-gulbene",
+      "name": "Gulbene",
+      "countryIso2": "LV",
+      "stateId": "LV-gulbene_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-iecava_municipality-iecava",
+      "name": "Iecava",
+      "countryIso2": "LV",
+      "stateId": "LV-iecava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ikskile_municipality-ikskile",
+      "name": "Ikšķile",
+      "countryIso2": "LV",
+      "stateId": "LV-ikskile_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ilukste_municipality-ilukste",
+      "name": "Ilūkste",
+      "countryIso2": "LV",
+      "stateId": "LV-ilukste_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-incukalns_municipality-incukalns",
+      "name": "Inčukalns",
+      "countryIso2": "LV",
+      "stateId": "LV-incukalns_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-preili_municipality-jaunaglona",
+      "name": "Jaunaglona",
+      "countryIso2": "LV",
+      "stateId": "LV-preili_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-riga-jaunciems",
+      "name": "Jaunciems",
+      "countryIso2": "LV",
+      "stateId": "LV-riga",
+      "iata": null
+    },
+    {
+      "id": "LV-jaunjelgava_municipality-jaunjelgava",
+      "name": "Jaunjelgava",
+      "countryIso2": "LV",
+      "stateId": "LV-jaunjelgava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-jaunpils_municipality-jaunpils",
+      "name": "Jaunpils",
+      "countryIso2": "LV",
+      "stateId": "LV-jaunpils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-jelgava-jelgava",
+      "name": "Jelgava",
+      "countryIso2": "LV",
+      "stateId": "LV-jelgava",
+      "iata": null
+    },
+    {
+      "id": "LV-ogre_municipality-jumprava",
+      "name": "Jumprava",
+      "countryIso2": "LV",
+      "stateId": "LV-ogre_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-jekabpils_municipality-jekabpils",
+      "name": "Jēkabpils",
+      "countryIso2": "LV",
+      "stateId": "LV-jekabpils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-jurmala-jurmala",
+      "name": "Jūrmala",
+      "countryIso2": "LV",
+      "stateId": "LV-jurmala",
+      "iata": null
+    },
+    {
+      "id": "LV-kandava_municipality-kandava",
+      "name": "Kandava",
+      "countryIso2": "LV",
+      "stateId": "LV-kandava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-liepaja-karosta",
+      "name": "Karosta",
+      "countryIso2": "LV",
+      "stateId": "LV-liepaja",
+      "iata": null
+    },
+    {
+      "id": "LV-koceni_municipality-koceni",
+      "name": "Kocēni",
+      "countryIso2": "LV",
+      "stateId": "LV-koceni_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-koknese_municipality-koknese",
+      "name": "Koknese",
+      "countryIso2": "LV",
+      "stateId": "LV-koknese_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-jekabpils_municipality-krustpils",
+      "name": "Krustpils",
+      "countryIso2": "LV",
+      "stateId": "LV-jekabpils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-kraslava_municipality-kraslava",
+      "name": "Krāslava",
+      "countryIso2": "LV",
+      "stateId": "LV-kraslava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-kuldiga_municipality-kuldiga",
+      "name": "Kuldīga",
+      "countryIso2": "LV",
+      "stateId": "LV-kuldiga_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-karsava_municipality-karsava",
+      "name": "Kārsava",
+      "countryIso2": "LV",
+      "stateId": "LV-karsava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-lielvarde_municipality-lielvarde",
+      "name": "Lielvārde",
+      "countryIso2": "LV",
+      "stateId": "LV-lielvarde_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-liepaja-liepaja",
+      "name": "Liepāja",
+      "countryIso2": "LV",
+      "stateId": "LV-liepaja",
+      "iata": null
+    },
+    {
+      "id": "LV-durbe_municipality-liegi",
+      "name": "Lieģi",
+      "countryIso2": "LV",
+      "stateId": "LV-durbe_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-limbazi_municipality-limbazi",
+      "name": "Limbaži",
+      "countryIso2": "LV",
+      "stateId": "LV-limbazi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-lubana_municipality-lubana",
+      "name": "Lubāna",
+      "countryIso2": "LV",
+      "stateId": "LV-lubana_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ludza_municipality-ludza",
+      "name": "Ludza",
+      "countryIso2": "LV",
+      "stateId": "LV-ludza_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ligatne_municipality-ligatne",
+      "name": "Līgatne",
+      "countryIso2": "LV",
+      "stateId": "LV-ligatne_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-livani_municipality-livani",
+      "name": "Līvāni",
+      "countryIso2": "LV",
+      "stateId": "LV-livani_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-madona_municipality-madona",
+      "name": "Madona",
+      "countryIso2": "LV",
+      "stateId": "LV-madona_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-mazsalaca_municipality-mazsalaca",
+      "name": "Mazsalaca",
+      "countryIso2": "LV",
+      "stateId": "LV-mazsalaca_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-riga-mezaparks",
+      "name": "Mežaparks",
+      "countryIso2": "LV",
+      "stateId": "LV-riga",
+      "iata": null
+    },
+    {
+      "id": "LV-malpils_municipality-malpils",
+      "name": "Mālpils",
+      "countryIso2": "LV",
+      "stateId": "LV-malpils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-marupe_municipality-marupe",
+      "name": "Mārupe",
+      "countryIso2": "LV",
+      "stateId": "LV-marupe_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-beverina_municipality-murmuiza",
+      "name": "Mūrmuiža",
+      "countryIso2": "LV",
+      "stateId": "LV-beverina_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-naukseni_municipality-naukseni",
+      "name": "Naukšēni",
+      "countryIso2": "LV",
+      "stateId": "LV-naukseni_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-nereta_municipality-nereta",
+      "name": "Nereta",
+      "countryIso2": "LV",
+      "stateId": "LV-nereta_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-nica_municipality-nica",
+      "name": "Nīca",
+      "countryIso2": "LV",
+      "stateId": "LV-nica_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ogre_municipality-ogre",
+      "name": "Ogre",
+      "countryIso2": "LV",
+      "stateId": "LV-ogre_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-olaine_municipality-olaine",
+      "name": "Olaine",
+      "countryIso2": "LV",
+      "stateId": "LV-olaine_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ozolnieki_municipality-ozolnieki",
+      "name": "Ozolnieki",
+      "countryIso2": "LV",
+      "stateId": "LV-ozolnieki_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-rundale_municipality-pilsrundale",
+      "name": "Pilsrundāle",
+      "countryIso2": "LV",
+      "stateId": "LV-rundale_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ventspils_municipality-piltene",
+      "name": "Piltene",
+      "countryIso2": "LV",
+      "stateId": "LV-ventspils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-babite_municipality-pinki",
+      "name": "Piņķi",
+      "countryIso2": "LV",
+      "stateId": "LV-babite_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-preili_municipality-preili",
+      "name": "Preiļi",
+      "countryIso2": "LV",
+      "stateId": "LV-preili_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-priekule_municipality-priekule",
+      "name": "Priekule",
+      "countryIso2": "LV",
+      "stateId": "LV-priekule_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-priekuli_municipality-priekuli",
+      "name": "Priekuļi",
+      "countryIso2": "LV",
+      "stateId": "LV-priekuli_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-pavilosta_municipality-pavilosta",
+      "name": "Pāvilosta",
+      "countryIso2": "LV",
+      "stateId": "LV-pavilosta_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-plavinas_municipality-plavinas",
+      "name": "Pļaviņas",
+      "countryIso2": "LV",
+      "stateId": "LV-plavinas_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-rauna_municipality-rauna",
+      "name": "Rauna",
+      "countryIso2": "LV",
+      "stateId": "LV-rauna_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-riebini_municipality-riebini",
+      "name": "Riebiņi",
+      "countryIso2": "LV",
+      "stateId": "LV-riebini_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-riga-riga",
+      "name": "Riga",
+      "countryIso2": "LV",
+      "stateId": "LV-riga",
+      "iata": null
+    },
+    {
+      "id": "LV-roja_municipality-roja",
+      "name": "Roja",
+      "countryIso2": "LV",
+      "stateId": "LV-roja_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ropazi_municipality-ropazi",
+      "name": "Ropaži",
+      "countryIso2": "LV",
+      "stateId": "LV-ropazi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-rucava_municipality-rucava",
+      "name": "Rucava",
+      "countryIso2": "LV",
+      "stateId": "LV-rucava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-rugaji_municipality-rugaji",
+      "name": "Rugāji",
+      "countryIso2": "LV",
+      "stateId": "LV-rugaji_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-rezekne-rezekne",
+      "name": "Rēzekne",
+      "countryIso2": "LV",
+      "stateId": "LV-rezekne",
+      "iata": null
+    },
+    {
+      "id": "LV-rujiena_municipality-rujiena",
+      "name": "Rūjiena",
+      "countryIso2": "LV",
+      "stateId": "LV-rujiena_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-talsi_municipality-sabile",
+      "name": "Sabile",
+      "countryIso2": "LV",
+      "stateId": "LV-talsi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-salacgriva_municipality-salacgriva",
+      "name": "Salacgrīva",
+      "countryIso2": "LV",
+      "stateId": "LV-salacgriva_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-salaspils_municipality-salaspils",
+      "name": "Salaspils",
+      "countryIso2": "LV",
+      "stateId": "LV-salaspils_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-saldus_municipality-saldus",
+      "name": "Saldus",
+      "countryIso2": "LV",
+      "stateId": "LV-saldus_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-saulkrasti_municipality-saulkrasti",
+      "name": "Saulkrasti",
+      "countryIso2": "LV",
+      "stateId": "LV-saulkrasti_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-strenci_municipality-seda",
+      "name": "Seda",
+      "countryIso2": "LV",
+      "stateId": "LV-strenci_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-sigulda_municipality-sigulda",
+      "name": "Sigulda",
+      "countryIso2": "LV",
+      "stateId": "LV-sigulda_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-skrunda_municipality-skrunda",
+      "name": "Skrunda",
+      "countryIso2": "LV",
+      "stateId": "LV-skrunda_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-skriveri_municipality-skriveri",
+      "name": "Skrīveri",
+      "countryIso2": "LV",
+      "stateId": "LV-skriveri_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-smiltene_municipality-smiltene",
+      "name": "Smiltene",
+      "countryIso2": "LV",
+      "stateId": "LV-smiltene_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-engure_municipality-smarde",
+      "name": "Smārde",
+      "countryIso2": "LV",
+      "stateId": "LV-engure_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-aloja_municipality-staicele",
+      "name": "Staicele",
+      "countryIso2": "LV",
+      "stateId": "LV-aloja_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-pargauja_municipality-stalbe",
+      "name": "Stalbe",
+      "countryIso2": "LV",
+      "stateId": "LV-pargauja_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-talsi_municipality-stende",
+      "name": "Stende",
+      "countryIso2": "LV",
+      "stateId": "LV-talsi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-strenci_municipality-strenci",
+      "name": "Strenči",
+      "countryIso2": "LV",
+      "stateId": "LV-strenci_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-talsi_municipality-talsi",
+      "name": "Talsi",
+      "countryIso2": "LV",
+      "stateId": "LV-talsi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-seja_municipality-tukums",
+      "name": "Tukums",
+      "countryIso2": "LV",
+      "stateId": "LV-seja_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-tervete_municipality-tervete",
+      "name": "Tērvete",
+      "countryIso2": "LV",
+      "stateId": "LV-tervete_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-jelgava_municipality-tireli",
+      "name": "Tīreļi",
+      "countryIso2": "LV",
+      "stateId": "LV-jelgava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-stopini_municipality-ulbroka",
+      "name": "Ulbroka",
+      "countryIso2": "LV",
+      "stateId": "LV-stopini_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-vainode_municipality-vainode",
+      "name": "Vaiņode",
+      "countryIso2": "LV",
+      "stateId": "LV-vainode_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-talsi_municipality-valdemarpils",
+      "name": "Valdemārpils",
+      "countryIso2": "LV",
+      "stateId": "LV-talsi_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-valka_municipality-valka",
+      "name": "Valka",
+      "countryIso2": "LV",
+      "stateId": "LV-valka_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-valmiera-valmiera",
+      "name": "Valmiera",
+      "countryIso2": "LV",
+      "stateId": "LV-valmiera",
+      "iata": null
+    },
+    {
+      "id": "LV-incukalns_municipality-vangazi",
+      "name": "Vangaži",
+      "countryIso2": "LV",
+      "stateId": "LV-incukalns_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-varaklani_municipality-varaklani",
+      "name": "Varakļāni",
+      "countryIso2": "LV",
+      "stateId": "LV-varaklani_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-vecpiebalga_municipality-vecpiebalga",
+      "name": "Vecpiebalga",
+      "countryIso2": "LV",
+      "stateId": "LV-vecpiebalga_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-vecumnieki_municipality-vecumnieki",
+      "name": "Vecumnieki",
+      "countryIso2": "LV",
+      "stateId": "LV-vecumnieki_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-varkava_municipality-vecvarkava",
+      "name": "Vecvārkava",
+      "countryIso2": "LV",
+      "stateId": "LV-varkava_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ventspils-ventspils",
+      "name": "Ventspils",
+      "countryIso2": "LV",
+      "stateId": "LV-ventspils",
+      "iata": null
+    },
+    {
+      "id": "LV-viesite_municipality-viesite",
+      "name": "Viesīte",
+      "countryIso2": "LV",
+      "stateId": "LV-viesite_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-vilaka_municipality-vilaka",
+      "name": "Viļaka",
+      "countryIso2": "LV",
+      "stateId": "LV-vilaka_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-vilani_municipality-vilani",
+      "name": "Viļāni",
+      "countryIso2": "LV",
+      "stateId": "LV-vilani_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-tervete_municipality-zelmeni",
+      "name": "Zelmeņi",
+      "countryIso2": "LV",
+      "stateId": "LV-tervete_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-zilupe_municipality-zilupe",
+      "name": "Zilupe",
+      "countryIso2": "LV",
+      "stateId": "LV-zilupe_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-ergli_municipality-ergli",
+      "name": "Ērgļi",
+      "countryIso2": "LV",
+      "stateId": "LV-ergli_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-kegums_municipality-kegums",
+      "name": "Ķegums",
+      "countryIso2": "LV",
+      "stateId": "LV-kegums_municipality",
+      "iata": null
+    },
+    {
+      "id": "LV-kekava_municipality-kekava",
+      "name": "Ķekava",
+      "countryIso2": "LV",
+      "stateId": "LV-kekava_municipality",
+      "iata": null
+    }
+  ]
+}

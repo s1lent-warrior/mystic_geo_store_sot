@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TL",
+  "cities": [
+    {
+      "id": "TL-aileu_municipality-aileu",
+      "name": "Aileu",
+      "countryIso2": "TL",
+      "stateId": "TL-aileu_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-ainaro_municipality-ainaro",
+      "name": "Ainaro",
+      "countryIso2": "TL",
+      "stateId": "TL-ainaro_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manufahi_municipality-alas",
+      "name": "Alas",
+      "countryIso2": "TL",
+      "stateId": "TL-manufahi_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-dili_municipality-atauro_island",
+      "name": "Atauro Island",
+      "countryIso2": "TL",
+      "stateId": "TL-dili_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-baguia",
+      "name": "Baguia",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manatuto_district-barique",
+      "name": "Barique",
+      "countryIso2": "TL",
+      "stateId": "TL-manatuto_district",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-baucau",
+      "name": "Baucau",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-baukau",
+      "name": "Baukau",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-liquica_municipality-bazartete",
+      "name": "Bazartete",
+      "countryIso2": "TL",
+      "stateId": "TL-liquica_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-dili_municipality-cristo_rei",
+      "name": "Cristo Rei",
+      "countryIso2": "TL",
+      "stateId": "TL-dili_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-dili_municipality-dili",
+      "name": "Dili",
+      "countryIso2": "TL",
+      "stateId": "TL-dili_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-ermera_district-ermera_villa",
+      "name": "Ermera Villa",
+      "countryIso2": "TL",
+      "stateId": "TL-ermera_district",
+      "iata": null
+    },
+    {
+      "id": "TL-manufahi_municipality-fatuberliu",
+      "name": "Fatuberliu",
+      "countryIso2": "TL",
+      "stateId": "TL-manufahi_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-cova_lima_municipality-fatumean",
+      "name": "Fatumean",
+      "countryIso2": "TL",
+      "stateId": "TL-cova_lima_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-cova_lima_municipality-fohorem",
+      "name": "Fohorem",
+      "countryIso2": "TL",
+      "stateId": "TL-cova_lima_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-ermera_district-gleno",
+      "name": "Gleno",
+      "countryIso2": "TL",
+      "stateId": "TL-ermera_district",
+      "iata": null
+    },
+    {
+      "id": "TL-ainaro_municipality-hato_udo",
+      "name": "Hato-Udo",
+      "countryIso2": "TL",
+      "stateId": "TL-ainaro_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-ermera_district-hatulia",
+      "name": "Hatulia",
+      "countryIso2": "TL",
+      "stateId": "TL-ermera_district",
+      "iata": null
+    },
+    {
+      "id": "TL-lautem_municipality-iliomar",
+      "name": "Iliomar",
+      "countryIso2": "TL",
+      "stateId": "TL-lautem_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manatuto_district-laclo",
+      "name": "Laclo",
+      "countryIso2": "TL",
+      "stateId": "TL-manatuto_district",
+      "iata": null
+    },
+    {
+      "id": "TL-manatuto_district-laclubar",
+      "name": "Laclubar",
+      "countryIso2": "TL",
+      "stateId": "TL-manatuto_district",
+      "iata": null
+    },
+    {
+      "id": "TL-viqueque_municipality-lacluta",
+      "name": "Lacluta",
+      "countryIso2": "TL",
+      "stateId": "TL-viqueque_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-laga",
+      "name": "Laga",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-lautem_municipality-lautem",
+      "name": "Lautem",
+      "countryIso2": "TL",
+      "stateId": "TL-lautem_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-aileu_municipality-lequidoe",
+      "name": "Lequidoe",
+      "countryIso2": "TL",
+      "stateId": "TL-aileu_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-ermera_district-letefoho",
+      "name": "Letefoho",
+      "countryIso2": "TL",
+      "stateId": "TL-ermera_district",
+      "iata": null
+    },
+    {
+      "id": "TL-liquica_municipality-likisa",
+      "name": "Likisá",
+      "countryIso2": "TL",
+      "stateId": "TL-liquica_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-lautem_municipality-lospalos",
+      "name": "Lospalos",
+      "countryIso2": "TL",
+      "stateId": "TL-lautem_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-lautem_municipality-luro",
+      "name": "Luro",
+      "countryIso2": "TL",
+      "stateId": "TL-lautem_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-bobonaro_municipality-maliana",
+      "name": "Maliana",
+      "countryIso2": "TL",
+      "stateId": "TL-bobonaro_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manatuto_district-manatuto",
+      "name": "Manatuto",
+      "countryIso2": "TL",
+      "stateId": "TL-manatuto_district",
+      "iata": null
+    },
+    {
+      "id": "TL-manatuto_district-manatutu",
+      "name": "Manatutu",
+      "countryIso2": "TL",
+      "stateId": "TL-manatuto_district",
+      "iata": null
+    },
+    {
+      "id": "TL-liquica_municipality-maubara",
+      "name": "Maubara",
+      "countryIso2": "TL",
+      "stateId": "TL-liquica_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-cova_lima_municipality-maucatar",
+      "name": "Maucatar",
+      "countryIso2": "TL",
+      "stateId": "TL-cova_lima_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-dili_municipality-metinaro",
+      "name": "Metinaro",
+      "countryIso2": "TL",
+      "stateId": "TL-dili_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-viqueque_municipality-ossu",
+      "name": "Ossu",
+      "countryIso2": "TL",
+      "stateId": "TL-viqueque_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-quelicai",
+      "name": "Quelicai",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-ermera_district-railaco",
+      "name": "Railaco",
+      "countryIso2": "TL",
+      "stateId": "TL-ermera_district",
+      "iata": null
+    },
+    {
+      "id": "TL-aileu_municipality-remexio",
+      "name": "Remexio",
+      "countryIso2": "TL",
+      "stateId": "TL-aileu_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manufahi_municipality-same",
+      "name": "Same",
+      "countryIso2": "TL",
+      "stateId": "TL-manufahi_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manatuto_district-soibada",
+      "name": "Soibada",
+      "countryIso2": "TL",
+      "stateId": "TL-manatuto_district",
+      "iata": null
+    },
+    {
+      "id": "TL-cova_lima_municipality-suai",
+      "name": "Suai",
+      "countryIso2": "TL",
+      "stateId": "TL-cova_lima_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-cova_lima_municipality-tilomar",
+      "name": "Tilomar",
+      "countryIso2": "TL",
+      "stateId": "TL-cova_lima_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-manufahi_municipality-turiscai",
+      "name": "Turiscai",
+      "countryIso2": "TL",
+      "stateId": "TL-manufahi_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-lautem_municipality-tutuala",
+      "name": "Tutuala",
+      "countryIso2": "TL",
+      "stateId": "TL-lautem_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-viqueque_municipality-uatocarabau",
+      "name": "Uatocarabau",
+      "countryIso2": "TL",
+      "stateId": "TL-viqueque_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-viqueque_municipality-uatolari",
+      "name": "Uatolari",
+      "countryIso2": "TL",
+      "stateId": "TL-viqueque_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-vemasse",
+      "name": "Vemasse",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-baucau_municipality-venilale",
+      "name": "Venilale",
+      "countryIso2": "TL",
+      "stateId": "TL-baucau_municipality",
+      "iata": null
+    },
+    {
+      "id": "TL-viqueque_municipality-viqueque",
+      "name": "Viqueque",
+      "countryIso2": "TL",
+      "stateId": "TL-viqueque_municipality",
+      "iata": null
+    }
+  ]
+}

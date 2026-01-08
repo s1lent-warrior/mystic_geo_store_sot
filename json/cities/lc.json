@@ -1,0 +1,3374 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LC",
+  "cities": [
+    {
+      "id": "LC-castries_quarter-active_hill",
+      "name": "Active Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-agard_lands_morne_dudon",
+      "name": "Agard Lands/Morne Dudon",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-almondale",
+      "name": "Almondale",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-annus",
+      "name": "Annus",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-anse_canot",
+      "name": "Anse Canot",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-anse_chastanet",
+      "name": "Anse Chastanet",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-anse_cochon",
+      "name": "Anse Cochon",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-anse_galet",
+      "name": "Anse Galet",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-anse_ger",
+      "name": "Anse Ger",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-anse_la_raye",
+      "name": "Anse La Raye",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-anse_la_verdue",
+      "name": "Anse La Verdue",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-athens",
+      "name": "Athens",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-au_leon",
+      "name": "Au Leon",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-au_tabor",
+      "name": "Au Tabor",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-au_tabor_hill",
+      "name": "Au Tabor Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-augier",
+      "name": "Augier",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-aurendel_hill",
+      "name": "Aurendel Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-babonneau_proper",
+      "name": "Babonneau Proper",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bagatelle",
+      "name": "Bagatelle",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-balata",
+      "name": "Balata",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-balca",
+      "name": "Balca",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-balca_en_leur_ba",
+      "name": "Balca/En Leur Ba",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-balembouche",
+      "name": "Balembouche",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-banannes_bay",
+      "name": "Banannes Bay",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-banse",
+      "name": "Banse",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-banse_la_grace",
+      "name": "Banse La Grace",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-bara_bara",
+      "name": "Bara Bara",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-barnard_hill",
+      "name": "Barnard Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-barons_drive_coin_de_l_anse",
+      "name": "Barons Drive/Coin De L'Anse",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-barre_denis",
+      "name": "Barre Denis",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-barre_duchaussee",
+      "name": "Barre Duchaussee",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-barre_st_joseph",
+      "name": "Barre St.Joseph",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-bazile",
+      "name": "Bazile",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-beane_field",
+      "name": "Beane Field",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-beasejour_myers_bridge",
+      "name": "Beasejour/Myers Bridge",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-beauchamp",
+      "name": "Beauchamp",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-beausejour",
+      "name": "Beausejour",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-beausejour",
+      "name": "Beausejour",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-beausejour_fostin_s_development",
+      "name": "Beausejour/Fostin'S Development",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-beausejour_ndc",
+      "name": "Beausejour/Ndc",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-belair",
+      "name": "Belair",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bella_rosa",
+      "name": "Bella Rosa",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-bella_rosa",
+      "name": "Bella Rosa",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-belle_plaine",
+      "name": "Belle Plaine",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-belle_vue",
+      "name": "Belle Vue",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-belle_vue",
+      "name": "Belle Vue",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-belle_vue",
+      "name": "Belle Vue",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-belle_vue_estate",
+      "name": "Belle Vue Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-bellefond",
+      "name": "Bellefond",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-belmont",
+      "name": "Belmont",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-belvedere",
+      "name": "Belvedere",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-belvedere",
+      "name": "Belvedere",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bexon",
+      "name": "Bexon",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bisee",
+      "name": "Bisee",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bishop_s_gap",
+      "name": "Bishop'S Gap",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bissee",
+      "name": "Bissee",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-black_bay",
+      "name": "Black Bay",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-black_mallet",
+      "name": "Black Mallet",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-blanchard",
+      "name": "Blanchard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bocage",
+      "name": "Bocage",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-boguis",
+      "name": "Boguis",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-boguis_desa_blond",
+      "name": "Boguis/Desa Blond",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bois_catchet",
+      "name": "Bois Catchet",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-bois_d_inde",
+      "name": "Bois D'Inde",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-bois_d_inde",
+      "name": "Bois D'Inde",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-bois_d_orange",
+      "name": "Bois D'Orange",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-bois_d_ornange_trouya",
+      "name": "Bois D'Ornange/Trouya",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-bois_dinde",
+      "name": "Bois Dinde",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-bois_joli",
+      "name": "Bois Joli",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-bois_patat",
+      "name": "Bois Patat",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-bongalo",
+      "name": "Bongalo",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-bonneterre",
+      "name": "Bonneterre",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-bonneterre_gardens",
+      "name": "Bonneterre Gardens",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-bordelais",
+      "name": "Bordelais",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-bosquet_d_or",
+      "name": "Bosquet D'Or",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-bouton",
+      "name": "Bouton",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-bruceville_shanty_town",
+      "name": "Bruceville/Shanty Town",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-cabiche_babonneau",
+      "name": "Cabiche/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-cacoa",
+      "name": "Cacoa",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-cacoa_babonneau",
+      "name": "Cacoa/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-caffiere",
+      "name": "Caffiere",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-caico_millet",
+      "name": "Caico/Millet",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-calvary",
+      "name": "Calvary",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-calvary_calvaire",
+      "name": "Calvary/Calvaire",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-canaries",
+      "name": "Canaries",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-canelles",
+      "name": "Canelles",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-cantonement",
+      "name": "Cantonement",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate",
+      "name": "Cap Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_becune_point",
+      "name": "Cap Estate/Becune Point",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_caribbean_park",
+      "name": "Cap Estate/Caribbean Park",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_golf_park",
+      "name": "Cap Estate/Golf Park",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_lower_saline_point",
+      "name": "Cap Estate/Lower Saline Point",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_mon_du_cap",
+      "name": "Cap Estate/Mon Du Cap",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_ranch_site",
+      "name": "Cap Estate/Ranch Site",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_saddlec_back",
+      "name": "Cap Estate/Saddlec Back",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cap_estate_upper_saline_point",
+      "name": "Cap Estate/Upper Saline Point",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-capital_hill",
+      "name": "Capital Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-carellie",
+      "name": "Carellie",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-carierre",
+      "name": "Carierre",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-cas_en_bas",
+      "name": "Cas En Bas",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-castries",
+      "name": "Castries",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-catin",
+      "name": "Catin",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-caye_manje",
+      "name": "Caye Manje'",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-cazuca",
+      "name": "Cazuca",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-cedars",
+      "name": "Cedars",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-cedars_chu_tigre",
+      "name": "Cedars/Chu Tigre",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-cenac",
+      "name": "Cenac",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-chalon",
+      "name": "Chalon",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-champen_estate",
+      "name": "Champen Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-chase_gardens",
+      "name": "Chase Gardens",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-chassin_babonneau",
+      "name": "Chassin/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-chateau_belair",
+      "name": "Chateau Belair",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-chique_blanchard",
+      "name": "Chique/Blanchard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-choiseul",
+      "name": "Choiseul",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-choppin_ridge_sarot",
+      "name": "Choppin Ridge/Sarot",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-christian_hill",
+      "name": "Christian Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ciceron",
+      "name": "Ciceron",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-city",
+      "name": "City",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-city_gate_la_clery",
+      "name": "City Gate/La Clery",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-cocoa_dan",
+      "name": "Cocoa Dan",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-colombette",
+      "name": "Colombette",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-compar",
+      "name": "Compar",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-conway_waterfront",
+      "name": "Conway/Waterfront",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-coolie_town",
+      "name": "Coolie Town",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-coolie_town",
+      "name": "Coolie Town",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-coolie_town",
+      "name": "Coolie Town",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-corinth",
+      "name": "Corinth",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-corinth_estate",
+      "name": "Corinth Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-corinth_la_bel_lair",
+      "name": "Corinth/La Bel Lair",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-coubaril",
+      "name": "Coubaril",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-cresslands",
+      "name": "Cresslands",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-crownlands_marc",
+      "name": "Crownlands/Marc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-cul_de_sac",
+      "name": "Cul De Sac",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-daban",
+      "name": "Daban",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-dacretin",
+      "name": "Dacretin",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-darling_road",
+      "name": "Darling Road",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-dauphin",
+      "name": "Dauphin",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-de_mailly",
+      "name": "De Mailly",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-debreuil",
+      "name": "Debreuil",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-deglos",
+      "name": "Deglos",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-delaide",
+      "name": "Delaide",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-delcer",
+      "name": "Delcer",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-delomel",
+      "name": "Delomel",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dennery",
+      "name": "Dennery",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dennery_by_pass",
+      "name": "Dennery By Pass",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dennery_by_pass_green_mountain",
+      "name": "Dennery By Pass/Green Mountain",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dennery_by_pass_rocky_lane",
+      "name": "Dennery By Pass/Rocky Lane",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dennery_by_pass_white_rock_gardens",
+      "name": "Dennery By Pass/White Rock Gardens",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dennery_village",
+      "name": "Dennery Village",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-derierre_bois",
+      "name": "Derierre Bois",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-derierre_fort_old_victoria_road",
+      "name": "Derierre Fort/Old Victoria Road",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-derierre_morne",
+      "name": "Derierre Morne",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-derniere_riviere",
+      "name": "Derniere Riviere",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-derniere_riviere_fond_maricient",
+      "name": "Derniere Riviere/Fond Maricient",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-derniere_riviere_mardi_gras_morne_caca_cochon",
+      "name": "Derniere Riviere/Mardi Gras/Morne Caca Cochon",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-derniere_riviere_morne_panache",
+      "name": "Derniere Riviere/Morne Panache",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-derriere_lagoon",
+      "name": "Derriere Lagoon",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-derriere_morne",
+      "name": "Derriere Morne",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-des_barras",
+      "name": "Des Barras",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-des_barras_cacolie",
+      "name": "Des Barras/Cacolie",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-des_blanchard",
+      "name": "Des Blanchard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-despinoze",
+      "name": "Despinoze",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-desrameaux",
+      "name": "Desrameaux",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-desruisseaux",
+      "name": "Desruisseaux",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-deville",
+      "name": "Deville",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-diamond_diamond_estate",
+      "name": "Diamond/Diamond Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-docamel_la_resource",
+      "name": "Docamel/La Resource",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-dubonnaire",
+      "name": "Dubonnaire",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-dubrassay",
+      "name": "Dubrassay",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-dugard",
+      "name": "Dugard",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-dugard",
+      "name": "Dugard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-dupre",
+      "name": "Dupre",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-durandeau",
+      "name": "Durandeau",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-eau_piquant_st_urbain",
+      "name": "Eau Piquant/St Urbain",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-en_bamboo",
+      "name": "En Bamboo",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-en_pois_doux_babonneau",
+      "name": "En Pois Doux/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-enbar_pwin",
+      "name": "Enbar Pwin",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-entrepot",
+      "name": "Entrepot",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-escap",
+      "name": "Escap",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-esperance",
+      "name": "Esperance",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-esperance",
+      "name": "Esperance",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-esperance",
+      "name": "Esperance",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-etangs",
+      "name": "Etangs",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-faux_a_chaud",
+      "name": "Faux A Chaud",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ferrand",
+      "name": "Ferrand",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-floissac_marc",
+      "name": "Floissac/Marc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-fond_assau_babonneau",
+      "name": "Fond Assau/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-fond_berange",
+      "name": "Fond Berange",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-fond_bernier",
+      "name": "Fond Bernier",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-fond_cacoa",
+      "name": "Fond Cacoa",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-fond_canie",
+      "name": "Fond Canie",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-fond_capeche",
+      "name": "Fond Capeche",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-fond_d_lor_dugard",
+      "name": "Fond D'Lor/Dugard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-fond_doux",
+      "name": "Fond Doux",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-fond_estate",
+      "name": "Fond Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-fond_gens_libre",
+      "name": "Fond Gens Libre",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-fond_sabot",
+      "name": "Fond Sabot",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-fond_desruisseaux",
+      "name": "Fond/Desruisseaux",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-forestiere",
+      "name": "Forestiere",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-franciou",
+      "name": "Franciou",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-gadette",
+      "name": "Gadette",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-garrand",
+      "name": "Garrand",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-gayabois",
+      "name": "Gayabois",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-gentil",
+      "name": "Gentil",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-george_charles_boulevard",
+      "name": "George Charles Boulevard",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-getrine",
+      "name": "Getrine",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-girard",
+      "name": "Girard",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-giraud",
+      "name": "Giraud",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-goergeville",
+      "name": "Goergeville",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-gomier",
+      "name": "Gomier",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-goodlands",
+      "name": "Goodlands",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-gouette",
+      "name": "Gouette",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-grace",
+      "name": "Grace",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grand_riviere",
+      "name": "Grand Riviere",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-grande_ravine",
+      "name": "Grande Ravine",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-grande_riviere",
+      "name": "Grande Riviere",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grande_riviere_assou_canal",
+      "name": "Grande Riviere/Assou Canal",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-grande_riviere_des_branch",
+      "name": "Grande Riviere/Des Branch",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-grande_riviere_en_leur_morne_discompere",
+      "name": "Grande Riviere/En Leur Morne/Discompere",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-grande_riviere_funier",
+      "name": "Grande Riviere/Funier",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grande_riviere_ingle_woods",
+      "name": "Grande Riviere/Ingle Woods",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-grande_riviere_morne_caca_cochon",
+      "name": "Grande Riviere/Morne Caca Cochon",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grande_riviere_morne_serpent",
+      "name": "Grande Riviere/Morne Serpent",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grande_riviere_norbert",
+      "name": "Grande Riviere/Norbert",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grande_riviere_piat",
+      "name": "Grande Riviere/Piat",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-grande_riviere_white_rock",
+      "name": "Grande Riviere/White Rock",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-grass_street",
+      "name": "Grass Street",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-green_gold",
+      "name": "Green Gold",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-gros_islet",
+      "name": "Gros Islet",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-gros_islet_town",
+      "name": "Gros Islet Town",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-gros_islet_edge_water",
+      "name": "Gros Islet/Edge Water",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-guesneau",
+      "name": "Guesneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-h_erelle",
+      "name": "H'Erelle",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-hewanorra_orchard",
+      "name": "Hewanorra Orchard",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-hill_20_babonneau",
+      "name": "Hill 20/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-hillcrest_gardens",
+      "name": "Hillcrest Gardens",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-honeymoon_beach",
+      "name": "Honeymoon Beach",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-hope_estate",
+      "name": "Hope Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-hospital_road",
+      "name": "Hospital Road",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-independence_city",
+      "name": "Independence City",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-industrial_estate",
+      "name": "Industrial Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-industry",
+      "name": "Industry",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-jacmel",
+      "name": "Jacmel",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-jalousie",
+      "name": "Jalousie",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-jean_baptiste",
+      "name": "Jean Baptiste",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-john_compton_highway",
+      "name": "John Compton Highway",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-joyeux",
+      "name": "Joyeux",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-kennedy_highway_laborie_bypass",
+      "name": "Kennedy Highway/Laborie Bypass",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-l_anse_road",
+      "name": "L'Anse Road",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-l_eau_mineau",
+      "name": "L'Eau Mineau",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-l_hermitage",
+      "name": "L'Hermitage",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-la_carierre",
+      "name": "La Carierre",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-la_caye",
+      "name": "La Caye",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-la_clery",
+      "name": "La Clery",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-la_courville",
+      "name": "La Courville",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-la_croix_chabourgh",
+      "name": "La Croix Chabourgh",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-la_croix_maingot",
+      "name": "La Croix Maingot",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-la_fargue",
+      "name": "La Fargue",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-la_guerre",
+      "name": "La Guerre",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-la_guerre_chicken_back_street",
+      "name": "La Guerre/Chicken Back Street",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-la_haut",
+      "name": "La Haut",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-la_haut",
+      "name": "La Haut",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-la_pansee",
+      "name": "La Pansee",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-la_pearle",
+      "name": "La Pearle",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-la_pelle",
+      "name": "La Pelle",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-la_perle",
+      "name": "La Perle",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-la_pointe",
+      "name": "La Pointe",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-la_pointe",
+      "name": "La Pointe",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-la_pointe",
+      "name": "La Pointe",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-la_resource",
+      "name": "La Resource",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-la_ressource",
+      "name": "La Ressource",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-la_retraite",
+      "name": "La Retraite",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-la_tille",
+      "name": "La Tille",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-la_toc",
+      "name": "La Toc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-la_tourney_cedar_heights",
+      "name": "La Tourney/Cedar Heights",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-la_trielle",
+      "name": "La Trielle",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-labayee",
+      "name": "Labayee",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-laborie",
+      "name": "Laborie",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-lamaze",
+      "name": "Lamaze",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-lastic_hill",
+      "name": "Lastic Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-le_riche",
+      "name": "Le Riche",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-lenny_hill",
+      "name": "Lenny Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-leslie_land",
+      "name": "Leslie Land",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-lezy",
+      "name": "Lezy",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-lombard",
+      "name": "Lombard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-londonderry",
+      "name": "Londonderry",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-lumiere",
+      "name": "Lumiere",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-macdomel",
+      "name": "Macdomel",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-maganier",
+      "name": "Maganier",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-mahaut",
+      "name": "Mahaut",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-mailly_motete",
+      "name": "Mailly Motete",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-malgretoute",
+      "name": "Malgretoute",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-malgretoute",
+      "name": "Malgretoute",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-mamiku",
+      "name": "Mamiku",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-marc",
+      "name": "Marc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-marchand",
+      "name": "Marchand",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-marigot",
+      "name": "Marigot",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-marisule",
+      "name": "Marisule",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-marisule_bon_air",
+      "name": "Marisule/Bon Air",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-marisule_east_winds",
+      "name": "Marisule/East Winds",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-marisule_la_brellotte",
+      "name": "Marisule/La Brellotte",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-marisule_top_of_the_world",
+      "name": "Marisule/Top Of The World",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-marquis_estate",
+      "name": "Marquis Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-martin",
+      "name": "Martin",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-massacre",
+      "name": "Massacre",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-massade",
+      "name": "Massade",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-maynard_hill",
+      "name": "Maynard Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-miami_bexon",
+      "name": "Miami/Bexon",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-micoud",
+      "name": "Micoud",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-migny",
+      "name": "Migny",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-millet",
+      "name": "Millet",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-mocha",
+      "name": "Mocha",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-mon_repos",
+      "name": "Mon Repos",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy",
+      "name": "Monchy",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_careffe",
+      "name": "Monchy/Careffe",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_cletus_village",
+      "name": "Monchy/Cletus Village",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_la_borne",
+      "name": "Monchy/La Borne",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_la_borne_sans_souci",
+      "name": "Monchy/La Borne/Sans Souci",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_la_retraite",
+      "name": "Monchy/La Retraite",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_lafeuillee",
+      "name": "Monchy/Lafeuillee",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_lawi_fwen",
+      "name": "Monchy/Lawi Fwen",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_malgretoute",
+      "name": "Monchy/Malgretoute",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_moulin_a_vent",
+      "name": "Monchy/Moulin A Vent",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_ravine_macock",
+      "name": "Monchy/Ravine Macock",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_riviere_mitan",
+      "name": "Monchy/Riviere Mitan",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_ti_dauphin",
+      "name": "Monchy/Ti Dauphin",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_vieux_sucreic",
+      "name": "Monchy/Vieux Sucreic",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_vieux_sucreic_bois_d_inde",
+      "name": "Monchy/Vieux Sucreic/Bois D'Inde",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monchy_vieux_sucreic_careffe",
+      "name": "Monchy/Vieux Sucreic/Careffe",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-mongiraud",
+      "name": "Mongiraud",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-mongouge",
+      "name": "Mongouge",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-monier",
+      "name": "Monier",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-monkey_town_ciceron",
+      "name": "Monkey Town Ciceron",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-monzie",
+      "name": "Monzie",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-moreau",
+      "name": "Moreau",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-morne_assau_babonneau",
+      "name": "Morne Assau/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-morne_bonin",
+      "name": "Morne Bonin",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-morne_cayenne",
+      "name": "Morne Cayenne",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-morne_ciseaux",
+      "name": "Morne Ciseaux",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-morne_citon",
+      "name": "Morne Citon",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-morne_d_or",
+      "name": "Morne D'Or",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-morne_dudon",
+      "name": "Morne Dudon",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-morne_gomier",
+      "name": "Morne Gomier",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-morne_jacques",
+      "name": "Morne Jacques",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-morne_la_croix",
+      "name": "Morne La Croix",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-morne_lastic_desruisseaux",
+      "name": "Morne Lastic/Desruisseaux",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-morne_le_blanc",
+      "name": "Morne Le Blanc",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-morne_panache",
+      "name": "Morne Panache",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-morne_road",
+      "name": "Morne Road",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-morne_rouge_marc",
+      "name": "Morne Rouge/Marc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-morne_sion",
+      "name": "Morne Sion",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-morne_vert",
+      "name": "Morne Vert",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-morne_vient",
+      "name": "Morne Vient",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-motete",
+      "name": "Motete",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-moule_a_chique",
+      "name": "Moule A Chique",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-mount_pleasant",
+      "name": "Mount Pleasant",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-myette_gardens",
+      "name": "Myette Gardens",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-new_development",
+      "name": "New Development",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-new_field_fiette",
+      "name": "New Field/Fiette",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-new_village",
+      "name": "New Village",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-new_village",
+      "name": "New Village",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-obrier",
+      "name": "Obrier",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-odsan",
+      "name": "Odsan",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-olibo",
+      "name": "Olibo",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-paix_bouche",
+      "name": "Paix Bouche",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-paix_bouche",
+      "name": "Paix Bouche",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-palmiste",
+      "name": "Palmiste",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-palmiste_estate",
+      "name": "Palmiste Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-parc_estate",
+      "name": "Parc Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-parker_s_hill",
+      "name": "Parker'S Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-patience",
+      "name": "Patience",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-patterson_s_gap",
+      "name": "Patterson'S Gap",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-pavee",
+      "name": "Pavee",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-peart_s_gap",
+      "name": "Peart'S Gap",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-perou",
+      "name": "Perou",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-piaye",
+      "name": "Piaye",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-pierrot",
+      "name": "Pierrot",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-pigeon_island",
+      "name": "Pigeon Island",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-planard",
+      "name": "Planard",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-plat_pays",
+      "name": "Plat Pays",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-plateau",
+      "name": "Plateau",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-plut",
+      "name": "Plut",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-pointe_seraphine",
+      "name": "Pointe Seraphine",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-pomme",
+      "name": "Pomme",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-ponyon",
+      "name": "Ponyon",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-praslin",
+      "name": "Praslin",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-quarte_chemins",
+      "name": "Quarte Chemins",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-rabot",
+      "name": "Rabot",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-rameau",
+      "name": "Rameau",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-raveneau",
+      "name": "Raveneau",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ravine_chabot",
+      "name": "Ravine Chabot",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-ravine_claire",
+      "name": "Ravine Claire",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ravine_poisson",
+      "name": "Ravine Poisson",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ravine_touterelle",
+      "name": "Ravine Touterelle",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-reduit",
+      "name": "Reduit",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-reduit_orchard",
+      "name": "Reduit Orchard",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-reduit_park",
+      "name": "Reduit Park",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-resinard_babonneau",
+      "name": "Resinard/Babonneau",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-reunion",
+      "name": "Reunion",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-riche_fond",
+      "name": "Riche Fond",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-riche_fond_la_belle_vie",
+      "name": "Riche Fond/La Belle Vie",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-riche_fond_new_village",
+      "name": "Riche Fond/New Village",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-river_doree",
+      "name": "River Doree",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-riverside_road",
+      "name": "Riverside Road",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-roblot",
+      "name": "Roblot",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-rock_hall",
+      "name": "Rock Hall",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-rodney_bay",
+      "name": "Rodney Bay",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-rodney_heights",
+      "name": "Rodney Heights",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-rose_hill",
+      "name": "Rose Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-roseau_valley",
+      "name": "Roseau Valley",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-ruby_estate",
+      "name": "Ruby Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-saint_marie_road",
+      "name": "Saint Marie Road",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-saltibus",
+      "name": "Saltibus",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-san_soucis",
+      "name": "San Soucis",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-sand_de_feu",
+      "name": "Sand De Feu",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-saphire",
+      "name": "Saphire",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-sarot",
+      "name": "Sarot",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-saut",
+      "name": "Saut",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-sauzay",
+      "name": "Sauzay",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-savannes",
+      "name": "Savannes",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-savannesgeorge_constitution",
+      "name": "Savannesgeorge/Constitution",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-soufriere_estate",
+      "name": "Soufriere Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-soufriere",
+      "name": "Soufrière",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-st_helen_estate",
+      "name": "St Helen Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-st_jude_s_highway",
+      "name": "St Jude'S Highway",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-st_lawrence",
+      "name": "St Lawrence",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-st_lawrence_estate",
+      "name": "St Lawrence Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-st_phillip",
+      "name": "St Phillip",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-st_joseph_estate",
+      "name": "St. Joseph Estate",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-stonefield",
+      "name": "Stonefield",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-sulphur_springs",
+      "name": "Sulphur Springs",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-summersdale",
+      "name": "Summersdale",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-sunbilt",
+      "name": "Sunbilt",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-sunny_acres",
+      "name": "Sunny Acres",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-talvern",
+      "name": "Talvern",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-tapion",
+      "name": "Tapion",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-tete_chemin",
+      "name": "Tete Chemin",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-tete_morne",
+      "name": "Tete Morne",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-tete_morne_morne_andrew",
+      "name": "Tete Morne/Morne Andrew",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-dennery_quarter-thamazo",
+      "name": "Thamazo",
+      "countryIso2": "LC",
+      "stateId": "LC-dennery_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-the_morne",
+      "name": "The Morne",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-theodrine",
+      "name": "Theodrine",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-ti_boug",
+      "name": "Ti Boug",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ti_colon",
+      "name": "Ti Colon",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-ti_delcer",
+      "name": "Ti Delcer",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-ti_riviere",
+      "name": "Ti Riviere",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-ti_rocher",
+      "name": "Ti Rocher",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-ti_rocher",
+      "name": "Ti Rocher",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-toraille",
+      "name": "Toraille",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-town",
+      "name": "Town",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-town",
+      "name": "Town",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-trois_piton",
+      "name": "Trois Piton",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-trou_cochan_marc",
+      "name": "Trou Cochan/Marc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-trou_florent_marc",
+      "name": "Trou Florent/Marc",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-trou_rouge",
+      "name": "Trou Rouge",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-troumassee",
+      "name": "Troumassee",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-union",
+      "name": "Union",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-union_terrace",
+      "name": "Union Terrace",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-union_vale",
+      "name": "Union Vale",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-gros_islet_quarter-union_ti_morne",
+      "name": "Union/Ti Morne",
+      "countryIso2": "LC",
+      "stateId": "LC-gros_islet_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-vanard",
+      "name": "Vanard",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-venus",
+      "name": "Venus",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-victoria",
+      "name": "Victoria",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-vide_bouteille",
+      "name": "Vide Bouteille",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-vieux_fort",
+      "name": "Vieux Fort",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-vieux_fort_laborie_highway",
+      "name": "Vieux Fort/Laborie Highway",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-vige",
+      "name": "Vige'",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-vigie",
+      "name": "Vigie",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-village",
+      "name": "Village",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-canaries-village",
+      "name": "Village",
+      "countryIso2": "LC",
+      "stateId": "LC-canaries",
+      "iata": null
+    },
+    {
+      "id": "LC-choiseul_quarter-village",
+      "name": "Village",
+      "countryIso2": "LC",
+      "stateId": "LC-choiseul_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-village",
+      "name": "Village",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-village",
+      "name": "Village",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-anse_la_raye_quarter-village_petite_bourgh",
+      "name": "Village/Petite Bourgh",
+      "countryIso2": "LC",
+      "stateId": "LC-anse_la_raye_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-micoud_quarter-volet",
+      "name": "Volet",
+      "countryIso2": "LC",
+      "stateId": "LC-micoud_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-laborie_quarter-warwick_daban",
+      "name": "Warwick/Daban",
+      "countryIso2": "LC",
+      "stateId": "LC-laborie_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-waterworks",
+      "name": "Waterworks",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-vieux_fort_quarter-westall_group_the_mangue",
+      "name": "Westall Group/The Mangue",
+      "countryIso2": "LC",
+      "stateId": "LC-vieux_fort_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-wilton_s_yard_grave_yard",
+      "name": "Wilton'S Yard/Grave Yard",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-castries_quarter-yorke_hill",
+      "name": "Yorke Hill",
+      "countryIso2": "LC",
+      "stateId": "LC-castries_quarter",
+      "iata": null
+    },
+    {
+      "id": "LC-soufriere_quarter-zenon",
+      "name": "Zenon",
+      "countryIso2": "LC",
+      "stateId": "LC-soufriere_quarter",
+      "iata": null
+    }
+  ]
+}

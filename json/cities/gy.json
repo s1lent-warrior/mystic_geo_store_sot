@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GY",
+  "cities": [
+    {
+      "id": "GY-pomeroon_supenaam-anna_regina",
+      "name": "Anna Regina",
+      "countryIso2": "GY",
+      "stateId": "GY-pomeroon_supenaam",
+      "iata": null
+    },
+    {
+      "id": "GY-cuyuni_mazaruni-bartica",
+      "name": "Bartica",
+      "countryIso2": "GY",
+      "stateId": "GY-cuyuni_mazaruni",
+      "iata": null
+    },
+    {
+      "id": "GY-demerara_mahaica-georgetown",
+      "name": "Georgetown",
+      "countryIso2": "GY",
+      "stateId": "GY-demerara_mahaica",
+      "iata": null
+    },
+    {
+      "id": "GY-upper_takutu_upper_essequibo-lethem",
+      "name": "Lethem",
+      "countryIso2": "GY",
+      "stateId": "GY-upper_takutu_upper_essequibo",
+      "iata": null
+    },
+    {
+      "id": "GY-upper_demerara_berbice-linden",
+      "name": "Linden",
+      "countryIso2": "GY",
+      "stateId": "GY-upper_demerara_berbice",
+      "iata": null
+    },
+    {
+      "id": "GY-barima_waini-mabaruma",
+      "name": "Mabaruma",
+      "countryIso2": "GY",
+      "stateId": "GY-barima_waini",
+      "iata": null
+    },
+    {
+      "id": "GY-demerara_mahaica-mahaica_village",
+      "name": "Mahaica Village",
+      "countryIso2": "GY",
+      "stateId": "GY-demerara_mahaica",
+      "iata": null
+    },
+    {
+      "id": "GY-mahaica_berbice-mahaicony_village",
+      "name": "Mahaicony Village",
+      "countryIso2": "GY",
+      "stateId": "GY-mahaica_berbice",
+      "iata": null
+    },
+    {
+      "id": "GY-potaro_siparuni-mahdia",
+      "name": "Mahdia",
+      "countryIso2": "GY",
+      "stateId": "GY-potaro_siparuni",
+      "iata": null
+    },
+    {
+      "id": "GY-east_berbice_corentyne-new_amsterdam",
+      "name": "New Amsterdam",
+      "countryIso2": "GY",
+      "stateId": "GY-east_berbice_corentyne",
+      "iata": null
+    },
+    {
+      "id": "GY-essequibo_islands_west_demerara-parika",
+      "name": "Parika",
+      "countryIso2": "GY",
+      "stateId": "GY-essequibo_islands_west_demerara",
+      "iata": null
+    },
+    {
+      "id": "GY-mahaica_berbice-rosignol",
+      "name": "Rosignol",
+      "countryIso2": "GY",
+      "stateId": "GY-mahaica_berbice",
+      "iata": null
+    },
+    {
+      "id": "GY-east_berbice_corentyne-skeldon",
+      "name": "Skeldon",
+      "countryIso2": "GY",
+      "stateId": "GY-east_berbice_corentyne",
+      "iata": null
+    },
+    {
+      "id": "GY-essequibo_islands_west_demerara-vreed_en_hoop",
+      "name": "Vreed-en-Hoop",
+      "countryIso2": "GY",
+      "stateId": "GY-essequibo_islands_west_demerara",
+      "iata": null
+    }
+  ]
+}

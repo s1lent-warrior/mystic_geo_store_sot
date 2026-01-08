@@ -1,0 +1,1036 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LK",
+  "cities": [
+    {
+      "id": "LK-kandy_district-akurana",
+      "name": "Akurana",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-alawatugoda",
+      "name": "Alawatugoda",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-ambalangoda",
+      "name": "Ambalangoda",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-ambatenna",
+      "name": "Ambatenna",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-ampara",
+      "name": "Ampara",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-ampara_district",
+      "name": "Ampara District",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_central_province-anuradhapura",
+      "name": "Anuradhapura",
+      "countryIso2": "LK",
+      "stateId": "LK-north_central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_central_province-anuradhapura_district",
+      "name": "Anuradhapura District",
+      "countryIso2": "LK",
+      "stateId": "LK-north_central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-badulla",
+      "name": "Badulla",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-badulla_district",
+      "name": "Badulla District",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-battaramulla_south",
+      "name": "Battaramulla South",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-batticaloa",
+      "name": "Batticaloa",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-batticaloa_district",
+      "name": "Batticaloa District",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-bentota",
+      "name": "Bentota",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-beruwala",
+      "name": "Beruwala",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_western_province-chilaw",
+      "name": "Chilaw",
+      "countryIso2": "LK",
+      "stateId": "LK-north_western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-colombo",
+      "name": "Colombo",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-colombo_district",
+      "name": "Colombo District",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-dambulla",
+      "name": "Dambulla",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-daskara",
+      "name": "Daskara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-daulagala",
+      "name": "Daulagala",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-dehiwala_mount_lavinia",
+      "name": "Dehiwala-Mount Lavinia",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-delthota",
+      "name": "Delthota",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-devinuwara",
+      "name": "Devinuwara",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-doluwa",
+      "name": "Doluwa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-ella_town",
+      "name": "Ella Town",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-eravur_town",
+      "name": "Eravur Town",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-galagedara",
+      "name": "Galagedara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-galhinna",
+      "name": "Galhinna",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-galle",
+      "name": "Galle",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-galle_district",
+      "name": "Galle District",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-gampaha",
+      "name": "Gampaha",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-gampaha_district",
+      "name": "Gampaha District",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-gampola",
+      "name": "Gampola",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-ganga_ihala_korale",
+      "name": "Ganga Ihala Korale",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-hambantota_district",
+      "name": "Hambantota District",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-hanguranketa",
+      "name": "Hanguranketa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-hanwella_ihala",
+      "name": "Hanwella Ihala",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-hapugastalawa",
+      "name": "Hapugastalawa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-haputale",
+      "name": "Haputale",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-harispattuwa",
+      "name": "Harispattuwa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-hatharaliyadda",
+      "name": "Hatharaliyadda",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-hatton",
+      "name": "Hatton",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-hendala",
+      "name": "Hendala",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-hikkaduwa",
+      "name": "Hikkaduwa",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-homagama",
+      "name": "Homagama",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-horana_south",
+      "name": "Horana South",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-horawala_junction",
+      "name": "Horawala Junction",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-ja_ela",
+      "name": "Ja Ela",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-jaffna",
+      "name": "Jaffna",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-jaffna_district",
+      "name": "Jaffna District",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-kadugannawa",
+      "name": "Kadugannawa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-kaduwela",
+      "name": "Kaduwela",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-kalmunai",
+      "name": "Kalmunai",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-kalutara",
+      "name": "Kalutara",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-kandana",
+      "name": "Kandana",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-kandy",
+      "name": "Kandy",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-kandy_district",
+      "name": "Kandy District",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-kandy_four_gravets",
+      "name": "Kandy Four Gravets",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-kataragama",
+      "name": "Kataragama",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-katugastota",
+      "name": "Katugastota",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-katunayaka",
+      "name": "Katunayaka",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-sabaragamuwa_province-kegalle",
+      "name": "Kegalle",
+      "countryIso2": "LK",
+      "stateId": "LK-sabaragamuwa_province",
+      "iata": null
+    },
+    {
+      "id": "LK-sabaragamuwa_province-kegalle_district",
+      "name": "Kegalle District",
+      "countryIso2": "LK",
+      "stateId": "LK-sabaragamuwa_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-kelaniya",
+      "name": "Kelaniya",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-kesbewa",
+      "name": "Kesbewa",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-kilinochchi",
+      "name": "Kilinochchi",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-kilinochchi_district",
+      "name": "Kilinochchi District",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-koggala",
+      "name": "Koggala",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-kolonnawa",
+      "name": "Kolonnawa",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-kotikawatta",
+      "name": "Kotikawatta",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-kotte",
+      "name": "Kotte",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-north_western_province-kuliyapitiya",
+      "name": "Kuliyapitiya",
+      "countryIso2": "LK",
+      "stateId": "LK-north_western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-kundasale",
+      "name": "Kundasale",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-north_western_province-kurunegala",
+      "name": "Kurunegala",
+      "countryIso2": "LK",
+      "stateId": "LK-north_western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_western_province-kurunegala_district",
+      "name": "Kurunegala District",
+      "countryIso2": "LK",
+      "stateId": "LK-north_western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-madawala",
+      "name": "Madawala",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-maharagama",
+      "name": "Maharagama",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-matale",
+      "name": "Matale",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-matale_district",
+      "name": "Matale District",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-matara",
+      "name": "Matara",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-matara_district",
+      "name": "Matara District",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-medadumbara",
+      "name": "Medadumbara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-menikdiwela",
+      "name": "Menikdiwela",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-north_central_province-mihintale",
+      "name": "Mihintale",
+      "countryIso2": "LK",
+      "stateId": "LK-north_central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-minipe",
+      "name": "Minipe",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-minuwangoda",
+      "name": "Minuwangoda",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-mirissa_city",
+      "name": "Mirissa city",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-monaragala",
+      "name": "Monaragala",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-moneragala_district",
+      "name": "Moneragala District",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-moratuwa",
+      "name": "Moratuwa",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-mulleriyawa",
+      "name": "Mulleriyawa",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-nawalapitiya",
+      "name": "Nawalapitiya",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-negombo",
+      "name": "Negombo",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-nuwara_eliya",
+      "name": "Nuwara Eliya",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-nuwara_eliya_district",
+      "name": "Nuwara Eliya District",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-padukka",
+      "name": "Padukka",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-pallekele",
+      "name": "Pallekele",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-panadura",
+      "name": "Panadura",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-panvila",
+      "name": "Panvila",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-pasbage_korale",
+      "name": "Pasbage Korale",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-pathadumbara",
+      "name": "Pathadumbara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-pathahewaheta",
+      "name": "Pathahewaheta",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-peliyagoda",
+      "name": "Peliyagoda",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-peradeniya",
+      "name": "Peradeniya",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-pilimathalawa",
+      "name": "Pilimathalawa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-pita_kotte",
+      "name": "Pita Kotte",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-point_pedro",
+      "name": "Point Pedro",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_central_province-polonnaruwa",
+      "name": "Polonnaruwa",
+      "countryIso2": "LK",
+      "stateId": "LK-north_central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_central_province-polonnaruwa_district",
+      "name": "Polonnaruwa District",
+      "countryIso2": "LK",
+      "stateId": "LK-north_central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-poojapitiya",
+      "name": "Poojapitiya",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-pussellawa",
+      "name": "Pussellawa",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-north_western_province-puttalam",
+      "name": "Puttalam",
+      "countryIso2": "LK",
+      "stateId": "LK-north_western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-north_western_province-puttalam_district",
+      "name": "Puttalam District",
+      "countryIso2": "LK",
+      "stateId": "LK-north_western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-ratmalana",
+      "name": "Ratmalana",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-sabaragamuwa_province-ratnapura",
+      "name": "Ratnapura",
+      "countryIso2": "LK",
+      "stateId": "LK-sabaragamuwa_province",
+      "iata": null
+    },
+    {
+      "id": "LK-sabaragamuwa_province-ratnapura_district",
+      "name": "Ratnapura District",
+      "countryIso2": "LK",
+      "stateId": "LK-sabaragamuwa_province",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-seethawaka",
+      "name": "Seethawaka",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-sigiriya",
+      "name": "Sigiriya",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-sri_jayewardenepura_kotte",
+      "name": "Sri Jayewardenepura Kotte",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-talatuoya",
+      "name": "Talatuoya",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-central_province-talawakele",
+      "name": "Talawakele",
+      "countryIso2": "LK",
+      "stateId": "LK-central_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-talpe",
+      "name": "Talpe",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-tangalle",
+      "name": "Tangalle",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-teldeniya",
+      "name": "Teldeniya",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-colombo_district-thimbirigasyaya",
+      "name": "Thimbirigasyaya",
+      "countryIso2": "LK",
+      "stateId": "LK-colombo_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-thumpane",
+      "name": "Thumpane",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-trincomalee",
+      "name": "Trincomalee",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-trincomalee_district",
+      "name": "Trincomalee District",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-udadumbara",
+      "name": "Udadumbara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-udapalatha",
+      "name": "Udapalatha",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-ududumbara",
+      "name": "Ududumbara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-udunuwara",
+      "name": "Udunuwara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-ulapane",
+      "name": "Ulapane",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-unawatuna",
+      "name": "Unawatuna",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-eastern_province-vakarai",
+      "name": "Vakarai",
+      "countryIso2": "LK",
+      "stateId": "LK-eastern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-valvedditturai",
+      "name": "Valvedditturai",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-vavuniya",
+      "name": "Vavuniya",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-northern_province-vavuniya_district",
+      "name": "Vavuniya District",
+      "countryIso2": "LK",
+      "stateId": "LK-northern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-watadeniya",
+      "name": "Watadeniya",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-wattala",
+      "name": "Wattala",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-wattegama",
+      "name": "Wattegama",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-welamboda",
+      "name": "Welamboda",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    },
+    {
+      "id": "LK-southern_province-weligama",
+      "name": "Weligama",
+      "countryIso2": "LK",
+      "stateId": "LK-southern_province",
+      "iata": null
+    },
+    {
+      "id": "LK-western_province-welisara",
+      "name": "Welisara",
+      "countryIso2": "LK",
+      "stateId": "LK-western_province",
+      "iata": null
+    },
+    {
+      "id": "LK-uva_province-wellawaya",
+      "name": "Wellawaya",
+      "countryIso2": "LK",
+      "stateId": "LK-uva_province",
+      "iata": null
+    },
+    {
+      "id": "LK-kandy_district-yatinuwara",
+      "name": "Yatinuwara",
+      "countryIso2": "LK",
+      "stateId": "LK-kandy_district",
+      "iata": null
+    }
+  ]
+}

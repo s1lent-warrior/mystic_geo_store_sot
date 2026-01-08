@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GH",
+  "cities": [
+    {
+      "id": "GH-western_region-aboso",
+      "name": "Aboso",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-aburi",
+      "name": "Aburi",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-accra",
+      "name": "Accra",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-aflao",
+      "name": "Aflao",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-agogo",
+      "name": "Agogo",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-akim_oda",
+      "name": "Akim Oda",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-akim_swedru",
+      "name": "Akim Swedru",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-akropong",
+      "name": "Akropong",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-akwatia",
+      "name": "Akwatia",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-anloga",
+      "name": "Anloga",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-apam",
+      "name": "Apam",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-asamankese",
+      "name": "Asamankese",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-atsiaman",
+      "name": "Atsiaman",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-axim",
+      "name": "Axim",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-upper_east_region-bawku",
+      "name": "Bawku",
+      "countryIso2": "GH",
+      "stateId": "GH-upper_east_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-bechem",
+      "name": "Bechem",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-begoro",
+      "name": "Begoro",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-bekwai",
+      "name": "Bekwai",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-berekum",
+      "name": "Berekum",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-bibiani",
+      "name": "Bibiani",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-upper_east_region-bolgatanga",
+      "name": "Bolgatanga",
+      "countryIso2": "GH",
+      "stateId": "GH-upper_east_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-cape_coast",
+      "name": "Cape Coast",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-dome",
+      "name": "Dome",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-duayaw_nkwanta",
+      "name": "Duayaw-Nkwanta",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-dunkwa",
+      "name": "Dunkwa",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-ejura",
+      "name": "Ejura",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-elmina",
+      "name": "Elmina",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-foso",
+      "name": "Foso",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-gbawe",
+      "name": "Gbawe",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-ho",
+      "name": "Ho",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-hohoe",
+      "name": "Hohoe",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-japekrom",
+      "name": "Japekrom",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-kasoa",
+      "name": "Kasoa",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-keta",
+      "name": "Keta",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-kete_krachi",
+      "name": "Kete Krachi",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-kibi",
+      "name": "Kibi",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-kintampo",
+      "name": "Kintampo",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-koforidua",
+      "name": "Koforidua",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-konongo",
+      "name": "Konongo",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-northern_region-kpandae",
+      "name": "Kpandae",
+      "countryIso2": "GH",
+      "stateId": "GH-northern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-volta_region-kpandu",
+      "name": "Kpandu",
+      "countryIso2": "GH",
+      "stateId": "GH-volta_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-kumasi",
+      "name": "Kumasi",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-mampong",
+      "name": "Mampong",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-medina_estates",
+      "name": "Medina Estates",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-mpraeso",
+      "name": "Mpraeso",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-mumford",
+      "name": "Mumford",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-upper_east_region-navrongo",
+      "name": "Navrongo",
+      "countryIso2": "GH",
+      "stateId": "GH-upper_east_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-nsawam",
+      "name": "Nsawam",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-nungua",
+      "name": "Nungua",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-obuase",
+      "name": "Obuase",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-prestea",
+      "name": "Prestea",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-northern_region-salaga",
+      "name": "Salaga",
+      "countryIso2": "GH",
+      "stateId": "GH-northern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-saltpond",
+      "name": "Saltpond",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-northern_region-savelugu",
+      "name": "Savelugu",
+      "countryIso2": "GH",
+      "stateId": "GH-northern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-sekondi_takoradi",
+      "name": "Sekondi-Takoradi",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-shama_junction",
+      "name": "Shama Junction",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-eastern_region-suhum",
+      "name": "Suhum",
+      "countryIso2": "GH",
+      "stateId": "GH-eastern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-sunyani",
+      "name": "Sunyani",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-swedru",
+      "name": "Swedru",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-ashanti_region-tafo",
+      "name": "Tafo",
+      "countryIso2": "GH",
+      "stateId": "GH-ashanti_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-takoradi",
+      "name": "Takoradi",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-northern_region-tamale",
+      "name": "Tamale",
+      "countryIso2": "GH",
+      "stateId": "GH-northern_region",
+      "iata": null
+    },
+    {
+      "id": "GH-western_region-tarkwa",
+      "name": "Tarkwa",
+      "countryIso2": "GH",
+      "stateId": "GH-western_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-techiman",
+      "name": "Techiman",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-tema",
+      "name": "Tema",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-greater_accra_region-teshi_old_town",
+      "name": "Teshi Old Town",
+      "countryIso2": "GH",
+      "stateId": "GH-greater_accra_region",
+      "iata": null
+    },
+    {
+      "id": "GH-upper_west_region-wa",
+      "name": "Wa",
+      "countryIso2": "GH",
+      "stateId": "GH-upper_west_region",
+      "iata": null
+    },
+    {
+      "id": "GH-brong_ahafo_region-wenchi",
+      "name": "Wenchi",
+      "countryIso2": "GH",
+      "stateId": "GH-brong_ahafo_region",
+      "iata": null
+    },
+    {
+      "id": "GH-central_region-winneba",
+      "name": "Winneba",
+      "countryIso2": "GH",
+      "stateId": "GH-central_region",
+      "iata": null
+    },
+    {
+      "id": "GH-northern_region-yendi",
+      "name": "Yendi",
+      "countryIso2": "GH",
+      "stateId": "GH-northern_region",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LI",
+  "cities": [
+    {
+      "id": "LI-balzers-balzers",
+      "name": "Balzers",
+      "countryIso2": "LI",
+      "stateId": "LI-balzers",
+      "iata": null
+    },
+    {
+      "id": "LI-eschen-eschen",
+      "name": "Eschen",
+      "countryIso2": "LI",
+      "stateId": "LI-eschen",
+      "iata": null
+    },
+    {
+      "id": "LI-gamprin-gamprin",
+      "name": "Gamprin",
+      "countryIso2": "LI",
+      "stateId": "LI-gamprin",
+      "iata": null
+    },
+    {
+      "id": "LI-mauren-mauren",
+      "name": "Mauren",
+      "countryIso2": "LI",
+      "stateId": "LI-mauren",
+      "iata": null
+    },
+    {
+      "id": "LI-planken-planken",
+      "name": "Planken",
+      "countryIso2": "LI",
+      "stateId": "LI-planken",
+      "iata": null
+    },
+    {
+      "id": "LI-ruggell-ruggell",
+      "name": "Ruggell",
+      "countryIso2": "LI",
+      "stateId": "LI-ruggell",
+      "iata": null
+    },
+    {
+      "id": "LI-schaan-schaan",
+      "name": "Schaan",
+      "countryIso2": "LI",
+      "stateId": "LI-schaan",
+      "iata": null
+    },
+    {
+      "id": "LI-schellenberg-schellenberg",
+      "name": "Schellenberg",
+      "countryIso2": "LI",
+      "stateId": "LI-schellenberg",
+      "iata": null
+    },
+    {
+      "id": "LI-triesen-triesen",
+      "name": "Triesen",
+      "countryIso2": "LI",
+      "stateId": "LI-triesen",
+      "iata": null
+    },
+    {
+      "id": "LI-triesenberg-triesenberg",
+      "name": "Triesenberg",
+      "countryIso2": "LI",
+      "stateId": "LI-triesenberg",
+      "iata": null
+    },
+    {
+      "id": "LI-vaduz-vaduz",
+      "name": "Vaduz",
+      "countryIso2": "LI",
+      "stateId": "LI-vaduz",
+      "iata": null
+    }
+  ]
+}

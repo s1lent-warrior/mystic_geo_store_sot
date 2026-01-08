@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "CV",
+  "cities": [
+    {
+      "id": "CV-santa_catarina-assomada",
+      "name": "Assomada",
+      "countryIso2": "CV",
+      "stateId": "CV-santa_catarina",
+      "iata": null
+    },
+    {
+      "id": "CV-sao_miguel-calheta",
+      "name": "Calheta",
+      "countryIso2": "CV",
+      "stateId": "CV-sao_miguel",
+      "iata": null
+    },
+    {
+      "id": "CV-ribeira_grande_de_santiago-cidade_velha",
+      "name": "Cidade Velha",
+      "countryIso2": "CV",
+      "stateId": "CV-ribeira_grande_de_santiago",
+      "iata": null
+    },
+    {
+      "id": "CV-santa_catarina_do_fogo-cova_figueira",
+      "name": "Cova Figueira",
+      "countryIso2": "CV",
+      "stateId": "CV-santa_catarina_do_fogo",
+      "iata": null
+    },
+    {
+      "id": "CV-sal-espargos",
+      "name": "Espargos",
+      "countryIso2": "CV",
+      "stateId": "CV-sal",
+      "iata": null
+    },
+    {
+      "id": "CV-mosteiros-igreja",
+      "name": "Igreja",
+      "countryIso2": "CV",
+      "stateId": "CV-mosteiros",
+      "iata": null
+    },
+    {
+      "id": "CV-sao_lourenco_dos_orgaos-joao_teves",
+      "name": "João Teves",
+      "countryIso2": "CV",
+      "stateId": "CV-sao_lourenco_dos_orgaos",
+      "iata": null
+    },
+    {
+      "id": "CV-sao_vicente-mindelo",
+      "name": "Mindelo",
+      "countryIso2": "CV",
+      "stateId": "CV-sao_vicente",
+      "iata": null
+    },
+    {
+      "id": "CV-brava-nova_sintra",
+      "name": "Nova Sintra",
+      "countryIso2": "CV",
+      "stateId": "CV-brava",
+      "iata": null
+    },
+    {
+      "id": "CV-santa_cruz-pedra_badejo",
+      "name": "Pedra Badejo",
+      "countryIso2": "CV",
+      "stateId": "CV-santa_cruz",
+      "iata": null
+    },
+    {
+      "id": "CV-paul-pombas",
+      "name": "Pombas",
+      "countryIso2": "CV",
+      "stateId": "CV-paul",
+      "iata": null
+    },
+    {
+      "id": "CV-ribeira_grande-ponta_do_sol",
+      "name": "Ponta do Sol",
+      "countryIso2": "CV",
+      "stateId": "CV-ribeira_grande",
+      "iata": null
+    },
+    {
+      "id": "CV-porto_novo-porto_novo",
+      "name": "Porto Novo",
+      "countryIso2": "CV",
+      "stateId": "CV-porto_novo",
+      "iata": null
+    },
+    {
+      "id": "CV-praia-praia",
+      "name": "Praia",
+      "countryIso2": "CV",
+      "stateId": "CV-praia",
+      "iata": null
+    },
+    {
+      "id": "CV-ribeira_brava_municipality-ribeira_brava",
+      "name": "Ribeira Brava",
+      "countryIso2": "CV",
+      "stateId": "CV-ribeira_brava_municipality",
+      "iata": null
+    },
+    {
+      "id": "CV-ribeira_grande-ribeira_grande",
+      "name": "Ribeira Grande",
+      "countryIso2": "CV",
+      "stateId": "CV-ribeira_grande",
+      "iata": null
+    },
+    {
+      "id": "CV-boa_vista-sal_rei",
+      "name": "Sal Rei",
+      "countryIso2": "CV",
+      "stateId": "CV-boa_vista",
+      "iata": null
+    },
+    {
+      "id": "CV-santa_cruz-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "CV",
+      "stateId": "CV-santa_cruz",
+      "iata": null
+    },
+    {
+      "id": "CV-sal-santa_maria",
+      "name": "Santa Maria",
+      "countryIso2": "CV",
+      "stateId": "CV-sal",
+      "iata": null
+    },
+    {
+      "id": "CV-sao_domingos-sao_domingos",
+      "name": "São Domingos",
+      "countryIso2": "CV",
+      "stateId": "CV-sao_domingos",
+      "iata": null
+    },
+    {
+      "id": "CV-sao_filipe-sao_filipe",
+      "name": "São Filipe",
+      "countryIso2": "CV",
+      "stateId": "CV-sao_filipe",
+      "iata": null
+    },
+    {
+      "id": "CV-tarrafal-tarrafal",
+      "name": "Tarrafal",
+      "countryIso2": "CV",
+      "stateId": "CV-tarrafal",
+      "iata": null
+    },
+    {
+      "id": "CV-tarrafal_de_sao_nicolau-tarrafal_de_sao_nicolau",
+      "name": "Tarrafal de São Nicolau",
+      "countryIso2": "CV",
+      "stateId": "CV-tarrafal_de_sao_nicolau",
+      "iata": null
+    },
+    {
+      "id": "CV-maio_municipality-vila_do_maio",
+      "name": "Vila do Maio",
+      "countryIso2": "CV",
+      "stateId": "CV-maio_municipality",
+      "iata": null
+    }
+  ]
+}

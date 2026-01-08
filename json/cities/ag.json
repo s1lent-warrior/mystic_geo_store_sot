@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AG",
+  "cities": [
+    {
+      "id": "AG-saint_peter_parish-all_saints",
+      "name": "All Saints",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_peter_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_mary_parish-bolands",
+      "name": "Bolands",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_mary_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-barbuda-codrington",
+      "name": "Codrington",
+      "countryIso2": "AG",
+      "stateId": "AG-barbuda",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_paul_parish-falmouth",
+      "name": "Falmouth",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_paul_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_paul_parish-liberta",
+      "name": "Liberta",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_paul_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_peter_parish-parham",
+      "name": "Parham",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_peter_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_george_parish-piggotts",
+      "name": "Piggotts",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_george_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_john_parish-potters_village",
+      "name": "Potters Village",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_john_parish",
+      "iata": null
+    },
+    {
+      "id": "AG-saint_john_parish-saint_john_s",
+      "name": "Saint John’s",
+      "countryIso2": "AG",
+      "stateId": "AG-saint_john_parish",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "TT",
+  "cities": [
+    {
+      "id": "TT-arima-arima",
+      "name": "Arima",
+      "countryIso2": "TT",
+      "stateId": "TT-arima",
+      "iata": null
+    },
+    {
+      "id": "TT-tunapuna_piarco_regional_corporation-arouca",
+      "name": "Arouca",
+      "countryIso2": "TT",
+      "stateId": "TT-tunapuna_piarco_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-chaguanas-chaguanas",
+      "name": "Chaguanas",
+      "countryIso2": "TT",
+      "stateId": "TT-chaguanas",
+      "iata": null
+    },
+    {
+      "id": "TT-couva_tabaquite_talparo_regional_corporation-couva",
+      "name": "Couva",
+      "countryIso2": "TT",
+      "stateId": "TT-couva_tabaquite_talparo_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-penal_debe_regional_corporation-debe",
+      "name": "Debe",
+      "countryIso2": "TT",
+      "stateId": "TT-penal_debe_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-san_juan_laventille_regional_corporation-laventille",
+      "name": "Laventille",
+      "countryIso2": "TT",
+      "stateId": "TT-san_juan_laventille_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-san_fernando-marabella",
+      "name": "Marabella",
+      "countryIso2": "TT",
+      "stateId": "TT-san_fernando",
+      "iata": null
+    },
+    {
+      "id": "TT-san_fernando-mon_repos",
+      "name": "Mon Repos",
+      "countryIso2": "TT",
+      "stateId": "TT-san_fernando",
+      "iata": null
+    },
+    {
+      "id": "TT-port_of_spain-mucurapo",
+      "name": "Mucurapo",
+      "countryIso2": "TT",
+      "stateId": "TT-port_of_spain",
+      "iata": null
+    },
+    {
+      "id": "TT-tunapuna_piarco_regional_corporation-paradise",
+      "name": "Paradise",
+      "countryIso2": "TT",
+      "stateId": "TT-tunapuna_piarco_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-diego_martin_regional_corporation-petit_valley",
+      "name": "Petit Valley",
+      "countryIso2": "TT",
+      "stateId": "TT-diego_martin_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-penal_debe_regional_corporation-penal",
+      "name": "Peñal",
+      "countryIso2": "TT",
+      "stateId": "TT-penal_debe_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-point_fortin-point_fortin",
+      "name": "Point Fortin",
+      "countryIso2": "TT",
+      "stateId": "TT-point_fortin",
+      "iata": null
+    },
+    {
+      "id": "TT-port_of_spain-port_of_spain",
+      "name": "Port of Spain",
+      "countryIso2": "TT",
+      "stateId": "TT-port_of_spain",
+      "iata": null
+    },
+    {
+      "id": "TT-princes_town_regional_corporation-princes_town",
+      "name": "Princes Town",
+      "countryIso2": "TT",
+      "stateId": "TT-princes_town_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-western_tobago-rio_claro",
+      "name": "Rio Claro",
+      "countryIso2": "TT",
+      "stateId": "TT-western_tobago",
+      "iata": null
+    },
+    {
+      "id": "TT-san_fernando-san_fernando",
+      "name": "San Fernando",
+      "countryIso2": "TT",
+      "stateId": "TT-san_fernando",
+      "iata": null
+    },
+    {
+      "id": "TT-sangre_grande_regional_corporation-sangre_grande",
+      "name": "Sangre Grande",
+      "countryIso2": "TT",
+      "stateId": "TT-sangre_grande_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-eastern_tobago-scarborough",
+      "name": "Scarborough",
+      "countryIso2": "TT",
+      "stateId": "TT-eastern_tobago",
+      "iata": null
+    },
+    {
+      "id": "TT-siparia_regional_corporation-siparia",
+      "name": "Siparia",
+      "countryIso2": "TT",
+      "stateId": "TT-siparia_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-couva_tabaquite_talparo_regional_corporation-tabaquite",
+      "name": "Tabaquite",
+      "countryIso2": "TT",
+      "stateId": "TT-couva_tabaquite_talparo_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-tunapuna_piarco_regional_corporation-tunapuna",
+      "name": "Tunapuna",
+      "countryIso2": "TT",
+      "stateId": "TT-tunapuna_piarco_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-chaguanas-ward_of_chaguanas",
+      "name": "Ward of Chaguanas",
+      "countryIso2": "TT",
+      "stateId": "TT-chaguanas",
+      "iata": null
+    },
+    {
+      "id": "TT-diego_martin_regional_corporation-ward_of_diego_martin",
+      "name": "Ward of Diego Martin",
+      "countryIso2": "TT",
+      "stateId": "TT-diego_martin_regional_corporation",
+      "iata": null
+    },
+    {
+      "id": "TT-siparia_regional_corporation-ward_of_siparia",
+      "name": "Ward of Siparia",
+      "countryIso2": "TT",
+      "stateId": "TT-siparia_regional_corporation",
+      "iata": null
+    }
+  ]
+}

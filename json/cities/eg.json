@@ -1,0 +1,889 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "EG",
+  "cities": [
+    {
+      "id": "EG-asyut_governorate-abnub",
+      "name": "Abnūb",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-aswan_governorate-abu_simbel",
+      "name": "Abu Simbel",
+      "countryIso2": "EG",
+      "stateId": "EG-aswan_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-abu_al_matamir",
+      "name": "Abū al Maţāmīr",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-abu_qurqas",
+      "name": "Abū Qurqāş",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-asyut_governorate-abu_tij",
+      "name": "Abū Tīj",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-ad_dilinjat",
+      "name": "Ad Dilinjāt",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-suez_governorate-ain_sukhna",
+      "name": "Ain Sukhna",
+      "countryIso2": "EG",
+      "stateId": "EG-suez_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-aja",
+      "name": "Ajā",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-akhmim",
+      "name": "Akhmīm",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-asyut_governorate-al_badari",
+      "name": "Al Badārī",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-al_balyana",
+      "name": "Al Balyanā",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-al_bawiti",
+      "name": "Al Bawīţī",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-al_bajur",
+      "name": "Al Bājūr",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beni_suef_governorate-al_fashn",
+      "name": "Al Fashn",
+      "countryIso2": "EG",
+      "stateId": "EG-beni_suef_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-faiyum_governorate-al_fayyum",
+      "name": "Al Fayyūm",
+      "countryIso2": "EG",
+      "stateId": "EG-faiyum_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-al_jammaliyah",
+      "name": "Al Jammālīyah",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qalyubia_governorate-al_khankah",
+      "name": "Al Khānkah",
+      "countryIso2": "EG",
+      "stateId": "EG-qalyubia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-new_valley_governorate-al_kharijah",
+      "name": "Al Khārijah",
+      "countryIso2": "EG",
+      "stateId": "EG-new_valley_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-al_manshah",
+      "name": "Al Manshāh",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-al_manzalah",
+      "name": "Al Manzalah",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-al_mansurah",
+      "name": "Al Manşūrah",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-al_matariyah",
+      "name": "Al Maţarīyah",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-al_mahallah_al_kubra",
+      "name": "Al Maḩallah al Kubrá",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-al_minya",
+      "name": "Al Minyā",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qalyubia_governorate-al_qanatir_al_khayriyah",
+      "name": "Al Qanāţir al Khayrīyah",
+      "countryIso2": "EG",
+      "stateId": "EG-qalyubia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-al_qusayr",
+      "name": "Al Quşayr",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-asyut_governorate-al_qusiyah",
+      "name": "Al Qūşīyah",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-faiyum_governorate-al_wasitah",
+      "name": "Al Wāsiţah",
+      "countryIso2": "EG",
+      "stateId": "EG-faiyum_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-al_hawamidiyah",
+      "name": "Al Ḩawāmidīyah",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-al_hamul",
+      "name": "Al Ḩāmūl",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-matrouh_governorate-al_alamayn",
+      "name": "Al ‘Alamayn",
+      "countryIso2": "EG",
+      "stateId": "EG-matrouh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-al_ayyat",
+      "name": "Al ‘Ayyāţ",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-alexandria_governorate-alexandria",
+      "name": "Alexandria",
+      "countryIso2": "EG",
+      "stateId": "EG-alexandria_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-north_sinai_governorate-arish",
+      "name": "Arish",
+      "countryIso2": "EG",
+      "stateId": "EG-north_sinai_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-ash_shuhada",
+      "name": "Ash Shuhadā’",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-ashmun",
+      "name": "Ashmūn",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-aswan_governorate-aswan",
+      "name": "Aswan",
+      "countryIso2": "EG",
+      "stateId": "EG-aswan_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-asyut_governorate-asyut",
+      "name": "Asyūţ",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-awsim",
+      "name": "Awsīm",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-damietta_governorate-az_zarqa",
+      "name": "Az Zarqā",
+      "countryIso2": "EG",
+      "stateId": "EG-damietta_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-as_saff",
+      "name": "Aş Şaff",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qalyubia_governorate-banha",
+      "name": "Banhā",
+      "countryIso2": "EG",
+      "stateId": "EG-qalyubia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-bani_mazar",
+      "name": "Banī Mazār",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beni_suef_governorate-bani_suwayf",
+      "name": "Banī Suwayf",
+      "countryIso2": "EG",
+      "stateId": "EG-beni_suef_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-basyun",
+      "name": "Basyūn",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-bilqas",
+      "name": "Bilqās",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beni_suef_governorate-bush",
+      "name": "Būsh",
+      "countryIso2": "EG",
+      "stateId": "EG-beni_suef_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-cairo_governorate-cairo",
+      "name": "Cairo",
+      "countryIso2": "EG",
+      "stateId": "EG-cairo_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-south_sinai_governorate-dahab",
+      "name": "Dahab",
+      "countryIso2": "EG",
+      "stateId": "EG-south_sinai_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-damanhur",
+      "name": "Damanhūr",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-damietta_governorate-damietta",
+      "name": "Damietta",
+      "countryIso2": "EG",
+      "stateId": "EG-damietta_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-dayr_mawas",
+      "name": "Dayr Mawās",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-asyut_governorate-dayrut",
+      "name": "Dayrūţ",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-dikirnis",
+      "name": "Dikirnis",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qena_governorate-dishna",
+      "name": "Dishnā",
+      "countryIso2": "EG",
+      "stateId": "EG-qena_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-disuq",
+      "name": "Disūq",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-el_gouna",
+      "name": "El Gouna",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-south_sinai_governorate-el_tor",
+      "name": "El-Tor",
+      "countryIso2": "EG",
+      "stateId": "EG-south_sinai_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qena_governorate-farshut",
+      "name": "Farshūţ",
+      "countryIso2": "EG",
+      "stateId": "EG-qena_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-fuwwah",
+      "name": "Fuwwah",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-damietta_governorate-faraskur",
+      "name": "Fāraskūr",
+      "countryIso2": "EG",
+      "stateId": "EG-damietta_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-giza",
+      "name": "Giza",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-hurghada",
+      "name": "Hurghada",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-faiyum_governorate-ibshaway",
+      "name": "Ibshawāy",
+      "countryIso2": "EG",
+      "stateId": "EG-faiyum_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-aswan_governorate-idfu",
+      "name": "Idfū",
+      "countryIso2": "EG",
+      "stateId": "EG-aswan_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-idku",
+      "name": "Idkū",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-ismailia_governorate-ismailia",
+      "name": "Ismailia",
+      "countryIso2": "EG",
+      "stateId": "EG-ismailia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qena_governorate-isna",
+      "name": "Isnā",
+      "countryIso2": "EG",
+      "stateId": "EG-qena_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-faiyum_governorate-itsa",
+      "name": "Iţsā",
+      "countryIso2": "EG",
+      "stateId": "EG-faiyum_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-jirja",
+      "name": "Jirjā",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-juhaynah",
+      "name": "Juhaynah",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-kafr_ad_dawwar",
+      "name": "Kafr ad Dawwār",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-kafr_ash_shaykh",
+      "name": "Kafr ash Shaykh",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-kafr_az_zayyat",
+      "name": "Kafr az Zayyāt",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-aswan_governorate-kawm_umbu",
+      "name": "Kawm Umbū",
+      "countryIso2": "EG",
+      "stateId": "EG-aswan_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-kawm_hamadah",
+      "name": "Kawm Ḩamādah",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qena_governorate-kousa",
+      "name": "Kousa",
+      "countryIso2": "EG",
+      "stateId": "EG-qena_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-luxor_governorate-luxor",
+      "name": "Luxor",
+      "countryIso2": "EG",
+      "stateId": "EG-luxor_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-giza_governorate-madinat_sittah_uktubar",
+      "name": "Madīnat Sittah Uktūbar",
+      "countryIso2": "EG",
+      "stateId": "EG-giza_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-makadi_bay",
+      "name": "Makadi Bay",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-mallawi",
+      "name": "Mallawī",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-asyut_governorate-manfalut",
+      "name": "Manfalūţ",
+      "countryIso2": "EG",
+      "stateId": "EG-asyut_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-luxor_governorate-markaz_al_uqsur",
+      "name": "Markaz al Uqşur",
+      "countryIso2": "EG",
+      "stateId": "EG-luxor_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-markaz_disuq",
+      "name": "Markaz Disūq",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-markaz_jirja",
+      "name": "Markaz Jirjā",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-markaz_suhaj",
+      "name": "Markaz Sūhāj",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-marsa_alam",
+      "name": "Marsa Alam",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-matay",
+      "name": "Maţāy",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-matrouh_governorate-mersa_matruh",
+      "name": "Mersa Matruh",
+      "countryIso2": "EG",
+      "stateId": "EG-matrouh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-minyat_an_nasr",
+      "name": "Minyat an Naşr",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-munshat_ali_agha",
+      "name": "Munshāt ‘Alī Āghā",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-munuf",
+      "name": "Munūf",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qena_governorate-naja_hammadi",
+      "name": "Naja' Ḥammādī",
+      "countryIso2": "EG",
+      "stateId": "EG-qena_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-cairo_governorate-new_cairo",
+      "name": "New Cairo",
+      "countryIso2": "EG",
+      "stateId": "EG-cairo_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-south_sinai_governorate-nuwaybi_a",
+      "name": "Nuwaybi‘a",
+      "countryIso2": "EG",
+      "stateId": "EG-south_sinai_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-port_said_governorate-port_said",
+      "name": "Port Said",
+      "countryIso2": "EG",
+      "stateId": "EG-port_said_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qalyubia_governorate-qalyub",
+      "name": "Qalyūb",
+      "countryIso2": "EG",
+      "stateId": "EG-qalyubia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-new_valley_governorate-qasr_al_farafirah",
+      "name": "Qaşr al Farāfirah",
+      "countryIso2": "EG",
+      "stateId": "EG-new_valley_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qena_governorate-qina",
+      "name": "Qinā",
+      "countryIso2": "EG",
+      "stateId": "EG-qena_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-quwaysina",
+      "name": "Quwaysinā",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-qutur",
+      "name": "Quţūr",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-ras_gharib",
+      "name": "Ras Gharib",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-rosetta",
+      "name": "Rosetta",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-red_sea_governorate-safaga",
+      "name": "Safaga",
+      "countryIso2": "EG",
+      "stateId": "EG-red_sea_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-south_sinai_governorate-saint_catherine",
+      "name": "Saint Catherine",
+      "countryIso2": "EG",
+      "stateId": "EG-south_sinai_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-samannud",
+      "name": "Samannūd",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-minya_governorate-samalut",
+      "name": "Samālūţ",
+      "countryIso2": "EG",
+      "stateId": "EG-minya_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-south_sinai_governorate-sharm_el_sheikh",
+      "name": "Sharm el-Sheikh",
+      "countryIso2": "EG",
+      "stateId": "EG-south_sinai_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-shibin_al_kawm",
+      "name": "Shibīn al Kawm",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qalyubia_governorate-shibin_al_qanatir",
+      "name": "Shibīn al Qanāṭir",
+      "countryIso2": "EG",
+      "stateId": "EG-qalyubia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-shirbin",
+      "name": "Shirbīn",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-matrouh_governorate-siwa_oasis",
+      "name": "Siwa Oasis",
+      "countryIso2": "EG",
+      "stateId": "EG-matrouh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-sohag",
+      "name": "Sohag",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-suez_governorate-suez",
+      "name": "Suez",
+      "countryIso2": "EG",
+      "stateId": "EG-suez_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beni_suef_governorate-sumusta_as_sultani",
+      "name": "Sumusţā as Sulţānī",
+      "countryIso2": "EG",
+      "stateId": "EG-beni_suef_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-kafr_el_sheikh_governorate-sidi_salim",
+      "name": "Sīdī Sālim",
+      "countryIso2": "EG",
+      "stateId": "EG-kafr_el_sheikh_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-monufia_governorate-tala",
+      "name": "Talā",
+      "countryIso2": "EG",
+      "stateId": "EG-monufia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-tanda",
+      "name": "Tanda",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-qalyubia_governorate-toukh",
+      "name": "Toukh",
+      "countryIso2": "EG",
+      "stateId": "EG-qalyubia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-gharbia_governorate-zefta",
+      "name": "Zefta",
+      "countryIso2": "EG",
+      "stateId": "EG-gharbia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-sohag_governorate-tahta",
+      "name": "Ţahţā",
+      "countryIso2": "EG",
+      "stateId": "EG-sohag_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-talkha",
+      "name": "Ţalkhā",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-faiyum_governorate-tamiyah",
+      "name": "Ţāmiyah",
+      "countryIso2": "EG",
+      "stateId": "EG-faiyum_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-cairo_governorate-halwan",
+      "name": "Ḩalwān",
+      "countryIso2": "EG",
+      "stateId": "EG-cairo_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-beheira_governorate-hawsh_isa",
+      "name": "Ḩawsh ‘Īsá",
+      "countryIso2": "EG",
+      "stateId": "EG-beheira_governorate",
+      "iata": null
+    },
+    {
+      "id": "EG-dakahlia_governorate-izbat_al_burj",
+      "name": "‘Izbat al Burj",
+      "countryIso2": "EG",
+      "stateId": "EG-dakahlia_governorate",
+      "iata": null
+    }
+  ]
+}

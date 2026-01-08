@@ -1,0 +1,1827 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KZ",
+  "cities": [
+    {
+      "id": "KZ-karaganda_region-abay",
+      "name": "Abay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-abay_qalasy",
+      "name": "Abay Qalasy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-akkol",
+      "name": "Akkol",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-akkol",
+      "name": "Akkol’",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-akkol",
+      "name": "Akkol’",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-aksu",
+      "name": "Aksu",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-aksu",
+      "name": "Aksu",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aksu_ayuly",
+      "name": "Aksu-Ayuly",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aktas",
+      "name": "Aktas",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aktau",
+      "name": "Aktau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-aktau",
+      "name": "Aktau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-aktobe",
+      "name": "Aktobe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aktogay",
+      "name": "Aktogay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty-almaty",
+      "name": "Almaty",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-altayskiy",
+      "name": "Altayskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aqadyr",
+      "name": "Aqadyr",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-aqbaqay",
+      "name": "Aqbaqay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-aqsay",
+      "name": "Aqsay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aqshatau",
+      "name": "Aqshataū",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-aqtoghay",
+      "name": "Aqtoghay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-aqtoghay_audany",
+      "name": "Aqtoghay Aūdany",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-aral",
+      "name": "Aral",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-arkalyk",
+      "name": "Arkalyk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-arys",
+      "name": "Arys",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-ashchysay",
+      "name": "Ashchysay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-astrakhan",
+      "name": "Astrakhan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-asyqata",
+      "name": "Asyqata",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-asubulaq",
+      "name": "Asūbulaq",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-atakent",
+      "name": "Atakent",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-atasu",
+      "name": "Atasū",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-atbasar",
+      "name": "Atbasar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-atyrau",
+      "name": "Atyrau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-auezov",
+      "name": "Auezov",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-ayagoz",
+      "name": "Ayagoz",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-ayat",
+      "name": "Ayat",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-ayteke_bi",
+      "name": "Ayteke Bi",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-baikonur-baikonur",
+      "name": "Baikonur",
+      "countryIso2": "KZ",
+      "stateId": "KZ-baikonur",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-bakanas",
+      "name": "Bakanas",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-balkashino",
+      "name": "Balkashino",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-balpyk_bi",
+      "name": "Balpyk Bī",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-balqash",
+      "name": "Balqash",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-balykshi",
+      "name": "Balykshi",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-batamshinskiy",
+      "name": "Batamshinskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-bayanaul",
+      "name": "Bayanaul",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-bayganin",
+      "name": "Bayganin",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-bayshonas",
+      "name": "Bayshonas",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-bayzhansay",
+      "name": "Bayzhansay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-bautino",
+      "name": "Baūtīno",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-belkol",
+      "name": "Belköl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-belogorskiy",
+      "name": "Belogorskīy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-belogor_ye",
+      "name": "Belogor’ye",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-belousovka",
+      "name": "Belousovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-belyye_vody",
+      "name": "Belyye Vody",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-bestobe",
+      "name": "Bestobe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-beyneu",
+      "name": "Beyneu",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-birlestik",
+      "name": "Birlestik",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-bishkul",
+      "name": "Bishkul",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-borodulikha",
+      "name": "Borodulikha",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-borovskoy",
+      "name": "Borovskoy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-bukhar_zhyrau",
+      "name": "Bukhar-Zhyrau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-bulayevo",
+      "name": "Bulayevo",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-burlin",
+      "name": "Burlin",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-burunday",
+      "name": "Burunday",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-burabay",
+      "name": "Būrabay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-chapaev",
+      "name": "Chapaev",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-chardara",
+      "name": "Chardara",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-chayan",
+      "name": "Chayan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-chemolgan",
+      "name": "Chemolgan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-chingirlau",
+      "name": "Chingirlau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-chu",
+      "name": "Chu",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-chulakkurgan",
+      "name": "Chulakkurgan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-derzhavinsk",
+      "name": "Derzhavīnsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-dolinka",
+      "name": "Dolinka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-dossor",
+      "name": "Dossor",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-druzhba",
+      "name": "Druzhba",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-dzhalagash",
+      "name": "Dzhalagash",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-dzhambeyty",
+      "name": "Dzhambeyty",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-dzhetygara",
+      "name": "Dzhetygara",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-egindikol",
+      "name": "Egindiköl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-ekibastuz",
+      "name": "Ekibastuz",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-embi",
+      "name": "Embi",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-esik",
+      "name": "Esik",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-esil",
+      "name": "Esil",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-fedorovka",
+      "name": "Fedorovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-fort_shevchenko",
+      "name": "Fort-Shevchenko",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-fyodorovka",
+      "name": "Fyodorovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-georgiyevka",
+      "name": "Georgiyevka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-georgievka",
+      "name": "Georgīevka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-glubokoye",
+      "name": "Glubokoye",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-granitogorsk",
+      "name": "Granitogorsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-inderbor",
+      "name": "Inderbor",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-irtyshsk",
+      "name": "Irtyshsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-kalkaman",
+      "name": "Kalkaman",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-kandyagash",
+      "name": "Kandyagash",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-kantagi",
+      "name": "Kantagi",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-kapshagay",
+      "name": "Kapshagay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-karagandy",
+      "name": "Karagandy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-karasu",
+      "name": "Karasu",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-karatau",
+      "name": "Karatau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-kaztalovka",
+      "name": "Kaztalovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-kegen",
+      "name": "Kegen",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-kentau",
+      "name": "Kentau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-khantau",
+      "name": "Khantaū",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-khromtau",
+      "name": "Khromtau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-kokshetau",
+      "name": "Kokshetau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-koktal",
+      "name": "Koktal",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-kokterek",
+      "name": "Kokterek",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-komsomolets",
+      "name": "Komsomolets",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-kostanay",
+      "name": "Kostanay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-krasnogorskiy",
+      "name": "Krasnogorskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-krugloozernoe",
+      "name": "Krūgloozernoe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-kurchatov",
+      "name": "Kurchatov",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-kurchum",
+      "name": "Kurchum",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-kushoky",
+      "name": "Kushoky",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-kyzylorda",
+      "name": "Kyzylorda",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-kyzylzhar",
+      "name": "Kyzylzhar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-kzyltu",
+      "name": "Kzyltu",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-kievka",
+      "name": "Kīevka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-lenger",
+      "name": "Lenger",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-leninskiy",
+      "name": "Leninskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-leninskoye",
+      "name": "Leninskoye",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-lepsy",
+      "name": "Lepsy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-lisakovsk",
+      "name": "Lisakovsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-lugovoy",
+      "name": "Lugovoy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-lugovoye",
+      "name": "Lugovoye",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-makhambet",
+      "name": "Makhambet",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-makinsk",
+      "name": "Makinsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-maleyevsk",
+      "name": "Maleyevsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-maloye_ganyushkino",
+      "name": "Maloye Ganyushkino",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-maqat",
+      "name": "Maqat",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-maqtaaral_audany",
+      "name": "Maqtaaral Aūdany",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-martuk",
+      "name": "Martuk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-matay",
+      "name": "Matay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-mayqayyng",
+      "name": "Mayqayyng",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-merke",
+      "name": "Merke",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-miyaly",
+      "name": "Miyaly",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-moyynkum",
+      "name": "Moyynkum",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-moyynty",
+      "name": "Moyynty",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-munayshy",
+      "name": "Munayshy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-mynaral",
+      "name": "Mynaral",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-myrzakent",
+      "name": "Myrzakent",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-novodolinskiy",
+      "name": "Novodolinskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-novoishimskiy",
+      "name": "Novoishimskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-nur_sultan-nur_sultan",
+      "name": "Nur-Sultan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-nur_sultan",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-ognevka",
+      "name": "Ognevka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-oral",
+      "name": "Oral",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-ordzhonikidze",
+      "name": "Ordzhonikidze",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-osakarovka",
+      "name": "Osakarovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-otegen_batyra",
+      "name": "Otegen Batyra",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-oytal",
+      "name": "Oytal",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-pavlodar",
+      "name": "Pavlodar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-peremetnoe",
+      "name": "Peremetnoe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-pervomayka",
+      "name": "Pervomayka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-petropavl",
+      "name": "Petropavl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-prigorodnoye",
+      "name": "Prigorodnoye",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-priisk_boko",
+      "name": "Priisk Boko",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-priozersk",
+      "name": "Priozersk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-qaraton",
+      "name": "Qaraton",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-qarazhal",
+      "name": "Qarazhal",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-qarauyl",
+      "name": "Qaraūyl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-qarqaraly",
+      "name": "Qarqaraly",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-qashar",
+      "name": "Qashar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-qashyr",
+      "name": "Qashyr",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-qazaly",
+      "name": "Qazaly",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-qogham",
+      "name": "Qogham",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-qulsary",
+      "name": "Qulsary",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-qusmuryn",
+      "name": "Qusmuryn",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-ridder",
+      "name": "Ridder",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-rudnyy",
+      "name": "Rudnyy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-sarkand",
+      "name": "Sarkand",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-saryaghash",
+      "name": "Saryaghash",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-saryaghash_audany",
+      "name": "Saryaghash Aūdany",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-sarykemer",
+      "name": "Sarykemer",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-saryozek",
+      "name": "Saryozek",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-saryshaghan",
+      "name": "Saryshaghan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-sastobe",
+      "name": "Sastobe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-sayaq",
+      "name": "Sayaq",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-saykhin",
+      "name": "Saykhin",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-sayotesh",
+      "name": "Sayötesh",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-sekseuil",
+      "name": "Sekseūil",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-semey",
+      "name": "Semey",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-sergeyevka",
+      "name": "Sergeyevka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-shakhan",
+      "name": "Shakhan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-shakhtinsk",
+      "name": "Shakhtinsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-atyrau_region-shalkar",
+      "name": "Shalkar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-atyrau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-shalqar",
+      "name": "Shalqar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-shalqiya",
+      "name": "Shalqīya",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-shantobe",
+      "name": "Shantobe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-shar",
+      "name": "Shar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-shashubay",
+      "name": "Shashūbay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-shchuchinsk",
+      "name": "Shchuchinsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-shemonaikha",
+      "name": "Shemonaīkha",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-shetpe",
+      "name": "Shetpe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-shortandy",
+      "name": "Shortandy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-shubarkuduk",
+      "name": "Shubarkuduk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-shubarkol",
+      "name": "Shubarköl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-shubarshi",
+      "name": "Shubarshi",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-shyghanaq",
+      "name": "Shyghanaq",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-shieli",
+      "name": "Shīeli",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-smirnovo",
+      "name": "Smirnovo",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-soran",
+      "name": "Soran",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-sozaq_audany",
+      "name": "Sozaq Aūdany",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-stepnogorsk",
+      "name": "Stepnogorsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-stepnyak",
+      "name": "Stepnyak",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-suykbulak",
+      "name": "Suykbulak",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-taiynsha",
+      "name": "Taiynsha",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-taldykorgan",
+      "name": "Taldykorgan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-talghar",
+      "name": "Talghar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-talshik",
+      "name": "Talshik",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-taraz",
+      "name": "Taraz",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-tasboget",
+      "name": "Tasböget",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-tasqala",
+      "name": "Tasqala",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-taushyq",
+      "name": "Taūshyq",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-tekeli",
+      "name": "Tekeli",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-temir",
+      "name": "Temir",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-temirlanovka",
+      "name": "Temirlanovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-temirtau",
+      "name": "Temirtau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-terenozek",
+      "name": "Terenozek",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-timiryazevo",
+      "name": "Timiryazevo",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-tobol",
+      "name": "Tobol",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-tokarevka",
+      "name": "Tokarevka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-torghay",
+      "name": "Torghay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kostanay_region-troyebratskiy",
+      "name": "Troyebratskiy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kostanay_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-turar_ryskulov",
+      "name": "Turar Ryskulov",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-turgen",
+      "name": "Turgen",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-turkestan",
+      "name": "Turkestan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-tyul_kubas",
+      "name": "Tyul’kubas",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-tughyl",
+      "name": "Tūghyl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-urzhar",
+      "name": "Urzhar",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-ush_tyube",
+      "name": "Ush-Tyube",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-ust_kamenogorsk",
+      "name": "Ust-Kamenogorsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-verkhniye_kayrakty",
+      "name": "Verkhniye Kayrakty",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-volodarskoye",
+      "name": "Volodarskoye",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-yanykurgan",
+      "name": "Yanykurgan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-north_kazakhstan_region-yavlenka",
+      "name": "Yavlenka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-north_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-yeraliyev",
+      "name": "Yeraliyev",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-yermentau",
+      "name": "Yermentau",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-aktobe_region-yrghyz",
+      "name": "Yrghyz",
+      "countryIso2": "KZ",
+      "stateId": "KZ-aktobe_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-zavodskoy",
+      "name": "Zavodskoy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-zaysan",
+      "name": "Zaysan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-turkestan_region-zhabagly",
+      "name": "Zhabagly",
+      "countryIso2": "KZ",
+      "stateId": "KZ-turkestan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-zhalghyztobe",
+      "name": "Zhalghyztobe",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-zhambyl",
+      "name": "Zhambyl",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-zhanaozen",
+      "name": "Zhanaozen",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-zhanga_buqtyrma",
+      "name": "Zhanga Buqtyrma",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-jambyl_region-zhangatas",
+      "name": "Zhangatas",
+      "countryIso2": "KZ",
+      "stateId": "KZ-jambyl_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-zhaqsy",
+      "name": "Zhaqsy",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-zharkent",
+      "name": "Zharkent",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-zharyk",
+      "name": "Zharyk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-pavlodar_region-zhelezinka",
+      "name": "Zhelezinka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-pavlodar_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-zhetibay",
+      "name": "Zhetibay",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-zhezkent",
+      "name": "Zhezkent",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-karaganda_region-zhezqazghan",
+      "name": "Zhezqazghan",
+      "countryIso2": "KZ",
+      "stateId": "KZ-karaganda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-akmola_region-zholymbet",
+      "name": "Zholymbet",
+      "countryIso2": "KZ",
+      "stateId": "KZ-akmola_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-kyzylorda_region-zhosaly",
+      "name": "Zhosaly",
+      "countryIso2": "KZ",
+      "stateId": "KZ-kyzylorda_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-west_kazakhstan_province-zhanibek",
+      "name": "Zhänibek",
+      "countryIso2": "KZ",
+      "stateId": "KZ-west_kazakhstan_province",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-zyryanovsk",
+      "name": "Zyryanovsk",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-mangystau_region-omirzaq",
+      "name": "Ömirzaq",
+      "countryIso2": "KZ",
+      "stateId": "KZ-mangystau_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-almaty_region-ulken",
+      "name": "Ülken",
+      "countryIso2": "KZ",
+      "stateId": "KZ-almaty_region",
+      "iata": null
+    },
+    {
+      "id": "KZ-east_kazakhstan_region-ust_talovka",
+      "name": "Ūst’-Talovka",
+      "countryIso2": "KZ",
+      "stateId": "KZ-east_kazakhstan_region",
+      "iata": null
+    }
+  ]
+}

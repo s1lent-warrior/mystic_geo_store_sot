@@ -1,0 +1,3605 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NG",
+  "cities": [
+    {
+      "id": "NG-abia_state-aba",
+      "name": "Aba",
+      "countryIso2": "NG",
+      "stateId": "NG-abia_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ebonyi_state-abakaliki",
+      "name": "Abakaliki",
+      "countryIso2": "NG",
+      "stateId": "NG-ebonyi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-abalama",
+      "name": "Abalama",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-abeokuta",
+      "name": "Abeokuta",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-abocho",
+      "name": "Abocho",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-abonnema",
+      "name": "Abonnema",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-abraka",
+      "name": "Abraka",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-abua",
+      "name": "Abua",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-federal_capital_territory-abuja",
+      "name": "Abuja",
+      "countryIso2": "NG",
+      "stateId": "NG-federal_capital_territory",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-adani",
+      "name": "Adani",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-ado_odo",
+      "name": "Ado Odo",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-ado_ekiti",
+      "name": "Ado-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-adoru",
+      "name": "Adoru",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ebonyi_state-afikpo",
+      "name": "Afikpo",
+      "countryIso2": "NG",
+      "stateId": "NG-ebonyi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-agbabu",
+      "name": "Agbabu",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-agbor",
+      "name": "Agbor",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-agenebode",
+      "name": "Agenebode",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-ago_are",
+      "name": "Ago Are",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-agulu",
+      "name": "Agulu",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-ahoada",
+      "name": "Ahoada",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-ajasse_ipo",
+      "name": "Ajasse Ipo",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-cross_river_state-akankpa",
+      "name": "Akankpa",
+      "countryIso2": "NG",
+      "stateId": "NG-cross_river_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-ake_eze",
+      "name": "Ake-Eze",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-akko",
+      "name": "Akko",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-aku",
+      "name": "Aku",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-akure",
+      "name": "Akure",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-alapa",
+      "name": "Alapa",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-aliade",
+      "name": "Aliade",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-amagunze",
+      "name": "Amagunze",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-abia_state-amaigbo",
+      "name": "Amaigbo",
+      "countryIso2": "NG",
+      "stateId": "NG-abia_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bayelsa_state-amassoma",
+      "name": "Amassoma",
+      "countryIso2": "NG",
+      "stateId": "NG-bayelsa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-amper",
+      "name": "Amper",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-anchau",
+      "name": "Anchau",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-anka",
+      "name": "Anka",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-ankpa",
+      "name": "Ankpa",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-apapa",
+      "name": "Apapa",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-apomu",
+      "name": "Apomu",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-aramoko_ekiti",
+      "name": "Aramoko-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-argungu",
+      "name": "Argungu",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-abia_state-arochukwu",
+      "name": "Arochukwu",
+      "countryIso2": "NG",
+      "stateId": "NG-abia_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-asaba",
+      "name": "Asaba",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-atani",
+      "name": "Atani",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-auchi",
+      "name": "Auchi",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-auna",
+      "name": "Auna",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-awgu",
+      "name": "Awgu",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-awka",
+      "name": "Awka",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-azare",
+      "name": "Azare",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-babana",
+      "name": "Babana",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-babura",
+      "name": "Babura",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-badagry",
+      "name": "Badagry",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-badeggi",
+      "name": "Badeggi",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-bagudo",
+      "name": "Bagudo",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-baissa",
+      "name": "Baissa",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-bama",
+      "name": "Bama",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-bane",
+      "name": "Bane",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-bara",
+      "name": "Bara",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-baro",
+      "name": "Baro",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-bauchi",
+      "name": "Bauchi",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-beli",
+      "name": "Beli",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-bena",
+      "name": "Bena",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-abia_state-bende",
+      "name": "Bende",
+      "countryIso2": "NG",
+      "stateId": "NG-abia_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-benin_city",
+      "name": "Benin City",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-benisheikh",
+      "name": "Benisheikh",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-billiri",
+      "name": "Billiri",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-bin_yauri",
+      "name": "Bin Yauri",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-binji",
+      "name": "Binji",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-birnin_kebbi",
+      "name": "Birnin Kebbi",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-birnin_kudu",
+      "name": "Birnin Kudu",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-birniwa",
+      "name": "Birniwa",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-biu",
+      "name": "Biu",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-bode_saadu",
+      "name": "Bode Saadu",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-bodo",
+      "name": "Bodo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-boi",
+      "name": "Boi",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-boju",
+      "name": "Boju",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-bokani",
+      "name": "Bokani",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-bomadi",
+      "name": "Bomadi",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-bonny",
+      "name": "Bonny",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-bori",
+      "name": "Bori",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-bornu_yassu",
+      "name": "Bornu Yassu",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-nasarawa_state-buga",
+      "name": "Buga",
+      "countryIso2": "NG",
+      "stateId": "NG-nasarawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-bugama",
+      "name": "Bugama",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-bugana",
+      "name": "Bugana",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-bukuru",
+      "name": "Bukuru",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-bununu",
+      "name": "Bununu",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-burumburum",
+      "name": "Burumburum",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-burutu",
+      "name": "Burutu",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-cross_river_state-calabar",
+      "name": "Calabar",
+      "countryIso2": "NG",
+      "stateId": "NG-cross_river_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-dabai",
+      "name": "Dabai",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-dadiya",
+      "name": "Dadiya",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-dakingari",
+      "name": "Dakingari",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-damasak",
+      "name": "Damasak",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-damaturu",
+      "name": "Damaturu",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-damboa",
+      "name": "Damboa",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kano_state-dan_gora",
+      "name": "Dan Gora",
+      "countryIso2": "NG",
+      "stateId": "NG-kano_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-dan_sadau",
+      "name": "Dan Sadau",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-dange",
+      "name": "Dange",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-danja",
+      "name": "Danja",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-dankalwa",
+      "name": "Dankalwa",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-dankama",
+      "name": "Dankama",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-dapchi",
+      "name": "Dapchi",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-darazo",
+      "name": "Darazo",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-dass",
+      "name": "Dass",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-daura",
+      "name": "Daura",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-daura",
+      "name": "Daura",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-deba",
+      "name": "Deba",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-degema",
+      "name": "Degema",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-dekina",
+      "name": "Dekina",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-dengi",
+      "name": "Dengi",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-dikwa",
+      "name": "Dikwa",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-dindima",
+      "name": "Dindima",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-disina",
+      "name": "Disina",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-nasarawa_state-doma",
+      "name": "Doma",
+      "countryIso2": "NG",
+      "stateId": "NG-nasarawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-dukku",
+      "name": "Dukku",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-duku",
+      "name": "Duku",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-dutse",
+      "name": "Dutse",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-dutsen_wai",
+      "name": "Dutsen Wai",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-dutsin_ma",
+      "name": "Dutsin-Ma",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-ebute_ikorodu",
+      "name": "Ebute Ikorodu",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-ebonyi_state-effium",
+      "name": "Effium",
+      "countryIso2": "NG",
+      "stateId": "NG-ebonyi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-efon_alaaye",
+      "name": "Efon-Alaaye",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-egbe",
+      "name": "Egbe",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-egbema",
+      "name": "Egbema",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-eha_amufu",
+      "name": "Eha Amufu",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ejigbo",
+      "name": "Ejigbo",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-ejirin",
+      "name": "Ejirin",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-akwa_ibom_state-eket",
+      "name": "Eket",
+      "countryIso2": "NG",
+      "stateId": "NG-akwa_ibom_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-ekpoma",
+      "name": "Ekpoma",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-elele",
+      "name": "Elele",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-emohua",
+      "name": "Emohua",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-emure_ekiti",
+      "name": "Emure-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-enugu",
+      "name": "Enugu",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-enugu_ezike",
+      "name": "Enugu-Ezike",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-enugu_ukwu",
+      "name": "Enugu-Ukwu",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-epe",
+      "name": "Epe",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-akwa_ibom_state-esuk_oron",
+      "name": "Esuk Oron",
+      "countryIso2": "NG",
+      "stateId": "NG-akwa_ibom_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-ete",
+      "name": "Ete",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ebonyi_state-ezza_ohu",
+      "name": "Ezza-Ohu",
+      "countryIso2": "NG",
+      "stateId": "NG-ebonyi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-fiditi",
+      "name": "Fiditi",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-fika",
+      "name": "Fika",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-funtua",
+      "name": "Funtua",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-gabarin",
+      "name": "Gabarin",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-gagarawa",
+      "name": "Gagarawa",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-cross_river_state-gakem",
+      "name": "Gakem",
+      "countryIso2": "NG",
+      "stateId": "NG-cross_river_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-gamboru",
+      "name": "Gamboru",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-gandi",
+      "name": "Gandi",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-ganye",
+      "name": "Ganye",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-garko",
+      "name": "Garko",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-gashua",
+      "name": "Gashua",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-gassol",
+      "name": "Gassol",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kano_state-gaya",
+      "name": "Gaya",
+      "countryIso2": "NG",
+      "stateId": "NG-kano_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-gbongan",
+      "name": "Gbongan",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-geidam",
+      "name": "Geidam",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-gembu",
+      "name": "Gembu",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-gombe",
+      "name": "Gombe",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-gombi",
+      "name": "Gombi",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-goniri",
+      "name": "Goniri",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-gora",
+      "name": "Gora",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-gorgoram",
+      "name": "Gorgoram",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-goronyo",
+      "name": "Goronyo",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-gujba",
+      "name": "Gujba",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-gulma",
+      "name": "Gulma",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-gumel",
+      "name": "Gumel",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-gummi",
+      "name": "Gummi",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-gusau",
+      "name": "Gusau",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-gwadabawa",
+      "name": "Gwadabawa",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-gwandu",
+      "name": "Gwandu",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-gwaram",
+      "name": "Gwaram",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-gwaram",
+      "name": "Gwaram",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-gwasero",
+      "name": "Gwasero",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-gwio_kura",
+      "name": "Gwio Kura",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-gwoza",
+      "name": "Gwoza",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-hadejia",
+      "name": "Hadejia",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-hinna",
+      "name": "Hinna",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-holma",
+      "name": "Holma",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-hunkuyi",
+      "name": "Hunkuyi",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-ibadan",
+      "name": "Ibadan",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-ibeto",
+      "name": "Ibeto",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-ibi",
+      "name": "Ibi",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-icheu",
+      "name": "Icheu",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-idah",
+      "name": "Idah",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-idanre",
+      "name": "Idanre",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-idi_iroko",
+      "name": "Idi Iroko",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-ifaki",
+      "name": "Ifaki",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-ifo",
+      "name": "Ifo",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-ifon",
+      "name": "Ifon",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-igarra",
+      "name": "Igarra",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-igbara_odo",
+      "name": "Igbara-Odo",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-igbeti",
+      "name": "Igbeti",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-igbo_ora",
+      "name": "Igbo-Ora",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-igbo_ukwu",
+      "name": "Igbo-Ukwu",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-igboho",
+      "name": "Igboho",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-igbor",
+      "name": "Igbor",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-igede_ekiti",
+      "name": "Igede-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-igrita",
+      "name": "Igrita",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-igwuruta",
+      "name": "Igwuruta",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-ihiala",
+      "name": "Ihiala",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-imo_state-iho",
+      "name": "Iho",
+      "countryIso2": "NG",
+      "stateId": "NG-imo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-ijebu_ife",
+      "name": "Ijebu-Ife",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-ijebu_igbo",
+      "name": "Ijebu-Igbo",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ijebu_jesa",
+      "name": "Ijebu-Jesa",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-ijebu_ode",
+      "name": "Ijebu-Ode",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-ijero_ekiti",
+      "name": "Ijero-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-cross_river_state-ikang",
+      "name": "Ikang",
+      "countryIso2": "NG",
+      "stateId": "NG-cross_river_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-ikeja",
+      "name": "Ikeja",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-ikem",
+      "name": "Ikem",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-ikere_ekiti",
+      "name": "Ikere-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ikire",
+      "name": "Ikire",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ikirun",
+      "name": "Ikirun",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-akwa_ibom_state-ikot_ekpene",
+      "name": "Ikot Ekpene",
+      "countryIso2": "NG",
+      "stateId": "NG-akwa_ibom_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ila_orangun",
+      "name": "Ila Orangun",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-ilare",
+      "name": "Ilare",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-ilaro",
+      "name": "Ilaro",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ile_ife",
+      "name": "Ile-Ife",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ilesa",
+      "name": "Ilesa",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-illela",
+      "name": "Illela",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-illushi",
+      "name": "Illushi",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-ilobu",
+      "name": "Ilobu",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-ilorin",
+      "name": "Ilorin",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-imeko",
+      "name": "Imeko",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-inisa",
+      "name": "Inisa",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-iperu",
+      "name": "Iperu",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-ipoti",
+      "name": "Ipoti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-isanlu_itedoijowa",
+      "name": "Isanlu-Itedoijowa",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-isara",
+      "name": "Isara",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-ise_ekiti",
+      "name": "Ise-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ebonyi_state-isieke",
+      "name": "Isieke",
+      "countryIso2": "NG",
+      "stateId": "NG-ebonyi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-akwa_ibom_state-itu",
+      "name": "Itu",
+      "countryIso2": "NG",
+      "stateId": "NG-akwa_ibom_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-iwo",
+      "name": "Iwo",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-jalingo",
+      "name": "Jalingo",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-jebba",
+      "name": "Jebba",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-jega",
+      "name": "Jega",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-jibia",
+      "name": "Jibia",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-jikamshi",
+      "name": "Jikamshi",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-jimeta",
+      "name": "Jimeta",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-jos",
+      "name": "Jos",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-kabba",
+      "name": "Kabba",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-kachia",
+      "name": "Kachia",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-kaduna",
+      "name": "Kaduna",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-kafanchan",
+      "name": "Kafanchan",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-kafarati",
+      "name": "Kafarati",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-kafin_hausa",
+      "name": "Kafin Hausa",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-kagoro",
+      "name": "Kagoro",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-kaiama",
+      "name": "Kaiama",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-kajuru",
+      "name": "Kajuru",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-kaltungo",
+      "name": "Kaltungo",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-kamba",
+      "name": "Kamba",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-kangiwa",
+      "name": "Kangiwa",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-kankara",
+      "name": "Kankara",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kano_state-kano",
+      "name": "Kano",
+      "countryIso2": "NG",
+      "stateId": "NG-kano_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-kari",
+      "name": "Kari",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-katsina",
+      "name": "Katsina",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-kaura_namoda",
+      "name": "Kaura Namoda",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-kazaure",
+      "name": "Kazaure",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-nasarawa_state-keffi",
+      "name": "Keffi",
+      "countryIso2": "NG",
+      "stateId": "NG-nasarawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-kende",
+      "name": "Kende",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-kisi",
+      "name": "Kisi",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-kiyawa",
+      "name": "Kiyawa",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-konkwesso",
+      "name": "Konkwesso",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-kontagora",
+      "name": "Kontagora",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-koton_karfe",
+      "name": "Koton-Karfe",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-kujama",
+      "name": "Kujama",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-federal_capital_territory-kuje",
+      "name": "Kuje",
+      "countryIso2": "NG",
+      "stateId": "NG-federal_capital_territory",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-kukawa",
+      "name": "Kukawa",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-kumagunnam",
+      "name": "Kumagunnam",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-kumo",
+      "name": "Kumo",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-kusheriki",
+      "name": "Kusheriki",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-kuta",
+      "name": "Kuta",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-kwale",
+      "name": "Kwale",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-federal_capital_territory-kwali",
+      "name": "Kwali",
+      "countryIso2": "NG",
+      "stateId": "NG-federal_capital_territory",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-kwatarkwashi",
+      "name": "Kwatarkwashi",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-kwolla",
+      "name": "Kwolla",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-nasarawa_state-lafia",
+      "name": "Lafia",
+      "countryIso2": "NG",
+      "stateId": "NG-nasarawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-lafiagi",
+      "name": "Lafiagi",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-lagos",
+      "name": "Lagos",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-lajere",
+      "name": "Lajere",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-lalupon",
+      "name": "Lalupon",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-lame",
+      "name": "Lame",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-langtang",
+      "name": "Langtang",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-lapai",
+      "name": "Lapai",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-lau",
+      "name": "Lau",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-lere",
+      "name": "Lere",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-lere",
+      "name": "Lere",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-lokoja",
+      "name": "Lokoja",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-machina",
+      "name": "Machina",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-madagali",
+      "name": "Madagali",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-federal_capital_territory-madala",
+      "name": "Madala",
+      "countryIso2": "NG",
+      "stateId": "NG-federal_capital_territory",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-madara",
+      "name": "Madara",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-magumeri",
+      "name": "Magumeri",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-mahuta",
+      "name": "Mahuta",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-maiduguri",
+      "name": "Maiduguri",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-maiyama",
+      "name": "Maiyama",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-lagos-makoko",
+      "name": "Makoko",
+      "countryIso2": "NG",
+      "stateId": "NG-lagos",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-makurdi",
+      "name": "Makurdi",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-mallammaduri",
+      "name": "Mallammaduri",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-mando",
+      "name": "Mando",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-marte",
+      "name": "Marte",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-maru",
+      "name": "Maru",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-mashi",
+      "name": "Mashi",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-mayo_belwa",
+      "name": "Mayo-Belwa",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-mberubu",
+      "name": "Mberubu",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-minna",
+      "name": "Minna",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-miringa",
+      "name": "Miringa",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-misau",
+      "name": "Misau",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-modakeke",
+      "name": "Modakeke",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-monguno",
+      "name": "Monguno",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-moriki",
+      "name": "Moriki",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-mubi",
+      "name": "Mubi",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-mutum_biyu",
+      "name": "Mutum Biyu",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-nafada",
+      "name": "Nafada",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-nasarawa_state-nasarawa",
+      "name": "Nasarawa",
+      "countryIso2": "NG",
+      "stateId": "NG-nasarawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-new_shagunnu",
+      "name": "New Shagunnu",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-ngala",
+      "name": "Ngala",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-ngurore",
+      "name": "Ngurore",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-nguru",
+      "name": "Nguru",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-nkoro",
+      "name": "Nkoro",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-nkpor",
+      "name": "Nkpor",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-nnewi",
+      "name": "Nnewi",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-nsukka",
+      "name": "Nsukka",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-numan",
+      "name": "Numan",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-obiaruku",
+      "name": "Obiaruku",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-obolo_eke_1",
+      "name": "Obolo-Eke (1)",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-ochobo",
+      "name": "Ochobo",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-ode",
+      "name": "Ode",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-odiabidi",
+      "name": "Odiabidi",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-offa",
+      "name": "Offa",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-ogaminana",
+      "name": "Ogaminana",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-ogbomoso",
+      "name": "Ogbomoso",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-ogu",
+      "name": "Ogu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-ogurugu",
+      "name": "Ogurugu",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-imo_state-oguta",
+      "name": "Oguta",
+      "countryIso2": "NG",
+      "stateId": "NG-imo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-ogwashi_uku",
+      "name": "Ogwashi-Uku",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-abia_state-ohafia_ifigh",
+      "name": "Ohafia-Ifigh",
+      "countryIso2": "NG",
+      "stateId": "NG-abia_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-oke_ila",
+      "name": "Oke Ila",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-oke_mesi",
+      "name": "Oke Mesi",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-okeho",
+      "name": "Okeho",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kogi_state-okene",
+      "name": "Okene",
+      "countryIso2": "NG",
+      "stateId": "NG-kogi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-imo_state-okigwe",
+      "name": "Okigwe",
+      "countryIso2": "NG",
+      "stateId": "NG-imo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-okobie",
+      "name": "Okobie",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-okrika",
+      "name": "Okrika",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-okuta",
+      "name": "Okuta",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-olupona",
+      "name": "Olupona",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-omoku",
+      "name": "Omoku",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-omu_aran",
+      "name": "Omu-Aran",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ekiti_state-omuo_ekiti",
+      "name": "Omuo-Ekiti",
+      "countryIso2": "NG",
+      "stateId": "NG-ekiti_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-ondo",
+      "name": "Ondo",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-onitsha",
+      "name": "Onitsha",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-onne",
+      "name": "Onne",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-opi",
+      "name": "Opi",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-opobo",
+      "name": "Opobo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-ore",
+      "name": "Ore",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-orerokpe",
+      "name": "Orerokpe",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-orita_eruwa",
+      "name": "Orita Eruwa",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-imo_state-orlu",
+      "name": "Orlu",
+      "countryIso2": "NG",
+      "stateId": "NG-imo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-imo_state-orodo",
+      "name": "Orodo",
+      "countryIso2": "NG",
+      "stateId": "NG-imo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-osogbo",
+      "name": "Osogbo",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-otan_ayegbaju",
+      "name": "Otan Ayegbaju",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-otukpa",
+      "name": "Otukpa",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-imo_state-owerri",
+      "name": "Owerri",
+      "countryIso2": "NG",
+      "stateId": "NG-imo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ondo_state-owo",
+      "name": "Owo",
+      "countryIso2": "NG",
+      "stateId": "NG-ondo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-ogun_state-owode",
+      "name": "Owode",
+      "countryIso2": "NG",
+      "stateId": "NG-ogun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-osun_state-oyan",
+      "name": "Oyan",
+      "countryIso2": "NG",
+      "stateId": "NG-osun_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-oyigbo",
+      "name": "Oyigbo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-oyo",
+      "name": "Oyo",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-ozubulu",
+      "name": "Ozubulu",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-pankshin",
+      "name": "Pankshin",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-panyam",
+      "name": "Panyam",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-patani",
+      "name": "Patani",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-patigi",
+      "name": "Patigi",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-gombe_state-pindiga",
+      "name": "Pindiga",
+      "countryIso2": "NG",
+      "stateId": "NG-gombe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-port_harcourt",
+      "name": "Port Harcourt",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-yobe_state-potiskum",
+      "name": "Potiskum",
+      "countryIso2": "NG",
+      "stateId": "NG-yobe_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-rabah",
+      "name": "Rabah",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-ringim",
+      "name": "Ringim",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-riti",
+      "name": "Riti",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-robertkiri",
+      "name": "Robertkiri",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rukpoku",
+      "name": "Rukpoku",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rukpoku_obio",
+      "name": "Rukpoku-Obio",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rukwangwo",
+      "name": "Rukwangwo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-ruma",
+      "name": "Ruma",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumakunde",
+      "name": "Rumakunde",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumodome",
+      "name": "Rumodome",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_aholu",
+      "name": "Rumu-Aholu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ahunwa",
+      "name": "Rumu-Ahunwa",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ahunwo",
+      "name": "Rumu-Ahunwo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_chita",
+      "name": "Rumu-Chita",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_eke",
+      "name": "Rumu-Eke",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_eket",
+      "name": "Rumu-Eket",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_eketu",
+      "name": "Rumu-Eketu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_eme",
+      "name": "Rumu-Eme",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_epeni",
+      "name": "Rumu-Epeni",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_igbo",
+      "name": "Rumu-Igbo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ike",
+      "name": "Rumu-Ike",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ikume",
+      "name": "Rumu-Ikume",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ogwu",
+      "name": "Rumu-Ogwu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_okoro_odomey",
+      "name": "Rumu-Okoro-Odomey",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_okwachi",
+      "name": "Rumu-Okwachi",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ola",
+      "name": "Rumu-Ola",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ola",
+      "name": "Rumu-Ola",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_olo",
+      "name": "Rumu-Olo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_olumene",
+      "name": "Rumu-Olumene",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_ome",
+      "name": "Rumu-Ome",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_oparala",
+      "name": "Rumu-Oparala",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_opirikom",
+      "name": "Rumu-Opirikom",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumu_osi",
+      "name": "Rumu-Osi",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuachara",
+      "name": "Rumuachara",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuafo",
+      "name": "Rumuafo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuafo",
+      "name": "Rumuafo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuahi",
+      "name": "Rumuahi",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuahia",
+      "name": "Rumuahia",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuakunde",
+      "name": "Rumuakunde",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuakuru",
+      "name": "Rumuakuru",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumualogu",
+      "name": "Rumualogu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuche",
+      "name": "Rumuche",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuchie",
+      "name": "Rumuchie",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumudara",
+      "name": "Rumudara",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumudara",
+      "name": "Rumudara",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuebele",
+      "name": "Rumuebele",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuehua",
+      "name": "Rumuehua",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuehuo",
+      "name": "Rumuehuo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumueke",
+      "name": "Rumueke",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuekei",
+      "name": "Rumuekei",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuekpe",
+      "name": "Rumuekpe",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumueme",
+      "name": "Rumueme",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumueme",
+      "name": "Rumueme",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuepirikom",
+      "name": "Rumuepirikom",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumugw",
+      "name": "Rumugw",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuji",
+      "name": "Rumuji",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumukalagba",
+      "name": "Rumukalagba",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuke",
+      "name": "Rumuke",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumukoroshe",
+      "name": "Rumukoroshe",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumumasi",
+      "name": "Rumumasi",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumunduru",
+      "name": "Rumunduru",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuoda",
+      "name": "Rumuoda",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuodo",
+      "name": "Rumuodo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuodo_manya",
+      "name": "Rumuodo-Manya",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuodogo",
+      "name": "Rumuodogo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuodomanya",
+      "name": "Rumuodomanya",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuodomaya",
+      "name": "Rumuodomaya",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuoerepe",
+      "name": "Rumuoerepe",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuofa",
+      "name": "Rumuofa",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuokani",
+      "name": "Rumuokani",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuoko",
+      "name": "Rumuoko",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuokoro",
+      "name": "Rumuokoro",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuokwurusi",
+      "name": "Rumuokwurusi",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuola",
+      "name": "Rumuola",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuoparali",
+      "name": "Rumuoparali",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuoqonoma",
+      "name": "Rumuoqonoma",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuoro",
+      "name": "Rumuoro",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumurolu",
+      "name": "Rumurolu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rumuwaji",
+      "name": "Rumuwaji",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-runka",
+      "name": "Runka",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-runuji",
+      "name": "Runuji",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-ruromerezigbu",
+      "name": "Ruromerezigbu",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-rurowolukwo",
+      "name": "Rurowolukwo",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-sade",
+      "name": "Sade",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-oyo_state-saki",
+      "name": "Saki",
+      "countryIso2": "NG",
+      "stateId": "NG-oyo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-jigawa_state-samamiya",
+      "name": "Samamiya",
+      "countryIso2": "NG",
+      "stateId": "NG-jigawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-saminaka",
+      "name": "Saminaka",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-sapele",
+      "name": "Sapele",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-sauri",
+      "name": "Sauri",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-shaffa",
+      "name": "Shaffa",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-shanga",
+      "name": "Shanga",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-shani",
+      "name": "Shani",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-siluko",
+      "name": "Siluko",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-soba",
+      "name": "Soba",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-sofo_birnin_gwari",
+      "name": "Sofo-Birnin-Gwari",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-sokoto",
+      "name": "Sokoto",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-suleja",
+      "name": "Suleja",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-suya",
+      "name": "Suya",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-takum",
+      "name": "Takum",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-tambuwal",
+      "name": "Tambuwal",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-tegina",
+      "name": "Tegina",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-tokombere",
+      "name": "Tokombere",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-toungo",
+      "name": "Toungo",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-zamfara_state-tsafe",
+      "name": "Tsafe",
+      "countryIso2": "NG",
+      "stateId": "NG-zamfara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bayelsa_state-twon_brass",
+      "name": "Twon-Brass",
+      "countryIso2": "NG",
+      "stateId": "NG-bayelsa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-uba",
+      "name": "Uba",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-ubiaja",
+      "name": "Ubiaja",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-enugu_state-udi",
+      "name": "Udi",
+      "countryIso2": "NG",
+      "stateId": "NG-enugu_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-uga",
+      "name": "Uga",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-ugbokpo",
+      "name": "Ugbokpo",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-cross_river_state-ugep",
+      "name": "Ugep",
+      "countryIso2": "NG",
+      "stateId": "NG-cross_river_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-ughelli",
+      "name": "Ughelli",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-ukata",
+      "name": "Ukata",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-abia_state-umuahia",
+      "name": "Umuahia",
+      "countryIso2": "NG",
+      "stateId": "NG-abia_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-umunede",
+      "name": "Umunede",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-edo_state-uromi",
+      "name": "Uromi",
+      "countryIso2": "NG",
+      "stateId": "NG-edo_state",
+      "iata": null
+    },
+    {
+      "id": "NG-anambra_state-uruobo_okija",
+      "name": "Uruobo-Okija",
+      "countryIso2": "NG",
+      "stateId": "NG-anambra_state",
+      "iata": null
+    },
+    {
+      "id": "NG-akwa_ibom_state-uyo",
+      "name": "Uyo",
+      "countryIso2": "NG",
+      "stateId": "NG-akwa_ibom_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-vom",
+      "name": "Vom",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-katsina_state-wagini",
+      "name": "Wagini",
+      "countryIso2": "NG",
+      "stateId": "NG-katsina_state",
+      "iata": null
+    },
+    {
+      "id": "NG-nasarawa_state-wamba",
+      "name": "Wamba",
+      "countryIso2": "NG",
+      "stateId": "NG-nasarawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-delta_state-warri",
+      "name": "Warri",
+      "countryIso2": "NG",
+      "stateId": "NG-delta_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-wasagu",
+      "name": "Wasagu",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-wawa",
+      "name": "Wawa",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-rivers_state-woji",
+      "name": "Woji",
+      "countryIso2": "NG",
+      "stateId": "NG-rivers_state",
+      "iata": null
+    },
+    {
+      "id": "NG-taraba_state-wukari",
+      "name": "Wukari",
+      "countryIso2": "NG",
+      "stateId": "NG-taraba_state",
+      "iata": null
+    },
+    {
+      "id": "NG-sokoto_state-wurno",
+      "name": "Wurno",
+      "countryIso2": "NG",
+      "stateId": "NG-sokoto_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-wuyo",
+      "name": "Wuyo",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-borno_state-yajiwa",
+      "name": "Yajiwa",
+      "countryIso2": "NG",
+      "stateId": "NG-borno_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-yamrat",
+      "name": "Yamrat",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-yanda_bayo",
+      "name": "Yanda Bayo",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-yandev",
+      "name": "Yandev",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kwara_state-yashikera",
+      "name": "Yashikera",
+      "countryIso2": "NG",
+      "stateId": "NG-kwara_state",
+      "iata": null
+    },
+    {
+      "id": "NG-plateau_state-yelwa",
+      "name": "Yelwa",
+      "countryIso2": "NG",
+      "stateId": "NG-plateau_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bayelsa_state-yenagoa",
+      "name": "Yenagoa",
+      "countryIso2": "NG",
+      "stateId": "NG-bayelsa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-adamawa_state-yola",
+      "name": "Yola",
+      "countryIso2": "NG",
+      "stateId": "NG-adamawa_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-yuli",
+      "name": "Yuli",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-zadawa",
+      "name": "Zadawa",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-benue_state-zaki_biam",
+      "name": "Zaki Biam",
+      "countryIso2": "NG",
+      "stateId": "NG-benue_state",
+      "iata": null
+    },
+    {
+      "id": "NG-bauchi_state-zalanga",
+      "name": "Zalanga",
+      "countryIso2": "NG",
+      "stateId": "NG-bauchi_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kaduna_state-zaria",
+      "name": "Zaria",
+      "countryIso2": "NG",
+      "stateId": "NG-kaduna_state",
+      "iata": null
+    },
+    {
+      "id": "NG-niger_state-zungeru",
+      "name": "Zungeru",
+      "countryIso2": "NG",
+      "stateId": "NG-niger_state",
+      "iata": null
+    },
+    {
+      "id": "NG-kebbi_state-zuru",
+      "name": "Zuru",
+      "countryIso2": "NG",
+      "stateId": "NG-kebbi_state",
+      "iata": null
+    }
+  ]
+}

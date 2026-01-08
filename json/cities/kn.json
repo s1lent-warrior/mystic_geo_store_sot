@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "KN",
+  "cities": [
+    {
+      "id": "KN-saint_mary_cayon_parish-cayon",
+      "name": "Cayon",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_mary_cayon_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_paul_charlestown_parish-charlestown",
+      "name": "Charlestown",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_paul_charlestown_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_thomas_lowland_parish-cotton_ground",
+      "name": "Cotton Ground",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_thomas_lowland_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_john_capisterre_parish-dieppe_bay_town",
+      "name": "Dieppe Bay Town",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_john_capisterre_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_john_figtree_parish-fig_tree",
+      "name": "Fig Tree",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_john_figtree_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_george_gingerland_parish-market_shop",
+      "name": "Market Shop",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_george_gingerland_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_thomas_middle_island_parish-middle_island",
+      "name": "Middle Island",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_thomas_middle_island_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_peter_basseterre_parish-monkey_hill",
+      "name": "Monkey Hill",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_peter_basseterre_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_james_windward_parish-newcastle",
+      "name": "Newcastle",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_james_windward_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-christ_church_nichola_town_parish-nicola_town",
+      "name": "Nicola Town",
+      "countryIso2": "KN",
+      "stateId": "KN-christ_church_nichola_town_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_paul_capisterre_parish-saint_paul_s",
+      "name": "Saint Paul’s",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_paul_capisterre_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-saint_anne_sandy_point_parish-sandy_point_town",
+      "name": "Sandy Point Town",
+      "countryIso2": "KN",
+      "stateId": "KN-saint_anne_sandy_point_parish",
+      "iata": null
+    },
+    {
+      "id": "KN-trinity_palmetto_point_parish-trinity",
+      "name": "Trinity",
+      "countryIso2": "KN",
+      "stateId": "KN-trinity_palmetto_point_parish",
+      "iata": null
+    }
+  ]
+}

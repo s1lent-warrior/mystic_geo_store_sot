@@ -1,0 +1,2971 @@
+{
+  "schemaVersion": 1,
+  "bucket": "S",
+  "states": [
+    {
+      "id": "CH-aargau",
+      "name": "Aargau",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-appenzell_ausserrhoden",
+      "name": "Appenzell Ausserrhoden",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-appenzell_innerrhoden",
+      "name": "Appenzell Innerrhoden",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-basel_landschaft",
+      "name": "Basel-Landschaft",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_fribourg",
+      "name": "Canton of Fribourg",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_geneva",
+      "name": "Canton of Geneva",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_jura",
+      "name": "Canton of Jura",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_lucerne",
+      "name": "Canton of Lucerne",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_neuchatel",
+      "name": "Canton of Neuchâtel",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_schaffhausen",
+      "name": "Canton of Schaffhausen",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_solothurn",
+      "name": "Canton of Solothurn",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_st_gallen",
+      "name": "Canton of St. Gallen",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_valais",
+      "name": "Canton of Valais",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_vaud",
+      "name": "Canton of Vaud",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_zug",
+      "name": "Canton of Zug",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-glarus",
+      "name": "Glarus",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-graubunden",
+      "name": "Graubünden",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-nidwalden",
+      "name": "Nidwalden",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-obwalden",
+      "name": "Obwalden",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-schwyz",
+      "name": "Schwyz",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-thurgau",
+      "name": "Thurgau",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-ticino",
+      "name": "Ticino",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-uri",
+      "name": "Uri",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_bern",
+      "name": "canton of Bern",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "CH-canton_of_zurich",
+      "name": "canton of Zürich",
+      "countryIso2": "CH"
+    },
+    {
+      "id": "ES-a_coruna_province",
+      "name": "A Coruña Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-albacete_province",
+      "name": "Albacete Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-alicante_province",
+      "name": "Alicante Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-almeria_province",
+      "name": "Almería Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-andalusia",
+      "name": "Andalusia",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-araba_alava",
+      "name": "Araba / Álava",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-aragon",
+      "name": "Aragon",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-badajoz_province",
+      "name": "Badajoz Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-balearic_islands",
+      "name": "Balearic Islands",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-barcelona_province",
+      "name": "Barcelona Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-basque_country",
+      "name": "Basque Country",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-biscay",
+      "name": "Biscay",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-burgos_province",
+      "name": "Burgos Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-canary_islands",
+      "name": "Canary Islands",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-cantabria",
+      "name": "Cantabria",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-castellon_province",
+      "name": "Castellón Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-castile_and_leon",
+      "name": "Castile and León",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-castile_la_mancha",
+      "name": "Castile-La Mancha",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-catalonia",
+      "name": "Catalonia",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-ceuta",
+      "name": "Ceuta",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-ciudad_real_province",
+      "name": "Ciudad Real Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-community_of_madrid",
+      "name": "Community of Madrid",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-cuenca_province",
+      "name": "Cuenca Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-caceres_province",
+      "name": "Cáceres Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-cadiz_province",
+      "name": "Cádiz Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-cordoba_province",
+      "name": "Córdoba Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-extremadura",
+      "name": "Extremadura",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-galicia",
+      "name": "Galicia",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-gipuzkoa",
+      "name": "Gipuzkoa",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-girona_province",
+      "name": "Girona Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-granada_province",
+      "name": "Granada Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-guadalajara_province",
+      "name": "Guadalajara Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-huelva_province",
+      "name": "Huelva Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-huesca_province",
+      "name": "Huesca Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-jaen_province",
+      "name": "Jaén Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-la_rioja",
+      "name": "La Rioja",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-las_palmas_province",
+      "name": "Las Palmas Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-leon_province",
+      "name": "León Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-lleida_province",
+      "name": "Lleida Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-lugo_province",
+      "name": "Lugo Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-madrid_province",
+      "name": "Madrid Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-melilla",
+      "name": "Melilla",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-murcia_province",
+      "name": "Murcia Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-malaga_province",
+      "name": "Málaga Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-navarre",
+      "name": "Navarre",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-ourense_province",
+      "name": "Ourense Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-palencia_province",
+      "name": "Palencia Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-pontevedra_province",
+      "name": "Pontevedra Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-province_of_asturias",
+      "name": "Province of Asturias",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-province_of_avila",
+      "name": "Province of Ávila",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-region_of_murcia",
+      "name": "Region of Murcia",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-salamanca_province",
+      "name": "Salamanca Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-santa_cruz_de_tenerife_province",
+      "name": "Santa Cruz de Tenerife Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-segovia_province",
+      "name": "Segovia Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-seville_province",
+      "name": "Seville Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-soria_province",
+      "name": "Soria Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-tarragona_province",
+      "name": "Tarragona Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-teruel_province",
+      "name": "Teruel Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-toledo_province",
+      "name": "Toledo Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-valencia_province",
+      "name": "Valencia Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-valencian_community",
+      "name": "Valencian Community",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-valladolid_province",
+      "name": "Valladolid Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-zamora_province",
+      "name": "Zamora Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "ES-zaragoza_province",
+      "name": "Zaragoza Province",
+      "countryIso2": "ES"
+    },
+    {
+      "id": "KN-christ_church_nichola_town_parish",
+      "name": "Christ Church Nichola Town Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-nevis",
+      "name": "Nevis",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_anne_sandy_point_parish",
+      "name": "Saint Anne Sandy Point Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_george_gingerland_parish",
+      "name": "Saint George Gingerland Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_james_windward_parish",
+      "name": "Saint James Windward Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_john_capisterre_parish",
+      "name": "Saint John Capisterre Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_john_figtree_parish",
+      "name": "Saint John Figtree Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_kitts",
+      "name": "Saint Kitts",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_mary_cayon_parish",
+      "name": "Saint Mary Cayon Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_paul_capisterre_parish",
+      "name": "Saint Paul Capisterre Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_paul_charlestown_parish",
+      "name": "Saint Paul Charlestown Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_peter_basseterre_parish",
+      "name": "Saint Peter Basseterre Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_thomas_lowland_parish",
+      "name": "Saint Thomas Lowland Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-saint_thomas_middle_island_parish",
+      "name": "Saint Thomas Middle Island Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "KN-trinity_palmetto_point_parish",
+      "name": "Trinity Palmetto Point Parish",
+      "countryIso2": "KN"
+    },
+    {
+      "id": "LC-anse_la_raye_quarter",
+      "name": "Anse la Raye Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-canaries",
+      "name": "Canaries",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-castries_quarter",
+      "name": "Castries Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-choiseul_quarter",
+      "name": "Choiseul Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-dauphin_quarter",
+      "name": "Dauphin Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-dennery_quarter",
+      "name": "Dennery Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-gros_islet_quarter",
+      "name": "Gros Islet Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-laborie_quarter",
+      "name": "Laborie Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-micoud_quarter",
+      "name": "Micoud Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-praslin_quarter",
+      "name": "Praslin Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-soufriere_quarter",
+      "name": "Soufrière Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LC-vieux_fort_quarter",
+      "name": "Vieux Fort Quarter",
+      "countryIso2": "LC"
+    },
+    {
+      "id": "LK-ampara_district",
+      "name": "Ampara District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-anuradhapura_district",
+      "name": "Anuradhapura District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-badulla_district",
+      "name": "Badulla District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-batticaloa_district",
+      "name": "Batticaloa District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-central_province",
+      "name": "Central Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-colombo_district",
+      "name": "Colombo District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-eastern_province",
+      "name": "Eastern Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-galle_district",
+      "name": "Galle District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-gampaha_district",
+      "name": "Gampaha District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-hambantota_district",
+      "name": "Hambantota District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-jaffna_district",
+      "name": "Jaffna District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-kalutara_district",
+      "name": "Kalutara District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-kandy_district",
+      "name": "Kandy District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-kegalle_district",
+      "name": "Kegalle District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-kilinochchi_district",
+      "name": "Kilinochchi District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-mannar_district",
+      "name": "Mannar District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-matale_district",
+      "name": "Matale District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-matara_district",
+      "name": "Matara District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-monaragala_district",
+      "name": "Monaragala District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-mullaitivu_district",
+      "name": "Mullaitivu District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-north_central_province",
+      "name": "North Central Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-north_western_province",
+      "name": "North Western Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-northern_province",
+      "name": "Northern Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-nuwara_eliya_district",
+      "name": "Nuwara Eliya District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-polonnaruwa_district",
+      "name": "Polonnaruwa District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-puttalam_district",
+      "name": "Puttalam District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-ratnapura_district",
+      "name": "Ratnapura district",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-sabaragamuwa_province",
+      "name": "Sabaragamuwa Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-southern_province",
+      "name": "Southern Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-trincomalee_district",
+      "name": "Trincomalee District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-uva_province",
+      "name": "Uva Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-vavuniya_district",
+      "name": "Vavuniya District",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "LK-western_province",
+      "name": "Western Province",
+      "countryIso2": "LK"
+    },
+    {
+      "id": "RS-belgrade",
+      "name": "Belgrade",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-bor_district",
+      "name": "Bor District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-branicevo_district",
+      "name": "Braničevo District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-central_banat_district",
+      "name": "Central Banat District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-jablanica_district",
+      "name": "Jablanica District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-kolubara_district",
+      "name": "Kolubara District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-macva_district",
+      "name": "Mačva District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-moravica_district",
+      "name": "Moravica District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-nisava_district",
+      "name": "Nišava District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-north_banat_district",
+      "name": "North Banat District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-north_backa_district",
+      "name": "North Bačka District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-pirot_district",
+      "name": "Pirot District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-podunavlje_district",
+      "name": "Podunavlje District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-pomoravlje_district",
+      "name": "Pomoravlje District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-pcinja_district",
+      "name": "Pčinja District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-rasina_district",
+      "name": "Rasina District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-raska_district",
+      "name": "Raška District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-south_banat_district",
+      "name": "South Banat District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-south_backa_district",
+      "name": "South Bačka District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-srem_district",
+      "name": "Srem District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-toplica_district",
+      "name": "Toplica District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-vojvodina",
+      "name": "Vojvodina",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-west_backa_district",
+      "name": "West Bačka District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-zajecar_district",
+      "name": "Zaječar District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-zlatibor_district",
+      "name": "Zlatibor District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "RS-sumadija_district",
+      "name": "Šumadija District",
+      "countryIso2": "RS"
+    },
+    {
+      "id": "SA-asir_region",
+      "name": "'Asir Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-al_bahah_region",
+      "name": "Al Bahah Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-al_jawf_region",
+      "name": "Al Jawf Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-al_madinah_region",
+      "name": "Al Madinah Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-al_qassim_region",
+      "name": "Al-Qassim Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-eastern_province",
+      "name": "Eastern Province",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-ha_il_region",
+      "name": "Ha'il Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-jizan_region",
+      "name": "Jizan Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-makkah_region",
+      "name": "Makkah Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-najran_region",
+      "name": "Najran Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-northern_borders_region",
+      "name": "Northern Borders Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-riyadh_region",
+      "name": "Riyadh Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SA-tabuk_region",
+      "name": "Tabuk Region",
+      "countryIso2": "SA"
+    },
+    {
+      "id": "SB-central_province",
+      "name": "Central Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-choiseul_province",
+      "name": "Choiseul Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-guadalcanal_province",
+      "name": "Guadalcanal Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-honiara",
+      "name": "Honiara",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-isabel_province",
+      "name": "Isabel Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-makira_ulawa_province",
+      "name": "Makira-Ulawa Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-malaita_province",
+      "name": "Malaita Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-rennell_and_bellona_province",
+      "name": "Rennell and Bellona Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-temotu_province",
+      "name": "Temotu Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SB-western_province",
+      "name": "Western Province",
+      "countryIso2": "SB"
+    },
+    {
+      "id": "SC-anse_boileau",
+      "name": "Anse Boileau",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-anse_royale",
+      "name": "Anse Royale",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-anse_aux_pins",
+      "name": "Anse-aux-Pins",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-au_cap",
+      "name": "Au Cap",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-baie_lazare",
+      "name": "Baie Lazare",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-baie_sainte_anne",
+      "name": "Baie Sainte Anne",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-beau_vallon",
+      "name": "Beau Vallon",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-bel_air",
+      "name": "Bel Air",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-bel_ombre",
+      "name": "Bel Ombre",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-cascade",
+      "name": "Cascade",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-glacis",
+      "name": "Glacis",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-grand_anse_mahe",
+      "name": "Grand'Anse Mahé",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-grand_anse_praslin",
+      "name": "Grand'Anse Praslin",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-la_digue",
+      "name": "La Digue",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-la_riviere_anglaise",
+      "name": "La Rivière Anglaise",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-les_mamelles",
+      "name": "Les Mamelles",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-mont_buxton",
+      "name": "Mont Buxton",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-mont_fleuri",
+      "name": "Mont Fleuri",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-plaisance",
+      "name": "Plaisance",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-pointe_la_rue",
+      "name": "Pointe La Rue",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-port_glaud",
+      "name": "Port Glaud",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-roche_caiman",
+      "name": "Roche Caiman",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-saint_louis",
+      "name": "Saint Louis",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SC-takamaka",
+      "name": "Takamaka",
+      "countryIso2": "SC"
+    },
+    {
+      "id": "SD-al_jazirah",
+      "name": "Al Jazirah",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-al_qadarif",
+      "name": "Al Qadarif",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-blue_nile",
+      "name": "Blue Nile",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-central_darfur",
+      "name": "Central Darfur",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-east_darfur",
+      "name": "East Darfur",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-kassala",
+      "name": "Kassala",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-khartoum",
+      "name": "Khartoum",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-north_darfur",
+      "name": "North Darfur",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-north_kordofan",
+      "name": "North Kordofan",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-northern",
+      "name": "Northern",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-red_sea",
+      "name": "Red Sea",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-river_nile",
+      "name": "River Nile",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-sennar",
+      "name": "Sennar",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-south_darfur",
+      "name": "South Darfur",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-south_kordofan",
+      "name": "South Kordofan",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-west_darfur",
+      "name": "West Darfur",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-west_kordofan",
+      "name": "West Kordofan",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SD-white_nile",
+      "name": "White Nile",
+      "countryIso2": "SD"
+    },
+    {
+      "id": "SE-blekinge",
+      "name": "Blekinge",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-dalarna_county",
+      "name": "Dalarna County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-gotland_county",
+      "name": "Gotland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-gavleborg_county",
+      "name": "Gävleborg County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-halland_county",
+      "name": "Halland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-jonkoping_county",
+      "name": "Jönköping County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-kalmar_county",
+      "name": "Kalmar County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-kronoberg_county",
+      "name": "Kronoberg County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-norrbotten_county",
+      "name": "Norrbotten County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-skane_county",
+      "name": "Skåne County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-stockholm_county",
+      "name": "Stockholm County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-sodermanland_county",
+      "name": "Södermanland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-uppsala_county",
+      "name": "Uppsala County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-varmland_county",
+      "name": "Värmland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-vasterbotten_county",
+      "name": "Västerbotten County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-vasternorrland_county",
+      "name": "Västernorrland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-vastmanland_county",
+      "name": "Västmanland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-vastra_gotaland_county",
+      "name": "Västra Götaland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-orebro_county",
+      "name": "Örebro County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SE-ostergotland_county",
+      "name": "Östergötland County",
+      "countryIso2": "SE"
+    },
+    {
+      "id": "SG-central_singapore_community_development_council",
+      "name": "Central Singapore Community Development Council",
+      "countryIso2": "SG"
+    },
+    {
+      "id": "SG-north_east_community_development_council",
+      "name": "North East Community Development Council",
+      "countryIso2": "SG"
+    },
+    {
+      "id": "SG-north_west_community_development_council",
+      "name": "North West Community Development Council",
+      "countryIso2": "SG"
+    },
+    {
+      "id": "SG-south_east_community_development_council",
+      "name": "South East Community Development Council",
+      "countryIso2": "SG"
+    },
+    {
+      "id": "SG-south_west_community_development_council",
+      "name": "South West Community Development Council",
+      "countryIso2": "SG"
+    },
+    {
+      "id": "SI-ajdovscina_municipality",
+      "name": "Ajdovščina Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ankaran_municipality",
+      "name": "Ankaran Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-beltinci_municipality",
+      "name": "Beltinci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-benedikt_municipality",
+      "name": "Benedikt Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-bistrica_ob_sotli_municipality",
+      "name": "Bistrica ob Sotli Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-bled_municipality",
+      "name": "Bled Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-bloke_municipality",
+      "name": "Bloke Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-bohinj_municipality",
+      "name": "Bohinj Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-borovnica_municipality",
+      "name": "Borovnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-bovec_municipality",
+      "name": "Bovec Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-braslovce_municipality",
+      "name": "Braslovče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-brda_municipality",
+      "name": "Brda Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-brezovica_municipality",
+      "name": "Brezovica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-brezice_municipality",
+      "name": "Brežice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-cankova_municipality",
+      "name": "Cankova Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-cerklje_na_gorenjskem_municipality",
+      "name": "Cerklje na Gorenjskem Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-cerknica_municipality",
+      "name": "Cerknica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-cerkno_municipality",
+      "name": "Cerkno Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-cerkvenjak_municipality",
+      "name": "Cerkvenjak Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-city_municipality_of_celje",
+      "name": "City Municipality of Celje",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-city_municipality_of_novo_mesto",
+      "name": "City Municipality of Novo Mesto",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-destrnik_municipality",
+      "name": "Destrnik Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-divaca_municipality",
+      "name": "Divača Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dobje_municipality",
+      "name": "Dobje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dobrepolje_municipality",
+      "name": "Dobrepolje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dobrna_municipality",
+      "name": "Dobrna Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dobrova_polhov_gradec_municipality",
+      "name": "Dobrova–Polhov Gradec Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dobrovnik_municipality",
+      "name": "Dobrovnik Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dol_pri_ljubljani_municipality",
+      "name": "Dol pri Ljubljani Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dolenjske_toplice_municipality",
+      "name": "Dolenjske Toplice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-domzale_municipality",
+      "name": "Domžale Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dornava_municipality",
+      "name": "Dornava Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-dravograd_municipality",
+      "name": "Dravograd Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-duplek_municipality",
+      "name": "Duplek Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-gorenja_vas_poljane_municipality",
+      "name": "Gorenja Vas–Poljane Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-gorisnica_municipality",
+      "name": "Gorišnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-gorje_municipality",
+      "name": "Gorje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-gornja_radgona_municipality",
+      "name": "Gornja Radgona Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-gornji_grad_municipality",
+      "name": "Gornji Grad Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-gornji_petrovci_municipality",
+      "name": "Gornji Petrovci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-grad_municipality",
+      "name": "Grad Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-grosuplje_municipality",
+      "name": "Grosuplje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-hajdina_municipality",
+      "name": "Hajdina Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-hodos_municipality",
+      "name": "Hodoš Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-horjul_municipality",
+      "name": "Horjul Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-hoce_slivnica_municipality",
+      "name": "Hoče–Slivnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-hrastnik_municipality",
+      "name": "Hrastnik Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-hrpelje_kozina_municipality",
+      "name": "Hrpelje–Kozina Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-idrija_municipality",
+      "name": "Idrija Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ig_municipality",
+      "name": "Ig Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ivancna_gorica_municipality",
+      "name": "Ivančna Gorica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-izola_municipality",
+      "name": "Izola Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-jesenice_municipality",
+      "name": "Jesenice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-jezersko_municipality",
+      "name": "Jezersko Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-jursinci_municipality",
+      "name": "Juršinci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kamnik_municipality",
+      "name": "Kamnik Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kanal_ob_soci_municipality",
+      "name": "Kanal ob Soči Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kidricevo_municipality",
+      "name": "Kidričevo Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kobarid_municipality",
+      "name": "Kobarid Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kobilje_municipality",
+      "name": "Kobilje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-komen_municipality",
+      "name": "Komen Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-komenda_municipality",
+      "name": "Komenda Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-koper_city_municipality",
+      "name": "Koper City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kostanjevica_na_krki_municipality",
+      "name": "Kostanjevica na Krki Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kostel_municipality",
+      "name": "Kostel Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kozje_municipality",
+      "name": "Kozje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kocevje_municipality",
+      "name": "Kočevje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kranj_city_municipality",
+      "name": "Kranj City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kranjska_gora_municipality",
+      "name": "Kranjska Gora Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-krizevci_municipality",
+      "name": "Križevci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kungota",
+      "name": "Kungota",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-kuzma_municipality",
+      "name": "Kuzma Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-lasko_municipality",
+      "name": "Laško Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-lenart_municipality",
+      "name": "Lenart Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-lendava_municipality",
+      "name": "Lendava Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-litija_municipality",
+      "name": "Litija Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ljubljana_city_municipality",
+      "name": "Ljubljana City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ljubno_municipality",
+      "name": "Ljubno Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ljutomer_municipality",
+      "name": "Ljutomer Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-logatec_municipality",
+      "name": "Logatec Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-log_dragomer_municipality",
+      "name": "Log–Dragomer Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-lovrenc_na_pohorju_municipality",
+      "name": "Lovrenc na Pohorju Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-loska_dolina_municipality",
+      "name": "Loška Dolina Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-loski_potok_municipality",
+      "name": "Loški Potok Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-lukovica_municipality",
+      "name": "Lukovica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-luce_municipality",
+      "name": "Luče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-majsperk_municipality",
+      "name": "Majšperk Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-makole_municipality",
+      "name": "Makole Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-maribor_city_municipality",
+      "name": "Maribor City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-markovci_municipality",
+      "name": "Markovci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-medvode_municipality",
+      "name": "Medvode Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-menges_municipality",
+      "name": "Mengeš Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-metlika_municipality",
+      "name": "Metlika Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-mezica_municipality",
+      "name": "Mežica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-miklavz_na_dravskem_polju_municipality",
+      "name": "Miklavž na Dravskem Polju Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-miren_kostanjevica_municipality",
+      "name": "Miren–Kostanjevica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-mirna_municipality",
+      "name": "Mirna Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-mirna_pec_municipality",
+      "name": "Mirna Peč Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-mislinja_municipality",
+      "name": "Mislinja Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-mokronog_trebelno_municipality",
+      "name": "Mokronog–Trebelno Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-moravske_toplice_municipality",
+      "name": "Moravske Toplice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-moravce_municipality",
+      "name": "Moravče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-mozirje_municipality",
+      "name": "Mozirje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-municipality_of_apace",
+      "name": "Municipality of Apače",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-municipality_of_cirkulane",
+      "name": "Municipality of Cirkulane",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-municipality_of_ilirska_bistrica",
+      "name": "Municipality of Ilirska Bistrica",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-municipality_of_krsko",
+      "name": "Municipality of Krško",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-municipality_of_skofljica",
+      "name": "Municipality of Škofljica",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-murska_sobota_city_municipality",
+      "name": "Murska Sobota City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-muta_municipality",
+      "name": "Muta Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-naklo_municipality",
+      "name": "Naklo Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-nazarje_municipality",
+      "name": "Nazarje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-nova_gorica_city_municipality",
+      "name": "Nova Gorica City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-odranci_municipality",
+      "name": "Odranci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-oplotnica",
+      "name": "Oplotnica",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ormoz_municipality",
+      "name": "Ormož Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-osilnica_municipality",
+      "name": "Osilnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-pesnica_municipality",
+      "name": "Pesnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-piran_municipality",
+      "name": "Piran Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-pivka_municipality",
+      "name": "Pivka Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-podlehnik_municipality",
+      "name": "Podlehnik Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-podvelka_municipality",
+      "name": "Podvelka Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-podcetrtek_municipality",
+      "name": "Podčetrtek Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-poljcane_municipality",
+      "name": "Poljčane Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-polzela_municipality",
+      "name": "Polzela Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-postojna_municipality",
+      "name": "Postojna Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-prebold_municipality",
+      "name": "Prebold Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-preddvor_municipality",
+      "name": "Preddvor Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-prevalje_municipality",
+      "name": "Prevalje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ptuj_city_municipality",
+      "name": "Ptuj City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-puconci_municipality",
+      "name": "Puconci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-radenci_municipality",
+      "name": "Radenci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-radece_municipality",
+      "name": "Radeče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-radlje_ob_dravi_municipality",
+      "name": "Radlje ob Dravi Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-radovljica_municipality",
+      "name": "Radovljica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ravne_na_koroskem_municipality",
+      "name": "Ravne na Koroškem Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-razkrizje_municipality",
+      "name": "Razkrižje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-race_fram_municipality",
+      "name": "Rače–Fram Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-rence_vogrsko_municipality",
+      "name": "Renče–Vogrsko Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-recica_ob_savinji_municipality",
+      "name": "Rečica ob Savinji Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ribnica_municipality",
+      "name": "Ribnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ribnica_na_pohorju_municipality",
+      "name": "Ribnica na Pohorju Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-rogatec_municipality",
+      "name": "Rogatec Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-rogaska_slatina_municipality",
+      "name": "Rogaška Slatina Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-rogasovci_municipality",
+      "name": "Rogašovci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ruse_municipality",
+      "name": "Ruše Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-selnica_ob_dravi_municipality",
+      "name": "Selnica ob Dravi Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-semic_municipality",
+      "name": "Semič Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sevnica_municipality",
+      "name": "Sevnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sezana_municipality",
+      "name": "Sežana Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-slovenj_gradec_city_municipality",
+      "name": "Slovenj Gradec City Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-slovenska_bistrica_municipality",
+      "name": "Slovenska Bistrica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-slovenske_konjice_municipality",
+      "name": "Slovenske Konjice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sodrazica_municipality",
+      "name": "Sodražica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-solcava_municipality",
+      "name": "Solčava Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sredisce_ob_dravi",
+      "name": "Središče ob Dravi",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-starse_municipality",
+      "name": "Starše Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-straza_municipality",
+      "name": "Straža Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sveta_ana_municipality",
+      "name": "Sveta Ana Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sveta_trojica_v_slovenskih_goricah_municipality",
+      "name": "Sveta Trojica v Slovenskih Goricah Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sveti_andraz_v_slovenskih_goricah_municipality",
+      "name": "Sveti Andraž v Slovenskih Goricah Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sveti_jurij_ob_scavnici_municipality",
+      "name": "Sveti Jurij ob Ščavnici Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sveti_jurij_v_slovenskih_goricah_municipality",
+      "name": "Sveti Jurij v Slovenskih Goricah Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sveti_tomaz_municipality",
+      "name": "Sveti Tomaž Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-tabor_municipality",
+      "name": "Tabor Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-tisina_municipality",
+      "name": "Tišina Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-tolmin_municipality",
+      "name": "Tolmin Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-trbovlje_municipality",
+      "name": "Trbovlje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-trebnje_municipality",
+      "name": "Trebnje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-trnovska_vas_municipality",
+      "name": "Trnovska Vas Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-trzin_municipality",
+      "name": "Trzin Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-trzic_municipality",
+      "name": "Tržič Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-turnisce_municipality",
+      "name": "Turnišče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-velika_polana_municipality",
+      "name": "Velika Polana Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-velike_lasce_municipality",
+      "name": "Velike Lašče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-verzej_municipality",
+      "name": "Veržej Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-videm_municipality",
+      "name": "Videm Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vipava_municipality",
+      "name": "Vipava Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vitanje_municipality",
+      "name": "Vitanje Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vodice_municipality",
+      "name": "Vodice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vojnik_municipality",
+      "name": "Vojnik Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vransko_municipality",
+      "name": "Vransko Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vrhnika_municipality",
+      "name": "Vrhnika Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-vuzenica_municipality",
+      "name": "Vuzenica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zagorje_ob_savi_municipality",
+      "name": "Zagorje ob Savi Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zavrc_municipality",
+      "name": "Zavrč Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zrece_municipality",
+      "name": "Zreče Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-crensovci_municipality",
+      "name": "Črenšovci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-crna_na_koroskem_municipality",
+      "name": "Črna na Koroškem Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-crnomelj_municipality",
+      "name": "Črnomelj Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-salovci_municipality",
+      "name": "Šalovci Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sempeter_vrtojba_municipality",
+      "name": "Šempeter–Vrtojba Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sentilj_municipality",
+      "name": "Šentilj Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sentjernej_municipality",
+      "name": "Šentjernej Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sentjur_municipality",
+      "name": "Šentjur Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sentrupert_municipality",
+      "name": "Šentrupert Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sencur_municipality",
+      "name": "Šenčur Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-skocjan_municipality",
+      "name": "Škocjan Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-skofja_loka_municipality",
+      "name": "Škofja Loka Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-smarje_pri_jelsah_municipality",
+      "name": "Šmarje pri Jelšah Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-smarjeske_toplice_municipality",
+      "name": "Šmarješke Toplice Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-smartno_ob_paki_municipality",
+      "name": "Šmartno ob Paki Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-smartno_pri_litiji_municipality",
+      "name": "Šmartno pri Litiji Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-sostanj_municipality",
+      "name": "Šoštanj Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-store_municipality",
+      "name": "Štore Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zalec_municipality",
+      "name": "Žalec Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zelezniki_municipality",
+      "name": "Železniki Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zetale_municipality",
+      "name": "Žetale Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-ziri_municipality",
+      "name": "Žiri Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zirovnica_municipality",
+      "name": "Žirovnica Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SI-zuzemberk_municipality",
+      "name": "Žužemberk Municipality",
+      "countryIso2": "SI"
+    },
+    {
+      "id": "SK-banska_bystrica_region",
+      "name": "Banská Bystrica Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-bratislava_region",
+      "name": "Bratislava Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-kosice_region",
+      "name": "Košice Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-nitra_region",
+      "name": "Nitra Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-presov_region",
+      "name": "Prešov Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-trencin_region",
+      "name": "Trenčín Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-trnava_region",
+      "name": "Trnava Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SK-zilina_region",
+      "name": "Žilina Region",
+      "countryIso2": "SK"
+    },
+    {
+      "id": "SL-eastern_province",
+      "name": "Eastern Province",
+      "countryIso2": "SL"
+    },
+    {
+      "id": "SL-northern_province",
+      "name": "Northern Province",
+      "countryIso2": "SL"
+    },
+    {
+      "id": "SL-southern_province",
+      "name": "Southern Province",
+      "countryIso2": "SL"
+    },
+    {
+      "id": "SL-western_area",
+      "name": "Western Area",
+      "countryIso2": "SL"
+    },
+    {
+      "id": "SM-acquaviva",
+      "name": "Acquaviva",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-borgo_maggiore",
+      "name": "Borgo Maggiore",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-chiesanuova",
+      "name": "Chiesanuova",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-domagnano",
+      "name": "Domagnano",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-faetano",
+      "name": "Faetano",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-fiorentino",
+      "name": "Fiorentino",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-montegiardino",
+      "name": "Montegiardino",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-san_marino",
+      "name": "San Marino",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SM-serravalle",
+      "name": "Serravalle",
+      "countryIso2": "SM"
+    },
+    {
+      "id": "SN-dakar",
+      "name": "Dakar",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-diourbel_region",
+      "name": "Diourbel Region",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-fatick",
+      "name": "Fatick",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-kaffrine",
+      "name": "Kaffrine",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-kaolack",
+      "name": "Kaolack",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-kolda",
+      "name": "Kolda",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-kedougou",
+      "name": "Kédougou",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-louga",
+      "name": "Louga",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-matam",
+      "name": "Matam",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-saint_louis",
+      "name": "Saint-Louis",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-sedhiou",
+      "name": "Sédhiou",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-tambacounda_region",
+      "name": "Tambacounda Region",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-thies_region",
+      "name": "Thiès Region",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SN-ziguinchor",
+      "name": "Ziguinchor",
+      "countryIso2": "SN"
+    },
+    {
+      "id": "SO-awdal_region",
+      "name": "Awdal Region",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-bakool",
+      "name": "Bakool",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-banaadir",
+      "name": "Banaadir",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-bari",
+      "name": "Bari",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-bay",
+      "name": "Bay",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-galguduud",
+      "name": "Galguduud",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-gedo",
+      "name": "Gedo",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-hiran",
+      "name": "Hiran",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-lower_juba",
+      "name": "Lower Juba",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-lower_shebelle",
+      "name": "Lower Shebelle",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-middle_juba",
+      "name": "Middle Juba",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-middle_shebelle",
+      "name": "Middle Shebelle",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-mudug",
+      "name": "Mudug",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-nugal",
+      "name": "Nugal",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-sanaag_region",
+      "name": "Sanaag Region",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SO-togdheer_region",
+      "name": "Togdheer Region",
+      "countryIso2": "SO"
+    },
+    {
+      "id": "SR-brokopondo_district",
+      "name": "Brokopondo District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-commewijne_district",
+      "name": "Commewijne District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-coronie_district",
+      "name": "Coronie District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-marowijne_district",
+      "name": "Marowijne District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-nickerie_district",
+      "name": "Nickerie District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-para_district",
+      "name": "Para District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-paramaribo_district",
+      "name": "Paramaribo District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-saramacca_district",
+      "name": "Saramacca District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-sipaliwini_district",
+      "name": "Sipaliwini District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SR-wanica_district",
+      "name": "Wanica District",
+      "countryIso2": "SR"
+    },
+    {
+      "id": "SS-central_equatoria",
+      "name": "Central Equatoria",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-eastern_equatoria",
+      "name": "Eastern Equatoria",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-jonglei_state",
+      "name": "Jonglei State",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-lakes",
+      "name": "Lakes",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-northern_bahr_el_ghazal",
+      "name": "Northern Bahr el Ghazal",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-unity",
+      "name": "Unity",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-upper_nile",
+      "name": "Upper Nile",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-warrap",
+      "name": "Warrap",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-western_bahr_el_ghazal",
+      "name": "Western Bahr el Ghazal",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "SS-western_equatoria",
+      "name": "Western Equatoria",
+      "countryIso2": "SS"
+    },
+    {
+      "id": "ST-principe_province",
+      "name": "Príncipe Province",
+      "countryIso2": "ST"
+    },
+    {
+      "id": "ST-sao_tome_province",
+      "name": "São Tomé Province",
+      "countryIso2": "ST"
+    },
+    {
+      "id": "SY-al_hasakah_governorate",
+      "name": "Al-Hasakah Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-al_raqqah_governorate",
+      "name": "Al-Raqqah Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-aleppo_governorate",
+      "name": "Aleppo Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-as_suwayda_governorate",
+      "name": "As-Suwayda Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-damascus_governorate",
+      "name": "Damascus Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-daraa_governorate",
+      "name": "Daraa Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-deir_ez_zor_governorate",
+      "name": "Deir ez-Zor Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-hama_governorate",
+      "name": "Hama Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-homs_governorate",
+      "name": "Homs Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-idlib_governorate",
+      "name": "Idlib Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-latakia_governorate",
+      "name": "Latakia Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-quneitra_governorate",
+      "name": "Quneitra Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-rif_dimashq_governorate",
+      "name": "Rif Dimashq Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SY-tartus_governorate",
+      "name": "Tartus Governorate",
+      "countryIso2": "SY"
+    },
+    {
+      "id": "SZ-hhohho_district",
+      "name": "Hhohho District",
+      "countryIso2": "SZ"
+    },
+    {
+      "id": "SZ-lubombo_district",
+      "name": "Lubombo District",
+      "countryIso2": "SZ"
+    },
+    {
+      "id": "SZ-manzini_district",
+      "name": "Manzini District",
+      "countryIso2": "SZ"
+    },
+    {
+      "id": "SZ-shiselweni_district",
+      "name": "Shiselweni District",
+      "countryIso2": "SZ"
+    },
+    {
+      "id": "VC-charlotte_parish",
+      "name": "Charlotte Parish",
+      "countryIso2": "VC"
+    },
+    {
+      "id": "VC-grenadines_parish",
+      "name": "Grenadines Parish",
+      "countryIso2": "VC"
+    },
+    {
+      "id": "VC-saint_andrew_parish",
+      "name": "Saint Andrew Parish",
+      "countryIso2": "VC"
+    },
+    {
+      "id": "VC-saint_david_parish",
+      "name": "Saint David Parish",
+      "countryIso2": "VC"
+    },
+    {
+      "id": "VC-saint_george_parish",
+      "name": "Saint George Parish",
+      "countryIso2": "VC"
+    },
+    {
+      "id": "VC-saint_patrick_parish",
+      "name": "Saint Patrick Parish",
+      "countryIso2": "VC"
+    },
+    {
+      "id": "WS-a_ana",
+      "name": "A'ana",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-aiga_i_le_tai",
+      "name": "Aiga-i-le-Tai",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-atua",
+      "name": "Atua",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-fa_asaleleaga",
+      "name": "Fa'asaleleaga",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-gaga_emauga",
+      "name": "Gaga'emauga",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-gaga_ifomauga",
+      "name": "Gaga'ifomauga",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-palauli",
+      "name": "Palauli",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-satupa_itea",
+      "name": "Satupa'itea",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-tuamasaga",
+      "name": "Tuamasaga",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-va_a_o_fonoti",
+      "name": "Va'a-o-Fonoti",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "WS-vaisigano",
+      "name": "Vaisigano",
+      "countryIso2": "WS"
+    },
+    {
+      "id": "ZA-eastern_cape",
+      "name": "Eastern Cape",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-free_state",
+      "name": "Free State",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-gauteng",
+      "name": "Gauteng",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-kwazulu_natal",
+      "name": "KwaZulu-Natal",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-limpopo",
+      "name": "Limpopo",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-mpumalanga",
+      "name": "Mpumalanga",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-north_west",
+      "name": "North West",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-northern_cape",
+      "name": "Northern Cape",
+      "countryIso2": "ZA"
+    },
+    {
+      "id": "ZA-western_cape",
+      "name": "Western Cape",
+      "countryIso2": "ZA"
+    }
+  ]
+}

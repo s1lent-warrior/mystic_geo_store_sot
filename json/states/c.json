@@ -1,0 +1,2111 @@
+{
+  "schemaVersion": 1,
+  "bucket": "C",
+  "states": [
+    {
+      "id": "CA-alberta",
+      "name": "Alberta",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-british_columbia",
+      "name": "British Columbia",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-manitoba",
+      "name": "Manitoba",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-new_brunswick",
+      "name": "New Brunswick",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-newfoundland_and_labrador",
+      "name": "Newfoundland and Labrador",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-northwest_territories",
+      "name": "Northwest Territories",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-nova_scotia",
+      "name": "Nova Scotia",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-nunavut",
+      "name": "Nunavut",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-ontario",
+      "name": "Ontario",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-prince_edward_island",
+      "name": "Prince Edward Island",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-quebec",
+      "name": "Quebec",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-saskatchewan",
+      "name": "Saskatchewan",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CA-yukon",
+      "name": "Yukon",
+      "countryIso2": "CA"
+    },
+    {
+      "id": "CD-bandundu_province",
+      "name": "Bandundu Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-bas_congo_province",
+      "name": "Bas-Congo province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-bas_uele",
+      "name": "Bas-Uele",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-haut_katanga_province",
+      "name": "Haut-Katanga Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-haut_lomami_district",
+      "name": "Haut-Lomami District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-haut_uele",
+      "name": "Haut-Uele",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-ituri_interim_administration",
+      "name": "Ituri Interim Administration",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-kasai_district",
+      "name": "Kasaï District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-kasai_occidental",
+      "name": "Kasaï-Occidental",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-kasai_oriental",
+      "name": "Kasaï-Oriental",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-katanga_province",
+      "name": "Katanga Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-kinshasa",
+      "name": "Kinshasa",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-kwango_district",
+      "name": "Kwango District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-kwilu_district",
+      "name": "Kwilu District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-lomami_province",
+      "name": "Lomami Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-mai_ndombe_province",
+      "name": "Mai-Ndombe Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-maniema",
+      "name": "Maniema",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-mongala_district",
+      "name": "Mongala District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-nord_ubangi_district",
+      "name": "Nord-Ubangi District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-north_kivu",
+      "name": "North Kivu",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-orientale_province",
+      "name": "Orientale Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-sankuru_district",
+      "name": "Sankuru District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-south_kivu",
+      "name": "South Kivu",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-sud_ubangi",
+      "name": "Sud-Ubangi",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-tanganyika_province",
+      "name": "Tanganyika Province",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-tshopo_district",
+      "name": "Tshopo District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-tshuapa_district",
+      "name": "Tshuapa District",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CD-equateur",
+      "name": "Équateur",
+      "countryIso2": "CD"
+    },
+    {
+      "id": "CF-bamingui_bangoran_prefecture",
+      "name": "Bamingui-Bangoran Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-bangui",
+      "name": "Bangui",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-basse_kotto_prefecture",
+      "name": "Basse-Kotto Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-haut_mbomou_prefecture",
+      "name": "Haut-Mbomou Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-haute_kotto_prefecture",
+      "name": "Haute-Kotto Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-kemo_prefecture",
+      "name": "Kémo Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-lobaye_prefecture",
+      "name": "Lobaye Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-mambere_kadei",
+      "name": "Mambéré-Kadéï",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-mbomou_prefecture",
+      "name": "Mbomou Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-nana_grebizi_economic_prefecture",
+      "name": "Nana-Grébizi Economic Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-nana_mambere_prefecture",
+      "name": "Nana-Mambéré Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-ombella_m_poko_prefecture",
+      "name": "Ombella-M'Poko Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-ouaka_prefecture",
+      "name": "Ouaka Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-ouham_prefecture",
+      "name": "Ouham Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-ouham_pende_prefecture",
+      "name": "Ouham-Pendé Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-sangha_mbaere",
+      "name": "Sangha-Mbaéré",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CF-vakaga_prefecture",
+      "name": "Vakaga Prefecture",
+      "countryIso2": "CF"
+    },
+    {
+      "id": "CG-bouenza_department",
+      "name": "Bouenza Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-brazzaville",
+      "name": "Brazzaville",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-cuvette_department",
+      "name": "Cuvette Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-cuvette_ouest_department",
+      "name": "Cuvette-Ouest Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-kouilou_department",
+      "name": "Kouilou Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-likouala_department",
+      "name": "Likouala Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-lekoumou_department",
+      "name": "Lékoumou Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-niari_department",
+      "name": "Niari Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-plateaux_department",
+      "name": "Plateaux Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-pointe_noire",
+      "name": "Pointe-Noire",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-pool_department",
+      "name": "Pool Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CG-sangha_department",
+      "name": "Sangha Department",
+      "countryIso2": "CG"
+    },
+    {
+      "id": "CI-abidjan",
+      "name": "Abidjan",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-agneby",
+      "name": "Agnéby",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-bafing_region",
+      "name": "Bafing Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-bas_sassandra_district",
+      "name": "Bas-Sassandra District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-bas_sassandra_region",
+      "name": "Bas-Sassandra Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-comoe_district",
+      "name": "Comoé District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-denguele_district",
+      "name": "Denguélé District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-denguele_region",
+      "name": "Denguélé Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-dix_huit_montagnes",
+      "name": "Dix-Huit Montagnes",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-fromager",
+      "name": "Fromager",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-goh_djiboua_district",
+      "name": "Gôh-Djiboua District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-haut_sassandra",
+      "name": "Haut-Sassandra",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-lacs_district",
+      "name": "Lacs District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-lacs_region",
+      "name": "Lacs Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-lagunes_district",
+      "name": "Lagunes District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-lagunes_region",
+      "name": "Lagunes region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-marahoue_region",
+      "name": "Marahoué Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-montagnes_district",
+      "name": "Montagnes District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-moyen_cavally",
+      "name": "Moyen-Cavally",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-moyen_comoe",
+      "name": "Moyen-Comoé",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-n_zi_comoe",
+      "name": "N'zi-Comoé",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-sassandra_marahoue_district",
+      "name": "Sassandra-Marahoué District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-savanes_region",
+      "name": "Savanes Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-sud_bandama",
+      "name": "Sud-Bandama",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-sud_comoe",
+      "name": "Sud-Comoé",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-vallee_du_bandama_district",
+      "name": "Vallée du Bandama District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-vallee_du_bandama_region",
+      "name": "Vallée du Bandama Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-woroba_district",
+      "name": "Woroba District",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-worodougou",
+      "name": "Worodougou",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-yamoussoukro",
+      "name": "Yamoussoukro",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CI-zanzan_region",
+      "name": "Zanzan Region",
+      "countryIso2": "CI"
+    },
+    {
+      "id": "CL-antofagasta_region",
+      "name": "Antofagasta Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-araucania_region",
+      "name": "Araucanía Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-arica_y_parinacota_region",
+      "name": "Arica y Parinacota Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-atacama_region",
+      "name": "Atacama Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-aysen_region",
+      "name": "Aysén Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-bio_bio_region",
+      "name": "Bío Bío Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-coquimbo_region",
+      "name": "Coquimbo Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-los_lagos_region",
+      "name": "Los Lagos Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-los_rios_region",
+      "name": "Los Ríos Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-magellan_and_the_chilean_antarctic_region",
+      "name": "Magellan and the Chilean Antarctic Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-maule_region",
+      "name": "Maule Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-o_higgins",
+      "name": "O'Higgins",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-santiago_metropolitan_region",
+      "name": "Santiago Metropolitan Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-tarapaca_region",
+      "name": "Tarapacá Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-valparaiso",
+      "name": "Valparaíso",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CL-nuble_region",
+      "name": "Ñuble Region",
+      "countryIso2": "CL"
+    },
+    {
+      "id": "CM-adamawa",
+      "name": "Adamawa",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-centre",
+      "name": "Centre",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-east",
+      "name": "East",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-far_north",
+      "name": "Far North",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-littoral",
+      "name": "Littoral",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-north",
+      "name": "North",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-northwest",
+      "name": "Northwest",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-south",
+      "name": "South",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-southwest",
+      "name": "Southwest",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CM-west",
+      "name": "West",
+      "countryIso2": "CM"
+    },
+    {
+      "id": "CN-anhui",
+      "name": "Anhui",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-beijing",
+      "name": "Beijing",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-chongqing",
+      "name": "Chongqing",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-fujian",
+      "name": "Fujian",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-gansu",
+      "name": "Gansu",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-guangdong",
+      "name": "Guangdong",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-guangxi_zhuang_autonomous_region",
+      "name": "Guangxi Zhuang Autonomous Region",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-guizhou",
+      "name": "Guizhou",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-hainan",
+      "name": "Hainan",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-hebei",
+      "name": "Hebei",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-heilongjiang",
+      "name": "Heilongjiang",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-henan",
+      "name": "Henan",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-hong_kong",
+      "name": "Hong Kong",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-hubei",
+      "name": "Hubei",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-hunan",
+      "name": "Hunan",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-inner_mongolia",
+      "name": "Inner Mongolia",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-jiangsu",
+      "name": "Jiangsu",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-jiangxi",
+      "name": "Jiangxi",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-jilin",
+      "name": "Jilin",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-keelung",
+      "name": "Keelung",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-liaoning",
+      "name": "Liaoning",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-macau",
+      "name": "Macau",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-ningxia_hui_autonomous_region",
+      "name": "Ningxia Hui Autonomous Region",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-qinghai",
+      "name": "Qinghai",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-shaanxi",
+      "name": "Shaanxi",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-shandong",
+      "name": "Shandong",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-shanghai",
+      "name": "Shanghai",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-shanxi",
+      "name": "Shanxi",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-sichuan",
+      "name": "Sichuan",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-taiwan_province_people_s_republic_of_china",
+      "name": "Taiwan Province, People's Republic of China",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-tibet_autonomous_region",
+      "name": "Tibet Autonomous Region",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-xinjiang",
+      "name": "Xinjiang",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-yunnan",
+      "name": "Yunnan",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CN-zhejiang",
+      "name": "Zhejiang",
+      "countryIso2": "CN"
+    },
+    {
+      "id": "CO-amazonas_department",
+      "name": "Amazonas Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-antioquia_department",
+      "name": "Antioquia Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-arauca_department",
+      "name": "Arauca Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-archipelago_of_saint_andrews_providence_and_saint_catalina",
+      "name": "Archipelago of Saint Andréws, Providence and Saint Catalina",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-atlantico_department",
+      "name": "Atlántico Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-bolivar_department",
+      "name": "Bolívar Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-boyaca_department",
+      "name": "Boyacá Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-caldas_department",
+      "name": "Caldas Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-caqueta_department",
+      "name": "Caquetá Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-casanare_department",
+      "name": "Casanare Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-cauca_department",
+      "name": "Cauca Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-cesar_department",
+      "name": "Cesar Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-choco_department",
+      "name": "Chocó Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-cundinamarca_department",
+      "name": "Cundinamarca Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-cordoba_department",
+      "name": "Córdoba Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-guainia_department",
+      "name": "Guainía Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-guaviare_department",
+      "name": "Guaviare Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-huila_department",
+      "name": "Huila Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-la_guajira_department",
+      "name": "La Guajira Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-magdalena_department",
+      "name": "Magdalena Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-meta",
+      "name": "Meta",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-narino_department",
+      "name": "Nariño Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-norte_de_santander_department",
+      "name": "Norte de Santander Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-putumayo_department",
+      "name": "Putumayo Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-quindio_department",
+      "name": "Quindío Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-risaralda_department",
+      "name": "Risaralda Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-santander_department",
+      "name": "Santander Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-sucre_department",
+      "name": "Sucre Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-tolima_department",
+      "name": "Tolima Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-valle_del_cauca_department",
+      "name": "Valle del Cauca Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-vaupes_department",
+      "name": "Vaupés Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CO-vichada_department",
+      "name": "Vichada Department",
+      "countryIso2": "CO"
+    },
+    {
+      "id": "CR-alajuela_province",
+      "name": "Alajuela Province",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CR-guanacaste_province",
+      "name": "Guanacaste Province",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CR-heredia_province",
+      "name": "Heredia Province",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CR-limon_province",
+      "name": "Limón Province",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CR-provincia_de_cartago",
+      "name": "Provincia de Cartago",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CR-puntarenas_province",
+      "name": "Puntarenas Province",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CR-san_jose_province",
+      "name": "San José Province",
+      "countryIso2": "CR"
+    },
+    {
+      "id": "CU-artemisa_province",
+      "name": "Artemisa Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-camaguey_province",
+      "name": "Camagüey Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-ciego_de_avila_province",
+      "name": "Ciego de Ávila Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-cienfuegos_province",
+      "name": "Cienfuegos Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-granma_province",
+      "name": "Granma Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-guantanamo_province",
+      "name": "Guantánamo Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-havana_province",
+      "name": "Havana Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-holguin_province",
+      "name": "Holguín Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-isla_de_la_juventud",
+      "name": "Isla de la Juventud",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-las_tunas_province",
+      "name": "Las Tunas Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-matanzas_province",
+      "name": "Matanzas Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-mayabeque_province",
+      "name": "Mayabeque Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-pinar_del_rio_province",
+      "name": "Pinar del Río Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-sancti_spiritus_province",
+      "name": "Sancti Spíritus Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-santiago_de_cuba_province",
+      "name": "Santiago de Cuba Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CU-villa_clara_province",
+      "name": "Villa Clara Province",
+      "countryIso2": "CU"
+    },
+    {
+      "id": "CV-barlavento_islands",
+      "name": "Barlavento Islands",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-boa_vista",
+      "name": "Boa Vista",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-brava",
+      "name": "Brava",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-maio_municipality",
+      "name": "Maio Municipality",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-mosteiros",
+      "name": "Mosteiros",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-paul",
+      "name": "Paul",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-porto_novo",
+      "name": "Porto Novo",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-praia",
+      "name": "Praia",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-ribeira_brava_municipality",
+      "name": "Ribeira Brava Municipality",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-ribeira_grande",
+      "name": "Ribeira Grande",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-ribeira_grande_de_santiago",
+      "name": "Ribeira Grande de Santiago",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sal",
+      "name": "Sal",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-santa_catarina",
+      "name": "Santa Catarina",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-santa_catarina_do_fogo",
+      "name": "Santa Catarina do Fogo",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-santa_cruz",
+      "name": "Santa Cruz",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sotavento_islands",
+      "name": "Sotavento Islands",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sao_domingos",
+      "name": "São Domingos",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sao_filipe",
+      "name": "São Filipe",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sao_lourenco_dos_orgaos",
+      "name": "São Lourenço dos Órgãos",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sao_miguel",
+      "name": "São Miguel",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-sao_vicente",
+      "name": "São Vicente",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-tarrafal",
+      "name": "Tarrafal",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CV-tarrafal_de_sao_nicolau",
+      "name": "Tarrafal de São Nicolau",
+      "countryIso2": "CV"
+    },
+    {
+      "id": "CY-famagusta_district",
+      "name": "Famagusta District",
+      "countryIso2": "CY"
+    },
+    {
+      "id": "CY-kyrenia_district",
+      "name": "Kyrenia District",
+      "countryIso2": "CY"
+    },
+    {
+      "id": "CY-larnaca_district",
+      "name": "Larnaca District",
+      "countryIso2": "CY"
+    },
+    {
+      "id": "CY-limassol_district",
+      "name": "Limassol District",
+      "countryIso2": "CY"
+    },
+    {
+      "id": "CY-nicosia_district",
+      "name": "Nicosia District",
+      "countryIso2": "CY"
+    },
+    {
+      "id": "CY-paphos_district",
+      "name": "Paphos District",
+      "countryIso2": "CY"
+    },
+    {
+      "id": "CZ-benesov_district",
+      "name": "Benešov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-beroun_district",
+      "name": "Beroun District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-blansko_district",
+      "name": "Blansko District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-brno_city_district",
+      "name": "Brno-City District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-brno_country_district",
+      "name": "Brno-Country District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-bruntal_district",
+      "name": "Bruntál District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-breclav_district",
+      "name": "Břeclav District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-central_bohemian_region",
+      "name": "Central Bohemian Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-cheb_district",
+      "name": "Cheb District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-chomutov_district",
+      "name": "Chomutov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-chrudim_district",
+      "name": "Chrudim District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-domazlice_district",
+      "name": "Domažlice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-decin_district",
+      "name": "Děčín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-frydek_mistek_district",
+      "name": "Frýdek-Místek District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-havlickuv_brod_district",
+      "name": "Havlíčkův Brod District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-hodonin_district",
+      "name": "Hodonín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-horni_pocernice",
+      "name": "Horní Počernice",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-hradec_kralove_district",
+      "name": "Hradec Králové District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-hradec_kralove_region",
+      "name": "Hradec Králové Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-jablonec_nad_nisou_district",
+      "name": "Jablonec nad Nisou District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-jesenik_district",
+      "name": "Jeseník District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-jihlava_district",
+      "name": "Jihlava District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-jindrichuv_hradec_district",
+      "name": "Jindřichův Hradec District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-jicin_district",
+      "name": "Jičín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-karlovy_vary_district",
+      "name": "Karlovy Vary District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-karlovy_vary_region",
+      "name": "Karlovy Vary Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-karvina_district",
+      "name": "Karviná District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-kladno_district",
+      "name": "Kladno District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-klatovy_district",
+      "name": "Klatovy District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-kolin_district",
+      "name": "Kolín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-kromeriz_district",
+      "name": "Kroměříž District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-liberec_district",
+      "name": "Liberec District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-liberec_region",
+      "name": "Liberec Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-litomerice_district",
+      "name": "Litoměřice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-louny_district",
+      "name": "Louny District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-mlada_boleslav_district",
+      "name": "Mladá Boleslav District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-moravian_silesian_region",
+      "name": "Moravian-Silesian Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-most_district",
+      "name": "Most District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-melnik_district",
+      "name": "Mělník District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-novy_jicin_district",
+      "name": "Nový Jičín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-nymburk_district",
+      "name": "Nymburk District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-nachod_district",
+      "name": "Náchod District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-olomouc_district",
+      "name": "Olomouc District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-olomouc_region",
+      "name": "Olomouc Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-opava_district",
+      "name": "Opava District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-ostrava_city_district",
+      "name": "Ostrava-City District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-pardubice_district",
+      "name": "Pardubice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-pardubice_region",
+      "name": "Pardubice Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-pelhrimov_district",
+      "name": "Pelhřimov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-plzen_region",
+      "name": "Plzeň Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-plzen_city_district",
+      "name": "Plzeň-City District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-plzen_north_district",
+      "name": "Plzeň-North District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-plzen_south_district",
+      "name": "Plzeň-South District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prachatice_district",
+      "name": "Prachatice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague",
+      "name": "Prague",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_1",
+      "name": "Prague 1",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_10",
+      "name": "Prague 10",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_11",
+      "name": "Prague 11",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_12",
+      "name": "Prague 12",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_13",
+      "name": "Prague 13",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_14",
+      "name": "Prague 14",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_15",
+      "name": "Prague 15",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_16",
+      "name": "Prague 16",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_2",
+      "name": "Prague 2",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_21",
+      "name": "Prague 21",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_3",
+      "name": "Prague 3",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_4",
+      "name": "Prague 4",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_5",
+      "name": "Prague 5",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_6",
+      "name": "Prague 6",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_7",
+      "name": "Prague 7",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_8",
+      "name": "Prague 8",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_9",
+      "name": "Prague 9",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_east_district",
+      "name": "Prague-East District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prague_west_district",
+      "name": "Prague-West District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prostejov_district",
+      "name": "Prostějov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-pisek_district",
+      "name": "Písek District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-prerov_district",
+      "name": "Přerov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-pribram_district",
+      "name": "Příbram District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-rakovnik_district",
+      "name": "Rakovník District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-rokycany_district",
+      "name": "Rokycany District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-rychnov_nad_kneznou_district",
+      "name": "Rychnov nad Kněžnou District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-semily_district",
+      "name": "Semily District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-sokolov_district",
+      "name": "Sokolov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-south_bohemian_region",
+      "name": "South Bohemian Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-south_moravian_region",
+      "name": "South Moravian Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-strakonice_district",
+      "name": "Strakonice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-svitavy_district",
+      "name": "Svitavy District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-tachov_district",
+      "name": "Tachov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-teplice_district",
+      "name": "Teplice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-trutnov_district",
+      "name": "Trutnov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-tabor_district",
+      "name": "Tábor District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-trebic_district",
+      "name": "Třebíč District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-uherske_hradiste_district",
+      "name": "Uherské Hradiště District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-vsetin_district",
+      "name": "Vsetín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-vysocina_region",
+      "name": "Vysočina Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-vyskov_district",
+      "name": "Vyškov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-zlin_district",
+      "name": "Zlín District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-zlin_region",
+      "name": "Zlín Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-znojmo_district",
+      "name": "Znojmo District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-usti_nad_labem_district",
+      "name": "Ústí nad Labem District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-usti_nad_labem_region",
+      "name": "Ústí nad Labem Region",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-usti_nad_orlici_district",
+      "name": "Ústí nad Orlicí District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-ceska_lipa_district",
+      "name": "Česká Lípa District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-ceske_budejovice_district",
+      "name": "České Budějovice District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-cesky_krumlov_district",
+      "name": "Český Krumlov District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-sumperk_district",
+      "name": "Šumperk District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "CZ-zdar_nad_sazavou_district",
+      "name": "Žďár nad Sázavou District",
+      "countryIso2": "CZ"
+    },
+    {
+      "id": "HR-bjelovar_bilogora_county",
+      "name": "Bjelovar-Bilogora County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-brod_posavina_county",
+      "name": "Brod-Posavina County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-dubrovnik_neretva_county",
+      "name": "Dubrovnik-Neretva County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-istria_county",
+      "name": "Istria County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-koprivnica_krizevci_county",
+      "name": "Koprivnica-Križevci County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-krapina_zagorje_county",
+      "name": "Krapina-Zagorje County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-lika_senj_county",
+      "name": "Lika-Senj County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-me_imurje_county",
+      "name": "Međimurje County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-osijek_baranja_county",
+      "name": "Osijek-Baranja County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-pozega_slavonia_county",
+      "name": "Požega-Slavonia County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-primorje_gorski_kotar_county",
+      "name": "Primorje-Gorski Kotar County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-sisak_moslavina_county",
+      "name": "Sisak-Moslavina County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-split_dalmatia_county",
+      "name": "Split-Dalmatia County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-varazdin_county",
+      "name": "Varaždin County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-virovitica_podravina_county",
+      "name": "Virovitica-Podravina County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-vukovar_syrmia_county",
+      "name": "Vukovar-Syrmia County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-zadar_county",
+      "name": "Zadar County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-zagreb",
+      "name": "Zagreb",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-zagreb_county",
+      "name": "Zagreb County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "HR-sibenik_knin_county",
+      "name": "Šibenik-Knin County",
+      "countryIso2": "HR"
+    },
+    {
+      "id": "KH-banteay_meanchey_province",
+      "name": "Banteay Meanchey Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-battambang_province",
+      "name": "Battambang Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kampong_cham_province",
+      "name": "Kampong Cham Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kampong_chhnang_province",
+      "name": "Kampong Chhnang Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kampong_speu_province",
+      "name": "Kampong Speu Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kampot_province",
+      "name": "Kampot Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kandal_province",
+      "name": "Kandal Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kep_province",
+      "name": "Kep Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-koh_kong_province",
+      "name": "Koh Kong Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-kratie_province",
+      "name": "Kratié Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-mondulkiri_province",
+      "name": "Mondulkiri Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-oddar_meanchey_province",
+      "name": "Oddar Meanchey Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-pailin_province",
+      "name": "Pailin Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-phnom_penh",
+      "name": "Phnom Penh",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-preah_vihear_province",
+      "name": "Preah Vihear Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-prey_veng_province",
+      "name": "Prey Veng Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-pursat_province",
+      "name": "Pursat Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-ratanakiri_province",
+      "name": "Ratanakiri Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-siem_reap_province",
+      "name": "Siem Reap Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-sihanoukville_province",
+      "name": "Sihanoukville Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-stung_treng_province",
+      "name": "Stung Treng Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-svay_rieng_province",
+      "name": "Svay Rieng Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KH-takeo_province",
+      "name": "Takéo Province",
+      "countryIso2": "KH"
+    },
+    {
+      "id": "KM-anjouan",
+      "name": "Anjouan",
+      "countryIso2": "KM"
+    },
+    {
+      "id": "KM-grande_comore",
+      "name": "Grande Comore",
+      "countryIso2": "KM"
+    },
+    {
+      "id": "KM-moheli",
+      "name": "Mohéli",
+      "countryIso2": "KM"
+    },
+    {
+      "id": "TD-bahr_el_gazel",
+      "name": "Bahr el Gazel",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-batha_region",
+      "name": "Batha Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-borkou",
+      "name": "Borkou",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-ennedi_region",
+      "name": "Ennedi Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-ennedi_est",
+      "name": "Ennedi-Est",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-ennedi_ouest",
+      "name": "Ennedi-Ouest",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-guera_region",
+      "name": "Guéra Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-hadjer_lamis",
+      "name": "Hadjer-Lamis",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-kanem_region",
+      "name": "Kanem Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-lac_region",
+      "name": "Lac Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-logone_occidental_region",
+      "name": "Logone Occidental Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-logone_oriental_region",
+      "name": "Logone Oriental Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-mandoul_region",
+      "name": "Mandoul Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-mayo_kebbi_est_region",
+      "name": "Mayo-Kebbi Est Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-mayo_kebbi_ouest_region",
+      "name": "Mayo-Kebbi Ouest Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-moyen_chari_region",
+      "name": "Moyen-Chari Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-n_djamena",
+      "name": "N'Djamena",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-ouaddai_region",
+      "name": "Ouaddaï Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-salamat_region",
+      "name": "Salamat Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-sila_region",
+      "name": "Sila Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-tandjile_region",
+      "name": "Tandjilé Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-tibesti_region",
+      "name": "Tibesti Region",
+      "countryIso2": "TD"
+    },
+    {
+      "id": "TD-wadi_fira_region",
+      "name": "Wadi Fira Region",
+      "countryIso2": "TD"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SD",
+  "cities": [
+    {
+      "id": "SD-south_kordofan-abu_jibeha",
+      "name": "Abu Jibeha",
+      "countryIso2": "SD",
+      "stateId": "SD-south_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-west_kordofan-abu_zabad",
+      "name": "Abū Zabad",
+      "countryIso2": "SD",
+      "stateId": "SD-west_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-northern-ad_dabbah",
+      "name": "Ad Dabbah",
+      "countryIso2": "SD",
+      "stateId": "SD-northern",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-ad_dindar",
+      "name": "Ad Dindar",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-ad_douiem",
+      "name": "Ad Douiem",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-blue_nile-ad_damazin",
+      "name": "Ad-Damazin",
+      "countryIso2": "SD",
+      "stateId": "SD-blue_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-south_kordofan-al_fulah",
+      "name": "Al Fūlah",
+      "countryIso2": "SD",
+      "stateId": "SD-south_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-al_hasaheisa",
+      "name": "Al Hasaheisa",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-al_hilaliyya",
+      "name": "Al Hilāliyya",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-al_kawa",
+      "name": "Al Kawa",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-al_kiremit_al_arakiyyin",
+      "name": "Al Kiremit al ‘Arakiyyīn",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-west_kordofan-al_lagowa",
+      "name": "Al Lagowa",
+      "countryIso2": "SD",
+      "stateId": "SD-west_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-al_manaqil",
+      "name": "Al Manāqil",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-al_masallamiyya",
+      "name": "Al Masallamiyya",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-west_kordofan-al_mijlad",
+      "name": "Al Mijlad",
+      "countryIso2": "SD",
+      "stateId": "SD-west_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-al_qadarif-al_qadarif",
+      "name": "Al Qadarif",
+      "countryIso2": "SD",
+      "stateId": "SD-al_qadarif",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-al_qitena",
+      "name": "Al Qiţena",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-al_qadarif-al_hawatah",
+      "name": "Al Ḩawātah",
+      "countryIso2": "SD",
+      "stateId": "SD-al_qadarif",
+      "iata": null
+    },
+    {
+      "id": "SD-west_kordofan-an_nuhud",
+      "name": "An Nuhūd",
+      "countryIso2": "SD",
+      "stateId": "SD-west_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-north_kordofan-ar_rahad",
+      "name": "Ar Rahad",
+      "countryIso2": "SD",
+      "stateId": "SD-north_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-blue_nile-ar_ruseris",
+      "name": "Ar Ruseris",
+      "countryIso2": "SD",
+      "stateId": "SD-blue_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-northern-argo",
+      "name": "Argo",
+      "countryIso2": "SD",
+      "stateId": "SD-northern",
+      "iata": null
+    },
+    {
+      "id": "SD-kassala-aroma",
+      "name": "Aroma",
+      "countryIso2": "SD",
+      "stateId": "SD-kassala",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-as_suki",
+      "name": "As Sūkī",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-river_nile-atbara",
+      "name": "Atbara",
+      "countryIso2": "SD",
+      "stateId": "SD-river_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-river_nile-berber",
+      "name": "Berber",
+      "countryIso2": "SD",
+      "stateId": "SD-river_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-north_kordofan-barah",
+      "name": "Bārah",
+      "countryIso2": "SD",
+      "stateId": "SD-north_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-south_kordofan-dilling",
+      "name": "Dilling",
+      "countryIso2": "SD",
+      "stateId": "SD-south_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-al_qadarif-doka",
+      "name": "Doka",
+      "countryIso2": "SD",
+      "stateId": "SD-al_qadarif",
+      "iata": null
+    },
+    {
+      "id": "SD-northern-dongola",
+      "name": "Dongola",
+      "countryIso2": "SD",
+      "stateId": "SD-northern",
+      "iata": null
+    },
+    {
+      "id": "SD-river_nile-ed_damer",
+      "name": "Ed Damer",
+      "countryIso2": "SD",
+      "stateId": "SD-river_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-river_nile-el_bauga",
+      "name": "El Bauga",
+      "countryIso2": "SD",
+      "stateId": "SD-river_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-east_darfur-el_daein",
+      "name": "El Daein",
+      "countryIso2": "SD",
+      "stateId": "SD-east_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-north_darfur-el_fasher",
+      "name": "El Fasher",
+      "countryIso2": "SD",
+      "stateId": "SD-north_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-river_nile-el_matama",
+      "name": "El Matama",
+      "countryIso2": "SD",
+      "stateId": "SD-river_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-north_kordofan-el_obeid",
+      "name": "El Obeid",
+      "countryIso2": "SD",
+      "stateId": "SD-north_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-red_sea-gebeit",
+      "name": "Gebeit",
+      "countryIso2": "SD",
+      "stateId": "SD-red_sea",
+      "iata": null
+    },
+    {
+      "id": "SD-west_darfur-geneina",
+      "name": "Geneina",
+      "countryIso2": "SD",
+      "stateId": "SD-west_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-south_darfur-gereida",
+      "name": "Gereida",
+      "countryIso2": "SD",
+      "stateId": "SD-south_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-jalqani",
+      "name": "Jalqani",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-south_kordofan-kadugli",
+      "name": "Kadugli",
+      "countryIso2": "SD",
+      "stateId": "SD-south_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-northern-karmah_an_nuzul",
+      "name": "Karmah an Nuzul",
+      "countryIso2": "SD",
+      "stateId": "SD-northern",
+      "iata": null
+    },
+    {
+      "id": "SD-kassala-kassala",
+      "name": "Kassala",
+      "countryIso2": "SD",
+      "stateId": "SD-kassala",
+      "iata": null
+    },
+    {
+      "id": "SD-khartoum-khartoum",
+      "name": "Khartoum",
+      "countryIso2": "SD",
+      "stateId": "SD-khartoum",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-kinana",
+      "name": "Kināna",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-kosti",
+      "name": "Kosti",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-northern-kuraymah",
+      "name": "Kuraymah",
+      "countryIso2": "SD",
+      "stateId": "SD-northern",
+      "iata": null
+    },
+    {
+      "id": "SD-blue_nile-kurmuk",
+      "name": "Kurmuk",
+      "countryIso2": "SD",
+      "stateId": "SD-blue_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-north_darfur-kutum",
+      "name": "Kutum",
+      "countryIso2": "SD",
+      "stateId": "SD-north_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-maiurno",
+      "name": "Maiurno",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-marabba",
+      "name": "Marabba",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-northern-merowe",
+      "name": "Merowe",
+      "countryIso2": "SD",
+      "stateId": "SD-northern",
+      "iata": null
+    },
+    {
+      "id": "SD-south_darfur-nyala",
+      "name": "Nyala",
+      "countryIso2": "SD",
+      "stateId": "SD-south_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-khartoum-omdurman",
+      "name": "Omdurman",
+      "countryIso2": "SD",
+      "stateId": "SD-khartoum",
+      "iata": null
+    },
+    {
+      "id": "SD-red_sea-port_sudan",
+      "name": "Port Sudan",
+      "countryIso2": "SD",
+      "stateId": "SD-red_sea",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-rabak",
+      "name": "Rabak",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-red_sea-sawakin",
+      "name": "Sawākin",
+      "countryIso2": "SD",
+      "stateId": "SD-red_sea",
+      "iata": null
+    },
+    {
+      "id": "SD-river_nile-shendi",
+      "name": "Shendi",
+      "countryIso2": "SD",
+      "stateId": "SD-river_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-singa",
+      "name": "Singa",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-sennar-sinnar",
+      "name": "Sinnar",
+      "countryIso2": "SD",
+      "stateId": "SD-sennar",
+      "iata": null
+    },
+    {
+      "id": "SD-south_kordofan-talodi",
+      "name": "Talodi",
+      "countryIso2": "SD",
+      "stateId": "SD-south_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-tandalti",
+      "name": "Tandaltī",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-red_sea-tokar",
+      "name": "Tokār",
+      "countryIso2": "SD",
+      "stateId": "SD-red_sea",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-um_jar_al_gharbiyya",
+      "name": "Um Jar Al Gharbiyya",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-north_darfur-umm_kaddadah",
+      "name": "Umm Kaddadah",
+      "countryIso2": "SD",
+      "stateId": "SD-north_darfur",
+      "iata": null
+    },
+    {
+      "id": "SD-north_kordofan-umm_ruwaba",
+      "name": "Umm Ruwaba",
+      "countryIso2": "SD",
+      "stateId": "SD-north_kordofan",
+      "iata": null
+    },
+    {
+      "id": "SD-white_nile-wad_az_zaki",
+      "name": "Wad az Zāki",
+      "countryIso2": "SD",
+      "stateId": "SD-white_nile",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-wad_medani",
+      "name": "Wad Medani",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-al_jazirah-wad_rawah",
+      "name": "Wad Rāwah",
+      "countryIso2": "SD",
+      "stateId": "SD-al_jazirah",
+      "iata": null
+    },
+    {
+      "id": "SD-kassala-wagar",
+      "name": "Wagar",
+      "countryIso2": "SD",
+      "stateId": "SD-kassala",
+      "iata": null
+    },
+    {
+      "id": "SD-central_darfur-zalingei",
+      "name": "Zalingei",
+      "countryIso2": "SD",
+      "stateId": "SD-central_darfur",
+      "iata": null
+    }
+  ]
+}

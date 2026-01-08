@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "LY",
+  "cities": [
+    {
+      "id": "LY-al_wahat_district-ajdabiya",
+      "name": "Ajdabiya",
+      "countryIso2": "LY",
+      "stateId": "LY-al_wahat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-marj_district-al_abyar",
+      "name": "Al Abyār",
+      "countryIso2": "LY",
+      "stateId": "LY-marj_district",
+      "iata": null
+    },
+    {
+      "id": "LY-nuqat_al_khams-al_ajaylat",
+      "name": "Al Ajaylat",
+      "countryIso2": "LY",
+      "stateId": "LY-nuqat_al_khams",
+      "iata": null
+    },
+    {
+      "id": "LY-jabal_al_akhdar-al_bayda",
+      "name": "Al Bayḑā’",
+      "countryIso2": "LY",
+      "stateId": "LY-jabal_al_akhdar",
+      "iata": null
+    },
+    {
+      "id": "LY-al_wahat_district-al_burayqah",
+      "name": "Al Burayqah",
+      "countryIso2": "LY",
+      "stateId": "LY-al_wahat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-sabha_district-al_jadid",
+      "name": "Al Jadīd",
+      "countryIso2": "LY",
+      "stateId": "LY-sabha_district",
+      "iata": null
+    },
+    {
+      "id": "LY-kufra_district-al_jawf",
+      "name": "Al Jawf",
+      "countryIso2": "LY",
+      "stateId": "LY-kufra_district",
+      "iata": null
+    },
+    {
+      "id": "LY-murqub-al_khums",
+      "name": "Al Khums",
+      "countryIso2": "LY",
+      "stateId": "LY-murqub",
+      "iata": null
+    },
+    {
+      "id": "LY-marj_district-al_marj",
+      "name": "Al Marj",
+      "countryIso2": "LY",
+      "stateId": "LY-marj_district",
+      "iata": null
+    },
+    {
+      "id": "LY-murzuq_district-al_qatrun",
+      "name": "Al Qaţrūn",
+      "countryIso2": "LY",
+      "stateId": "LY-murzuq_district",
+      "iata": null
+    },
+    {
+      "id": "LY-derna_district-al_qubbah",
+      "name": "Al Qubbah",
+      "countryIso2": "LY",
+      "stateId": "LY-derna_district",
+      "iata": null
+    },
+    {
+      "id": "LY-jafara-al_aziziyah",
+      "name": "Al ‘Azīzīyah",
+      "countryIso2": "LY",
+      "stateId": "LY-jafara",
+      "iata": null
+    },
+    {
+      "id": "LY-kufra_district-at_taj",
+      "name": "At Tāj",
+      "countryIso2": "LY",
+      "stateId": "LY-kufra_district",
+      "iata": null
+    },
+    {
+      "id": "LY-al_wahat_district-awjilah",
+      "name": "Awjilah",
+      "countryIso2": "LY",
+      "stateId": "LY-al_wahat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-al_wahat_district-az_zuwaytinah",
+      "name": "Az Zuwaytīnah",
+      "countryIso2": "LY",
+      "stateId": "LY-al_wahat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-zawiya_district-az_zawiyah",
+      "name": "Az Zāwīyah",
+      "countryIso2": "LY",
+      "stateId": "LY-zawiya_district",
+      "iata": null
+    },
+    {
+      "id": "LY-misrata_district-bani_walid",
+      "name": "Bani Walid",
+      "countryIso2": "LY",
+      "stateId": "LY-misrata_district",
+      "iata": null
+    },
+    {
+      "id": "LY-benghazi-benghazi",
+      "name": "Benghazi",
+      "countryIso2": "LY",
+      "stateId": "LY-benghazi",
+      "iata": null
+    },
+    {
+      "id": "LY-wadi_al_shatii_district-brak",
+      "name": "Brak",
+      "countryIso2": "LY",
+      "stateId": "LY-wadi_al_shatii_district",
+      "iata": null
+    },
+    {
+      "id": "LY-derna_district-darnah",
+      "name": "Darnah",
+      "countryIso2": "LY",
+      "stateId": "LY-derna_district",
+      "iata": null
+    },
+    {
+      "id": "LY-nalut_district-ghadamis",
+      "name": "Ghadāmis",
+      "countryIso2": "LY",
+      "stateId": "LY-nalut_district",
+      "iata": null
+    },
+    {
+      "id": "LY-jabal_al_gharbi_district-gharyan",
+      "name": "Gharyan",
+      "countryIso2": "LY",
+      "stateId": "LY-jabal_al_gharbi_district",
+      "iata": null
+    },
+    {
+      "id": "LY-ghat_district-ghat",
+      "name": "Ghat",
+      "countryIso2": "LY",
+      "stateId": "LY-ghat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-jabal_al_gharbi_district-giado",
+      "name": "Giado",
+      "countryIso2": "LY",
+      "stateId": "LY-jabal_al_gharbi_district",
+      "iata": null
+    },
+    {
+      "id": "LY-al_wahat_district-gialo",
+      "name": "Gialo",
+      "countryIso2": "LY",
+      "stateId": "LY-al_wahat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-jufra-hun",
+      "name": "Hūn",
+      "countryIso2": "LY",
+      "stateId": "LY-jufra",
+      "iata": null
+    },
+    {
+      "id": "LY-wadi_al_shatii_district-idri",
+      "name": "Idrī",
+      "countryIso2": "LY",
+      "stateId": "LY-wadi_al_shatii_district",
+      "iata": null
+    },
+    {
+      "id": "LY-al_wahat_district-maradah",
+      "name": "Marādah",
+      "countryIso2": "LY",
+      "stateId": "LY-al_wahat_district",
+      "iata": null
+    },
+    {
+      "id": "LY-murqub-masallatah",
+      "name": "Masallātah",
+      "countryIso2": "LY",
+      "stateId": "LY-murqub",
+      "iata": null
+    },
+    {
+      "id": "LY-jabal_al_gharbi_district-mizdah",
+      "name": "Mizdah",
+      "countryIso2": "LY",
+      "stateId": "LY-jabal_al_gharbi_district",
+      "iata": null
+    },
+    {
+      "id": "LY-misrata_district-misratah",
+      "name": "Mişrātah",
+      "countryIso2": "LY",
+      "stateId": "LY-misrata_district",
+      "iata": null
+    },
+    {
+      "id": "LY-murzuq_district-murzuq",
+      "name": "Murzuq",
+      "countryIso2": "LY",
+      "stateId": "LY-murzuq_district",
+      "iata": null
+    },
+    {
+      "id": "LY-nalut_district-nalut",
+      "name": "Nālūt",
+      "countryIso2": "LY",
+      "stateId": "LY-nalut_district",
+      "iata": null
+    },
+    {
+      "id": "LY-benghazi-qaryat_suluq",
+      "name": "Qaryat Sulūq",
+      "countryIso2": "LY",
+      "stateId": "LY-benghazi",
+      "iata": null
+    },
+    {
+      "id": "LY-sirte_district-qasr_abu_hadi",
+      "name": "Qasr Abu Hadi",
+      "countryIso2": "LY",
+      "stateId": "LY-sirte_district",
+      "iata": null
+    },
+    {
+      "id": "LY-sabha_district-sabha",
+      "name": "Sabhā",
+      "countryIso2": "LY",
+      "stateId": "LY-sabha_district",
+      "iata": null
+    },
+    {
+      "id": "LY-sirte_district-sirte",
+      "name": "Sirte",
+      "countryIso2": "LY",
+      "stateId": "LY-sirte_district",
+      "iata": null
+    },
+    {
+      "id": "LY-tripoli_district-tagiura",
+      "name": "Tagiura",
+      "countryIso2": "LY",
+      "stateId": "LY-tripoli_district",
+      "iata": null
+    },
+    {
+      "id": "LY-murqub-tarhuna",
+      "name": "Tarhuna",
+      "countryIso2": "LY",
+      "stateId": "LY-murqub",
+      "iata": null
+    },
+    {
+      "id": "LY-tripoli_district-tripoli",
+      "name": "Tripoli",
+      "countryIso2": "LY",
+      "stateId": "LY-tripoli_district",
+      "iata": null
+    },
+    {
+      "id": "LY-marj_district-tukrah",
+      "name": "Tūkrah",
+      "countryIso2": "LY",
+      "stateId": "LY-marj_district",
+      "iata": null
+    },
+    {
+      "id": "LY-wadi_al_hayaa_district-ubari",
+      "name": "Ubari",
+      "countryIso2": "LY",
+      "stateId": "LY-wadi_al_hayaa_district",
+      "iata": null
+    },
+    {
+      "id": "LY-jufra-waddan",
+      "name": "Waddān",
+      "countryIso2": "LY",
+      "stateId": "LY-jufra",
+      "iata": null
+    },
+    {
+      "id": "LY-jabal_al_gharbi_district-yafran",
+      "name": "Yafran",
+      "countryIso2": "LY",
+      "stateId": "LY-jabal_al_gharbi_district",
+      "iata": null
+    },
+    {
+      "id": "LY-nuqat_al_khams-zaltan",
+      "name": "Zalţan",
+      "countryIso2": "LY",
+      "stateId": "LY-nuqat_al_khams",
+      "iata": null
+    },
+    {
+      "id": "LY-zawiya_district-zawiya",
+      "name": "Zawiya",
+      "countryIso2": "LY",
+      "stateId": "LY-zawiya_district",
+      "iata": null
+    },
+    {
+      "id": "LY-jabal_al_gharbi_district-zintan",
+      "name": "Zintan",
+      "countryIso2": "LY",
+      "stateId": "LY-jabal_al_gharbi_district",
+      "iata": null
+    },
+    {
+      "id": "LY-misrata_district-zliten",
+      "name": "Zliten",
+      "countryIso2": "LY",
+      "stateId": "LY-misrata_district",
+      "iata": null
+    },
+    {
+      "id": "LY-nuqat_al_khams-zuwarah",
+      "name": "Zuwārah",
+      "countryIso2": "LY",
+      "stateId": "LY-nuqat_al_khams",
+      "iata": null
+    },
+    {
+      "id": "LY-zawiya_district-sabratah",
+      "name": "Şabrātah",
+      "countryIso2": "LY",
+      "stateId": "LY-zawiya_district",
+      "iata": null
+    },
+    {
+      "id": "LY-zawiya_district-surman",
+      "name": "Şurmān",
+      "countryIso2": "LY",
+      "stateId": "LY-zawiya_district",
+      "iata": null
+    }
+  ]
+}

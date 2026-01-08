@@ -1,0 +1,1001 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SY",
+  "cities": [
+    {
+      "id": "SY-al_hasakah_governorate-ad_darbasiyah",
+      "name": "Ad Darbāsīyah",
+      "countryIso2": "SY",
+      "stateId": "SY-al_hasakah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-tartus_governorate-ad_duraykish",
+      "name": "Ad Duraykīsh",
+      "countryIso2": "SY",
+      "stateId": "SY-tartus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-ad_dana",
+      "name": "Ad Dānā",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-afrin_district",
+      "name": "Afrin District",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-al_atarib",
+      "name": "Al Atārib",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-al_bab",
+      "name": "Al Bāb",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-al_ghantu",
+      "name": "Al Ghanţū",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-al_kiswah",
+      "name": "Al Kiswah",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-deir_ez_zor_governorate-al_mayadin",
+      "name": "Al Mayādīn",
+      "countryIso2": "SY",
+      "stateId": "SY-deir_ez_zor_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-al_muzayrib",
+      "name": "Al Muzayrīb",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_hasakah_governorate-al_malikiyah",
+      "name": "Al Mālikīyah",
+      "countryIso2": "SY",
+      "stateId": "SY-al_hasakah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-al_qaryatayn",
+      "name": "Al Qaryatayn",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-quneitra_governorate-al_qunaytirah",
+      "name": "Al Qunayţirah",
+      "countryIso2": "SY",
+      "stateId": "SY-quneitra_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-al_qusayr",
+      "name": "Al Quşayr",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-al_qutayfah",
+      "name": "Al Quţayfah",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_hasakah_governorate-al_qamishli",
+      "name": "Al Qāmishlī",
+      "countryIso2": "SY",
+      "stateId": "SY-al_hasakah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-al_harak",
+      "name": "Al Ḩarāk",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_hasakah_governorate-al_hasakah",
+      "name": "Al Ḩasakah",
+      "countryIso2": "SY",
+      "stateId": "SY-al_hasakah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-al_bab_district",
+      "name": "Al-Bab District",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-al_haffah_district",
+      "name": "Al-Haffah District",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_hasakah_governorate-al_malikiyah_district",
+      "name": "Al-Malikiyah District",
+      "countryIso2": "SY",
+      "stateId": "SY-al_hasakah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-al_rastan_district",
+      "name": "Al-Rastan District",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-al_salamiyah_district",
+      "name": "Al-Salamiyah District",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-al_sanamayn_district",
+      "name": "Al-Sanamayn District",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_raqqah_governorate-al_thawrah_district",
+      "name": "Al-Thawrah District",
+      "countryIso2": "SY",
+      "stateId": "SY-al_raqqah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-al_zabadani_district",
+      "name": "Al-Zabadani District",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-aleppo",
+      "name": "Aleppo",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_hasakah_governorate-amude",
+      "name": "Amude",
+      "countryIso2": "SY",
+      "stateId": "SY-al_hasakah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-an_nabk",
+      "name": "An Nabk",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_raqqah_governorate-ar_raqqah",
+      "name": "Ar Raqqah",
+      "countryIso2": "SY",
+      "stateId": "SY-al_raqqah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-ar_rastan",
+      "name": "Ar Rastan",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_raqqah_governorate-ar_raqqah_district",
+      "name": "Ar-Raqqah District",
+      "countryIso2": "SY",
+      "stateId": "SY-al_raqqah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-armanaz",
+      "name": "Armanāz",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-ariha",
+      "name": "Arīḩā",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-as_safirah",
+      "name": "As Safīrah",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-as_salamiyah",
+      "name": "As Salamīyah",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-as_suqaylibiyah",
+      "name": "As Suqaylibīyah",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-as_suwayda",
+      "name": "As-Suwayda",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-as_suwayda_district",
+      "name": "As-Suwayda District",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-ash_shaykh_miskin",
+      "name": "Ash Shaykh Miskīn",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-at_tall",
+      "name": "At Tall",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_raqqah_governorate-ath_thawrah",
+      "name": "Ath Thawrah",
+      "countryIso2": "SY",
+      "stateId": "SY-al_raqqah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-az_zabadani",
+      "name": "Az Zabadānī",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-azaz_district",
+      "name": "Azaz District",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-as_sanamayn",
+      "name": "Aş Şanamayn",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-binnish",
+      "name": "Binnish",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-busra_ash_sham",
+      "name": "Buşrá ash Shām",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-tartus_governorate-baniyas",
+      "name": "Bāniyās",
+      "countryIso2": "SY",
+      "stateId": "SY-tartus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-damascus_governorate-damascus",
+      "name": "Damascus",
+      "countryIso2": "SY",
+      "stateId": "SY-damascus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-darkush",
+      "name": "Darkūsh",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-dar_a",
+      "name": "Dar‘ā",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-dayr_al_asafir",
+      "name": "Dayr al ‘Aşāfīr",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-dayr_hafir",
+      "name": "Dayr Ḩāfir",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-deir_ez_zor_governorate-deir_ez_zor",
+      "name": "Deir ez-Zor",
+      "countryIso2": "SY",
+      "stateId": "SY-deir_ez_zor_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-douma",
+      "name": "Douma",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-darayya",
+      "name": "Dārayyā",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-ghabaghib",
+      "name": "Ghabāghib",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-deir_ez_zor_governorate-hajin",
+      "name": "Hajīn",
+      "countryIso2": "SY",
+      "stateId": "SY-deir_ez_zor_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-hama_district",
+      "name": "Hama District",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-harem_district",
+      "name": "Harem District",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-hisya",
+      "name": "Hisya",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-homs",
+      "name": "Homs",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-idlib",
+      "name": "Idlib",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-inkhil",
+      "name": "Inkhil",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-izra_district",
+      "name": "Izra District",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-izra",
+      "name": "Izra‘",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-i_zaz",
+      "name": "I‘zāz",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-jablah",
+      "name": "Jablah",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-jableh_district",
+      "name": "Jableh District",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-jaramana",
+      "name": "Jaramānā",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-jarabulus",
+      "name": "Jarābulus",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-jayrud",
+      "name": "Jayrūd",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-jisr_al_shughur_district",
+      "name": "Jisr al-Shughur District",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-jisr_ash_shughur",
+      "name": "Jisr ash Shughūr",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-jasim",
+      "name": "Jāsim",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-tartus_governorate-kaff_al_jaa",
+      "name": "Kaff al-Jaa",
+      "countryIso2": "SY",
+      "stateId": "SY-tartus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-kafr_laha",
+      "name": "Kafr Lāhā",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-kafr_takharim",
+      "name": "Kafr Takhārīm",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-kafr_zayta",
+      "name": "Kafr Zaytā",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-kafr_saghir",
+      "name": "Kafr Şaghīr",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-kafranbel",
+      "name": "Kafranbel",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-kassab",
+      "name": "Kassab",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-khanasir",
+      "name": "Khanāşir",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-khan_shaykhun",
+      "name": "Khān Shaykhūn",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-latakia",
+      "name": "Latakia",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-latakia_district",
+      "name": "Latakia District",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-maarrat_al_nu_man_district",
+      "name": "Maarrat al-Nu'man District",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-manbij",
+      "name": "Manbij",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-manbij_district",
+      "name": "Manbij District",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-masyaf_district",
+      "name": "Masyaf District",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-masyaf",
+      "name": "Maşyāf",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-ma_arratmisrin",
+      "name": "Ma‘arratmişrīn",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-ma_lula",
+      "name": "Ma‘lūlā",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-medaya",
+      "name": "Medaya",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-mount_simeon_district",
+      "name": "Mount Simeon District",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-mukharram_al_fawqani",
+      "name": "Mukharram al Fawqānī",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-murak",
+      "name": "Mūrak",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-nawa",
+      "name": "Nawá",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-nubl",
+      "name": "Nubl",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-qardaha_district",
+      "name": "Qardaha District",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-qatana",
+      "name": "Qaţanā",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-qarah",
+      "name": "Qārah",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-tartus_governorate-safita_district",
+      "name": "Safita District",
+      "countryIso2": "SY",
+      "stateId": "SY-tartus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-salkhad_district",
+      "name": "Salkhad District",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-salqin",
+      "name": "Salqīn",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-sarmin",
+      "name": "Sarmīn",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-saraqib",
+      "name": "Sarāqib",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-tartus_governorate-satita",
+      "name": "Satita",
+      "countryIso2": "SY",
+      "stateId": "SY-tartus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-shahba_district",
+      "name": "Shahba District",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-shahba",
+      "name": "Shahbā",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-souran",
+      "name": "Souran",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-deir_ez_zor_governorate-subaykhan",
+      "name": "Subaykhān",
+      "countryIso2": "SY",
+      "stateId": "SY-deir_ez_zor_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-tadmur",
+      "name": "Tadmur",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-tadmur_district",
+      "name": "Tadmur District",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-taftanaz",
+      "name": "Taftanāz",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_raqqah_governorate-tall_abyad",
+      "name": "Tall Abyaḑ",
+      "countryIso2": "SY",
+      "stateId": "SY-al_raqqah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-tall_rif_at",
+      "name": "Tall Rif‘at",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-tall_salhab",
+      "name": "Tall Salḩab",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-tallbisah",
+      "name": "Tallbīsah",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-tallkalakh",
+      "name": "Tallkalakh",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-tartus_governorate-tartouss",
+      "name": "Tartouss",
+      "countryIso2": "SY",
+      "stateId": "SY-tartus_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-tasil",
+      "name": "Tasīl",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-al_raqqah_governorate-tell_abyad_district",
+      "name": "Tell Abyad District",
+      "countryIso2": "SY",
+      "stateId": "SY-al_raqqah_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-tremseh",
+      "name": "Tremseh",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-tadif",
+      "name": "Tādif",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-yabrud",
+      "name": "Yabrūd",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-deir_ez_zor_governorate-albu_kamal",
+      "name": "Ālbū Kamāl",
+      "countryIso2": "SY",
+      "stateId": "SY-deir_ez_zor_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-homs_governorate-sadad",
+      "name": "Şadad",
+      "countryIso2": "SY",
+      "stateId": "SY-homs_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-salkhad",
+      "name": "Şalkhad",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-as_suwayda_governorate-salakhid",
+      "name": "Şalākhid",
+      "countryIso2": "SY",
+      "stateId": "SY-as_suwayda_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-saydnaya",
+      "name": "Şaydnāyā",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-latakia_governorate-slinfah",
+      "name": "Şlinfah",
+      "countryIso2": "SY",
+      "stateId": "SY-latakia_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-suran",
+      "name": "Şūrān",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-daraa_governorate-tafas",
+      "name": "Ţafas",
+      "countryIso2": "SY",
+      "stateId": "SY-daraa_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-tayyibat_al_imam",
+      "name": "Ţayyibat al Imām",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-halfaya",
+      "name": "Ḩalfāyā",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-hama_governorate-hamah",
+      "name": "Ḩamāh",
+      "countryIso2": "SY",
+      "stateId": "SY-hama_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-harasta",
+      "name": "Ḩarastā",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-idlib_governorate-harim",
+      "name": "Ḩārim",
+      "countryIso2": "SY",
+      "stateId": "SY-idlib_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-afrin",
+      "name": "‘Afrīn",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-aleppo_governorate-ayn_al_arab",
+      "name": "‘Ayn al ‘Arab",
+      "countryIso2": "SY",
+      "stateId": "SY-aleppo_governorate",
+      "iata": null
+    },
+    {
+      "id": "SY-rif_dimashq_governorate-irbin",
+      "name": "‘Irbīn",
+      "countryIso2": "SY",
+      "stateId": "SY-rif_dimashq_governorate",
+      "iata": null
+    }
+  ]
+}

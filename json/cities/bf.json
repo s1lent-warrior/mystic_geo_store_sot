@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "BF",
+  "cities": [
+    {
+      "id": "BF-cascades_region-banfora",
+      "name": "Banfora",
+      "countryIso2": "BF",
+      "stateId": "BF-cascades_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-barani",
+      "name": "Barani",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-batie",
+      "name": "Batié",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_sud_region-bazega_province",
+      "name": "Bazega Province",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_sud_region",
+      "iata": null
+    },
+    {
+      "id": "BF-hauts_bassins_region-bobo_dioulasso",
+      "name": "Bobo-Dioulasso",
+      "countryIso2": "BF",
+      "stateId": "BF-hauts_bassins_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-bogande",
+      "name": "Bogandé",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-boromo",
+      "name": "Boromo",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_nord_region-boulsa",
+      "name": "Boulsa",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_nord_region",
+      "iata": null
+    },
+    {
+      "id": "BF-plateau_central_region-bousse",
+      "name": "Boussé",
+      "countryIso2": "BF",
+      "stateId": "BF-plateau_central_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-dano",
+      "name": "Dano",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-diapaga",
+      "name": "Diapaga",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-diebougou",
+      "name": "Diébougou",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-djibo",
+      "name": "Djibo",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-dori",
+      "name": "Dori",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-dedougou",
+      "name": "Dédougou",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-fada_n_gourma",
+      "name": "Fada N'gourma",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-garango",
+      "name": "Garango",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-gayeri",
+      "name": "Gayéri",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-gnagna_province",
+      "name": "Gnagna Province",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-gorom_gorom",
+      "name": "Gorom-Gorom",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-gouloure",
+      "name": "Goulouré",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-gourcy",
+      "name": "Gourcy",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-hauts_bassins_region-hounde",
+      "name": "Houndé",
+      "countryIso2": "BF",
+      "stateId": "BF-hauts_bassins_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre-kadiogo_province",
+      "name": "Kadiogo Province",
+      "countryIso2": "BF",
+      "stateId": "BF-centre",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_nord_region-kaya",
+      "name": "Kaya",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_nord_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-kokologo",
+      "name": "Kokologo",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_sud_region-kombissiri",
+      "name": "Kombissiri",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_sud_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_nord_region-kongoussi",
+      "name": "Kongoussi",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_nord_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-koudougou",
+      "name": "Koudougou",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-koupela",
+      "name": "Koupéla",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-kouritenga_province",
+      "name": "Kouritenga Province",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-leo",
+      "name": "Léo",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_sud_region-manga",
+      "name": "Manga",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_sud_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_sud_region-nahouri_province",
+      "name": "Nahouri Province",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_sud_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-nouna",
+      "name": "Nouna",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre-ouagadougou",
+      "name": "Ouagadougou",
+      "countryIso2": "BF",
+      "stateId": "BF-centre",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-ouahigouya",
+      "name": "Ouahigouya",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-ouargaye",
+      "name": "Ouargaye",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-plateau_central_region-oubritenga",
+      "name": "Oubritenga",
+      "countryIso2": "BF",
+      "stateId": "BF-plateau_central_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-pama",
+      "name": "Pama",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-pitmoaga",
+      "name": "Pitmoaga",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-province_de_la_bougouriba",
+      "name": "Province de la Bougouriba",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-cascades_region-province_de_la_comoe",
+      "name": "Province de la Comoé",
+      "countryIso2": "BF",
+      "stateId": "BF-cascades_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-province_de_la_komandjoari",
+      "name": "Province de la Komandjoari",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-province_de_la_kompienga",
+      "name": "Province de la Kompienga",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-province_de_la_kossi",
+      "name": "Province de la Kossi",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-cascades_region-province_de_la_leraba",
+      "name": "Province de la Léraba",
+      "countryIso2": "BF",
+      "stateId": "BF-cascades_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-province_de_la_sissili",
+      "name": "Province de la Sissili",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-province_de_la_tapoa",
+      "name": "Province de la Tapoa",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-province_de_l_oudalan",
+      "name": "Province de l’Oudalan",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-province_des_bale",
+      "name": "Province des Balé",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-province_des_banwa",
+      "name": "Province des Banwa",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_nord_region-province_du_bam",
+      "name": "Province du Bam",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_nord_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-province_du_boulgou",
+      "name": "Province du Boulgou",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-province_du_boulkiemde",
+      "name": "Province du Boulkiemdé",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-plateau_central_region-province_du_ganzourgou",
+      "name": "Province du Ganzourgou",
+      "countryIso2": "BF",
+      "stateId": "BF-plateau_central_region",
+      "iata": null
+    },
+    {
+      "id": "BF-est_region-province_du_gourma",
+      "name": "Province du Gourma",
+      "countryIso2": "BF",
+      "stateId": "BF-est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-hauts_bassins_region-province_du_houet",
+      "name": "Province du Houet",
+      "countryIso2": "BF",
+      "stateId": "BF-hauts_bassins_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-province_du_ioba",
+      "name": "Province du Ioba",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-province_du_koulpelogo",
+      "name": "Province du Koulpélogo",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-plateau_central_region-province_du_kourweogo",
+      "name": "Province du Kourwéogo",
+      "countryIso2": "BF",
+      "stateId": "BF-plateau_central_region",
+      "iata": null
+    },
+    {
+      "id": "BF-hauts_bassins_region-province_du_kenedougou",
+      "name": "Province du Kénédougou",
+      "countryIso2": "BF",
+      "stateId": "BF-hauts_bassins_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-province_du_loroum",
+      "name": "Province du Loroum",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-province_du_mouhoun",
+      "name": "Province du Mouhoun",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_nord_region-province_du_namentenga",
+      "name": "Province du Namentenga",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_nord_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-province_du_nayala",
+      "name": "Province du Nayala",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-province_du_noumbiel",
+      "name": "Province du Noumbièl",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-province_du_passore",
+      "name": "Province du Passoré",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-sud_ouest_region-province_du_poni",
+      "name": "Province du Poni",
+      "countryIso2": "BF",
+      "stateId": "BF-sud_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-province_du_sanguie",
+      "name": "Province du Sanguié",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_nord_region-province_du_sanmatenga",
+      "name": "Province du Sanmatenga",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_nord_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-province_du_soum",
+      "name": "Province du Soum",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-province_du_sourou",
+      "name": "Province du Sourou",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-province_du_seno",
+      "name": "Province du Séno",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-hauts_bassins_region-province_du_tuy",
+      "name": "Province du Tuy",
+      "countryIso2": "BF",
+      "stateId": "BF-hauts_bassins_region",
+      "iata": null
+    },
+    {
+      "id": "BF-sahel_region-province_du_yagha",
+      "name": "Province du Yagha",
+      "countryIso2": "BF",
+      "stateId": "BF-sahel_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-province_du_yatenga",
+      "name": "Province du Yatenga",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-province_du_ziro",
+      "name": "Province du Ziro",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-province_du_zondoma",
+      "name": "Province du Zondoma",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_sud_region-po",
+      "name": "Pô",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_sud_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-reo",
+      "name": "Réo",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-salanso",
+      "name": "Salanso",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_ouest_region-sapouy",
+      "name": "Sapouy",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_ouest_region",
+      "iata": null
+    },
+    {
+      "id": "BF-cascades_region-sindou",
+      "name": "Sindou",
+      "countryIso2": "BF",
+      "stateId": "BF-cascades_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_est_region-tenkodogo",
+      "name": "Tenkodogo",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_est_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-titao",
+      "name": "Titao",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-toma",
+      "name": "Toma",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-boucle_du_mouhoun_region-tougan",
+      "name": "Tougan",
+      "countryIso2": "BF",
+      "stateId": "BF-boucle_du_mouhoun_region",
+      "iata": null
+    },
+    {
+      "id": "BF-nord_region_burkina_faso-yako",
+      "name": "Yako",
+      "countryIso2": "BF",
+      "stateId": "BF-nord_region_burkina_faso",
+      "iata": null
+    },
+    {
+      "id": "BF-plateau_central_region-ziniare",
+      "name": "Ziniaré",
+      "countryIso2": "BF",
+      "stateId": "BF-plateau_central_region",
+      "iata": null
+    },
+    {
+      "id": "BF-plateau_central_region-zorgo",
+      "name": "Zorgo",
+      "countryIso2": "BF",
+      "stateId": "BF-plateau_central_region",
+      "iata": null
+    },
+    {
+      "id": "BF-centre_sud_region-zoundweogo_province",
+      "name": "Zoundweogo Province",
+      "countryIso2": "BF",
+      "stateId": "BF-centre_sud_region",
+      "iata": null
+    }
+  ]
+}

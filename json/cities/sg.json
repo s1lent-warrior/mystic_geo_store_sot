@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SG",
+  "cities": [
+    {
+      "id": "SG-central_singapore_community_development_council-singapore",
+      "name": "Singapore",
+      "countryIso2": "SG",
+      "stateId": "SG-central_singapore_community_development_council",
+      "iata": null
+    },
+    {
+      "id": "SG-north_west_community_development_council-woodlands",
+      "name": "Woodlands",
+      "countryIso2": "SG",
+      "stateId": "SG-north_west_community_development_council",
+      "iata": null
+    }
+  ]
+}

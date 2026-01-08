@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "EC",
+  "cities": [
+    {
+      "id": "EC-chimborazo_province-alausi",
+      "name": "Alausí",
+      "countryIso2": "EC",
+      "stateId": "EC-chimborazo_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-alfredo_baquerizo_moreno",
+      "name": "Alfredo Baquerizo Moreno",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-tungurahua_province-ambato",
+      "name": "Ambato",
+      "countryIso2": "EC",
+      "stateId": "EC-tungurahua_province",
+      "iata": null
+    },
+    {
+      "id": "EC-napo_province-archidona",
+      "name": "Archidona",
+      "countryIso2": "EC",
+      "stateId": "EC-napo_province",
+      "iata": null
+    },
+    {
+      "id": "EC-imbabura_province-atuntaqui",
+      "name": "Atuntaqui",
+      "countryIso2": "EC",
+      "stateId": "EC-imbabura_province",
+      "iata": null
+    },
+    {
+      "id": "EC-canar_province-azogues",
+      "name": "Azogues",
+      "countryIso2": "EC",
+      "stateId": "EC-canar_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-babahoyo",
+      "name": "Babahoyo",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-bahia_de_caraquez",
+      "name": "Bahía de Caráquez",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-balzar",
+      "name": "Balzar",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-balao",
+      "name": "Baláo",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-tungurahua_province-banos",
+      "name": "Baños",
+      "countryIso2": "EC",
+      "stateId": "EC-tungurahua_province",
+      "iata": null
+    },
+    {
+      "id": "EC-orellana_province-boca_suno",
+      "name": "Boca Suno",
+      "countryIso2": "EC",
+      "stateId": "EC-orellana_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-calceta",
+      "name": "Calceta",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-canton_portoviejo",
+      "name": "Cantón Portoviejo",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-azuay_province-canton_san_fernando",
+      "name": "Cantón San Fernando",
+      "countryIso2": "EC",
+      "stateId": "EC-azuay_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-catarama",
+      "name": "Catarama",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-pichincha_province-cayambe",
+      "name": "Cayambe",
+      "countryIso2": "EC",
+      "stateId": "EC-pichincha_province",
+      "iata": null
+    },
+    {
+      "id": "EC-canar_province-canar",
+      "name": "Cañar",
+      "countryIso2": "EC",
+      "stateId": "EC-canar_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-chone",
+      "name": "Chone",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-colimes",
+      "name": "Colimes",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-coronel_marcelino_mariduena",
+      "name": "Coronel Marcelino Maridueña",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-imbabura_province-cotacachi",
+      "name": "Cotacachi",
+      "countryIso2": "EC",
+      "stateId": "EC-imbabura_province",
+      "iata": null
+    },
+    {
+      "id": "EC-azuay_province-cuenca",
+      "name": "Cuenca",
+      "countryIso2": "EC",
+      "stateId": "EC-azuay_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-el_triunfo",
+      "name": "El Triunfo",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-carchi_province-el_angel",
+      "name": "El Ángel",
+      "countryIso2": "EC",
+      "stateId": "EC-carchi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-eloy_alfaro",
+      "name": "Eloy Alfaro",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-esmeraldas",
+      "name": "Esmeraldas",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-orellana_province-francisco_de_orellana_canton",
+      "name": "Francisco de Orellana Canton",
+      "countryIso2": "EC",
+      "stateId": "EC-orellana_province",
+      "iata": null
+    },
+    {
+      "id": "EC-azuay_province-gualaceo",
+      "name": "Gualaceo",
+      "countryIso2": "EC",
+      "stateId": "EC-azuay_province",
+      "iata": null
+    },
+    {
+      "id": "EC-morona_santiago_province-gualaquiza",
+      "name": "Gualaquiza",
+      "countryIso2": "EC",
+      "stateId": "EC-morona_santiago_province",
+      "iata": null
+    },
+    {
+      "id": "EC-chimborazo_province-guano",
+      "name": "Guano",
+      "countryIso2": "EC",
+      "stateId": "EC-chimborazo_province",
+      "iata": null
+    },
+    {
+      "id": "EC-bolivar_province-guaranda",
+      "name": "Guaranda",
+      "countryIso2": "EC",
+      "stateId": "EC-bolivar_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-guayaquil",
+      "name": "Guayaquil",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-huaquillas",
+      "name": "Huaquillas",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-imbabura_province-ibarra",
+      "name": "Ibarra",
+      "countryIso2": "EC",
+      "stateId": "EC-imbabura_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-jipijapa",
+      "name": "Jipijapa",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-junin",
+      "name": "Junín",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-la_libertad",
+      "name": "La Libertad",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-cotopaxi_province-la_mana",
+      "name": "La Maná",
+      "countryIso2": "EC",
+      "stateId": "EC-cotopaxi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-canar_province-la_troncal",
+      "name": "La Troncal",
+      "countryIso2": "EC",
+      "stateId": "EC-canar_province",
+      "iata": null
+    },
+    {
+      "id": "EC-azuay_province-la_union",
+      "name": "La Unión",
+      "countryIso2": "EC",
+      "stateId": "EC-azuay_province",
+      "iata": null
+    },
+    {
+      "id": "EC-cotopaxi_province-latacunga",
+      "name": "Latacunga",
+      "countryIso2": "EC",
+      "stateId": "EC-cotopaxi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-azuay_province-llacao",
+      "name": "Llacao",
+      "countryIso2": "EC",
+      "stateId": "EC-azuay_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-lomas_de_sargentillo",
+      "name": "Lomas de Sargentillo",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-orellana_province-loreto_canton",
+      "name": "Loreto Canton",
+      "countryIso2": "EC",
+      "stateId": "EC-orellana_province",
+      "iata": null
+    },
+    {
+      "id": "EC-morona_santiago_province-macas",
+      "name": "Macas",
+      "countryIso2": "EC",
+      "stateId": "EC-morona_santiago_province",
+      "iata": null
+    },
+    {
+      "id": "EC-pichincha_province-machachi",
+      "name": "Machachi",
+      "countryIso2": "EC",
+      "stateId": "EC-pichincha_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-machala",
+      "name": "Machala",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-manta",
+      "name": "Manta",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-milagro",
+      "name": "Milagro",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-montalvo",
+      "name": "Montalvo",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-montecristi",
+      "name": "Montecristi",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-muisne",
+      "name": "Muisne",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-naranjal",
+      "name": "Naranjal",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-naranjito",
+      "name": "Naranjito",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-sucumbios_province-nueva_loja",
+      "name": "Nueva Loja",
+      "countryIso2": "EC",
+      "stateId": "EC-sucumbios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-azuay_province-nulti",
+      "name": "Nulti",
+      "countryIso2": "EC",
+      "stateId": "EC-azuay_province",
+      "iata": null
+    },
+    {
+      "id": "EC-imbabura_province-otavalo",
+      "name": "Otavalo",
+      "countryIso2": "EC",
+      "stateId": "EC-imbabura_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-pajan",
+      "name": "Paján",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-palenque",
+      "name": "Palenque",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-palestina",
+      "name": "Palestina",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-morona_santiago_province-palora",
+      "name": "Palora",
+      "countryIso2": "EC",
+      "stateId": "EC-morona_santiago_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-pampanal_de_bolivar",
+      "name": "Pampanal de Bolívar",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-pasaje",
+      "name": "Pasaje",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-pedernales",
+      "name": "Pedernales",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-pedro_carbo",
+      "name": "Pedro Carbo",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-tungurahua_province-pelileo",
+      "name": "Pelileo",
+      "countryIso2": "EC",
+      "stateId": "EC-tungurahua_province",
+      "iata": null
+    },
+    {
+      "id": "EC-imbabura_province-pimampiro",
+      "name": "Pimampiro",
+      "countryIso2": "EC",
+      "stateId": "EC-imbabura_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-pinas",
+      "name": "Piñas",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-playas",
+      "name": "Playas",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-portovelo",
+      "name": "Portovelo",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-portoviejo",
+      "name": "Portoviejo",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-galapagos_province-puerto_ayora",
+      "name": "Puerto Ayora",
+      "countryIso2": "EC",
+      "stateId": "EC-galapagos_province",
+      "iata": null
+    },
+    {
+      "id": "EC-galapagos_province-puerto_baquerizo_moreno",
+      "name": "Puerto Baquerizo Moreno",
+      "countryIso2": "EC",
+      "stateId": "EC-galapagos_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-puerto_bolivar",
+      "name": "Puerto Bolívar",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-orellana_province-puerto_francisco_de_orellana",
+      "name": "Puerto Francisco de Orellana",
+      "countryIso2": "EC",
+      "stateId": "EC-orellana_province",
+      "iata": null
+    },
+    {
+      "id": "EC-galapagos_province-puerto_villamil",
+      "name": "Puerto Villamil",
+      "countryIso2": "EC",
+      "stateId": "EC-galapagos_province",
+      "iata": null
+    },
+    {
+      "id": "EC-cotopaxi_province-pujili",
+      "name": "Pujilí",
+      "countryIso2": "EC",
+      "stateId": "EC-cotopaxi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-pastaza_province-puyo",
+      "name": "Puyo",
+      "countryIso2": "EC",
+      "stateId": "EC-pastaza_province",
+      "iata": null
+    },
+    {
+      "id": "EC-tungurahua_province-pillaro",
+      "name": "Píllaro",
+      "countryIso2": "EC",
+      "stateId": "EC-tungurahua_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-quevedo",
+      "name": "Quevedo",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-pichincha_province-quito",
+      "name": "Quito",
+      "countryIso2": "EC",
+      "stateId": "EC-pichincha_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-rio_verde",
+      "name": "Rio Verde",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-chimborazo_province-riobamba",
+      "name": "Riobamba",
+      "countryIso2": "EC",
+      "stateId": "EC-chimborazo_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-rocafuerte",
+      "name": "Rocafuerte",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-rosa_zarate",
+      "name": "Rosa Zarate",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-santa_elena_province-salinas",
+      "name": "Salinas",
+      "countryIso2": "EC",
+      "stateId": "EC-santa_elena_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-samborondon",
+      "name": "Samborondón",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-carchi_province-san_gabriel",
+      "name": "San Gabriel",
+      "countryIso2": "EC",
+      "stateId": "EC-carchi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-san_lorenzo_de_esmeraldas",
+      "name": "San Lorenzo de Esmeraldas",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-bolivar_province-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "EC",
+      "stateId": "EC-bolivar_province",
+      "iata": null
+    },
+    {
+      "id": "EC-cotopaxi_province-san_miguel_de_salcedo",
+      "name": "San Miguel de Salcedo",
+      "countryIso2": "EC",
+      "stateId": "EC-cotopaxi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-san_vicente",
+      "name": "San Vicente",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-pichincha_province-sangolqui",
+      "name": "Sangolquí",
+      "countryIso2": "EC",
+      "stateId": "EC-pichincha_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-santa_ana",
+      "name": "Santa Ana",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-santa_elena_province-santa_elena",
+      "name": "Santa Elena",
+      "countryIso2": "EC",
+      "stateId": "EC-santa_elena_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-santa_lucia",
+      "name": "Santa Lucía",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-santa_rosa",
+      "name": "Santa Rosa",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    },
+    {
+      "id": "EC-santo_domingo_de_los_tsachilas_province-santo_domingo_de_los_colorados",
+      "name": "Santo Domingo de los Colorados",
+      "countryIso2": "EC",
+      "stateId": "EC-santo_domingo_de_los_tsachilas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-cotopaxi_province-saquisili",
+      "name": "Saquisilí",
+      "countryIso2": "EC",
+      "stateId": "EC-cotopaxi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-sucre",
+      "name": "Sucre",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-morona_santiago_province-sucua",
+      "name": "Sucúa",
+      "countryIso2": "EC",
+      "stateId": "EC-morona_santiago_province",
+      "iata": null
+    },
+    {
+      "id": "EC-napo_province-tena",
+      "name": "Tena",
+      "countryIso2": "EC",
+      "stateId": "EC-napo_province",
+      "iata": null
+    },
+    {
+      "id": "EC-manabi_province-tosagua",
+      "name": "Tosagua",
+      "countryIso2": "EC",
+      "stateId": "EC-manabi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-carchi_province-tulcan",
+      "name": "Tulcán",
+      "countryIso2": "EC",
+      "stateId": "EC-carchi_province",
+      "iata": null
+    },
+    {
+      "id": "EC-pichincha_province-tutamandahostel",
+      "name": "Tutamandahostel",
+      "countryIso2": "EC",
+      "stateId": "EC-pichincha_province",
+      "iata": null
+    },
+    {
+      "id": "EC-esmeraldas-valdez",
+      "name": "Valdez",
+      "countryIso2": "EC",
+      "stateId": "EC-esmeraldas",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-velasco_ibarra",
+      "name": "Velasco Ibarra",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-ventanas",
+      "name": "Ventanas",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-los_rios_province-vinces",
+      "name": "Vinces",
+      "countryIso2": "EC",
+      "stateId": "EC-los_rios_province",
+      "iata": null
+    },
+    {
+      "id": "EC-guayas_province-yaguachi_nuevo",
+      "name": "Yaguachi Nuevo",
+      "countryIso2": "EC",
+      "stateId": "EC-guayas_province",
+      "iata": null
+    },
+    {
+      "id": "EC-zamora_chinchipe_province-yantzaza",
+      "name": "Yantzaza",
+      "countryIso2": "EC",
+      "stateId": "EC-zamora_chinchipe_province",
+      "iata": null
+    },
+    {
+      "id": "EC-zamora_chinchipe_province-zamora",
+      "name": "Zamora",
+      "countryIso2": "EC",
+      "stateId": "EC-zamora_chinchipe_province",
+      "iata": null
+    },
+    {
+      "id": "EC-el_oro_province-zaruma",
+      "name": "Zaruma",
+      "countryIso2": "EC",
+      "stateId": "EC-el_oro_province",
+      "iata": null
+    }
+  ]
+}

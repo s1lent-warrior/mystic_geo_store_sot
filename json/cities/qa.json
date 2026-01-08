@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "QA",
+  "cities": [
+    {
+      "id": "QA-al_khor-al_ghuwayriyah",
+      "name": "Al Ghuwayrīyah",
+      "countryIso2": "QA",
+      "stateId": "QA-al_khor",
+      "iata": null
+    },
+    {
+      "id": "QA-al_shahaniya-al_jumayliyah",
+      "name": "Al Jumaylīyah",
+      "countryIso2": "QA",
+      "stateId": "QA-al_shahaniya",
+      "iata": null
+    },
+    {
+      "id": "QA-al_khor-al_khawr",
+      "name": "Al Khawr",
+      "countryIso2": "QA",
+      "stateId": "QA-al_khor",
+      "iata": null
+    },
+    {
+      "id": "QA-al_wakrah-al_wakrah",
+      "name": "Al Wakrah",
+      "countryIso2": "QA",
+      "stateId": "QA-al_wakrah",
+      "iata": null
+    },
+    {
+      "id": "QA-al_wakrah-al_wukayr",
+      "name": "Al Wukayr",
+      "countryIso2": "QA",
+      "stateId": "QA-al_wakrah",
+      "iata": null
+    },
+    {
+      "id": "QA-al_rayyan_municipality-ar_rayyan",
+      "name": "Ar Rayyān",
+      "countryIso2": "QA",
+      "stateId": "QA-al_rayyan_municipality",
+      "iata": null
+    },
+    {
+      "id": "QA-madinat_ash_shamal-ar_ruways",
+      "name": "Ar Ruways",
+      "countryIso2": "QA",
+      "stateId": "QA-madinat_ash_shamal",
+      "iata": null
+    },
+    {
+      "id": "QA-al_shahaniya-ash_shihaniyah",
+      "name": "Ash Shīḩānīyah",
+      "countryIso2": "QA",
+      "stateId": "QA-al_shahaniya",
+      "iata": null
+    },
+    {
+      "id": "QA-doha-doha",
+      "name": "Doha",
+      "countryIso2": "QA",
+      "stateId": "QA-doha",
+      "iata": null
+    },
+    {
+      "id": "QA-al_shahaniya-dukhan",
+      "name": "Dukhān",
+      "countryIso2": "QA",
+      "stateId": "QA-al_shahaniya",
+      "iata": null
+    },
+    {
+      "id": "QA-madinat_ash_shamal-fuwayrit",
+      "name": "Fuwayriţ",
+      "countryIso2": "QA",
+      "stateId": "QA-madinat_ash_shamal",
+      "iata": null
+    },
+    {
+      "id": "QA-madinat_ash_shamal-madinat_ash_shamal",
+      "name": "Madīnat ash Shamāl",
+      "countryIso2": "QA",
+      "stateId": "QA-madinat_ash_shamal",
+      "iata": null
+    },
+    {
+      "id": "QA-al_wakrah-musay_id",
+      "name": "Musay‘īd",
+      "countryIso2": "QA",
+      "stateId": "QA-al_wakrah",
+      "iata": null
+    },
+    {
+      "id": "QA-al_rayyan_municipality-umm_bab",
+      "name": "Umm Bāb",
+      "countryIso2": "QA",
+      "stateId": "QA-al_rayyan_municipality",
+      "iata": null
+    },
+    {
+      "id": "QA-umm_salal_municipality-umm_salal_muhammad",
+      "name": "Umm Şalāl Muḩammad",
+      "countryIso2": "QA",
+      "stateId": "QA-umm_salal_municipality",
+      "iata": null
+    }
+  ]
+}

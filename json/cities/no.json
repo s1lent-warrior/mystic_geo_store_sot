@@ -1,0 +1,4683 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NO",
+  "cities": [
+    {
+      "id": "NO-tr_ndelag-agdenes",
+      "name": "Agdenes",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-alstahaug",
+      "name": "Alstahaug",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-alta",
+      "name": "Alta",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-alvdal",
+      "name": "Alvdal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-andenes",
+      "name": "Andenes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-and_y",
+      "name": "Andøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-aremark",
+      "name": "Aremark",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-ask",
+      "name": "Ask",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-asker",
+      "name": "Asker",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-askim",
+      "name": "Askim",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-askvoll",
+      "name": "Askvoll",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ask_y",
+      "name": "Askøy",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-audnedal",
+      "name": "Audnedal",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-aukra",
+      "name": "Aukra",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-auli",
+      "name": "Auli",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-aure",
+      "name": "Aure",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-aurland",
+      "name": "Aurland",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-aurskog_h_land",
+      "name": "Aurskog-Høland",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-aursmoen",
+      "name": "Aursmoen",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-austevoll",
+      "name": "Austevoll",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-austrheim",
+      "name": "Austrheim",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-aver_y",
+      "name": "Averøy",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-bagn",
+      "name": "Bagn",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-balestrand",
+      "name": "Balestrand",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-ballangen",
+      "name": "Ballangen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-balsfjord",
+      "name": "Balsfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-bamble",
+      "name": "Bamble",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-bardu",
+      "name": "Bardu",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-barkaker",
+      "name": "Barkåker",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-batnfjords_ra",
+      "name": "Batnfjordsøra",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-beiarn",
+      "name": "Beiarn",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-berg",
+      "name": "Berg",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-bergen",
+      "name": "Bergen",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-berger",
+      "name": "Berger",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-berkak",
+      "name": "Berkåk",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-berlevag",
+      "name": "Berlevåg",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-billingstad",
+      "name": "Billingstad",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-bindal",
+      "name": "Bindal",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-bjerkreim",
+      "name": "Bjerkreim",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-bjerkvik",
+      "name": "Bjerkvik",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-bjugn",
+      "name": "Bjugn",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-bj_rkelangen",
+      "name": "Bjørkelangen",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-bj_rnevatn",
+      "name": "Bjørnevatn",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-blakstad",
+      "name": "Blakstad",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-bod",
+      "name": "Bodø",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-bogen",
+      "name": "Bogen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-bokn",
+      "name": "Bokn",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-borkenes",
+      "name": "Borkenes",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-botngard",
+      "name": "Botngård",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-brattvag",
+      "name": "Brattvåg",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-brekstad",
+      "name": "Brekstad",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-bremanger",
+      "name": "Bremanger",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-brumunddal",
+      "name": "Brumunddal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-bryne",
+      "name": "Bryne",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-br_nn_y",
+      "name": "Brønnøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-br_nn_ysund",
+      "name": "Brønnøysund",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-batsfjord",
+      "name": "Båtsfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-b_rum",
+      "name": "Bærum",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-b",
+      "name": "Bø",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-b",
+      "name": "Bø",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-b_mlo",
+      "name": "Bømlo",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-dale",
+      "name": "Dale",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-dale",
+      "name": "Dale",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-dalen",
+      "name": "Dalen",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-dokka",
+      "name": "Dokka",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-dombas",
+      "name": "Dombås",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-dovre",
+      "name": "Dovre",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-drammen",
+      "name": "Drammen",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-drangedal",
+      "name": "Drangedal",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-dr_bak",
+      "name": "Drøbak",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-dyr_y",
+      "name": "Dyrøy",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-d_nna",
+      "name": "Dønna",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-egersund",
+      "name": "Egersund",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-eid",
+      "name": "Eid",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-eide",
+      "name": "Eide",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-eidfjord",
+      "name": "Eidfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-eidsberg",
+      "name": "Eidsberg",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-eidskog",
+      "name": "Eidskog",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-eidsvoll",
+      "name": "Eidsvoll",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-eidsvag",
+      "name": "Eidsvåg",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-eigersund",
+      "name": "Eigersund",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-eike",
+      "name": "Eike",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-eikelandsosen",
+      "name": "Eikelandsosen",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-eivindvik",
+      "name": "Eivindvik",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-elnesvagen",
+      "name": "Elnesvågen",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-elverum",
+      "name": "Elverum",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-enebakk",
+      "name": "Enebakk",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-engerdal",
+      "name": "Engerdal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-espeland",
+      "name": "Espeland",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-etne",
+      "name": "Etne",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-etnedal",
+      "name": "Etnedal",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-evenes",
+      "name": "Evenes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-evenskjer",
+      "name": "Evenskjer",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-evjen",
+      "name": "Evjen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-fagernes",
+      "name": "Fagernes",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-fagerstrand",
+      "name": "Fagerstrand",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-farnes",
+      "name": "Farnes",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-farsund",
+      "name": "Farsund",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-fauske",
+      "name": "Fauske",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-fedje",
+      "name": "Fedje",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-fet",
+      "name": "Fet",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-fetsund",
+      "name": "Fetsund",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-fillan",
+      "name": "Fillan",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-finnsnes",
+      "name": "Finnsnes",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-finn_y",
+      "name": "Finnøy",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-fitjar",
+      "name": "Fitjar",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-fjaler",
+      "name": "Fjaler",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-fjell",
+      "name": "Fjell",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-fjellfoten",
+      "name": "Fjellfoten",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-flakstad",
+      "name": "Flakstad",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-flatanger",
+      "name": "Flatanger",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-flateby",
+      "name": "Flateby",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-flekkefjord",
+      "name": "Flekkefjord",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-flesberg",
+      "name": "Flesberg",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-flora",
+      "name": "Flora",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-flor",
+      "name": "Florø",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-fla",
+      "name": "Flå",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-folldal",
+      "name": "Folldal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-forsand",
+      "name": "Forsand",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-fosnes",
+      "name": "Fosnes",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-fossbergom",
+      "name": "Fossbergom",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-fossby",
+      "name": "Fossby",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-fredrikstad",
+      "name": "Fredrikstad",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-frekhaug",
+      "name": "Frekhaug",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-frogn",
+      "name": "Frogn",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-frogner",
+      "name": "Frogner",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-frosta",
+      "name": "Frosta",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-fr_na",
+      "name": "Fræna",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-fr_ya",
+      "name": "Frøya",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-fusa",
+      "name": "Fusa",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-fyresdal",
+      "name": "Fyresdal",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-f_rder",
+      "name": "Færder",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-f_rde",
+      "name": "Førde",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-gamvik",
+      "name": "Gamvik",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-gaular",
+      "name": "Gaular",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-gaupne",
+      "name": "Gaupne",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-gausdal",
+      "name": "Gausdal",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-geilo",
+      "name": "Geilo",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-gildeskal",
+      "name": "Gildeskål",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-giske",
+      "name": "Giske",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-gjemnes",
+      "name": "Gjemnes",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-gjerdrum",
+      "name": "Gjerdrum",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-gjesdal",
+      "name": "Gjesdal",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-gj_vik",
+      "name": "Gjøvik",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-gladstad",
+      "name": "Gladstad",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-glomfjord",
+      "name": "Glomfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-gloppen",
+      "name": "Gloppen",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-gol",
+      "name": "Gol",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-gran",
+      "name": "Gran",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-grane",
+      "name": "Grane",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-granvin",
+      "name": "Granvin",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-gratangen",
+      "name": "Gratangen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-gravdal",
+      "name": "Gravdal",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-grong",
+      "name": "Grong",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-grua",
+      "name": "Grua",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-grue",
+      "name": "Grue",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-gryllefjord",
+      "name": "Gryllefjord",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-gulen",
+      "name": "Gulen",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-gullhaug",
+      "name": "Gullhaug",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-gvarv",
+      "name": "Gvarv",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-hadsel",
+      "name": "Hadsel",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-hagavik",
+      "name": "Hagavik",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-halden",
+      "name": "Halden",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-halsa",
+      "name": "Halsa",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-hamar",
+      "name": "Hamar",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-hamar_y",
+      "name": "Hamarøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-hammerfest",
+      "name": "Hammerfest",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-hansnes",
+      "name": "Hansnes",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-haram",
+      "name": "Haram",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-hardbakke",
+      "name": "Hardbakke",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-hareid",
+      "name": "Hareid",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-harstad",
+      "name": "Harstad",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-hasvik",
+      "name": "Hasvik",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-hattfjelldal",
+      "name": "Hattfjelldal",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-hauge_i_dalane",
+      "name": "Hauge i Dalane",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-haugesund",
+      "name": "Haugesund",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-hauknes",
+      "name": "Hauknes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-hemne",
+      "name": "Hemne",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-hemnes",
+      "name": "Hemnes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-hemnesberget",
+      "name": "Hemnesberget",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-hemsedal",
+      "name": "Hemsedal",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-hermansverk",
+      "name": "Hermansverk",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-herre",
+      "name": "Herre",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-her_y",
+      "name": "Herøy",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-her_y",
+      "name": "Herøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-hitra",
+      "name": "Hitra",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-hjartdal",
+      "name": "Hjartdal",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-hjelmeland",
+      "name": "Hjelmeland",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-hjelset",
+      "name": "Hjelset",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-hob_l",
+      "name": "Hobøl",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-hol",
+      "name": "Hol",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-hole",
+      "name": "Hole",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-holmestrand",
+      "name": "Holmestrand",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-holtalen",
+      "name": "Holtålen",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-hommelvik",
+      "name": "Hommelvik",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-hommersak",
+      "name": "Hommersåk",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-honningsvag",
+      "name": "Honningsvåg",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-hopen",
+      "name": "Hopen",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-hornindal",
+      "name": "Hornindal",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-horten",
+      "name": "Horten",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-hov",
+      "name": "Hov",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-hundorp",
+      "name": "Hundorp",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-hurdal",
+      "name": "Hurdal",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-hurum",
+      "name": "Hurum",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-hvaler",
+      "name": "Hvaler",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-hvittingfoss",
+      "name": "Hvittingfoss",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-hylkje",
+      "name": "Hylkje",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-hyllestad",
+      "name": "Hyllestad",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-ha",
+      "name": "Hå",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-h_gebostad",
+      "name": "Hægebostad",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-h_nefoss",
+      "name": "Hønefoss",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-h_yanger",
+      "name": "Høyanger",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-h_ylandet",
+      "name": "Høylandet",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-ibestad",
+      "name": "Ibestad",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-inder_y",
+      "name": "Inderøy",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-indre_arna",
+      "name": "Indre Arna",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-indre_fosen",
+      "name": "Indre Fosen",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-innbygda",
+      "name": "Innbygda",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-inndyr",
+      "name": "Inndyr",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-jessheim",
+      "name": "Jessheim",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-jevnaker",
+      "name": "Jevnaker",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-jondal",
+      "name": "Jondal",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-judaberg",
+      "name": "Judaberg",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-justvik",
+      "name": "Justvik",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-j_lster",
+      "name": "Jølster",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-j_rpeland",
+      "name": "Jørpeland",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-kabelvag",
+      "name": "Kabelvåg",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-karasjok",
+      "name": "Karasjok",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-karlshus",
+      "name": "Karlshus",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-karls_y",
+      "name": "Karlsøy",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-karm_y",
+      "name": "Karmøy",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-kautokeino",
+      "name": "Kautokeino",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-kinsarvik",
+      "name": "Kinsarvik",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-kirkenes",
+      "name": "Kirkenes",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-kirken_r",
+      "name": "Kirkenær",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-kj_llefjord",
+      "name": "Kjøllefjord",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-kj_psvik",
+      "name": "Kjøpsvik",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-klepp",
+      "name": "Klepp",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-kl_bu",
+      "name": "Klæbu",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-kl_fta",
+      "name": "Kløfta",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-knappskog",
+      "name": "Knappskog",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-knappstad",
+      "name": "Knappstad",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-knarvik",
+      "name": "Knarvik",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-kolvereid",
+      "name": "Kolvereid",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-kongsberg",
+      "name": "Kongsberg",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-kongsvinger",
+      "name": "Kongsvinger",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-kopervik",
+      "name": "Kopervik",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-koppang",
+      "name": "Koppang",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-korgen",
+      "name": "Korgen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-krager",
+      "name": "Kragerø",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-kristiansand",
+      "name": "Kristiansand",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-kristiansund",
+      "name": "Kristiansund",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-kr_dsherad",
+      "name": "Krødsherad",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-kvalsund",
+      "name": "Kvalsund",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-kvam",
+      "name": "Kvam",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-kvinesdal",
+      "name": "Kvinesdal",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-kvinnherad",
+      "name": "Kvinnherad",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-kviteseid",
+      "name": "Kviteseid",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-kvits_y",
+      "name": "Kvitsøy",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-kv_fjord",
+      "name": "Kvæfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-kv_nangen",
+      "name": "Kvænangen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-kyrks_ter_ra",
+      "name": "Kyrksæterøra",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-karasjohka",
+      "name": "Kárášjohka",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-kafjord",
+      "name": "Kåfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-lakselv",
+      "name": "Lakselv",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-larkollen",
+      "name": "Larkollen",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-larsnes",
+      "name": "Larsnes",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-larvik",
+      "name": "Larvik",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-lauvsnes",
+      "name": "Lauvsnes",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-lavangen",
+      "name": "Lavangen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-lebesby",
+      "name": "Lebesby",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-leikanger",
+      "name": "Leikanger",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-leirfjord",
+      "name": "Leirfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-leirsund",
+      "name": "Leirsund",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-leirvik",
+      "name": "Leirvik",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-leka",
+      "name": "Leka",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-leknes",
+      "name": "Leknes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-leland",
+      "name": "Leland",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-lena",
+      "name": "Lena",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-lenvik",
+      "name": "Lenvik",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-lervik",
+      "name": "Lervik",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-lesja",
+      "name": "Lesja",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-levanger",
+      "name": "Levanger",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-lier",
+      "name": "Lier",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-lierne",
+      "name": "Lierne",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-liknes",
+      "name": "Liknes",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-lillehammer",
+      "name": "Lillehammer",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-lillestr_m",
+      "name": "Lillestrøm",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-lindesnes",
+      "name": "Lindesnes",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-lindas",
+      "name": "Lindås",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-lom",
+      "name": "Lom",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-lonevag",
+      "name": "Lonevåg",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-loppa",
+      "name": "Loppa",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-lund",
+      "name": "Lund",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-lundamo",
+      "name": "Lundamo",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-lunde",
+      "name": "Lunde",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-lunner",
+      "name": "Lunner",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-lur_y",
+      "name": "Lurøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-luster",
+      "name": "Luster",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-lyefjell",
+      "name": "Lyefjell",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-lyngdal",
+      "name": "Lyngdal",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-lyngen",
+      "name": "Lyngen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-lyngseidet",
+      "name": "Lyngseidet",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-lysaker",
+      "name": "Lysaker",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-l_rdal",
+      "name": "Lærdal",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-l_rdals_yri",
+      "name": "Lærdalsøyri",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-l_ding",
+      "name": "Løding",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-l_dingen",
+      "name": "Lødingen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-l_psmarka",
+      "name": "Løpsmarka",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-l_renskog",
+      "name": "Lørenskog",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-l_ten",
+      "name": "Løten",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-malm",
+      "name": "Malm",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-malvik",
+      "name": "Malvik",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-mandal",
+      "name": "Mandal",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-manger",
+      "name": "Manger",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-marker",
+      "name": "Marker",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-marnardal",
+      "name": "Marnardal",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-masfjorden",
+      "name": "Masfjorden",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-maura",
+      "name": "Maura",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-mehamn",
+      "name": "Mehamn",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-meland",
+      "name": "Meland",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-melbu",
+      "name": "Melbu",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-meldal",
+      "name": "Meldal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-melhus",
+      "name": "Melhus",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-melsomvik",
+      "name": "Melsomvik",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-mel_y",
+      "name": "Meløy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-meraker",
+      "name": "Meråker",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-midsund",
+      "name": "Midsund",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-midtre_gauldal",
+      "name": "Midtre Gauldal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-mo_i_rana",
+      "name": "Mo i Rana",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-modalen",
+      "name": "Modalen",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-modum",
+      "name": "Modum",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-moelv",
+      "name": "Moelv",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-moen",
+      "name": "Moen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-moi",
+      "name": "Moi",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-molde",
+      "name": "Molde",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-mosj_en",
+      "name": "Mosjøen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-moskenes",
+      "name": "Moskenes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-moss",
+      "name": "Moss",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-mosterhamn",
+      "name": "Mosterhamn",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-myre",
+      "name": "Myre",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-mysen",
+      "name": "Mysen",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-malselv",
+      "name": "Målselv",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-mal_y",
+      "name": "Måløy",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-mas_y",
+      "name": "Måsøy",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-namdalseid",
+      "name": "Namdalseid",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-namsos",
+      "name": "Namsos",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-namsskogan",
+      "name": "Namsskogan",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-nannestad",
+      "name": "Nannestad",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-narvik",
+      "name": "Narvik",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-naustdal",
+      "name": "Naustdal",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-nedre_eiker",
+      "name": "Nedre Eiker",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-nes",
+      "name": "Nes",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-nes",
+      "name": "Nes",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-nesbyen",
+      "name": "Nesbyen",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-neskollen",
+      "name": "Neskollen",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-nesna",
+      "name": "Nesna",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-nesodden",
+      "name": "Nesodden",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-nesoddtangen",
+      "name": "Nesoddtangen",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-nesseby",
+      "name": "Nesseby",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-nesset",
+      "name": "Nesset",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-nissedal",
+      "name": "Nissedal",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-nittedal",
+      "name": "Nittedal",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-nodeland",
+      "name": "Nodeland",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-nome",
+      "name": "Nome",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-nord_aurdal",
+      "name": "Nord-Aurdal",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-nord_fron",
+      "name": "Nord-Fron",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-nord_odal",
+      "name": "Nord-Odal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-norddal",
+      "name": "Norddal",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-nordfjordeid",
+      "name": "Nordfjordeid",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-nordkapp",
+      "name": "Nordkapp",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-nordre_land",
+      "name": "Nordre Land",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-nordreisa",
+      "name": "Nordreisa",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-nordstranda",
+      "name": "Nordstranda",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-nore_og_uvdal",
+      "name": "Nore og Uvdal",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-noresund",
+      "name": "Noresund",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-norheimsund",
+      "name": "Norheimsund",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-notodden",
+      "name": "Notodden",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-n_rb",
+      "name": "Nærbø",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-n_r_y",
+      "name": "Nærøy",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-odda",
+      "name": "Odda",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-olderdalen",
+      "name": "Olderdalen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-oppdal",
+      "name": "Oppdal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-oppegard",
+      "name": "Oppegård",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-orkdal",
+      "name": "Orkdal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-os",
+      "name": "Os",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-os",
+      "name": "Os",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-osen",
+      "name": "Osen",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-oslo-oslo",
+      "name": "Oslo",
+      "countryIso2": "NO",
+      "stateId": "NO-oslo",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-oster_y",
+      "name": "Osterøy",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-otta",
+      "name": "Otta",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-overhalla",
+      "name": "Overhalla",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-porsanger",
+      "name": "Porsanger",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-porsgrunn",
+      "name": "Porsgrunn",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-prestestranda",
+      "name": "Prestestranda",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-prestfoss",
+      "name": "Prestfoss",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-raarvihke_r_yrvik",
+      "name": "Raarvihke - Røyrvik",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-rad_y",
+      "name": "Radøy",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-rakkestad",
+      "name": "Rakkestad",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-rana",
+      "name": "Rana",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-randaberg",
+      "name": "Randaberg",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-ranemsletta",
+      "name": "Ranemsletta",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-raufoss",
+      "name": "Raufoss",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-rauma",
+      "name": "Rauma",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-re",
+      "name": "Re",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-reine",
+      "name": "Reine",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-reinsvoll",
+      "name": "Reinsvoll",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-rena",
+      "name": "Rena",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-rendalen",
+      "name": "Rendalen",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-rennebu",
+      "name": "Rennebu",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-rennes_y",
+      "name": "Rennesøy",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-rensvik",
+      "name": "Rensvik",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-rindal",
+      "name": "Rindal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-ringebu",
+      "name": "Ringebu",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-ringerike",
+      "name": "Ringerike",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-ringsaker",
+      "name": "Ringsaker",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-rjukan",
+      "name": "Rjukan",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-roan",
+      "name": "Roan",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-rognan",
+      "name": "Rognan",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-rollag",
+      "name": "Rollag",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-rosendal",
+      "name": "Rosendal",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-rotnes",
+      "name": "Rotnes",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-rubbestadneset",
+      "name": "Rubbestadneset",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-rygge",
+      "name": "Rygge",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-ryggebyen",
+      "name": "Ryggebyen",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-rypefjord",
+      "name": "Rypefjord",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-rade",
+      "name": "Råde",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-raholt",
+      "name": "Råholt",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-r_lingen",
+      "name": "Rælingen",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-r_d_y",
+      "name": "Rødøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-r_mskog",
+      "name": "Rømskog",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-r_ros",
+      "name": "Røros",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-r_rvik",
+      "name": "Rørvik",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-r_st",
+      "name": "Røst",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-r_yken",
+      "name": "Røyken",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-r_yrvik",
+      "name": "Røyrvik",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-sagvag",
+      "name": "Sagvåg",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-salangen",
+      "name": "Salangen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-saltdal",
+      "name": "Saltdal",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-samnanger",
+      "name": "Samnanger",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-sand",
+      "name": "Sand",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-sandane",
+      "name": "Sandane",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sande",
+      "name": "Sande",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-sande",
+      "name": "Sande",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-sande",
+      "name": "Sande",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-sandefjord",
+      "name": "Sandefjord",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-sandnes",
+      "name": "Sandnes",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-sandnessj_en",
+      "name": "Sandnessjøen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-sandsli",
+      "name": "Sandsli",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sand_y",
+      "name": "Sandøy",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-sarpsborg",
+      "name": "Sarpsborg",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-sauda",
+      "name": "Sauda",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-sauherad",
+      "name": "Sauherad",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-sel",
+      "name": "Sel",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-selbu",
+      "name": "Selbu",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-selje",
+      "name": "Selje",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-seljord",
+      "name": "Seljord",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-selvik",
+      "name": "Selvik",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-sem",
+      "name": "Sem",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-setermoen",
+      "name": "Setermoen",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-sigdal",
+      "name": "Sigdal",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-siljan",
+      "name": "Siljan",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-sirdal",
+      "name": "Sirdal",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-sistranda",
+      "name": "Sistranda",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sj_holt",
+      "name": "Sjøholt",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-oslo-sj_lyststranda",
+      "name": "Sjølyststranda",
+      "countryIso2": "NO",
+      "stateId": "NO-oslo",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-sj_vegan",
+      "name": "Sjøvegan",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-skarnes",
+      "name": "Skarnes",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-skaun",
+      "name": "Skaun",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-skedsmo",
+      "name": "Skedsmo",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-ski",
+      "name": "Ski",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-skien",
+      "name": "Skien",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-skiptvet",
+      "name": "Skiptvet",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-skjeberg",
+      "name": "Skjeberg",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-skjerv_y",
+      "name": "Skjervøy",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-skjak",
+      "name": "Skjåk",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-skj_rhalden",
+      "name": "Skjærhalden",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-skodje",
+      "name": "Skodje",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-skoger",
+      "name": "Skoger",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-skogn",
+      "name": "Skogn",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-skogsvagen",
+      "name": "Skogsvågen",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-skoppum",
+      "name": "Skoppum",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-skotterud",
+      "name": "Skotterud",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-skreia",
+      "name": "Skreia",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-skudeneshavn",
+      "name": "Skudeneshavn",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-skui",
+      "name": "Skui",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-skalevik",
+      "name": "Skålevik",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-skanland",
+      "name": "Skånland",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sm_la",
+      "name": "Smøla",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-snillfjord",
+      "name": "Snillfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-snaase",
+      "name": "Snåase",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-snaase_snasa",
+      "name": "Snåase - Snåsa",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-sogndal",
+      "name": "Sogndal",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-sokndal",
+      "name": "Sokndal",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-sola",
+      "name": "Sola",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-solund",
+      "name": "Solund",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-songdalen",
+      "name": "Songdalen",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-sortland",
+      "name": "Sortland",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-spetalen",
+      "name": "Spetalen",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-spydeberg",
+      "name": "Spydeberg",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-stange",
+      "name": "Stange",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-stavanger",
+      "name": "Stavanger",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-stavern",
+      "name": "Stavern",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-steigen",
+      "name": "Steigen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-steinkjer",
+      "name": "Steinkjer",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-steinshamn",
+      "name": "Steinshamn",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-stj_rdal",
+      "name": "Stjørdal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-stj_rdalshalsen",
+      "name": "Stjørdalshalsen",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-stokke",
+      "name": "Stokke",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-stokmarknes",
+      "name": "Stokmarknes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-stor_elvdal",
+      "name": "Stor-Elvdal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-stord",
+      "name": "Stord",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-stordal",
+      "name": "Stordal",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-storeb",
+      "name": "Storebø",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-storfjord",
+      "name": "Storfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-storslett",
+      "name": "Storslett",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-storsteinnes",
+      "name": "Storsteinnes",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-strai",
+      "name": "Strai",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-strand",
+      "name": "Strand",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-stranda",
+      "name": "Stranda",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-straume",
+      "name": "Straume",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-straume",
+      "name": "Straume",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-straumen",
+      "name": "Straumen",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-straumen",
+      "name": "Straumen",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-stryn",
+      "name": "Stryn",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sula",
+      "name": "Sula",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-suldal",
+      "name": "Suldal",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-sund",
+      "name": "Sund",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sunndal",
+      "name": "Sunndal",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sunndals_ra",
+      "name": "Sunndalsøra",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-surnadal",
+      "name": "Surnadal",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-sveio",
+      "name": "Sveio",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-svelgen",
+      "name": "Svelgen",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-svelvik",
+      "name": "Svelvik",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-svolv_r",
+      "name": "Svolvær",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-syfteland",
+      "name": "Syfteland",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-sykkylven",
+      "name": "Sykkylven",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-s_tre",
+      "name": "Sætre",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-s_veland",
+      "name": "Sæveland",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-s_gne",
+      "name": "Søgne",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-s_mna",
+      "name": "Sømna",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-s_ndre_land",
+      "name": "Søndre Land",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-s_r_aurdal",
+      "name": "Sør-Aurdal",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-s_r_fron",
+      "name": "Sør-Fron",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-s_r_odal",
+      "name": "Sør-Odal",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-s_r_varanger",
+      "name": "Sør-Varanger",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-s_rfold",
+      "name": "Sørfold",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-s_rland",
+      "name": "Sørland",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-s_rreisa",
+      "name": "Sørreisa",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-s_rum",
+      "name": "Sørum",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-s_rumsand",
+      "name": "Sørumsand",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-tana",
+      "name": "Tana",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-tananger",
+      "name": "Tananger",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-tau",
+      "name": "Tau",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-terrak",
+      "name": "Terråk",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-time",
+      "name": "Time",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-tingvoll",
+      "name": "Tingvoll",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-tinn",
+      "name": "Tinn",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-tjeldsund",
+      "name": "Tjeldsund",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-tj_me",
+      "name": "Tjøme",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-tofte",
+      "name": "Tofte",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-tokke",
+      "name": "Tokke",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-tolga",
+      "name": "Tolga",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-tomra",
+      "name": "Tomra",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-tomter",
+      "name": "Tomter",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-tonstad",
+      "name": "Tonstad",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-torsken",
+      "name": "Torsken",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-tranby",
+      "name": "Tranby",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-tran_y",
+      "name": "Tranøy",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-tretten",
+      "name": "Tretten",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-trofors",
+      "name": "Trofors",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-troms-troms",
+      "name": "Tromsø",
+      "countryIso2": "NO",
+      "stateId": "NO-troms",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-trondheim",
+      "name": "Trondheim",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-trysil",
+      "name": "Trysil",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-tr_na",
+      "name": "Træna",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-tr_gstad",
+      "name": "Trøgstad",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-tveit",
+      "name": "Tveit",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-tydal",
+      "name": "Tydal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-tynset",
+      "name": "Tynset",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-tysfjord",
+      "name": "Tysfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-tysnes",
+      "name": "Tysnes",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-tysv_r",
+      "name": "Tysvær",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-t_nsberg",
+      "name": "Tønsberg",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-ulefoss",
+      "name": "Ulefoss",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-ullensaker",
+      "name": "Ullensaker",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ullensvang",
+      "name": "Ullensvang",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-ulstein",
+      "name": "Ulstein",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-ulsteinvik",
+      "name": "Ulsteinvik",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-ulsteinvik_weather_pws_station",
+      "name": "Ulsteinvik weather pws station",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ulvik",
+      "name": "Ulvik",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-utsira",
+      "name": "Utsira",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-vads",
+      "name": "Vadsø",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-vaksdal",
+      "name": "Vaksdal",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-vang",
+      "name": "Vang",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-vanse",
+      "name": "Vanse",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-vanylven",
+      "name": "Vanylven",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-vard",
+      "name": "Vardø",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-varhaug",
+      "name": "Varhaug",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-vatne",
+      "name": "Vatne",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-vedavagen",
+      "name": "Vedavågen",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-vefsn",
+      "name": "Vefsn",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-vega",
+      "name": "Vega",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-vennesla",
+      "name": "Vennesla",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-verdal",
+      "name": "Verdal",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-verran",
+      "name": "Verran",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-vestby",
+      "name": "Vestby",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-vestbygd",
+      "name": "Vestbygd",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-vestnes",
+      "name": "Vestnes",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-vestre_slidre",
+      "name": "Vestre Slidre",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-vestre_toten",
+      "name": "Vestre Toten",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-vestvag_y",
+      "name": "Vestvågøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-vevelstad",
+      "name": "Vevelstad",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-vigeland",
+      "name": "Vigeland",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-vigrestad",
+      "name": "Vigrestad",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-vik",
+      "name": "Vik",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-vik",
+      "name": "Vik",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-vikersund",
+      "name": "Vikersund",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-vikesa",
+      "name": "Vikeså",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-vikevag",
+      "name": "Vikevåg",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-vikna",
+      "name": "Vikna",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-vindafjord",
+      "name": "Vindafjord",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-telemark-vinje",
+      "name": "Vinje",
+      "countryIso2": "NO",
+      "stateId": "NO-telemark",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-vinstra",
+      "name": "Vinstra",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-volda",
+      "name": "Volda",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-vormedal",
+      "name": "Vormedal",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-voss",
+      "name": "Voss",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-vagan",
+      "name": "Vågan",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-vags_y",
+      "name": "Vågsøy",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-vaga",
+      "name": "Vågå",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-vagamo",
+      "name": "Vågåmo",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-valer",
+      "name": "Våler",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-valer",
+      "name": "Våler",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-v_r_y",
+      "name": "Værøy",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ytre_arna",
+      "name": "Ytre Arna",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ytrebygda",
+      "name": "Ytrebygda",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-avanuorri",
+      "name": "Ávanuorri",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-a_i_afjord",
+      "name": "Å i Åfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-afjord",
+      "name": "Åfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-agotnes",
+      "name": "Ågotnes",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-akrehamn",
+      "name": "Åkrehamn",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-al",
+      "name": "Ål",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-alesund",
+      "name": "Ålesund",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-amot",
+      "name": "Åmot",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-andalsnes",
+      "name": "Åndalsnes",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-aneby",
+      "name": "Åneby",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-ardal",
+      "name": "Årdal",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-sogn_og_fjordane-ardalstangen",
+      "name": "Årdalstangen",
+      "countryIso2": "NO",
+      "stateId": "NO-sogn_og_fjordane",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-arnes",
+      "name": "Årnes",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-aros",
+      "name": "Åros",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-ar_ysund",
+      "name": "Årøysund",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-akershus-as",
+      "name": "Ås",
+      "countryIso2": "NO",
+      "stateId": "NO-akershus",
+      "iata": null
+    },
+    {
+      "id": "NO-vest_agder-aseral",
+      "name": "Åseral",
+      "countryIso2": "NO",
+      "stateId": "NO-vest_agder",
+      "iata": null
+    },
+    {
+      "id": "NO-vestfold-asgardstrand",
+      "name": "Åsgårdstrand",
+      "countryIso2": "NO",
+      "stateId": "NO-vestfold",
+      "iata": null
+    },
+    {
+      "id": "NO-hedmark-asnes",
+      "name": "Åsnes",
+      "countryIso2": "NO",
+      "stateId": "NO-hedmark",
+      "iata": null
+    },
+    {
+      "id": "NO-finnmark-ksfjord",
+      "name": "Øksfjord",
+      "countryIso2": "NO",
+      "stateId": "NO-finnmark",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-ksnes",
+      "name": "Øksnes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-rogaland-len",
+      "name": "Ølen",
+      "countryIso2": "NO",
+      "stateId": "NO-rogaland",
+      "iata": null
+    },
+    {
+      "id": "NO-stfold-rje",
+      "name": "Ørje",
+      "countryIso2": "NO",
+      "stateId": "NO-stfold",
+      "iata": null
+    },
+    {
+      "id": "NO-tr_ndelag-rland",
+      "name": "Ørland",
+      "countryIso2": "NO",
+      "stateId": "NO-tr_ndelag",
+      "iata": null
+    },
+    {
+      "id": "NO-nordland-rnes",
+      "name": "Ørnes",
+      "countryIso2": "NO",
+      "stateId": "NO-nordland",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-rskog",
+      "name": "Ørskog",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-m_re_og_romsdal-rsta",
+      "name": "Ørsta",
+      "countryIso2": "NO",
+      "stateId": "NO-m_re_og_romsdal",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-stre_toten",
+      "name": "Østre Toten",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-buskerud-vre_eiker",
+      "name": "Øvre Eiker",
+      "countryIso2": "NO",
+      "stateId": "NO-buskerud",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-yer",
+      "name": "Øyer",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ygarden",
+      "name": "Øygarden",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-hordaland-ystese",
+      "name": "Øystese",
+      "countryIso2": "NO",
+      "stateId": "NO-hordaland",
+      "iata": null
+    },
+    {
+      "id": "NO-oppland-ystre_slidre",
+      "name": "Øystre Slidre",
+      "countryIso2": "NO",
+      "stateId": "NO-oppland",
+      "iata": null
+    }
+  ]
+}

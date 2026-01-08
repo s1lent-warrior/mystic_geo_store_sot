@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MU",
+  "cities": [
+    {
+      "id": "MU-riviere_noire_district-albion",
+      "name": "Albion",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-amaury",
+      "name": "Amaury",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-arsenal",
+      "name": "Arsenal",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-rodrigues-baie_aux_huitres",
+      "name": "Baie aux Huîtres",
+      "countryIso2": "MU",
+      "stateId": "MU-rodrigues",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-bambous",
+      "name": "Bambous",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-bambous_virieux",
+      "name": "Bambous Virieux",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-plaines_wilhems_district-beau_bassin_rose_hill",
+      "name": "Beau Bassin-Rose Hill",
+      "countryIso2": "MU",
+      "stateId": "MU-plaines_wilhems_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-beau_vallon",
+      "name": "Beau Vallon",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-bel_air_riviere_seche",
+      "name": "Bel Air Rivière Sèche",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-bois_des_amourettes",
+      "name": "Bois des Amourettes",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-bon_accueil",
+      "name": "Bon Accueil",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-brisee_verdiere",
+      "name": "Brisée Verdière",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-calebasses",
+      "name": "Calebasses",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-camp_de_masque",
+      "name": "Camp de Masque",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-camp_diable",
+      "name": "Camp Diable",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-camp_ithier",
+      "name": "Camp Ithier",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-camp_thorel",
+      "name": "Camp Thorel",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-cap_malheureux",
+      "name": "Cap Malheureux",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-cargados_carajos-cargados_carajos",
+      "name": "Cargados Carajos",
+      "countryIso2": "MU",
+      "stateId": "MU-cargados_carajos",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-cascavelle",
+      "name": "Cascavelle",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-centre_de_flacq",
+      "name": "Centre de Flacq",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-chamouny",
+      "name": "Chamouny",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-chemin_grenier",
+      "name": "Chemin Grenier",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-cluny",
+      "name": "Cluny",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-clemencia",
+      "name": "Clémencia",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-congomah",
+      "name": "Congomah",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-cottage",
+      "name": "Cottage",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-creve_coeur",
+      "name": "Crève Coeur",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-plaines_wilhems_district-curepipe",
+      "name": "Curepipe",
+      "countryIso2": "MU",
+      "stateId": "MU-plaines_wilhems_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-dagotiere",
+      "name": "Dagotière",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-dubreuil",
+      "name": "Dubreuil",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-plaines_wilhems_district-ebene",
+      "name": "Ebene",
+      "countryIso2": "MU",
+      "stateId": "MU-plaines_wilhems_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-ecroignard",
+      "name": "Ecroignard",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-esperance_trebuchet",
+      "name": "Espérance Trébuchet",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-flic_en_flac",
+      "name": "Flic en Flac",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-fond_du_sac",
+      "name": "Fond du Sac",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-goodlands",
+      "name": "Goodlands",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-grand_baie",
+      "name": "Grand Baie",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-grand_bois",
+      "name": "Grand Bois",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-grand_gaube",
+      "name": "Grand Gaube",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-grand_sable",
+      "name": "Grand Sable",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-grande_riviere_noire",
+      "name": "Grande Rivière Noire",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-grande_riviere_sud_est",
+      "name": "Grande Rivière Sud Est",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-gros_cailloux",
+      "name": "Gros Cailloux",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-lalmatie",
+      "name": "Lalmatie",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-laventure",
+      "name": "Laventure",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-le_hochet",
+      "name": "Le Hochet",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-long_mountain",
+      "name": "Long Mountain",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-mahebourg",
+      "name": "Mahébourg",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-mapou",
+      "name": "Mapou",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-mare_la_chaux",
+      "name": "Mare La Chaux",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-melrose",
+      "name": "Melrose",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-plaines_wilhems_district-midlands",
+      "name": "Midlands",
+      "countryIso2": "MU",
+      "stateId": "MU-plaines_wilhems_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-moka",
+      "name": "Moka",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-morcellement_saint_andre",
+      "name": "Morcellement Saint André",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-new_grove",
+      "name": "New Grove",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-notre_dame",
+      "name": "Notre Dame",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-nouvelle_france",
+      "name": "Nouvelle France",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-olivia",
+      "name": "Olivia",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-pailles",
+      "name": "Pailles",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-pamplemousses",
+      "name": "Pamplemousses",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-petit_raffray",
+      "name": "Petit Raffray",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-petite_case_noyale",
+      "name": "Petite Case Noyale",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-petite_riviere",
+      "name": "Petite Rivière",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-piton",
+      "name": "Piton",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-plaine_des_papayes",
+      "name": "Plaine des Papayes",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-plaine_magnien",
+      "name": "Plaine Magnien",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-plaines_des_roches",
+      "name": "Plaines des Roches",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-pointe_aux_piments",
+      "name": "Pointe aux Piments",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-port_louis_district-port_louis",
+      "name": "Port Louis",
+      "countryIso2": "MU",
+      "stateId": "MU-port_louis_district",
+      "iata": null
+    },
+    {
+      "id": "MU-rodrigues-port_mathurin",
+      "name": "Port Mathurin",
+      "countryIso2": "MU",
+      "stateId": "MU-rodrigues",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-poste_de_flacq",
+      "name": "Poste de Flacq",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-providence",
+      "name": "Providence",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-quartier_militaire",
+      "name": "Quartier Militaire",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-plaines_wilhems_district-quatre_bornes",
+      "name": "Quatre Bornes",
+      "countryIso2": "MU",
+      "stateId": "MU-plaines_wilhems_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-quatre_cocos",
+      "name": "Quatre Cocos",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-quatre_soeurs",
+      "name": "Quatre Soeurs",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-queen_victoria",
+      "name": "Queen Victoria",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-riviere_des_anguilles",
+      "name": "Rivière des Anguilles",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-riviere_du_rempart",
+      "name": "Rivière du Rempart",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-roche_terre",
+      "name": "Roche Terre",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-roches_noire",
+      "name": "Roches Noire",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-rose_belle",
+      "name": "Rose Belle",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-saint_aubin",
+      "name": "Saint Aubin",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-grand_port_district-saint_hubert",
+      "name": "Saint Hubert",
+      "countryIso2": "MU",
+      "stateId": "MU-grand_port_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-saint_julien",
+      "name": "Saint Julien",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-saint_pierre",
+      "name": "Saint Pierre",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-flacq_district-sebastopol",
+      "name": "Sebastopol",
+      "countryIso2": "MU",
+      "stateId": "MU-flacq_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-souillac",
+      "name": "Souillac",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-savanne_district-surinam",
+      "name": "Surinam",
+      "countryIso2": "MU",
+      "stateId": "MU-savanne_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_noire_district-tamarin",
+      "name": "Tamarin",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_noire_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-terre_rouge",
+      "name": "Terre Rouge",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-riviere_du_rempart_district-the_vale",
+      "name": "The Vale",
+      "countryIso2": "MU",
+      "stateId": "MU-riviere_du_rempart_district",
+      "iata": null
+    },
+    {
+      "id": "MU-pamplemousses_district-triolet",
+      "name": "Triolet",
+      "countryIso2": "MU",
+      "stateId": "MU-pamplemousses_district",
+      "iata": null
+    },
+    {
+      "id": "MU-plaines_wilhems_district-vacoas",
+      "name": "Vacoas",
+      "countryIso2": "MU",
+      "stateId": "MU-plaines_wilhems_district",
+      "iata": null
+    },
+    {
+      "id": "MU-moka_district-verdun",
+      "name": "Verdun",
+      "countryIso2": "MU",
+      "stateId": "MU-moka_district",
+      "iata": null
+    },
+    {
+      "id": "MU-agalega-vingt_cinq",
+      "name": "Vingt Cinq",
+      "countryIso2": "MU",
+      "stateId": "MU-agalega",
+      "iata": null
+    }
+  ]
+}

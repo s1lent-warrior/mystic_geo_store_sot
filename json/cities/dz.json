@@ -1,0 +1,1778 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "DZ",
+  "cities": [
+    {
+      "id": "DZ-chlef_province-abou_el_hassan",
+      "name": "Abou el Hassan",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-adrar_province-adrar",
+      "name": "Adrar",
+      "countryIso2": "DZ",
+      "stateId": "DZ-adrar_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-laghouat_province-aflou",
+      "name": "Aflou",
+      "countryIso2": "DZ",
+      "stateId": "DZ-laghouat_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-akbou",
+      "name": "Akbou",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-algiers",
+      "name": "Algiers",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-amizour",
+      "name": "Amizour",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-ammi_moussa",
+      "name": "Ammi Moussa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-annaba_province-annaba",
+      "name": "Annaba",
+      "countryIso2": "DZ",
+      "stateId": "DZ-annaba_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-adrar_province-aoulef",
+      "name": "Aoulef",
+      "countryIso2": "DZ",
+      "stateId": "DZ-adrar_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-arbatache",
+      "name": "Arbatache",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-arhribs",
+      "name": "Arhribs",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-arris",
+      "name": "Arris",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-azazga",
+      "name": "Azazga",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-skikda_province-azzaba",
+      "name": "Azzaba",
+      "countryIso2": "DZ",
+      "stateId": "DZ-skikda_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-setif_province-ain_arnat",
+      "name": "Aïn Arnat",
+      "countryIso2": "DZ",
+      "stateId": "DZ-setif_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bouira_province-ain_bessem",
+      "name": "Aïn Bessem",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bouira_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province-ain_beida",
+      "name": "Aïn Beïda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oum_el_bouaghi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_defla_province-ain_defla",
+      "name": "Aïn Defla",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_defla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-ain_el_bya",
+      "name": "Aïn el Bya",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province-ain_fakroun",
+      "name": "Aïn Fakroun",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oum_el_bouaghi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province-ain_kercha",
+      "name": "Aïn Kercha",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oum_el_bouaghi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-ain_oussera",
+      "name": "Aïn Oussera",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-naama_province-ain_sefra",
+      "name": "Aïn Sefra",
+      "countryIso2": "DZ",
+      "stateId": "DZ-naama_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-constantine_province-ain_smara",
+      "name": "Aïn Smara",
+      "countryIso2": "DZ",
+      "stateId": "DZ-constantine_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-ain_taya",
+      "name": "Aïn Taya",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_temouchent_province-ain_temouchent",
+      "name": "Aïn Temouchent",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_temouchent_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-ain_touta",
+      "name": "Aïn Touta",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-bab_ezzouar",
+      "name": "Bab Ezzouar",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-setif_province-babor_ville",
+      "name": "BABOR - VILLE",
+      "countryIso2": "DZ",
+      "stateId": "DZ-setif_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-baraki",
+      "name": "Baraki",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-barbacha",
+      "name": "Barbacha",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-barika",
+      "name": "Barika",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-batna",
+      "name": "Batna",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-bejaia",
+      "name": "Bejaïa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_tarf_province-ben_mehidi",
+      "name": "Ben Mehidi",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_tarf_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-beni_amrane",
+      "name": "Beni Amrane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-beni_douala",
+      "name": "Beni Douala",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-beni_mered",
+      "name": "Beni Mered",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-beni_mester",
+      "name": "Beni Mester",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_temouchent_province-beni_saf",
+      "name": "Beni Saf",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_temouchent_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-bensekrane",
+      "name": "Bensekrane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-annaba_province-berrahal",
+      "name": "Berrahal",
+      "countryIso2": "DZ",
+      "stateId": "DZ-annaba_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ghardaia_province-berriane",
+      "name": "Berriane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ghardaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-medea_province-berrouaghia",
+      "name": "Berrouaghia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-medea_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_tarf_province-besbes",
+      "name": "Besbes",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_tarf_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tebessa_province-bir_el_ater",
+      "name": "Bir el Ater",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tebessa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-bir_el_djir",
+      "name": "Bir el Djir",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-birine",
+      "name": "Birine",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-birkhadem",
+      "name": "Birkhadem",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-biskra-biskra",
+      "name": "Biskra",
+      "countryIso2": "DZ",
+      "stateId": "DZ-biskra",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-blida",
+      "name": "Blida",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-boghni",
+      "name": "Boghni",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-bordj_bou_arreridj",
+      "name": "Bordj Bou Arreridj",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-bordj_el_kiffan",
+      "name": "Bordj el Kiffan",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-bordj_ghdir",
+      "name": "Bordj Ghdir",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-bordj_zemoura",
+      "name": "Bordj Zemoura",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mascara_province-bou_hanifia_el_hamamat",
+      "name": "Bou Hanifia el Hamamat",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mascara_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-bou_ismail",
+      "name": "Bou Ismaïl",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-bou_tlelis",
+      "name": "Bou Tlelis",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-boudjima",
+      "name": "Boudjima",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-boudouaou",
+      "name": "Boudouaou",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-boufarik",
+      "name": "Boufarik",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-setif_province-bougaa",
+      "name": "Bougaa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-setif_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-bougara",
+      "name": "Bougara",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-bouinan",
+      "name": "Bouinan",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-chlef_province-boukadir",
+      "name": "Boukadir",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-boumagueur",
+      "name": "Boumagueur",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-guelma_province-boumahra_ahmed",
+      "name": "Boumahra Ahmed",
+      "countryIso2": "DZ",
+      "stateId": "DZ-guelma_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-boumerdas",
+      "name": "Boumerdas",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bouira_province-bouira",
+      "name": "Bouïra",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bouira_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-bou_arfa",
+      "name": "Boû Arfa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_bayadh_province-brezina",
+      "name": "Brezina",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_bayadh_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bechar_province-bechar",
+      "name": "Béchar",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bechar_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-chabet_el_ameur",
+      "name": "Chabet el Ameur",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-charef",
+      "name": "Charef",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-chebli",
+      "name": "Chebli",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mila_province-chelghoum_el_aid",
+      "name": "Chelghoum el Aïd",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-chemini",
+      "name": "Chemini",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-cheraga",
+      "name": "Cheraga",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tebessa_province-cheria",
+      "name": "Cheria",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tebessa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-chetouane",
+      "name": "Chetouane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-chiffa",
+      "name": "Chiffa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-chlef_province-chlef",
+      "name": "Chlef",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bouira_province-chorfa",
+      "name": "Chorfa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bouira_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-constantine_province-constantine",
+      "name": "Constantine",
+      "countryIso2": "DZ",
+      "stateId": "DZ-constantine_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-dar_chioukh",
+      "name": "Dar Chioukh",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-dar_el_beida",
+      "name": "Dar el Beïda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_oued_province-debila",
+      "name": "Debila",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_oued_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-dellys",
+      "name": "Dellys",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-constantine_province-didouche_mourad",
+      "name": "Didouche Mourad",
+      "countryIso2": "DZ",
+      "stateId": "DZ-constantine_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-djamaa",
+      "name": "Djamaa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-djebilet_rosfa",
+      "name": "Djebilet Rosfa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-djelfa",
+      "name": "Djelfa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-djidiouia",
+      "name": "Djidiouia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-douera",
+      "name": "Douera",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-draa_ben_khedda",
+      "name": "Draa Ben Khedda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bouira_province-draa_el_mizan",
+      "name": "Draa el Mizan",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bouira_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-annaba_province-drean",
+      "name": "Drean",
+      "countryIso2": "DZ",
+      "stateId": "DZ-annaba_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-chlef_province-ech_chettia",
+      "name": "Ech Chettia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_defla_province-el_abadia",
+      "name": "El Abadia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_defla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_bayadh_province-el_abiodh_sidi_cheikh",
+      "name": "El Abiodh Sidi Cheikh",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_bayadh_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-el_achir",
+      "name": "El Achir",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-el_affroun",
+      "name": "El Affroun",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_temouchent_province-el_amria",
+      "name": "El Amria",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_temouchent_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province-el_aouinet",
+      "name": "El Aouinet",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oum_el_bouaghi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_defla_province-el_attaf",
+      "name": "El Attaf",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_defla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_bayadh_province-el_bayadh",
+      "name": "El Bayadh",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_bayadh_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-setif_province-el_eulma",
+      "name": "El Eulma",
+      "countryIso2": "DZ",
+      "stateId": "DZ-setif_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-annaba_province-el_hadjar",
+      "name": "El Hadjar",
+      "countryIso2": "DZ",
+      "stateId": "DZ-annaba_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-el_hadjira",
+      "name": "El Hadjira",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-el_hed",
+      "name": "el hed",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-el_idrissia",
+      "name": "El Idrissia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_tarf_province-el_kala",
+      "name": "El Kala",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_tarf_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-constantine_province-el_khroub",
+      "name": "El Khroub",
+      "countryIso2": "DZ",
+      "stateId": "DZ-constantine_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-el_kseur",
+      "name": "El Kseur",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_temouchent_province-el_malah",
+      "name": "El Malah",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_temouchent_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_oued_province-el_oued",
+      "name": "El Oued",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_oued_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_tarf_province-el_tarf",
+      "name": "El Tarf",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_tarf_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-es_senia",
+      "name": "Es Senia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-feraoun",
+      "name": "Feraoun",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-freha",
+      "name": "Freha",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-frenda",
+      "name": "Frenda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ghardaia_province-ghardaia",
+      "name": "Ghardaïa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ghardaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-guelma_province-guelma",
+      "name": "Guelma",
+      "countryIso2": "DZ",
+      "stateId": "DZ-guelma_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-hadjout",
+      "name": "Hadjout",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-constantine_province-hamma_bouziane",
+      "name": "Hamma Bouziane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-constantine_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_temouchent_province-hammam_bou_hadjar",
+      "name": "Hammam Bou Hadjar",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_temouchent_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tebessa_province-hammamet",
+      "name": "Hammamet",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tebessa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-hassi_messaoud",
+      "name": "Hassi Messaoud",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-hennaya",
+      "name": "Hennaya",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-guelma_province-heliopolis",
+      "name": "Héliopolis",
+      "countryIso2": "DZ",
+      "stateId": "DZ-guelma_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tamanghasset_province-i_n_salah",
+      "name": "I-n-Salah",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tamanghasset_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-ighram",
+      "name": "Ighram",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-illizi_province-illizi",
+      "name": "Illizi",
+      "countryIso2": "DZ",
+      "stateId": "DZ-illizi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-jijel_province-jijel",
+      "name": "Jijel",
+      "countryIso2": "DZ",
+      "stateId": "DZ-jijel_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-skikda_province-karkira",
+      "name": "Karkira",
+      "countryIso2": "DZ",
+      "stateId": "DZ-skikda_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-khemis_el_khechna",
+      "name": "Khemis el Khechna",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_defla_province-khemis_miliana",
+      "name": "Khemis Miliana",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_defla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-khenchela_province-khenchela",
+      "name": "Khenchela",
+      "countryIso2": "DZ",
+      "stateId": "DZ-khenchela_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-kolea",
+      "name": "Kolea",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-ksar_chellala",
+      "name": "Ksar Chellala",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-medea_province-ksar_el_boukhari",
+      "name": "Ksar el Boukhari",
+      "countryIso2": "DZ",
+      "stateId": "DZ-medea_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-laghouat_province-laghouat",
+      "name": "Laghouat",
+      "countryIso2": "DZ",
+      "stateId": "DZ-laghouat_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bouira_province-lakhdaria",
+      "name": "Lakhdaria",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bouira_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-larbaa",
+      "name": "Larbaâ",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tissemsilt_province-lardjem",
+      "name": "Lardjem",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tissemsilt_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-l_arbaa_nait_irathen",
+      "name": "L’Arbaa Naït Irathen",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-makouda",
+      "name": "Makouda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-mansourah",
+      "name": "Mansourah",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-mansoura",
+      "name": "Mansoûra",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mascara_province-mascara",
+      "name": "Mascara",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mascara_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-mazouna",
+      "name": "Mazouna",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-meftah",
+      "name": "Meftah",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-megarine",
+      "name": "Megarine",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-mehdia_daira_de_meghila",
+      "name": "Mehdia daira de meghila",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-mekla",
+      "name": "Mekla",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-melouza",
+      "name": "Melouza",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-merouana",
+      "name": "Merouana",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-mers_el_kebir",
+      "name": "Mers el Kebir",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province-meskiana",
+      "name": "Meskiana",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oum_el_bouaghi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-messaad",
+      "name": "Messaad",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ghardaia_province-metlili_chaamba",
+      "name": "Metlili Chaamba",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ghardaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mila_province-mila",
+      "name": "Mila",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mostaganem_province-mostaganem",
+      "name": "Mostaganem",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mostaganem_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-mouzaia",
+      "name": "Mouzaïa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-medea_province-medea",
+      "name": "Médéa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-medea_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-m_sila_province-m_sila",
+      "name": "M’Sila",
+      "countryIso2": "DZ",
+      "stateId": "DZ-m_sila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-naama_province-naama",
+      "name": "Naama",
+      "countryIso2": "DZ",
+      "stateId": "DZ-naama_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-naciria",
+      "name": "Naciria",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-nedroma",
+      "name": "Nedroma",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-oran",
+      "name": "Oran",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-ouargla",
+      "name": "Ouargla",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mascara_province-oued_el_abtal",
+      "name": "Oued el Abtal",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mascara_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-oued_el_alleug",
+      "name": "Oued el Alleug",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-chlef_province-oued_fodda",
+      "name": "Oued Fodda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-oued_rhiou",
+      "name": "Oued Rhiou",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-chlef_province-oued_sly",
+      "name": "Oued Sly",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-ouled_mimoun",
+      "name": "Ouled Mimoun",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-ouled_moussa",
+      "name": "Ouled Moussa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oum_el_bouaghi_province-oum_el_bouaghi",
+      "name": "Oum el Bouaghi",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oum_el_bouaghi_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-biskra-oumache",
+      "name": "Oumache",
+      "countryIso2": "DZ",
+      "stateId": "DZ-biskra",
+      "iata": null
+    },
+    {
+      "id": "DZ-adrar_province-reggane",
+      "name": "Reggane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-adrar_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-reghaia",
+      "name": "Reghaïa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_oued_province-reguiba",
+      "name": "Reguiba",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_oued_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-relizane",
+      "name": "Relizane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-remchi",
+      "name": "Remchi",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-el_oued_province-robbah",
+      "name": "Robbah",
+      "countryIso2": "DZ",
+      "stateId": "DZ-el_oued_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mila_province-rouached",
+      "name": "Rouached",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-algiers_province-rouiba",
+      "name": "Rouiba",
+      "countryIso2": "DZ",
+      "stateId": "DZ-algiers_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-rouissat",
+      "name": "Rouissat",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-ras_el_aioun",
+      "name": "Râs el Aïoun",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bordj_bou_arreridj_province-ras_el_oued",
+      "name": "Râs el Oued",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bordj_bou_arreridj_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-setif_province-salah_bey",
+      "name": "Salah Bey",
+      "countryIso2": "DZ",
+      "stateId": "DZ-setif_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-saoula",
+      "name": "Saoula",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-saida_province-saida",
+      "name": "Saïda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-saida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-sebdou",
+      "name": "Sebdou",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bejaia_province-seddouk",
+      "name": "Seddouk",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bejaia_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-souk_ahras_province-sedrata",
+      "name": "Sedrata",
+      "countryIso2": "DZ",
+      "stateId": "DZ-souk_ahras_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-sidi_abdelli",
+      "name": "Sidi Abdelli",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-chlef_province-sidi_akkacha",
+      "name": "Sidi Akkacha",
+      "countryIso2": "DZ",
+      "stateId": "DZ-chlef_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-sidi_amrane",
+      "name": "Sidi Amrane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-m_sila_province-sidi_aissa",
+      "name": "Sidi Aïssa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-m_sila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-sidi_ech_chahmi",
+      "name": "Sidi ech Chahmi",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-biskra-sidi_khaled",
+      "name": "Sidi Khaled",
+      "countryIso2": "DZ",
+      "stateId": "DZ-biskra",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-sidi_moussa",
+      "name": "Sidi Moussa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mila_province-sidi_merouane",
+      "name": "Sidi Mérouane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-biskra-sidi_okba",
+      "name": "Sidi Okba",
+      "countryIso2": "DZ",
+      "stateId": "DZ-biskra",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-sidi_senoussi",
+      "name": "Sidi Senoussi سيدي سنوسي",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mascara_province-sig",
+      "name": "Sig",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mascara_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-skikda_province-skikda",
+      "name": "Skikda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-skikda_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-smala",
+      "name": "Smala",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-sougueur",
+      "name": "Sougueur",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-souk_ahras_province-souk_ahras",
+      "name": "Souk Ahras",
+      "countryIso2": "DZ",
+      "stateId": "DZ-souk_ahras_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-blida_province-souma",
+      "name": "Souma",
+      "countryIso2": "DZ",
+      "stateId": "DZ-blida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-bouira_province-sour_el_ghozlane",
+      "name": "Sour el Ghozlane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-bouira_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-setif_province-setif",
+      "name": "Sétif",
+      "countryIso2": "DZ",
+      "stateId": "DZ-setif_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-tadmait",
+      "name": "Tadmaït",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-skikda_province-tamalous",
+      "name": "Tamalous",
+      "countryIso2": "DZ",
+      "stateId": "DZ-skikda_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tamanghasset_province-tamanrasset",
+      "name": "Tamanrasset",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tamanghasset_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-batna_province-tazoult_lambese",
+      "name": "Tazoult-Lambese",
+      "countryIso2": "DZ",
+      "stateId": "DZ-batna_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-tebesbest",
+      "name": "Tebesbest",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-mila_province-telerghma",
+      "name": "Telerghma",
+      "countryIso2": "DZ",
+      "stateId": "DZ-mila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-thenia",
+      "name": "Thenia",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-ain_defla_province-theniet_el_had",
+      "name": "Theniet el Had",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ain_defla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-tiaret",
+      "name": "Tiaret",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-adrar_province-timimoun",
+      "name": "Timimoun",
+      "countryIso2": "DZ",
+      "stateId": "DZ-adrar_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-timizart",
+      "name": "Timizart",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tindouf_province-tindouf",
+      "name": "Tindouf",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tindouf_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-tipasa",
+      "name": "Tipasa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-tirmitine",
+      "name": "Tirmitine",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tissemsilt_province-tissemsilt",
+      "name": "Tissemsilt",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tissemsilt_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-boumerdes_province-tizi_gheniff",
+      "name": "Tizi Gheniff",
+      "countryIso2": "DZ",
+      "stateId": "DZ-boumerdes_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-tizi_ouzou",
+      "name": "Tizi Ouzou",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-tizi_rached",
+      "name": "Tizi Rached",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-tizi_n_tleta",
+      "name": "Tizi-n-Tleta",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tlemcen_province-tlemcen",
+      "name": "Tlemcen",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tlemcen_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-biskra-tolga",
+      "name": "Tolga",
+      "countryIso2": "DZ",
+      "stateId": "DZ-biskra",
+      "iata": null
+    },
+    {
+      "id": "DZ-ouargla_province-touggourt",
+      "name": "Touggourt",
+      "countryIso2": "DZ",
+      "stateId": "DZ-ouargla_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tebessa_province-tebessa",
+      "name": "Tébessa",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tebessa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-zemoura",
+      "name": "Zemoura",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-zeralda",
+      "name": "Zeralda",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-biskra-zeribet_el_oued",
+      "name": "Zeribet el Oued",
+      "countryIso2": "DZ",
+      "stateId": "DZ-biskra",
+      "iata": null
+    },
+    {
+      "id": "DZ-m_sila_province-ain_el_hadjel",
+      "name": "‘Aïn el Hadjel",
+      "countryIso2": "DZ",
+      "stateId": "DZ-m_sila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-constantine_province-ain_abid",
+      "name": "’Aïn Abid",
+      "countryIso2": "DZ",
+      "stateId": "DZ-constantine_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tipasa_province-ain_benian",
+      "name": "’Aïn Benian",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tipasa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-medea_province-ain_boucif",
+      "name": "’Aïn Boucif",
+      "countryIso2": "DZ",
+      "stateId": "DZ-medea_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tiaret_province-ain_deheb",
+      "name": "’Aïn Deheb",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tiaret_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-djelfa_province-ain_el_bell",
+      "name": "’Aïn el Bell",
+      "countryIso2": "DZ",
+      "stateId": "DZ-djelfa_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-saida_province-ain_el_hadjar",
+      "name": "’Aïn el Hadjar",
+      "countryIso2": "DZ",
+      "stateId": "DZ-saida_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-tizi_ouzou_province-ain_el_hammam",
+      "name": "’Aïn el Hammam",
+      "countryIso2": "DZ",
+      "stateId": "DZ-tizi_ouzou_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-m_sila_province-ain_el_melh",
+      "name": "’Aïn el Melh",
+      "countryIso2": "DZ",
+      "stateId": "DZ-m_sila_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-oran_province-ain_el_turk",
+      "name": "’Aïn el Turk",
+      "countryIso2": "DZ",
+      "stateId": "DZ-oran_province",
+      "iata": null
+    },
+    {
+      "id": "DZ-relizane_province-ain_merane",
+      "name": "’Aïn Merane",
+      "countryIso2": "DZ",
+      "stateId": "DZ-relizane_province",
+      "iata": null
+    }
+  ]
+}

@@ -1,0 +1,3213 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "PK",
+  "cities": [
+    {
+      "id": "PK-khyber_pakhtunkhwa-abbottabad",
+      "name": "Abbottabad",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-adilpur",
+      "name": "Adilpur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-ahmadpur_sial",
+      "name": "Ahmadpur Sial",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-ahmedpur_east",
+      "name": "Ahmedpur East",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-akora",
+      "name": "Akora",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-alik_ghund",
+      "name": "Alik Ghund",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-alipur_chatha",
+      "name": "Alipur Chatha",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-alizai",
+      "name": "Alizai",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-aman_garh",
+      "name": "Aman Garh",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-amirabad",
+      "name": "Amirabad",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-arifwala",
+      "name": "Arifwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-ashanagro_koto",
+      "name": "Ashanagro Koto",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-attock_tehsil",
+      "name": "Attock Tehsil",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-awaran_district",
+      "name": "Awārān District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-baddomalhi",
+      "name": "Baddomalhi",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-badin",
+      "name": "Badin",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-baffa",
+      "name": "Baffa",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bagarji",
+      "name": "Bagarji",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bahawalnagar",
+      "name": "Bahawalnagar",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bahawalpur",
+      "name": "Bahawalpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bakhri_ahmad_khan",
+      "name": "Bakhri Ahmad Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bandhi",
+      "name": "Bandhi",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-bannu",
+      "name": "Bannu",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-gilgit_baltistan-barishal",
+      "name": "Barishal",
+      "countryIso2": "PK",
+      "stateId": "PK-gilgit_baltistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-barkhan",
+      "name": "Barkhan",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-basirpur",
+      "name": "Basirpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-basti_dosa",
+      "name": "Basti Dosa",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-bat_khela",
+      "name": "Bat Khela",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-battagram",
+      "name": "Battagram",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-battagram_district",
+      "name": "Battagram District",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-begowala",
+      "name": "Begowala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-bela",
+      "name": "Bela",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-berani",
+      "name": "Berani",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-bhag",
+      "name": "Bhag",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bhakkar",
+      "name": "Bhakkar",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bhalwal",
+      "name": "Bhalwal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bhan",
+      "name": "Bhan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bhawana",
+      "name": "Bhawana",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bhera",
+      "name": "Bhera",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-bhimbar",
+      "name": "Bhimbar",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bhiria",
+      "name": "Bhiria",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bhit_shah",
+      "name": "Bhit Shah",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-bhopalwala",
+      "name": "Bhopalwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bozdar_wada",
+      "name": "Bozdar Wada",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-bulri",
+      "name": "Bulri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-buner_district",
+      "name": "Buner District",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-burewala",
+      "name": "Burewala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-barkhan_district",
+      "name": "Bārkhān District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-chak",
+      "name": "Chak",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chak_azam_saffo",
+      "name": "Chak Azam Saffo",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chak_jhumra",
+      "name": "Chak Jhumra",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chak_one_hundred_twenty_nine_left",
+      "name": "Chak One Hundred Twenty Nine Left",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chak_thirty_one_eleven_left",
+      "name": "Chak Thirty-one -Eleven Left",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chak_two_hundred_forty_nine_tda",
+      "name": "Chak Two Hundred Forty-Nine TDA",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chakwal",
+      "name": "Chakwal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-chaman",
+      "name": "Chaman",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-chamber",
+      "name": "Chamber",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-charsadda",
+      "name": "Charsadda",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chawinda",
+      "name": "Chawinda",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-cherat_cantonement",
+      "name": "Cherat Cantonement",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-chhor",
+      "name": "Chhor",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chichawatni",
+      "name": "Chichawatni",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chiniot",
+      "name": "Chiniot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chishtian",
+      "name": "Chishtian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-chitral",
+      "name": "Chitral",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-choa_saidanshah",
+      "name": "Choa Saidanshah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-chowki_jamali",
+      "name": "Chowki Jamali",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-chuhar_jamali",
+      "name": "Chuhar Jamali",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chuhar_kana",
+      "name": "Chuhar Kana",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-chunian",
+      "name": "Chunian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-chagai_district",
+      "name": "Chāgai District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-dadhar",
+      "name": "Dadhar",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-dadu",
+      "name": "Dadu",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-daira_din_panah",
+      "name": "Daira Din Panah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dajal",
+      "name": "Dajal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-dalbandin",
+      "name": "Dalbandin",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dandot_rs",
+      "name": "Dandot RS",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-daromehar",
+      "name": "Daromehar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-darya_khan",
+      "name": "Darya Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-darya_khan_marri",
+      "name": "Darya Khan Marri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-daska",
+      "name": "Daska",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-daud_khel",
+      "name": "Daud Khel",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-daulatpur",
+      "name": "Daulatpur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-daultala",
+      "name": "Daultala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-daur",
+      "name": "Daur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-dera_bugti",
+      "name": "Dera Bugti",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-dera_bugti_district",
+      "name": "Dera Bugti District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dera_ghazi_khan",
+      "name": "Dera Ghazi Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-dera_ismail_khan",
+      "name": "Dera Ismail Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-dera_ismail_khan_district",
+      "name": "Dera Ismāīl Khān District",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dhanot",
+      "name": "Dhanot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dhaunkal",
+      "name": "Dhaunkal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dhok_awan",
+      "name": "Dhok Awan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-dhoro_naro",
+      "name": "Dhoro Naro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-digri",
+      "name": "Digri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dijkot",
+      "name": "Dijkot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dinan_bashnoian_wala",
+      "name": "Dinan Bashnoian Wala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dinga",
+      "name": "Dinga",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dipalpur",
+      "name": "Dipalpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-diplo",
+      "name": "Diplo",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-doaba",
+      "name": "Doaba",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-dokri",
+      "name": "Dokri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-duki",
+      "name": "Duki",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dullewala",
+      "name": "Dullewala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dunga_bunga",
+      "name": "Dunga Bunga",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-dunyapur",
+      "name": "Dunyapur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-eminabad",
+      "name": "Eminabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-faisalabad",
+      "name": "Faisalabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-faqirwali",
+      "name": "Faqirwali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-faruka",
+      "name": "Faruka",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-fazilpur",
+      "name": "Fazilpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-ferozewala",
+      "name": "Ferozewala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-fort_abbas",
+      "name": "Fort Abbas",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-gadani",
+      "name": "Gadani",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-gambat",
+      "name": "Gambat",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-garh_maharaja",
+      "name": "Garh Maharaja",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-garhi_khairo",
+      "name": "Garhi Khairo",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-garhiyasin",
+      "name": "Garhiyasin",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-gharo",
+      "name": "Gharo",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-ghauspur",
+      "name": "Ghauspur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-ghotki",
+      "name": "Ghotki",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-gilgit_baltistan-gilgit",
+      "name": "Gilgit",
+      "countryIso2": "PK",
+      "stateId": "PK-gilgit_baltistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-gojra",
+      "name": "Gojra",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-goth_garelo",
+      "name": "Goth Garelo",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-goth_phulji",
+      "name": "Goth Phulji",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-goth_radhan",
+      "name": "Goth Radhan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-gujar_khan",
+      "name": "Gujar Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-gujranwala",
+      "name": "Gujranwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-gujranwala_division",
+      "name": "Gujranwala Division",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-gujrat",
+      "name": "Gujrat",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-gulishah_kach",
+      "name": "Gulishah Kach",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-gwadar",
+      "name": "Gwadar",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-hadali",
+      "name": "Hadali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-hafizabad",
+      "name": "Hafizabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-hala",
+      "name": "Hala",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-hangu",
+      "name": "Hangu",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-haripur",
+      "name": "Haripur",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-harnai",
+      "name": "Harnai",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-harnoli",
+      "name": "Harnoli",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-harunabad",
+      "name": "Harunabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-hasan_abdal",
+      "name": "Hasan Abdal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-hasilpur",
+      "name": "Hasilpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-haveli_lakha",
+      "name": "Haveli Lakha",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-havelian",
+      "name": "Havelian",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-hazro",
+      "name": "Hazro",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-hingorja",
+      "name": "Hingorja",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-hujra_shah_muqeem",
+      "name": "Hujra Shah Muqeem",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-hyderabad",
+      "name": "Hyderabad",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-islamabad_capital_territory-islamabad",
+      "name": "Islamabad",
+      "countryIso2": "PK",
+      "stateId": "PK-islamabad_capital_territory",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-islamkot",
+      "name": "Islamkot",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-jacobabad",
+      "name": "Jacobabad",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jahanian_shah",
+      "name": "Jahanian Shah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jalalpur_jattan",
+      "name": "Jalalpur Jattan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jalalpur_pirwala",
+      "name": "Jalalpur Pirwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jampur",
+      "name": "Jampur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-jamshoro",
+      "name": "Jamshoro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jand",
+      "name": "Jand",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jandiala_sher_khan",
+      "name": "Jandiala Sher Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jaranwala",
+      "name": "Jaranwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-jati",
+      "name": "Jati",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jatoi_shimali",
+      "name": "Jatoi Shimali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jauharabad",
+      "name": "Jauharabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-jhal_magsi_district",
+      "name": "Jhal Magsi District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jhang",
+      "name": "Jhang",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jhang_sadar",
+      "name": "Jhang Sadar",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jhawarian",
+      "name": "Jhawarian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-jhelum",
+      "name": "Jhelum",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-jhol",
+      "name": "Jhol",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-jiwani",
+      "name": "Jiwani",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-johi",
+      "name": "Johi",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-jafarabad_district",
+      "name": "Jāfarābād District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-jam_sahib",
+      "name": "Jām Sāhib",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kabirwala",
+      "name": "Kabirwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kadhan",
+      "name": "Kadhan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kahna_nau",
+      "name": "Kahna Nau",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kahuta",
+      "name": "Kahuta",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-kakad_wari_dir_upper",
+      "name": "Kakad Wari Dir Upper",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kalabagh",
+      "name": "Kalabagh",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kalaswala",
+      "name": "Kalaswala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-kalat",
+      "name": "Kalat",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kaleke_mandi",
+      "name": "Kaleke Mandi",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kallar_kahar",
+      "name": "Kallar Kahar",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kalur_kot",
+      "name": "Kalur Kot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-kalat_district",
+      "name": "Kalāt District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kamalia",
+      "name": "Kamalia",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kamar_mushani",
+      "name": "Kamar Mushani",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kambar",
+      "name": "Kambar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kamoke",
+      "name": "Kamoke",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kamra",
+      "name": "Kamra",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kandhkot",
+      "name": "Kandhkot",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kandiari",
+      "name": "Kandiari",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kandiaro",
+      "name": "Kandiaro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kanganpur",
+      "name": "Kanganpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-karachi",
+      "name": "Karachi",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-karak",
+      "name": "Karak",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-karaundi",
+      "name": "Karaundi",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kario_ghanwar",
+      "name": "Kario Ghanwar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-karor",
+      "name": "Karor",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kashmor",
+      "name": "Kashmor",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kasur",
+      "name": "Kasur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-keshupur",
+      "name": "Keshupur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-keti_bandar",
+      "name": "Keti Bandar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-khadan_khak",
+      "name": "Khadan Khak",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-khadro",
+      "name": "Khadro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-khairpur",
+      "name": "Khairpur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-khairpur_mir_s",
+      "name": "Khairpur Mir’s",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-khairpur_nathan_shah",
+      "name": "Khairpur Nathan Shah",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khairpur_tamiwali",
+      "name": "Khairpur Tamiwali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-khalabat",
+      "name": "Khalabat",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khandowa",
+      "name": "Khandowa",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khanewal",
+      "name": "Khanewal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khanga_dogran",
+      "name": "Khanga Dogran",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khangarh",
+      "name": "Khangarh",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khanpur",
+      "name": "Khanpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-khanpur_mahar",
+      "name": "Khanpur Mahar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-kharan",
+      "name": "Kharan",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kharian",
+      "name": "Kharian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khewra",
+      "name": "Khewra",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khurrianwala",
+      "name": "Khurrianwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-khushab",
+      "name": "Khushab",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-khuzdar",
+      "name": "Khuzdar",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-khuzdar_district",
+      "name": "Khuzdār District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-kharan_district",
+      "name": "Khārān District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-kohat",
+      "name": "Kohat",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-kohlu",
+      "name": "Kohlu",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kohror_pakka",
+      "name": "Kohror Pakka",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_addu_tehsil",
+      "name": "Kot Addu Tehsil",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kot_diji",
+      "name": "Kot Diji",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_ghulam_muhammad",
+      "name": "Kot Ghulam Muhammad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-kot_malik_barkhurdar",
+      "name": "Kot Malik Barkhurdar",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_mumin",
+      "name": "Kot Mumin",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_radha_kishan",
+      "name": "Kot Radha Kishan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_rajkour",
+      "name": "Kot Rajkour",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_samaba",
+      "name": "Kot Samaba",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kot_sultan",
+      "name": "Kot Sultan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-kotli",
+      "name": "Kotli",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-kotli_district",
+      "name": "Kotli District",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kotli_loharan",
+      "name": "Kotli Loharan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kotri",
+      "name": "Kotri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-kulachi",
+      "name": "Kulachi",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kundian",
+      "name": "Kundian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-kunjah",
+      "name": "Kunjah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-kunri",
+      "name": "Kunri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-lachi",
+      "name": "Lachi",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-ladhewala_waraich",
+      "name": "Ladhewala Waraich",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-lahore",
+      "name": "Lahore",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-lakhi",
+      "name": "Lakhi",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-lakki",
+      "name": "Lakki",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-lala_musa",
+      "name": "Lala Musa",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-lalian",
+      "name": "Lalian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-landi_kotal",
+      "name": "Landi Kotal",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-larkana",
+      "name": "Larkana",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-lasbela_district",
+      "name": "Lasbela District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-layyah",
+      "name": "Layyah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-layyah_district",
+      "name": "Layyah District",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-liliani",
+      "name": "Liliani",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-lodhran",
+      "name": "Lodhran",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-loralai",
+      "name": "Loralai",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-loralai_district",
+      "name": "Loralai District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-mach",
+      "name": "Mach",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-madeji",
+      "name": "Madeji",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mailsi",
+      "name": "Mailsi",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-malakwal",
+      "name": "Malakwal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-malakwal_city",
+      "name": "Malakwal City",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-malir_cantonment",
+      "name": "Malir Cantonment",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mamu_kanjan",
+      "name": "Mamu Kanjan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mananwala",
+      "name": "Mananwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mandi_bahauddin",
+      "name": "Mandi Bahauddin",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mandi_bahauddin_district",
+      "name": "Mandi Bahauddin District",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mangla",
+      "name": "Mangla",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mankera",
+      "name": "Mankera",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-mansehra",
+      "name": "Mansehra",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-mardan",
+      "name": "Mardan",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-mastung",
+      "name": "Mastung",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-mastung_district",
+      "name": "Mastung District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-matiari",
+      "name": "Matiari",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-matli",
+      "name": "Matli",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mehar",
+      "name": "Mehar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mehmand_chak",
+      "name": "Mehmand Chak",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-mehrabpur",
+      "name": "Mehrabpur",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mian_channun",
+      "name": "Mian Channun",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mianke_mor",
+      "name": "Mianke Mor",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mianwali",
+      "name": "Mianwali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-minchinabad",
+      "name": "Minchinabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-mingora",
+      "name": "Mingora",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-miran_shah",
+      "name": "Miran Shah",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-miro_khan",
+      "name": "Miro Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mirpur_bhtoro",
+      "name": "Mirpur Bhtoro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-mirpur_district",
+      "name": "Mirpur District",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mirpur_khas",
+      "name": "Mirpur Khas",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mirpur_mathelo",
+      "name": "Mirpur Mathelo",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mirpur_sakro",
+      "name": "Mirpur Sakro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mirwah_gorchani",
+      "name": "Mirwah Gorchani",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mitha_tiwana",
+      "name": "Mitha Tiwana",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-mithi",
+      "name": "Mithi",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-moro",
+      "name": "Moro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-moza_shahwala",
+      "name": "Moza Shahwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-multan",
+      "name": "Multan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-multan_district",
+      "name": "Multan District",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-muridke",
+      "name": "Muridke",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-murree",
+      "name": "Murree",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-mustafabad",
+      "name": "Mustafabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-muzaffargarh",
+      "name": "Muzaffargarh",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-muzaffarabad",
+      "name": "Muzaffarābād",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-musa_khel_district",
+      "name": "Mūsa Khel District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-nabisar",
+      "name": "Nabisar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-nankana_sahib",
+      "name": "Nankana Sahib",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-narang_mandi",
+      "name": "Narang Mandi",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-narowal",
+      "name": "Narowal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-nasirabad",
+      "name": "Nasirabad",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-nasirabad_district",
+      "name": "Nasīrābād District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-naudero",
+      "name": "Naudero",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-naukot",
+      "name": "Naukot",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-naushahra_virkan",
+      "name": "Naushahra Virkan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-naushahro_firoz",
+      "name": "Naushahro Firoz",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-nawabshah",
+      "name": "Nawabshah",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-nazir_town",
+      "name": "Nazir Town",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-new_badah",
+      "name": "New Bādāh",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-new_mirpur",
+      "name": "New Mirpur",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-noorabad",
+      "name": "Noorabad",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-north_waziristan_agency",
+      "name": "North Wazīristān Agency",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-nowshera",
+      "name": "Nowshera",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-nowshera_cantonment",
+      "name": "Nowshera Cantonment",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-nushki",
+      "name": "Nushki",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-okara",
+      "name": "Okara",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-ormara",
+      "name": "Ormara",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-pabbi",
+      "name": "Pabbi",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-pad_idan",
+      "name": "Pad Idan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-paharpur",
+      "name": "Paharpur",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pakki_shagwanwali",
+      "name": "Pakki Shagwanwali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pakpattan",
+      "name": "Pakpattan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-panjgur_district",
+      "name": "Panjgūr District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-pano_aqil",
+      "name": "Pano Aqil",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-pasni",
+      "name": "Pasni",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pasrur",
+      "name": "Pasrur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pattoki",
+      "name": "Pattoki",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-peshawar",
+      "name": "Peshawar",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-phalia",
+      "name": "Phalia",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pind_dadan_khan",
+      "name": "Pind Dadan Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pindi_bhattian",
+      "name": "Pindi Bhattian",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pindi_gheb",
+      "name": "Pindi Gheb",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-pir_jo_goth",
+      "name": "Pir Jo Goth",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-pir_mahal",
+      "name": "Pir Mahal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-pishin",
+      "name": "Pishin",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-pithoro",
+      "name": "Pithoro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-qadirpur_ran",
+      "name": "Qadirpur Ran",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-qila_didar_singh",
+      "name": "Qila Didar Singh",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-qila_saifullah_district",
+      "name": "Qila Saifullāh District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-quetta",
+      "name": "Quetta",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-quetta_district",
+      "name": "Quetta District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rabwah",
+      "name": "Rabwah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rahim_yar_khan",
+      "name": "Rahim Yar Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rahimyar_khan_district",
+      "name": "Rahimyar Khan District",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-raiwind",
+      "name": "Raiwind",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-raja_jang",
+      "name": "Raja Jang",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rajanpur",
+      "name": "Rajanpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-rajo_khanani",
+      "name": "Rajo Khanani",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-ranipur",
+      "name": "Ranipur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rasulnagar",
+      "name": "Rasulnagar",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-ratodero",
+      "name": "Ratodero",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-azad_kashmir-rawala_kot",
+      "name": "Rawala Kot",
+      "countryIso2": "PK",
+      "stateId": "PK-azad_kashmir",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rawalpindi",
+      "name": "Rawalpindi",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rawalpindi_district",
+      "name": "Rawalpindi District",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-renala_khurd",
+      "name": "Renala Khurd",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-risalpur_cantonment",
+      "name": "Risalpur Cantonment",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-rohri",
+      "name": "Rohri",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-rojhan",
+      "name": "Rojhan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-rustam",
+      "name": "Rustam",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sadiqabad",
+      "name": "Sadiqabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sahiwal",
+      "name": "Sahiwal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sakrand",
+      "name": "Sakrand",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-samaro",
+      "name": "Samaro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sambrial",
+      "name": "Sambrial",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sanghar",
+      "name": "Sanghar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sangla_hill",
+      "name": "Sangla Hill",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sanjwal",
+      "name": "Sanjwal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sann",
+      "name": "Sann",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sarai_alamgir",
+      "name": "Sarai Alamgir",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-sarai_naurang",
+      "name": "Sarai Naurang",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sarai_sidhu",
+      "name": "Sarai Sidhu",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sargodha",
+      "name": "Sargodha",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sehwan",
+      "name": "Sehwan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-setharja_old",
+      "name": "Setharja Old",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-shabqadar",
+      "name": "Shabqadar",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-shahdad_kot",
+      "name": "Shahdad Kot",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-shahdadpur",
+      "name": "Shahdadpur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-shahkot_tehsil",
+      "name": "Shahkot Tehsil",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-shahpur",
+      "name": "Shahpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-shahpur_chakar",
+      "name": "Shahpur Chakar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-shahr_sultan",
+      "name": "Shahr Sultan",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-shakargarh",
+      "name": "Shakargarh",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sharqpur",
+      "name": "Sharqpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sheikhupura",
+      "name": "Sheikhupura",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-shikarpur",
+      "name": "Shikarpur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-shingli_bala",
+      "name": "Shingli Bala",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-shinpokh",
+      "name": "Shinpokh",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-shorkot",
+      "name": "Shorkot",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-shorkot",
+      "name": "Shorkot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-shujaabad",
+      "name": "Shujaabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sialkot",
+      "name": "Sialkot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-sibi",
+      "name": "Sibi",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sillanwali",
+      "name": "Sillanwali",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sinjhoro",
+      "name": "Sinjhoro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-gilgit_baltistan-skardu",
+      "name": "Skardu",
+      "countryIso2": "PK",
+      "stateId": "PK-gilgit_baltistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sobhodero",
+      "name": "Sobhodero",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sodhra",
+      "name": "Sodhra",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-sohbatpur",
+      "name": "Sohbatpur",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-south_waziristan_agency",
+      "name": "South Wazīristān Agency",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-sukheke_mandi",
+      "name": "Sukheke Mandi",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sukkur",
+      "name": "Sukkur",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-surab",
+      "name": "Surab",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-surkhpur",
+      "name": "Surkhpur",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-swabi",
+      "name": "Swabi",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-sita_road",
+      "name": "Sīta Road",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-talagang",
+      "name": "Talagang",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-talamba",
+      "name": "Talamba",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-talhar",
+      "name": "Talhar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-tandlianwala",
+      "name": "Tandlianwala",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tando_adam",
+      "name": "Tando Adam",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tando_allahyar",
+      "name": "Tando Allahyar",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tando_bago",
+      "name": "Tando Bago",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tando_jam",
+      "name": "Tando Jam",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tando_mitha_khan",
+      "name": "Tando Mitha Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tando_muhammad_khan",
+      "name": "Tando Muhammad Khan",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-tangi",
+      "name": "Tangi",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tangwani",
+      "name": "Tangwani",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-tank",
+      "name": "Tank",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-taunsa",
+      "name": "Taunsa",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-thal",
+      "name": "Thal",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-tharu_shah",
+      "name": "Tharu Shah",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-thatta",
+      "name": "Thatta",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-thul",
+      "name": "Thul",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-toba_tek_singh",
+      "name": "Toba Tek Singh",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-topi",
+      "name": "Topi",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-turbat",
+      "name": "Turbat",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-ubauro",
+      "name": "Ubauro",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-umarkot",
+      "name": "Umarkot",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-umerkot",
+      "name": "Umerkot",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-umerkot_district",
+      "name": "Umerkot District",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-upper_dir",
+      "name": "Upper Dir",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-usta_muhammad",
+      "name": "Usta Muhammad",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-uthal",
+      "name": "Uthal",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-utmanzai",
+      "name": "Utmanzai",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-vihari",
+      "name": "Vihari",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-wah",
+      "name": "Wah",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-federally_administered_tribal_areas-wana",
+      "name": "Wana",
+      "countryIso2": "PK",
+      "stateId": "PK-federally_administered_tribal_areas",
+      "iata": null
+    },
+    {
+      "id": "PK-sindh-warah",
+      "name": "Warah",
+      "countryIso2": "PK",
+      "stateId": "PK-sindh",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-warburton",
+      "name": "Warburton",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-wazirabad",
+      "name": "Wazirabad",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-west_punjab",
+      "name": "West Punjab",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-yazman",
+      "name": "Yazman",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-zafarwal",
+      "name": "Zafarwal",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-punjab-zahir_pir",
+      "name": "Zahir Pir",
+      "countryIso2": "PK",
+      "stateId": "PK-punjab",
+      "iata": null
+    },
+    {
+      "id": "PK-khyber_pakhtunkhwa-zaida",
+      "name": "Zaida",
+      "countryIso2": "PK",
+      "stateId": "PK-khyber_pakhtunkhwa",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-zhob",
+      "name": "Zhob",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-zhob_district",
+      "name": "Zhob District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-ziarat",
+      "name": "Ziarat",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    },
+    {
+      "id": "PK-balochistan-ziarat_district",
+      "name": "Ziārat District",
+      "countryIso2": "PK",
+      "stateId": "PK-balochistan",
+      "iata": null
+    }
+  ]
+}

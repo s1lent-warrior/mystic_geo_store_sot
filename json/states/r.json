@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "bucket": "R",
+  "states": [
+    {
+      "id": "RO-alba",
+      "name": "Alba",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-arad_county",
+      "name": "Arad County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-arges",
+      "name": "Arges",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-bacau_county",
+      "name": "Bacău County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-bihor_county",
+      "name": "Bihor County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-bistrita_nasaud_county",
+      "name": "Bistrița-Năsăud County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-botosani_county",
+      "name": "Botoșani County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-braila",
+      "name": "Braila",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-brasov_county",
+      "name": "Brașov County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-bucharest",
+      "name": "Bucharest",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-buzau_county",
+      "name": "Buzău County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-caras_severin_county",
+      "name": "Caraș-Severin County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-cluj_county",
+      "name": "Cluj County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-constanta_county",
+      "name": "Constanța County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-covasna_county",
+      "name": "Covasna County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-calarasi_county",
+      "name": "Călărași County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-dolj_county",
+      "name": "Dolj County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-dambovita_county",
+      "name": "Dâmbovița County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-galati_county",
+      "name": "Galați County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-giurgiu_county",
+      "name": "Giurgiu County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-gorj_county",
+      "name": "Gorj County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-harghita_county",
+      "name": "Harghita County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-hunedoara_county",
+      "name": "Hunedoara County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-ialomita_county",
+      "name": "Ialomița County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-iasi_county",
+      "name": "Iași County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-ilfov_county",
+      "name": "Ilfov County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-mehedinti_county",
+      "name": "Mehedinți County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-mures_county",
+      "name": "Mureș County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-neamt_county",
+      "name": "Neamț County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-olt_county",
+      "name": "Olt County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-prahova_county",
+      "name": "Prahova County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-satu_mare_county",
+      "name": "Satu Mare County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-sibiu_county",
+      "name": "Sibiu County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-suceava_county",
+      "name": "Suceava County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-salaj_county",
+      "name": "Sălaj County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-teleorman_county",
+      "name": "Teleorman County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-timis_county",
+      "name": "Timiș County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-tulcea_county",
+      "name": "Tulcea County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-vaslui_county",
+      "name": "Vaslui County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-vrancea_county",
+      "name": "Vrancea County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RO-valcea_county",
+      "name": "Vâlcea County",
+      "countryIso2": "RO"
+    },
+    {
+      "id": "RU-altai_krai",
+      "name": "Altai Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-altai_republic",
+      "name": "Altai Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-amur_oblast",
+      "name": "Amur Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-arkhangelsk",
+      "name": "Arkhangelsk",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-astrakhan_oblast",
+      "name": "Astrakhan Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-belgorod_oblast",
+      "name": "Belgorod Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-bryansk_oblast",
+      "name": "Bryansk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-chechen_republic",
+      "name": "Chechen Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-chelyabinsk_oblast",
+      "name": "Chelyabinsk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-chukotka_autonomous_okrug",
+      "name": "Chukotka Autonomous Okrug",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-chuvash_republic",
+      "name": "Chuvash Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-irkutsk",
+      "name": "Irkutsk",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-ivanovo_oblast",
+      "name": "Ivanovo Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-jewish_autonomous_oblast",
+      "name": "Jewish Autonomous Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kabardino_balkar_republic",
+      "name": "Kabardino-Balkar Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kaliningrad",
+      "name": "Kaliningrad",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kaluga_oblast",
+      "name": "Kaluga Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kamchatka_krai",
+      "name": "Kamchatka Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-karachay_cherkess_republic",
+      "name": "Karachay-Cherkess Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kemerovo_oblast",
+      "name": "Kemerovo Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-khabarovsk_krai",
+      "name": "Khabarovsk Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-khanty_mansi_autonomous_okrug",
+      "name": "Khanty-Mansi Autonomous Okrug",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kirov_oblast",
+      "name": "Kirov Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-komi_republic",
+      "name": "Komi Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kostroma_oblast",
+      "name": "Kostroma Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-krasnodar_krai",
+      "name": "Krasnodar Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-krasnoyarsk_krai",
+      "name": "Krasnoyarsk Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kurgan_oblast",
+      "name": "Kurgan Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-kursk_oblast",
+      "name": "Kursk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-leningrad_oblast",
+      "name": "Leningrad Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-lipetsk_oblast",
+      "name": "Lipetsk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-magadan_oblast",
+      "name": "Magadan Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-mari_el_republic",
+      "name": "Mari El Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-moscow",
+      "name": "Moscow",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-moscow_oblast",
+      "name": "Moscow Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-murmansk_oblast",
+      "name": "Murmansk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-nenets_autonomous_okrug",
+      "name": "Nenets Autonomous Okrug",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-nizhny_novgorod_oblast",
+      "name": "Nizhny Novgorod Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-novgorod_oblast",
+      "name": "Novgorod Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-novosibirsk",
+      "name": "Novosibirsk",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-omsk_oblast",
+      "name": "Omsk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-orenburg_oblast",
+      "name": "Orenburg Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-oryol_oblast",
+      "name": "Oryol Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-penza_oblast",
+      "name": "Penza Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-perm_krai",
+      "name": "Perm Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-primorsky_krai",
+      "name": "Primorsky Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-pskov_oblast",
+      "name": "Pskov Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_adygea",
+      "name": "Republic of Adygea",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_bashkortostan",
+      "name": "Republic of Bashkortostan",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_buryatia",
+      "name": "Republic of Buryatia",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_dagestan",
+      "name": "Republic of Dagestan",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_ingushetia",
+      "name": "Republic of Ingushetia",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_kalmykia",
+      "name": "Republic of Kalmykia",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_karelia",
+      "name": "Republic of Karelia",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_khakassia",
+      "name": "Republic of Khakassia",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_mordovia",
+      "name": "Republic of Mordovia",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_north_ossetia_alania",
+      "name": "Republic of North Ossetia-Alania",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-republic_of_tatarstan",
+      "name": "Republic of Tatarstan",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-rostov_oblast",
+      "name": "Rostov Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-ryazan_oblast",
+      "name": "Ryazan Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-saint_petersburg",
+      "name": "Saint Petersburg",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-sakha_republic",
+      "name": "Sakha Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-sakhalin",
+      "name": "Sakhalin",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-samara_oblast",
+      "name": "Samara Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-saratov_oblast",
+      "name": "Saratov Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-sevastopol",
+      "name": "Sevastopol",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-smolensk_oblast",
+      "name": "Smolensk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-stavropol_krai",
+      "name": "Stavropol Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-sverdlovsk",
+      "name": "Sverdlovsk",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-tambov_oblast",
+      "name": "Tambov Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-tomsk_oblast",
+      "name": "Tomsk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-tula_oblast",
+      "name": "Tula Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-tuva_republic",
+      "name": "Tuva Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-tver_oblast",
+      "name": "Tver Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-tyumen_oblast",
+      "name": "Tyumen Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-udmurt_republic",
+      "name": "Udmurt Republic",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-ulyanovsk_oblast",
+      "name": "Ulyanovsk Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-vladimir_oblast",
+      "name": "Vladimir Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-vologda_oblast",
+      "name": "Vologda Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-voronezh_oblast",
+      "name": "Voronezh Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-yamalo_nenets_autonomous_okrug",
+      "name": "Yamalo-Nenets Autonomous Okrug",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-yaroslavl_oblast",
+      "name": "Yaroslavl Oblast",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RU-zabaykalsky_krai",
+      "name": "Zabaykalsky Krai",
+      "countryIso2": "RU"
+    },
+    {
+      "id": "RW-eastern_province",
+      "name": "Eastern Province",
+      "countryIso2": "RW"
+    },
+    {
+      "id": "RW-kigali_district",
+      "name": "Kigali district",
+      "countryIso2": "RW"
+    },
+    {
+      "id": "RW-northern_province",
+      "name": "Northern Province",
+      "countryIso2": "RW"
+    },
+    {
+      "id": "RW-southern_province",
+      "name": "Southern Province",
+      "countryIso2": "RW"
+    },
+    {
+      "id": "RW-western_province",
+      "name": "Western Province",
+      "countryIso2": "RW"
+    }
+  ]
+}

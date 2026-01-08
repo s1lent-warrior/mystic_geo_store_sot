@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "MV",
+  "cities": [
+    {
+      "id": "MV-haa_alif_atoll-dhidhdhoo",
+      "name": "Dhidhdhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-haa_alif_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-vaavu_atoll-felidhoo",
+      "name": "Felidhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-vaavu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-laamu_atoll-fonadhoo",
+      "name": "Fonadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-laamu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-shaviyani_atoll-funadhoo",
+      "name": "Funadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-shaviyani_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-gnaviyani_atoll-fuvahmulah",
+      "name": "Fuvahmulah",
+      "countryIso2": "MV",
+      "stateId": "MV-gnaviyani_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-kaafu_atoll-guraidhoo",
+      "name": "Guraidhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-kaafu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-addu_atoll-hithadhoo",
+      "name": "Hithadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-addu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-kaafu_atoll-hulhumale",
+      "name": "Hulhumale",
+      "countryIso2": "MV",
+      "stateId": "MV-kaafu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-dhaalu_atoll-kudahuvadhoo",
+      "name": "Kudahuvadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-dhaalu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-haa_dhaalu_atoll-kulhudhuffushi",
+      "name": "Kulhudhuffushi",
+      "countryIso2": "MV",
+      "stateId": "MV-haa_dhaalu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-kaafu_atoll-maafushi",
+      "name": "Maafushi",
+      "countryIso2": "MV",
+      "stateId": "MV-kaafu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-south_central_province-mahibadhoo",
+      "name": "Mahibadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-south_central_province",
+      "iata": null
+    },
+    {
+      "id": "MV-kaafu_atoll-male",
+      "name": "Male",
+      "countryIso2": "MV",
+      "stateId": "MV-kaafu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-noonu_atoll-manadhoo",
+      "name": "Manadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-noonu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-addu_atoll-meedhoo",
+      "name": "Meedhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-addu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-meemu_atoll-muli",
+      "name": "Muli",
+      "countryIso2": "MV",
+      "stateId": "MV-meemu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-lhaviyani_atoll-naifaru",
+      "name": "Naifaru",
+      "countryIso2": "MV",
+      "stateId": "MV-lhaviyani_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-gaafu_dhaalu_atoll-thinadhoo",
+      "name": "Thinadhoo",
+      "countryIso2": "MV",
+      "stateId": "MV-gaafu_dhaalu_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-raa_atoll-ugoofaaru",
+      "name": "Ugoofaaru",
+      "countryIso2": "MV",
+      "stateId": "MV-raa_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-thaa_atoll-veymandoo",
+      "name": "Veymandoo",
+      "countryIso2": "MV",
+      "stateId": "MV-thaa_atoll",
+      "iata": null
+    },
+    {
+      "id": "MV-gaafu_alif_atoll-viligili",
+      "name": "Viligili",
+      "countryIso2": "MV",
+      "stateId": "MV-gaafu_alif_atoll",
+      "iata": null
+    }
+  ]
+}

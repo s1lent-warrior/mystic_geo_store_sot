@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "NE",
+  "cities": [
+    {
+      "id": "NE-tahoua_region-abalak",
+      "name": "Abalak",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-agadez_region-agadez",
+      "name": "Agadez",
+      "countryIso2": "NE",
+      "stateId": "NE-agadez_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-aguie",
+      "name": "Aguié",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-agadez_region-alaghsas",
+      "name": "Alaghsas",
+      "countryIso2": "NE",
+      "stateId": "NE-agadez_region",
+      "iata": null
+    },
+    {
+      "id": "NE-agadez_region-arlit",
+      "name": "Arlit",
+      "countryIso2": "NE",
+      "stateId": "NE-agadez_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-ayorou",
+      "name": "Ayorou",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-balleyara",
+      "name": "Balleyara",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-agadez_region-bilma",
+      "name": "Bilma",
+      "countryIso2": "NE",
+      "stateId": "NE-agadez_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-birni_n_konni",
+      "name": "Birni N Konni",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-boboye_department",
+      "name": "Boboye Department",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-bouza",
+      "name": "Bouza",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-dakoro",
+      "name": "Dakoro",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-diffa_region-diffa",
+      "name": "Diffa",
+      "countryIso2": "NE",
+      "stateId": "NE-diffa_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-dogondoutchi",
+      "name": "Dogondoutchi",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-dosso",
+      "name": "Dosso",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_d_illela",
+      "name": "Département d' Illéla",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-agadez_region-departement_de_bilma",
+      "name": "Département de Bilma",
+      "countryIso2": "NE",
+      "stateId": "NE-agadez_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_de_birni_nkonni",
+      "name": "Département de Birni Nkonni",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_de_bouza",
+      "name": "Département de Bouza",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-departement_de_dakoro",
+      "name": "Département de Dakoro",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-diffa_region-departement_de_diffa",
+      "name": "Département de Diffa",
+      "countryIso2": "NE",
+      "stateId": "NE-diffa_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-departement_de_dogondoutchi",
+      "name": "Département de Dogondoutchi",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-departement_de_dosso",
+      "name": "Département de Dosso",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-departement_de_filingue",
+      "name": "Département de Filingué",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-departement_de_gaya",
+      "name": "Département de Gaya",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-departement_de_goure",
+      "name": "Département de Gouré",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-departement_de_kantche",
+      "name": "Département de Kantché",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_de_keita",
+      "name": "Département de Keïta",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-departement_de_loga",
+      "name": "Département de Loga",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_de_madaoua",
+      "name": "Département de Madaoua",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-departement_de_mayahi",
+      "name": "Département de Mayahi",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-diffa_region-departement_de_maine_soroa",
+      "name": "Département de Maïné-Soroa",
+      "countryIso2": "NE",
+      "stateId": "NE-diffa_region",
+      "iata": null
+    },
+    {
+      "id": "NE-diffa_region-departement_de_nguigmi",
+      "name": "Département de Nguigmi",
+      "countryIso2": "NE",
+      "stateId": "NE-diffa_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-departement_de_ouallam",
+      "name": "Département de Ouallam",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-departement_de_say",
+      "name": "Département de Say",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_de_tahoua",
+      "name": "Département de Tahoua",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-departement_de_tchin_tabaraden",
+      "name": "Département de Tchin-Tabaraden",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-agadez_region-departement_de_tchirozerine",
+      "name": "Département de Tchirozérine",
+      "countryIso2": "NE",
+      "stateId": "NE-agadez_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-departement_de_tessaoua",
+      "name": "Département de Tessaoua",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-departement_de_tanout",
+      "name": "Département de Tânout",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-departement_d_aguie",
+      "name": "Département d’Aguié",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-filingue",
+      "name": "Filingué",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-dosso_region-gaya",
+      "name": "Gaya",
+      "countryIso2": "NE",
+      "stateId": "NE-dosso_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-goure",
+      "name": "Gouré",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-guidan_roumdji_department",
+      "name": "Guidan Roumdji Department",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-illela",
+      "name": "Illéla",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-keita",
+      "name": "Keïta",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-kollo",
+      "name": "Kollo",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-kollo_department",
+      "name": "Kollo Department",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-madaoua",
+      "name": "Madaoua",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-madarounfa",
+      "name": "Madarounfa",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-magaria",
+      "name": "Magaria",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-maradi",
+      "name": "Maradi",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-matamey",
+      "name": "Matamey",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-mayahi",
+      "name": "Mayahi",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-diffa_region-maine_soroa",
+      "name": "Maïné Soroa",
+      "countryIso2": "NE",
+      "stateId": "NE-diffa_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-mirriah",
+      "name": "Mirriah",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-diffa_region-nguigmi",
+      "name": "Nguigmi",
+      "countryIso2": "NE",
+      "stateId": "NE-diffa_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-ouallam",
+      "name": "Ouallam",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-say",
+      "name": "Say",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-tahoua",
+      "name": "Tahoua",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-tanout",
+      "name": "Tanout",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tahoua_region-tchintabaraden",
+      "name": "Tchintabaraden",
+      "countryIso2": "NE",
+      "stateId": "NE-tahoua_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-tera_department",
+      "name": "Tera Department",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-tessaoua",
+      "name": "Tessaoua",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-maradi_region-tibiri",
+      "name": "Tibiri",
+      "countryIso2": "NE",
+      "stateId": "NE-maradi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-tillaberi_department",
+      "name": "Tillaberi Department",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-tillaberi",
+      "name": "Tillabéri",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-tillaberi_region-tera",
+      "name": "Téra",
+      "countryIso2": "NE",
+      "stateId": "NE-tillaberi_region",
+      "iata": null
+    },
+    {
+      "id": "NE-zinder_region-zinder",
+      "name": "Zinder",
+      "countryIso2": "NE",
+      "stateId": "NE-zinder_region",
+      "iata": null
+    }
+  ]
+}

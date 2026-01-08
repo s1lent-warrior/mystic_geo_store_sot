@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "bucket": "Z",
+  "states": [
+    {
+      "id": "ZM-central_province",
+      "name": "Central Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-copperbelt_province",
+      "name": "Copperbelt Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-eastern_province",
+      "name": "Eastern Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-luapula_province",
+      "name": "Luapula Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-lusaka_province",
+      "name": "Lusaka Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-muchinga_province",
+      "name": "Muchinga Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-northern_province",
+      "name": "Northern Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-northwestern_province",
+      "name": "Northwestern Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-southern_province",
+      "name": "Southern Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZM-western_province",
+      "name": "Western Province",
+      "countryIso2": "ZM"
+    },
+    {
+      "id": "ZW-bulawayo_province",
+      "name": "Bulawayo Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-harare_province",
+      "name": "Harare Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-manicaland",
+      "name": "Manicaland",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-mashonaland_central_province",
+      "name": "Mashonaland Central Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-mashonaland_east_province",
+      "name": "Mashonaland East Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-mashonaland_west_province",
+      "name": "Mashonaland West Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-masvingo_province",
+      "name": "Masvingo Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-matabeleland_north_province",
+      "name": "Matabeleland North Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-matabeleland_south_province",
+      "name": "Matabeleland South Province",
+      "countryIso2": "ZW"
+    },
+    {
+      "id": "ZW-midlands_province",
+      "name": "Midlands Province",
+      "countryIso2": "ZW"
+    }
+  ]
+}

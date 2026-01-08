@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "PY",
+  "cities": [
+    {
+      "id": "PY-caazapa-abai",
+      "name": "Abaí",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-acahay",
+      "name": "Acahay",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-altos",
+      "name": "Altos",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-antequera",
+      "name": "Antequera",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-aregua",
+      "name": "Areguá",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-arquitecto_tomas_romero_pereira",
+      "name": "Arquitecto Tomás Romero Pereira",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-arroyos_y_esteros",
+      "name": "Arroyos y Esteros",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-atyra",
+      "name": "Atyrá",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-amambay_department-bella_vista",
+      "name": "Bella Vista",
+      "countryIso2": "PY",
+      "stateId": "PY-amambay_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-bella_vista",
+      "name": "Bella Vista",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-concepcion_department-belen",
+      "name": "Belén",
+      "countryIso2": "PY",
+      "stateId": "PY-concepcion_department",
+      "iata": null
+    },
+    {
+      "id": "PY-presidente_hayes_department-benjamin_aceval",
+      "name": "Benjamín Aceval",
+      "countryIso2": "PY",
+      "stateId": "PY-presidente_hayes_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caazapa-buena_vista",
+      "name": "Buena Vista",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-caacupe",
+      "name": "Caacupé",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-caaguazu",
+      "name": "Caaguazú",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-caapucu",
+      "name": "Caapucú",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caazapa-caazapa",
+      "name": "Caazapá",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-capiata",
+      "name": "Capiatá",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-amambay_department-capitan_bado",
+      "name": "Capitán Bado",
+      "countryIso2": "PY",
+      "stateId": "PY-amambay_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-capitan_miranda",
+      "name": "Capitán Miranda",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_paraguay_department-capitan_pablo_lagerenza",
+      "name": "Capitán Pablo Lagerenza",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_paraguay_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-capiibary",
+      "name": "Capiíbary",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-caraguatay",
+      "name": "Caraguatay",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-carapegua",
+      "name": "Carapeguá",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-carayao",
+      "name": "Carayaó",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-carmen_del_parana",
+      "name": "Carmen del Paraná",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-cecilio_baez",
+      "name": "Cecilio Baez",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-cedrales",
+      "name": "Cedrales",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-neembucu_department-cerrito",
+      "name": "Cerrito",
+      "countryIso2": "PY",
+      "stateId": "PY-neembucu_department",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-ciudad_del_este",
+      "name": "Ciudad del Este",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-colonia_carlos_antonio_lopez",
+      "name": "Colonia Carlos Antonio López",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-colonia_catuete",
+      "name": "Colonia Catuete",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-colonia_general_alfredo_stroessner",
+      "name": "Colonia General Alfredo Stroessner",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-colonia_mauricio_jose_troche",
+      "name": "Colonia Mauricio José Troche",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-boqueron_department-colonia_menno",
+      "name": "Colonia Menno",
+      "countryIso2": "PY",
+      "stateId": "PY-boqueron_department",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-colonia_minga_pora",
+      "name": "Colonia Minga Porá",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-boqueron_department-colonia_neuland",
+      "name": "Colonia Neuland",
+      "countryIso2": "PY",
+      "stateId": "PY-boqueron_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-colonia_nueva_germania",
+      "name": "Colonia Nueva Germania",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-colonia_san_lorenzo",
+      "name": "Colonia San Lorenzo",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-concepcion_department-concepcion",
+      "name": "Concepción",
+      "countryIso2": "PY",
+      "stateId": "PY-concepcion_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-coronel_martinez",
+      "name": "Coronel Martínez",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-coronel_oviedo",
+      "name": "Coronel Oviedo",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-corpus_christi",
+      "name": "Corpus Christi",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-doctor_juan_leon_mallorquin",
+      "name": "Doctor Juan León Mallorquín",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-doctor_juan_manuel_frutos",
+      "name": "Doctor Juan Manuel Frutos",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-edelira",
+      "name": "Edelira",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-emboscada",
+      "name": "Emboscada",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-encarnacion",
+      "name": "Encarnación",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-eusebio_ayala",
+      "name": "Eusebio Ayala",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-fernando_de_la_mora",
+      "name": "Fernando de la Mora",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-boqueron_department-filadelfia",
+      "name": "Filadelfia",
+      "countryIso2": "PY",
+      "stateId": "PY-boqueron_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-fram",
+      "name": "Fram",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_paraguay_department-fuerte_olimpo",
+      "name": "Fuerte Olimpo",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_paraguay_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-general_artigas",
+      "name": "General Artigas",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-general_delgado",
+      "name": "General Delgado",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-general_elizardo_aquino",
+      "name": "General Elizardo Aquino",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caazapa-general_higinio_morinigo",
+      "name": "General Higinio Morínigo",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    },
+    {
+      "id": "PY-neembucu_department-general_jose_eduvigis_diaz",
+      "name": "General José Eduvigis Díaz",
+      "countryIso2": "PY",
+      "stateId": "PY-neembucu_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-guarambare",
+      "name": "Guarambaré",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-guayaybi",
+      "name": "Guayaybi",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-hohenau",
+      "name": "Hohenau",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-concepcion_department-horqueta",
+      "name": "Horqueta",
+      "countryIso2": "PY",
+      "stateId": "PY-concepcion_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-independencia",
+      "name": "Independencia",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-isla_pucu",
+      "name": "Isla Pucú",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-itacurubi_de_la_cordillera",
+      "name": "Itacurubí de la Cordillera",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-itacurubi_del_rosario",
+      "name": "Itacurubí del Rosario",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-itakyry",
+      "name": "Itakyry",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-itape",
+      "name": "Itapé",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-itaugua",
+      "name": "Itauguá",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-iturbe",
+      "name": "Iturbe",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-ita",
+      "name": "Itá",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-jesus",
+      "name": "Jesús",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-juan_de_ayolas",
+      "name": "Juan de Ayolas",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-la_colmena",
+      "name": "La Colmena",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-la_paloma",
+      "name": "La Paloma",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-lambare",
+      "name": "Lambaré",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-lima",
+      "name": "Lima",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-limpio",
+      "name": "Limpio",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-mariano_roque_alonso",
+      "name": "Mariano Roque Alonso",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-mbocayaty",
+      "name": "Mbocayaty",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-mbutuy",
+      "name": "Mbutuý",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-mbuyapey",
+      "name": "Mbuyapey",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-presidente_hayes_department-nanawua",
+      "name": "Nanawua",
+      "countryIso2": "PY",
+      "stateId": "PY-presidente_hayes_department",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-naranjal",
+      "name": "Naranjal",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-natalicio_talavera",
+      "name": "Natalicio Talavera",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-natalio",
+      "name": "Natalio",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-nemby",
+      "name": "Nemby",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-nueva_esperanza",
+      "name": "Nueva Esperanza",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-nueva_italia",
+      "name": "Nueva Italia",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-obligado",
+      "name": "Obligado",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-paraguari",
+      "name": "Paraguarí",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-amambay_department-pedro_juan_caballero",
+      "name": "Pedro Juan Caballero",
+      "countryIso2": "PY",
+      "stateId": "PY-amambay_department",
+      "iata": null
+    },
+    {
+      "id": "PY-neembucu_department-pilar",
+      "name": "Pilar",
+      "countryIso2": "PY",
+      "stateId": "PY-neembucu_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-pirapo",
+      "name": "Pirapó",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-pirayu",
+      "name": "Pirayú",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-piribebuy",
+      "name": "Piribebuy",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-presidente_franco",
+      "name": "Presidente Franco",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-puerto_mayor_otano",
+      "name": "Puerto Mayor Otaño",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-puerto_rosario",
+      "name": "Puerto Rosario",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-quiindy",
+      "name": "Quiindy",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-repatriacion",
+      "name": "Repatriación",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-salto_del_guaira",
+      "name": "Salto del Guairá",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-san_alberto",
+      "name": "San Alberto",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-san_antonio",
+      "name": "San Antonio",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-san_bernardino",
+      "name": "San Bernardino",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-san_cosme_y_damian",
+      "name": "San Cosme y Damián",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-san_isidro_de_curuguaty",
+      "name": "San Isidro de Curuguaty",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-san_joaquin",
+      "name": "San Joaquín",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-san_jose",
+      "name": "San José",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-san_juan_bautista",
+      "name": "San Juan Bautista",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-san_juan_del_parana",
+      "name": "San Juan del Paraná",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-caazapa-san_juan_nepomuceno",
+      "name": "San Juan Nepomuceno",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-san_lorenzo",
+      "name": "San Lorenzo",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-san_miguel",
+      "name": "San Miguel",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-san_patricio",
+      "name": "San Patricio",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-san_pedro_de_ycuamandiyu",
+      "name": "San Pedro de Ycuamandiyú",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-san_pedro_del_parana",
+      "name": "San Pedro del Paraná",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-santa_elena",
+      "name": "Santa Elena",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-santa_maria",
+      "name": "Santa María",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-santa_rita",
+      "name": "Santa Rita",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-santa_rosa_misiones",
+      "name": "Santa Rosa Misiones",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-santiago",
+      "name": "Santiago",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-sapucai",
+      "name": "Sapucaí",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-tacuati",
+      "name": "Tacuatí",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-cordillera_department-tobati",
+      "name": "Tobatí",
+      "countryIso2": "PY",
+      "stateId": "PY-cordillera_department",
+      "iata": null
+    },
+    {
+      "id": "PY-itapua-trinidad",
+      "name": "Trinidad",
+      "countryIso2": "PY",
+      "stateId": "PY-itapua",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-union",
+      "name": "Unión",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-villa_elisa",
+      "name": "Villa Elisa",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-misiones_department-villa_florida",
+      "name": "Villa Florida",
+      "countryIso2": "PY",
+      "stateId": "PY-misiones_department",
+      "iata": null
+    },
+    {
+      "id": "PY-presidente_hayes_department-villa_hayes",
+      "name": "Villa Hayes",
+      "countryIso2": "PY",
+      "stateId": "PY-presidente_hayes_department",
+      "iata": null
+    },
+    {
+      "id": "PY-guaira_department-villarrica",
+      "name": "Villarrica",
+      "countryIso2": "PY",
+      "stateId": "PY-guaira_department",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-yaguaron",
+      "name": "Yaguarón",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-san_pedro_department-yataity_del_norte",
+      "name": "Yataity del Norte",
+      "countryIso2": "PY",
+      "stateId": "PY-san_pedro_department",
+      "iata": null
+    },
+    {
+      "id": "PY-paraguari_department-ybycui",
+      "name": "Ybycuí",
+      "countryIso2": "PY",
+      "stateId": "PY-paraguari_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caazapa-yegros",
+      "name": "Yegros",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    },
+    {
+      "id": "PY-canindeyu-ygatimi",
+      "name": "Ygatimi",
+      "countryIso2": "PY",
+      "stateId": "PY-canindeyu",
+      "iata": null
+    },
+    {
+      "id": "PY-alto_parana_department-yguazu",
+      "name": "Yguazú",
+      "countryIso2": "PY",
+      "stateId": "PY-alto_parana_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caaguazu-yhu",
+      "name": "Yhú",
+      "countryIso2": "PY",
+      "stateId": "PY-caaguazu",
+      "iata": null
+    },
+    {
+      "id": "PY-central_department-ypacarai",
+      "name": "Ypacarai",
+      "countryIso2": "PY",
+      "stateId": "PY-central_department",
+      "iata": null
+    },
+    {
+      "id": "PY-caazapa-yuty",
+      "name": "Yuty",
+      "countryIso2": "PY",
+      "stateId": "PY-caazapa",
+      "iata": null
+    }
+  ]
+}

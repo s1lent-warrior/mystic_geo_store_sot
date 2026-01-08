@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "bucket": "V",
+  "states": [
+    {
+      "id": "VE-amazonas",
+      "name": "Amazonas",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-anzoategui",
+      "name": "Anzoátegui",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-apure",
+      "name": "Apure",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-aragua",
+      "name": "Aragua",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-barinas",
+      "name": "Barinas",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-bolivar",
+      "name": "Bolívar",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-capital_district",
+      "name": "Capital District",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-carabobo",
+      "name": "Carabobo",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-cojedes",
+      "name": "Cojedes",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-delta_amacuro",
+      "name": "Delta Amacuro",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-falcon",
+      "name": "Falcón",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-federal_dependencies_of_venezuela",
+      "name": "Federal Dependencies of Venezuela",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-guarico",
+      "name": "Guárico",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-lara",
+      "name": "Lara",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-miranda",
+      "name": "Miranda",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-monagas",
+      "name": "Monagas",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-merida",
+      "name": "Mérida",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-nueva_esparta",
+      "name": "Nueva Esparta",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-portuguesa",
+      "name": "Portuguesa",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-sucre",
+      "name": "Sucre",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-trujillo",
+      "name": "Trujillo",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-tachira",
+      "name": "Táchira",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-vargas",
+      "name": "Vargas",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-yaracuy",
+      "name": "Yaracuy",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VE-zulia",
+      "name": "Zulia",
+      "countryIso2": "VE"
+    },
+    {
+      "id": "VN-an_giang",
+      "name": "An Giang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ba_ria_vung_tau",
+      "name": "Bà Rịa-Vũng Tàu",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-binh_duong",
+      "name": "Bình Dương",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-binh_phuoc",
+      "name": "Bình Phước",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-binh_thuan",
+      "name": "Bình Thuận",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-binh_inh",
+      "name": "Bình Định",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-bac_lieu",
+      "name": "Bạc Liêu",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-bac_giang",
+      "name": "Bắc Giang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-bac_kan",
+      "name": "Bắc Kạn",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-bac_ninh",
+      "name": "Bắc Ninh",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ben_tre",
+      "name": "Bến Tre",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-cao_bang",
+      "name": "Cao Bằng",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ca_mau",
+      "name": "Cà Mau",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-da_nang",
+      "name": "Da Nang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-gia_lai",
+      "name": "Gia Lai",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-haiphong",
+      "name": "Haiphong",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-hanoi",
+      "name": "Hanoi",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ho_chi_minh_city",
+      "name": "Ho Chi Minh City",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ha_giang",
+      "name": "Hà Giang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ha_nam",
+      "name": "Hà Nam",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ha_tay",
+      "name": "Hà Tây",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ha_tinh",
+      "name": "Hà Tĩnh",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-hoa_binh",
+      "name": "Hòa Bình",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-hung_yen",
+      "name": "Hưng Yên",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-hai_duong",
+      "name": "Hải Dương",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-hau_giang",
+      "name": "Hậu Giang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-khanh_hoa",
+      "name": "Khánh Hòa",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-kien_giang",
+      "name": "Kiên Giang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-kon_tum",
+      "name": "Kon Tum",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-lai_chau",
+      "name": "Lai Châu",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-long_an",
+      "name": "Long An",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-lao_cai",
+      "name": "Lào Cai",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-lam_ong",
+      "name": "Lâm Đồng",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-lang_son",
+      "name": "Lạng Sơn",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-nam_inh",
+      "name": "Nam Định",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-nghe_an",
+      "name": "Nghệ An",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ninh_binh",
+      "name": "Ninh Bình",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ninh_thuan",
+      "name": "Ninh Thuận",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-phu_tho",
+      "name": "Phú Thọ",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-phu_yen",
+      "name": "Phú Yên",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-quang_binh",
+      "name": "Quảng Bình",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-quang_nam",
+      "name": "Quảng Nam",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-quang_ngai",
+      "name": "Quảng Ngãi",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-quang_ninh",
+      "name": "Quảng Ninh",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-quang_tri",
+      "name": "Quảng Trị",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-soc_trang",
+      "name": "Sóc Trăng",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-son_la",
+      "name": "Sơn La",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-thanh_hoa",
+      "name": "Thanh Hóa",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-thai_binh",
+      "name": "Thái Bình",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-thai_nguyen",
+      "name": "Thái Nguyên",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-thua_thien_hue",
+      "name": "Thừa Thiên-Huế",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-tien_giang",
+      "name": "Tiền Giang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-tra_vinh",
+      "name": "Trà Vinh",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-tuyen_quang",
+      "name": "Tuyên Quang",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-tay_ninh",
+      "name": "Tây Ninh",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-vinh_long",
+      "name": "Vĩnh Long",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-vinh_phuc",
+      "name": "Vĩnh Phúc",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-yen_bai",
+      "name": "Yên Bái",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ien_bien",
+      "name": "Điện Biên",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ak_lak",
+      "name": "Đắk Lắk",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ak_nong",
+      "name": "Đắk Nông",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ong_nai",
+      "name": "Đồng Nai",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VN-ong_thap",
+      "name": "Đồng Tháp",
+      "countryIso2": "VN"
+    },
+    {
+      "id": "VU-malampa",
+      "name": "Malampa",
+      "countryIso2": "VU"
+    },
+    {
+      "id": "VU-penama",
+      "name": "Penama",
+      "countryIso2": "VU"
+    },
+    {
+      "id": "VU-sanma",
+      "name": "Sanma",
+      "countryIso2": "VU"
+    },
+    {
+      "id": "VU-shefa",
+      "name": "Shefa",
+      "countryIso2": "VU"
+    },
+    {
+      "id": "VU-tafea",
+      "name": "Tafea",
+      "countryIso2": "VU"
+    },
+    {
+      "id": "VU-torba",
+      "name": "Torba",
+      "countryIso2": "VU"
+    }
+  ]
+}

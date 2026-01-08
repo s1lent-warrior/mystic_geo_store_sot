@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GA",
+  "cities": [
+    {
+      "id": "GA-woleu_ntem_province-bitam",
+      "name": "Bitam",
+      "countryIso2": "GA",
+      "stateId": "GA-woleu_ntem_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_ivindo_province-booue",
+      "name": "Booué",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_ivindo_province",
+      "iata": null
+    },
+    {
+      "id": "GA-estuaire_province-cocobeach",
+      "name": "Cocobeach",
+      "countryIso2": "GA",
+      "stateId": "GA-estuaire_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ngounie_province-fougamou",
+      "name": "Fougamou",
+      "countryIso2": "GA",
+      "stateId": "GA-ngounie_province",
+      "iata": null
+    },
+    {
+      "id": "GA-haut_ogooue_province-franceville",
+      "name": "Franceville",
+      "countryIso2": "GA",
+      "stateId": "GA-haut_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_maritime_province-gamba",
+      "name": "Gamba",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_maritime_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_lolo_province-koulamoutou",
+      "name": "Koulamoutou",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_lolo_province",
+      "iata": null
+    },
+    {
+      "id": "GA-moyen_ogooue_province-lambarene",
+      "name": "Lambaréné",
+      "countryIso2": "GA",
+      "stateId": "GA-moyen_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_lolo_province-lastoursville",
+      "name": "Lastoursville",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_lolo_province",
+      "iata": null
+    },
+    {
+      "id": "GA-estuaire_province-libreville",
+      "name": "Libreville",
+      "countryIso2": "GA",
+      "stateId": "GA-estuaire_province",
+      "iata": null
+    },
+    {
+      "id": "GA-haut_ogooue_province-lekoni",
+      "name": "Lékoni",
+      "countryIso2": "GA",
+      "stateId": "GA-haut_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_ivindo_province-makokou",
+      "name": "Makokou",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_ivindo_province",
+      "iata": null
+    },
+    {
+      "id": "GA-nyanga_province-mayumba",
+      "name": "Mayumba",
+      "countryIso2": "GA",
+      "stateId": "GA-nyanga_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ngounie_province-mbigou",
+      "name": "Mbigou",
+      "countryIso2": "GA",
+      "stateId": "GA-ngounie_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ngounie_province-mimongo",
+      "name": "Mimongo",
+      "countryIso2": "GA",
+      "stateId": "GA-ngounie_province",
+      "iata": null
+    },
+    {
+      "id": "GA-woleu_ntem_province-mitzic",
+      "name": "Mitzic",
+      "countryIso2": "GA",
+      "stateId": "GA-woleu_ntem_province",
+      "iata": null
+    },
+    {
+      "id": "GA-haut_ogooue_province-moanda",
+      "name": "Moanda",
+      "countryIso2": "GA",
+      "stateId": "GA-haut_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ngounie_province-mouila",
+      "name": "Mouila",
+      "countryIso2": "GA",
+      "stateId": "GA-ngounie_province",
+      "iata": null
+    },
+    {
+      "id": "GA-haut_ogooue_province-mounana",
+      "name": "Mounana",
+      "countryIso2": "GA",
+      "stateId": "GA-haut_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ngounie_province-ndende",
+      "name": "Ndendé",
+      "countryIso2": "GA",
+      "stateId": "GA-ngounie_province",
+      "iata": null
+    },
+    {
+      "id": "GA-moyen_ogooue_province-ndjole",
+      "name": "Ndjolé",
+      "countryIso2": "GA",
+      "stateId": "GA-moyen_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-estuaire_province-ntoum",
+      "name": "Ntoum",
+      "countryIso2": "GA",
+      "stateId": "GA-estuaire_province",
+      "iata": null
+    },
+    {
+      "id": "GA-haut_ogooue_province-okondja",
+      "name": "Okondja",
+      "countryIso2": "GA",
+      "stateId": "GA-haut_ogooue_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_maritime_province-omboue",
+      "name": "Omboué",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_maritime_province",
+      "iata": null
+    },
+    {
+      "id": "GA-woleu_ntem_province-oyem",
+      "name": "Oyem",
+      "countryIso2": "GA",
+      "stateId": "GA-woleu_ntem_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_maritime_province-port_gentil",
+      "name": "Port-Gentil",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_maritime_province",
+      "iata": null
+    },
+    {
+      "id": "GA-nyanga_province-tchibanga",
+      "name": "Tchibanga",
+      "countryIso2": "GA",
+      "stateId": "GA-nyanga_province",
+      "iata": null
+    },
+    {
+      "id": "GA-ogooue_ivindo_province-zadie",
+      "name": "Zadie",
+      "countryIso2": "GA",
+      "stateId": "GA-ogooue_ivindo_province",
+      "iata": null
+    }
+  ]
+}

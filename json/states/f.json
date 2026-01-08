@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "bucket": "F",
+  "states": [
+    {
+      "id": "FI-central_finland",
+      "name": "Central Finland",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-central_ostrobothnia",
+      "name": "Central Ostrobothnia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-eastern_finland_province",
+      "name": "Eastern Finland Province",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-finland_proper",
+      "name": "Finland Proper",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-kainuu",
+      "name": "Kainuu",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-kymenlaakso",
+      "name": "Kymenlaakso",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-lapland",
+      "name": "Lapland",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-north_karelia",
+      "name": "North Karelia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-northern_ostrobothnia",
+      "name": "Northern Ostrobothnia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-northern_savonia",
+      "name": "Northern Savonia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-ostrobothnia",
+      "name": "Ostrobothnia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-oulu_province",
+      "name": "Oulu Province",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-pirkanmaa",
+      "name": "Pirkanmaa",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-paijanne_tavastia",
+      "name": "Päijänne Tavastia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-satakunta",
+      "name": "Satakunta",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-south_karelia",
+      "name": "South Karelia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-southern_ostrobothnia",
+      "name": "Southern Ostrobothnia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-southern_savonia",
+      "name": "Southern Savonia",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-tavastia_proper",
+      "name": "Tavastia Proper",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-uusimaa",
+      "name": "Uusimaa",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FI-aland_islands",
+      "name": "Åland Islands",
+      "countryIso2": "FI"
+    },
+    {
+      "id": "FJ-ba",
+      "name": "Ba",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-bua",
+      "name": "Bua",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-cakaudrove",
+      "name": "Cakaudrove",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-central_division",
+      "name": "Central Division",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-eastern_division",
+      "name": "Eastern Division",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-kadavu",
+      "name": "Kadavu",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-lau",
+      "name": "Lau",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-lomaiviti",
+      "name": "Lomaiviti",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-macuata",
+      "name": "Macuata",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-nadroga_navosa",
+      "name": "Nadroga-Navosa",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-naitasiri",
+      "name": "Naitasiri",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-namosi",
+      "name": "Namosi",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-northern_division",
+      "name": "Northern Division",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-ra",
+      "name": "Ra",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-rewa",
+      "name": "Rewa",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-rotuma",
+      "name": "Rotuma",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-serua",
+      "name": "Serua",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-tailevu",
+      "name": "Tailevu",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FJ-western_division",
+      "name": "Western Division",
+      "countryIso2": "FJ"
+    },
+    {
+      "id": "FR-alo",
+      "name": "Alo",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-alsace",
+      "name": "Alsace",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-aquitaine",
+      "name": "Aquitaine",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-auvergne",
+      "name": "Auvergne",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-auvergne_rhone_alpes",
+      "name": "Auvergne-Rhône-Alpes",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-bourgogne_franche_comte",
+      "name": "Bourgogne-Franche-Comté",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-brittany",
+      "name": "Brittany",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-burgundy",
+      "name": "Burgundy",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-centre_val_de_loire",
+      "name": "Centre-Val de Loire",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-champagne_ardenne",
+      "name": "Champagne-Ardenne",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-corsica",
+      "name": "Corsica",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-franche_comte",
+      "name": "Franche-Comté",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-french_guiana",
+      "name": "French Guiana",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-french_polynesia",
+      "name": "French Polynesia",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-grand_est",
+      "name": "Grand Est",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-guadeloupe",
+      "name": "Guadeloupe",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-hauts_de_france",
+      "name": "Hauts-de-France",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-languedoc_roussillon",
+      "name": "Languedoc-Roussillon",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-limousin",
+      "name": "Limousin",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-lorraine",
+      "name": "Lorraine",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-lower_normandy",
+      "name": "Lower Normandy",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-martinique",
+      "name": "Martinique",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-mayotte",
+      "name": "Mayotte",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-nord_pas_de_calais",
+      "name": "Nord-Pas-de-Calais",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-normandy",
+      "name": "Normandy",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-nouvelle_aquitaine",
+      "name": "Nouvelle-Aquitaine",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-occitania",
+      "name": "Occitania",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-paris",
+      "name": "Paris",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-pays_de_la_loire",
+      "name": "Pays de la Loire",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-picardy",
+      "name": "Picardy",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-poitou_charentes",
+      "name": "Poitou-Charentes",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-provence_alpes_cote_d_azur",
+      "name": "Provence-Alpes-Côte d'Azur",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-rhone_alpes",
+      "name": "Rhône-Alpes",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-reunion",
+      "name": "Réunion",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-saint_barthelemy",
+      "name": "Saint Barthélemy",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-saint_martin",
+      "name": "Saint Martin",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-saint_pierre_and_miquelon",
+      "name": "Saint Pierre and Miquelon",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-sigave",
+      "name": "Sigave",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-upper_normandy",
+      "name": "Upper Normandy",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-uvea",
+      "name": "Uvea",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-wallis_and_futuna",
+      "name": "Wallis and Futuna",
+      "countryIso2": "FR"
+    },
+    {
+      "id": "FR-ile_de_france",
+      "name": "Île-de-France",
+      "countryIso2": "FR"
+    }
+  ]
+}

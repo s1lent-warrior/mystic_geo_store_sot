@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "GN",
+  "cities": [
+    {
+      "id": "GN-nzerekore_region-beyla",
+      "name": "Beyla",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-beyla_prefecture",
+      "name": "Beyla Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-boffa",
+      "name": "Boffa",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-boke_prefecture",
+      "name": "Boke Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-boke",
+      "name": "Boké",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-conakry-camayenne",
+      "name": "Camayenne",
+      "countryIso2": "GN",
+      "stateId": "GN-conakry",
+      "iata": null
+    },
+    {
+      "id": "GN-conakry-conakry",
+      "name": "Conakry",
+      "countryIso2": "GN",
+      "stateId": "GN-conakry",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-coyah",
+      "name": "Coyah",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-mamou_region-dalaba",
+      "name": "Dalaba",
+      "countryIso2": "GN",
+      "stateId": "GN-mamou_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-dubreka",
+      "name": "Dubréka",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-forecariah",
+      "name": "Forécariah",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-fria",
+      "name": "Fria",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-gaoual",
+      "name": "Gaoual",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-gaoual_prefecture",
+      "name": "Gaoual Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-gueckedou",
+      "name": "Gueckedou",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-kankan",
+      "name": "Kankan",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-kankan_prefecture",
+      "name": "Kankan Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-kerouane_prefecture",
+      "name": "Kerouane Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-kimbo",
+      "name": "Kimbo",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-kindia",
+      "name": "Kindia",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-koubia",
+      "name": "Koubia",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-koundara",
+      "name": "Koundara",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-koundara_prefecture",
+      "name": "Koundara Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-kouroussa",
+      "name": "Kouroussa",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-kerouane",
+      "name": "Kérouané",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-labe_prefecture",
+      "name": "Labe Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-labe",
+      "name": "Labé",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-lelouma_prefecture",
+      "name": "Lelouma Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-lola",
+      "name": "Lola",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-lelouma",
+      "name": "Lélouma",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-macenta",
+      "name": "Macenta",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-mali",
+      "name": "Mali",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-mali_prefecture",
+      "name": "Mali Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-mamou_region-mamou",
+      "name": "Mamou",
+      "countryIso2": "GN",
+      "stateId": "GN-mamou_region",
+      "iata": null
+    },
+    {
+      "id": "GN-mamou_region-mamou_prefecture",
+      "name": "Mamou Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-mamou_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-mandiana",
+      "name": "Mandiana",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-mandiana_prefecture",
+      "name": "Mandiana Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-nzerekore_prefecture",
+      "name": "Nzerekore Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-nzerekore",
+      "name": "Nzérékoré",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-mamou_region-pita",
+      "name": "Pita",
+      "countryIso2": "GN",
+      "stateId": "GN-mamou_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-prefecture_de_dubreka",
+      "name": "Préfecture de Dubréka",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-prefecture_de_forecariah",
+      "name": "Préfecture de Forécariah",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-prefecture_de_guekedou",
+      "name": "Préfecture de Guékédou",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-sangueya",
+      "name": "Sanguéya",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-siguiri",
+      "name": "Siguiri",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-siguiri_prefecture",
+      "name": "Siguiri Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-telimele_prefecture",
+      "name": "Telimele Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kankan_region-tokonou",
+      "name": "Tokonou",
+      "countryIso2": "GN",
+      "stateId": "GN-kankan_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-tondon",
+      "name": "Tondon",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-tougue_prefecture",
+      "name": "Tougue Prefecture",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-labe_region-tougue",
+      "name": "Tougué",
+      "countryIso2": "GN",
+      "stateId": "GN-labe_region",
+      "iata": null
+    },
+    {
+      "id": "GN-kindia_region-telimele",
+      "name": "Télimélé",
+      "countryIso2": "GN",
+      "stateId": "GN-kindia_region",
+      "iata": null
+    },
+    {
+      "id": "GN-nzerekore_region-yomou",
+      "name": "Yomou",
+      "countryIso2": "GN",
+      "stateId": "GN-nzerekore_region",
+      "iata": null
+    },
+    {
+      "id": "GN-boke_region-youkounkoun",
+      "name": "Youkounkoun",
+      "countryIso2": "GN",
+      "stateId": "GN-boke_region",
+      "iata": null
+    }
+  ]
+}

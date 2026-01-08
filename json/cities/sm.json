@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "SM",
+  "cities": [
+    {
+      "id": "SM-acquaviva-acquaviva",
+      "name": "Acquaviva",
+      "countryIso2": "SM",
+      "stateId": "SM-acquaviva",
+      "iata": null
+    },
+    {
+      "id": "SM-borgo_maggiore-borgo_maggiore",
+      "name": "Borgo Maggiore",
+      "countryIso2": "SM",
+      "stateId": "SM-borgo_maggiore",
+      "iata": null
+    },
+    {
+      "id": "SM-domagnano-domagnano",
+      "name": "Domagnano",
+      "countryIso2": "SM",
+      "stateId": "SM-domagnano",
+      "iata": null
+    },
+    {
+      "id": "SM-faetano-faetano",
+      "name": "Faetano",
+      "countryIso2": "SM",
+      "stateId": "SM-faetano",
+      "iata": null
+    },
+    {
+      "id": "SM-fiorentino-fiorentino",
+      "name": "Fiorentino",
+      "countryIso2": "SM",
+      "stateId": "SM-fiorentino",
+      "iata": null
+    },
+    {
+      "id": "SM-montegiardino-monte_giardino",
+      "name": "Monte Giardino",
+      "countryIso2": "SM",
+      "stateId": "SM-montegiardino",
+      "iata": null
+    },
+    {
+      "id": "SM-chiesanuova-poggio_di_chiesanuova",
+      "name": "Poggio di Chiesanuova",
+      "countryIso2": "SM",
+      "stateId": "SM-chiesanuova",
+      "iata": null
+    },
+    {
+      "id": "SM-san_marino-san_marino",
+      "name": "San Marino",
+      "countryIso2": "SM",
+      "stateId": "SM-san_marino",
+      "iata": null
+    },
+    {
+      "id": "SM-serravalle-serravalle",
+      "name": "Serravalle",
+      "countryIso2": "SM",
+      "stateId": "SM-serravalle",
+      "iata": null
+    }
+  ]
+}

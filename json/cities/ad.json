@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-01-05T22:06:43.865738Z",
+  "countryIso2": "AD",
+  "cities": [
+    {
+      "id": "AD-andorra_la_vella-andorra_la_vella",
+      "name": "Andorra la Vella",
+      "countryIso2": "AD",
+      "stateId": "AD-andorra_la_vella",
+      "iata": null
+    },
+    {
+      "id": "AD-la_massana-arinsal",
+      "name": "Arinsal",
+      "countryIso2": "AD",
+      "stateId": "AD-la_massana",
+      "iata": null
+    },
+    {
+      "id": "AD-canillo-canillo",
+      "name": "Canillo",
+      "countryIso2": "AD",
+      "stateId": "AD-canillo",
+      "iata": null
+    },
+    {
+      "id": "AD-canillo-el_tarter",
+      "name": "El Tarter",
+      "countryIso2": "AD",
+      "stateId": "AD-canillo",
+      "iata": null
+    },
+    {
+      "id": "AD-encamp-encamp",
+      "name": "Encamp",
+      "countryIso2": "AD",
+      "stateId": "AD-encamp",
+      "iata": null
+    },
+    {
+      "id": "AD-la_massana-la_massana",
+      "name": "la Massana",
+      "countryIso2": "AD",
+      "stateId": "AD-la_massana",
+      "iata": null
+    },
+    {
+      "id": "AD-escaldes_engordany-les_escaldes",
+      "name": "les Escaldes",
+      "countryIso2": "AD",
+      "stateId": "AD-escaldes_engordany",
+      "iata": null
+    },
+    {
+      "id": "AD-ordino-ordino",
+      "name": "Ordino",
+      "countryIso2": "AD",
+      "stateId": "AD-ordino",
+      "iata": null
+    },
+    {
+      "id": "AD-encamp-pas_de_la_casa",
+      "name": "Pas de la Casa",
+      "countryIso2": "AD",
+      "stateId": "AD-encamp",
+      "iata": null
+    },
+    {
+      "id": "AD-sant_julia_de_loria-sant_julia_de_loria",
+      "name": "Sant Julià de Lòria",
+      "countryIso2": "AD",
+      "stateId": "AD-sant_julia_de_loria",
+      "iata": null
+    }
+  ]
+}
