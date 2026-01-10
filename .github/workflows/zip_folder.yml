@@ -1,0 +1,29 @@
+name: Generate and Upload Folder Zip
+
+on:
+  push:
+    paths:
+      - 'json/**' # Triggers only when files inside 'your-folder-name' are updated
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4 # Action to retrieve the code
+
+      - name: Install zip (if not pre-installed)
+        run: sudo apt-get update && sudo apt-get install zip -y
+        # Ubuntu runners usually have zip pre-installed, but this ensures availability.
+
+      - name: Create zip file of the updated folder
+        run: zip -r sot.zip json/sot # Creates a zip of the target folder
+
+      - name: Upload the zip file as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zip-upload-artifact # Name for the artifact in the GitHub Actions UI
+          path: zip/sot.zip # The path to the generated zip file
+          # The upload-artifact action automatically packages the path contents into a zip, but since 
+          # you pre-zipped it, this step handles the upload.
